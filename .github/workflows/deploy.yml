@@ -184,4 +184,19 @@ jobs:
 
             test "$(curl -sSL --max-time 15 -o /dev/null -w '%{http_code}' https://gbprof.it/Spazi/libera-autonoma/REPORT.md)" = 404
             echo "Libera autonoma: porte e risorse pubbliche verificate"
+            # Nina: navigazione esterna e challenge HTTP Basic, senza credenziali.
+            echo "Verifica accesso riservato Nina"
+            for url in https://gbprof.it/ https://gbprof.it/Spazi/; do
+              count="$(curl -fsSL --max-time 20 "$url" | grep -oF 'href="https://nina.gbprof.it/reader/" target="_blank" rel="noopener noreferrer"' | wc -l)"
+              test "$count" = 2
+              echo "Nina: $url - due collegamenti esterni verificati"
+            done
+            nina_headers="$(mktemp)"
+            code="$(curl -sS --max-time 20 -D "$nina_headers" -o /dev/null -w '%{http_code}' https://nina.gbprof.it/reader/)"
+            echo "Nina reader HTTP $code"
+            grep -i '^www-authenticate:' "$nina_headers" || true
+            test "$code" = 401
+            grep -iq '^www-authenticate:[[:space:]]*Basic ' "$nina_headers"
+            rm -f "$nina_headers"
+            echo "Nina: challenge HTTP Basic verificata; nessun accesso senza credenziali"
             git log -1 --oneline
