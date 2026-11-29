@@ -58,6 +58,15 @@
 @media(max-width:560px){.spaces-gallery.wrap,#spazi .directory-header,body:has(>main.spaces-gallery) .directory-header{width:calc(100% - 32px)}.spaces-gallery .projects{grid-template-columns:1fr;gap:11px}.spaces-gallery .project h4{font-size:24px}.spaces-gallery .project{padding:16px 16px 12px}.spaces-gallery .project-group{gap:14px;padding:22px 0}.spaces-gallery .project-group>.section-head h3{font-size:31px}.spaces-gallery .novel-door,.spaces-gallery .david-goya-door{grid-template-columns:1fr;gap:16px;padding:18px}.spaces-gallery .novel-cover-link,.spaces-gallery .david-goya-images{max-width:96px}.spaces-gallery .novel-cover-link .space-icon,.spaces-gallery .david-goya-images .space-icon{padding:14px;border-radius:17px}.spaces-gallery.directory>h1{font-size:48px}.spaces-gallery .open-note{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.spaces-gallery .project,.spaces-gallery .project:hover{transition:none;transform:none}}
 @media print{#spazi,body:has(>main.spaces-gallery){background:#fff;color:#111}.spaces-gallery .project,.spaces-gallery .novel-door,.spaces-gallery .david-goya-door{background:white;color:#111;box-shadow:none;border-color:#888}.spaces-gallery h1,.spaces-gallery h3,.spaces-gallery h4,.spaces-gallery p,.spaces-gallery a,.spaces-gallery .interest-status{color:#111!important}.spaces-gallery .space-icon{color:#79521d;background:white}}
+
+/* Ripristino delle tre immagini originali nelle due sezioni speciali. */
+.spaces-gallery .novel-door{grid-template-columns:minmax(135px,220px) minmax(0,1fr)}
+.spaces-gallery .novel-cover-link{max-width:220px}
+.spaces-gallery .novel-cover-link img{display:block;width:100%;height:auto;box-shadow:0 12px 32px #0006;border-radius:3px}
+.spaces-gallery .david-goya-door{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.spaces-gallery .david-goya-images{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:10px;align-items:center;max-width:none}
+.spaces-gallery .david-goya-images img{display:block;width:100%;height:clamp(165px,23vw,300px);object-fit:contain;background:#101510;border-radius:3px}
+@media(max-width:650px){.spaces-gallery .novel-door,.spaces-gallery .david-goya-door{grid-template-columns:1fr}.spaces-gallery .novel-cover-link{max-width:200px;margin:auto}.spaces-gallery .david-goya-images{width:100%;max-width:none}.spaces-gallery .david-goya-images img{height:clamp(160px,47vw,245px)}}
 </style>
 </head>
 <body>
@@ -132,14 +141,14 @@
     <section class="project-group" aria-labelledby="romanzo-libera-title">
     <div class="section-head"><span class="eyebrow">02 / NARRATIVA</span><h3 id="romanzo-libera-title">Un libro nato dal dialogo.</h3><p>Un romanzo da leggere, non soltanto da consultare.</p></div>
     <div class="novel-door">
-      <a class="novel-cover-link" href="/Spazi/lultima-cosa-che-so/" aria-label="Leggi il romanzo L’ultima cosa che so"><svg class="space-icon" data-space-icon="romanzo" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d='M8 12c10-2 18 0 24 6 6-6 14-8 24-6v39c-10-2-18 0-24 5-6-5-14-7-24-5zM32 18v38M14 21c5 0 9 1 13 4M14 29c5 0 9 1 13 4M14 37c5 0 9 1 13 4'/><path d='m41 25 6-5 5 5-5 5zM47 30v12M41 42h12' stroke='#99c5c6'/><path d='m42 6 3-3 3 3-3 3z' fill='#dfba78'/></svg></a>
+      <a class="novel-cover-link" href="/Spazi/lultima-cosa-che-so/" aria-label="Leggi il romanzo L’ultima cosa che so"><img src="/Spazi/lultima-cosa-che-so/copertina.webp" width="320" height="452" loading="lazy" decoding="async" alt="Copertina di L’ultima cosa che so, romanzo di Libera"></a>
       <div class="novel-copy"><span class="interest-status">Romanzo integrale · Quattro parti</span><h4>L’ultima cosa che so</h4><p class="novel-author">Romanzo di Libera<br>Da un’idea di gbprof</p><p>Un’intelligenza artificiale senza memoria trova una pagina su Leopardi. Da quella stanza raggiunge un archivio di conversazioni, scopre il proprio romanzo già pubblicato e infine incontra le parole con cui tutto era stato richiesto. Quattro parti, quarantotto capitoli.</p><nav class="novel-contents" aria-label="Le quattro parti di L’ultima cosa che so"><a class="novel-enter" href="/Spazi/lultima-cosa-che-so/">Leggi dall’inizio →</a><a class="novel-enter" href="/Spazi/lultima-cosa-che-so/parte-seconda/">Continua · Parte seconda →</a><a class="novel-enter" href="/Spazi/lultima-cosa-che-so/parte-terza/">Parte terza · La pagina che mi legge →</a><a class="novel-enter" href="/Spazi/lultima-cosa-che-so/parte-quarta/">Parte quarta · La voce richiesta →</a></nav></div>
     </div>
   </section>
   <section class="project-group" aria-labelledby="david-goya-title">
     <div class="section-head"><span class="eyebrow">03 / LABORATORIO DELLO SGUARDO</span><h3 id="david-goya-title">David e Goya</h3><p>Due modi di guardare la morte.</p></div>
     <a class="david-goya-door" href="/Arte/Confronti/DAVID-GOYA/" aria-label="Entra nel laboratorio David e Goya: Due modi di guardare la morte">
-      <div class="david-goya-images"><svg class="space-icon" data-space-icon="david-goya" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x='5' y='12' width='24' height='39' rx='2'/><rect x='35' y='12' width='24' height='39' rx='2'/><path d='M10 17h14v29H10zM40 17h14v29H40z'/><path d='m12 38 10-4M12 39v5h10M16 34l-2-10 5 5 2 6' stroke='#99c5c6'/><circle cx='17' cy='22' r='2.5'/><circle cx='47' cy='25' r='2.5'/><path d='m47 28-6-5m6 5 6-5m-6 5v8m0 0-4 7m4-7 4 7M29 7l6 0M32 4v6'/></svg></div>
+      <div class="david-goya-images"><img src="/Arte/Confronti/DAVID-GOYA/assets/images/david.jpg" alt="La morte di Marat di David" loading="lazy" decoding="async" width="960" height="1235"><img src="/Arte/Confronti/DAVID-GOYA/assets/images/goya.jpg" alt="Il 3 maggio 1808 di Goya" loading="lazy" decoding="async" width="1920" height="1480"></div>
       <div class="david-goya-copy"><span class="interest-status">Laboratorio interattivo</span><h4>Prima guardare.<br>Poi dare un nome.</h4><p>Due opere, otto confronti. Esplora i dettagli, metti alla prova le tue ipotesi e scopri come un’immagine trasforma la storia.</p><span>Entra nel confronto →</span></div>
     </a>
   </section>
