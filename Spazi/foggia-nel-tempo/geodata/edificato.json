@@ -1,0 +1,52 @@
+{
+  "bounds": [
+    [
+      41.41481519,
+      15.4834417
+    ],
+    [
+      41.50484177,
+      15.6160362
+    ]
+  ],
+  "window": [
+    [
+      41.4146398,
+      15.4834417
+    ],
+    [
+      41.50484176,
+      15.61636446
+    ]
+  ],
+  "source": "European Commission, JRC. GHS-BUILT-S R2023A, 100 m, ESRI:54009, tile R5_C20.",
+  "sourceExtent": {
+    "crs": "ESRI:54009",
+    "west": 1297600,
+    "south": 4946900,
+    "east": 1307600,
+    "north": 4956900
+  },
+  "epochs": [
+    {
+      "year": 1975,
+      "hectares": 470,
+      "file": "geodata/edificato-1975.png"
+    },
+    {
+      "year": 1990,
+      "hectares": 580,
+      "file": "geodata/edificato-1990.png"
+    },
+    {
+      "year": 2000,
+      "hectares": 670,
+      "file": "geodata/edificato-2000.png"
+    },
+    {
+      "year": 2020,
+      "hectares": 820,
+      "file": "geodata/edificato-2020.png"
+    }
+  ]
+}
