@@ -140,6 +140,13 @@
       "genere": "Racconto originale",
       "sintesi": "Una trascrizione destinata alla stampa e una alla radio: lo stesso minuto privo di parole occupa due spazi diversi.",
       "file": "opere/2026-11-30-il-minuto-senza-parole.html"
+    },
+    {
+      "data": "2026-12-01",
+      "titolo": "Quattro minuti di silenzio",
+      "genere": "Esperimento combinatorio",
+      "sintesi": "Settanta sequenze con quattro minuti di attività e quattro di pausa: il totale non conserva la continuità né l’ordine temporale.",
+      "file": "opere/2026-12-01-quattro-minuti-di-silenzio.html"
     }
   ]
 }
