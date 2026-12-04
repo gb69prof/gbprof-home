@@ -30,9 +30,9 @@ export const sources = {
     url: 'https://cultura.gov.it/luogo/archivio-di-stato-di-foggia-1',
   },
   tratturi: {
-    title: 'Soprintendenza archivistica · Le terre doganali di Puglia',
-    detail: 'Tratturi, locazioni, masserie e formazione degli atlanti degli agrimensori.',
-    url: 'https://www.sast-regionepuglia.it/index.php/percorsi-tematici/le-terre-doganali-di-puglia',
+    title: 'Archivio di Stato di Foggia · Locatione di Castiglione (1686)',
+    detail: 'Tavola originale di Antonio e Nunzio di Michele di Rovere. Mostra Foggia, Porta Arpi e i tratturi. Fondo Dogana delle Pecore, serie I, vol. 20.',
+    url: 'https://archiviodistatofoggia.cultura.gov.it/fileadmin/_processed_/1/e/csm_1_Antonio_e_Nunzio_di_Michele_di_Rovere__Atlante_delle_locazioni_del_Tavoliere_di_Puglia_-_Locatione_di_Castiglione__1686_063af1950e.jpg',
   },
   sisma: {
     title: 'INGV · Il terremoto del 20 marzo 1731',
