@@ -279,9 +279,287 @@ export const DATA = {
       "Trasporta segnali tra encefalo e corpo; organizza anche riflessi spinali.",
       "Ritirare la mano da uno stimolo nocivo.",
       "Una lesione può interrompere funzioni motorie o sensitive al di sotto della sede."
+    ],
+    [
+      "prefrontal",
+      "Corteccia prefrontale laterale",
+      "Lobo frontale · rete esecutiva",
+      "#dfba9b",
+      [
+        1.1,
+        0.65,
+        1.55
+      ],
+      "Contribuisce a mantenere informazioni in memoria di lavoro, confrontare relazioni, pianificare e controllare interferenze. Le porzioni dorsolaterali e rostrolaterali hanno ruoli diversi.",
+      "Confrontare due analogie per trovare la relazione comune.",
+      "Una lesione può compromettere flessibilità, pianificazione e ragionamento."
+    ],
+    [
+      "ofc",
+      "Corteccia orbitofrontale",
+      "Lobo frontale · superficie inferiore",
+      "#e4b58b",
+      [
+        0.58,
+        -0.47,
+        1.55
+      ],
+      "Partecipa alla valutazione del valore delle esperienze e delle ricompense in relazione al contesto; non è un centro unico della felicità.",
+      "Valutare quanto sia piacevole un alimento in base alla fame.",
+      "Una lesione può alterare la valutazione delle conseguenze e il comportamento sociale."
+    ],
+    [
+      "accumbens",
+      "Nucleo accumbens",
+      "Striato ventrale · profondo",
+      "#e4bc70",
+      [
+        0.42,
+        -0.4,
+        0.56
+      ],
+      "Integra segnali di motivazione, apprendimento da ricompensa e rinforzo; è parte di circuiti dopaminergici e non equivale alla gioia soggettiva.",
+      "Sentire la motivazione a ripetere un'attività gratificante.",
+      "Alterazioni dei circuiti possono influire sulla motivazione e sull'apprendimento da rinforzo."
+    ],
+    [
+      "cingulate",
+      "Corteccia cingolata anteriore",
+      "Corteccia mediale · rete di controllo e salienza",
+      "#d8a9a9",
+      [
+        0.24,
+        0.69,
+        0.9
+      ],
+      "Contribuisce al monitoraggio dei conflitti, alla salienza, al controllo delle azioni e a componenti del dolore e dell'affettività.",
+      "Notare un errore e correggere la propria strategia.",
+      "Una lesione può alterare iniziativa, controllo o componenti dell'esperienza affettiva."
+    ],
+    [
+      "visual",
+      "Corteccia visiva primaria",
+      "Lobo occipitale · scissura calcarina",
+      "#aeaddf",
+      [
+        0.38,
+        0.28,
+        -1.87
+      ],
+      "Riceve informazioni visive attraverso il nucleo genicolato laterale e rappresenta caratteristiche elementari del campo visivo.",
+      "Distinguere i margini di una figura.",
+      "Una lesione può causare difetti del campo visivo controlaterale."
+    ],
+    [
+      "auditory",
+      "Corteccia uditiva primaria",
+      "Lobo temporale · giri temporali trasversi",
+      "#89bbc9",
+      [
+        1.11,
+        -0.12,
+        0.1
+      ],
+      "Elabora caratteristiche acustiche, incluse frequenze e organizzazione temporale, all'interno di reti uditive bilaterali.",
+      "Distinguere due altezze musicali.",
+      "Una lesione può alterare l'elaborazione uditiva centrale."
+    ],
+    [
+      "ventricles",
+      "Ventricoli cerebrali",
+      "Cavità · liquido cerebrospinale",
+      "#82c8dc",
+      [
+        0.25,
+        0.25,
+        -0.2
+      ],
+      "Sistema di cavità contenenti liquido cerebrospinale; comunica con gli spazi subaracnoidei. Non è un centro di elaborazione neuronale.",
+      "Osservare le cavità interne in una sezione dell'encefalo.",
+      "Un'alterazione della circolazione del liquido può contribuire all'idrocefalo."
     ]
   ],
   "experiments": [
+    [
+      "fear",
+      "Paura",
+      "Rumore inatteso in un luogo buio",
+      [
+        "thalamus",
+        "temporal",
+        "amygdala",
+        "hippocampus",
+        "hypothalamus",
+        "pons",
+        "prefrontal",
+        "cingulate"
+      ],
+      [
+        "Il sistema talamico contribuisce a smistare informazioni sensoriali.",
+        "Aree associative elaborano la natura dello stimolo.",
+        "L'amigdala partecipa alla valutazione di rilevanza e minaccia.",
+        "L'ippocampo contribuisce al contesto e alla memoria dell'esperienza.",
+        "L'ipotalamo contribuisce alle risposte autonome ed endocrine.",
+        "Circuiti del tronco encefalico partecipano alle risposte corporee.",
+        "Reti prefrontali rivalutano la situazione e possono modulare le risposte.",
+        "La cingolata contribuisce alla salienza e al controllo."
+      ],
+      "La risposta alla minaccia emerge da circuiti sensoriali, limbici, autonomici e corticali reciprocamente connessi. La paura soggettiva non è deducibile dalla sola amigdala."
+    ],
+    [
+      "joy",
+      "Gioia e ricompensa",
+      "Ascoltare un brano musicale amato",
+      [
+        "auditory",
+        "temporal",
+        "midbrain",
+        "accumbens",
+        "ofc",
+        "hippocampus",
+        "prefrontal"
+      ],
+      [
+        "Le vie uditive trasmettono le caratteristiche del suono.",
+        "Reti temporali riconoscono il brano e la sua organizzazione.",
+        "Circuiti mesencefalici, inclusi quelli dopaminergici, contribuiscono alla motivazione e all'apprendimento da ricompensa.",
+        "Lo striato ventrale integra segnali motivazionali e di rinforzo.",
+        "La corteccia orbitofrontale contribuisce alla valutazione del piacere nel contesto.",
+        "L'ippocampo contribuisce alle associazioni autobiografiche.",
+        "Reti prefrontali integrano significato, aspettative e valutazioni."
+      ],
+      "Il piacere e la gioia non coincidono con il rilascio di dopamina: motivazione, valutazione e vissuto soggettivo coinvolgono sistemi differenti e distribuiti."
+    ],
+    [
+      "pain",
+      "Dolore",
+      "Stimolo nocivo sulla mano",
+      [
+        "hand",
+        "spinal",
+        "thalamus",
+        "somato",
+        "insula",
+        "cingulate",
+        "amygdala"
+      ],
+      [
+        "I nocicettori rilevano uno stimolo potenzialmente lesivo.",
+        "Il midollo può organizzare un riflesso e trasmettere segnali ascendenti.",
+        "Nuclei talamici distribuiscono informazioni verso più aree.",
+        "La corteccia somatosensoriale contribuisce a localizzare e discriminare.",
+        "L'insula contribuisce a integrare la componente corporea e soggettiva.",
+        "La cingolata contribuisce alla salienza e alla componente affettivo-motivazionale.",
+        "Circuiti limbici contribuiscono a valutazione e apprendimento."
+      ],
+      "La nocicezione non coincide con il dolore: quest'ultimo è un'esperienza sensoriale ed emotiva. Le vie sono parallele e modulate."
+    ],
+    [
+      "abstract",
+      "Pensiero astratto",
+      "Scoprire la relazione comune fra due analogie",
+      [
+        "temporal",
+        "parietal",
+        "prefrontal",
+        "cingulate",
+        "frontal",
+        "basal"
+      ],
+      [
+        "Reti temporali contribuiscono all'accesso a concetti e conoscenze semantiche.",
+        "Le aree parietali rappresentano e confrontano relazioni.",
+        "La corteccia prefrontale laterale mantiene e integra relazioni nella memoria di lavoro.",
+        "La cingolata contribuisce a monitorare conflitti e richieste di controllo.",
+        "Reti frontali valutano alternative e formulano inferenze.",
+        "Circuiti cortico-striatali contribuiscono alla selezione di strategie."
+      ],
+      "L'analogia richiede cooperazione fronto-parietale e semantica. Non esiste un unico centro del pensiero; i circuiti dipendono dal compito."
+    ],
+    [
+      "attention",
+      "Attenzione",
+      "Selezionare una voce in mezzo al rumore",
+      [
+        "auditory",
+        "parietal",
+        "prefrontal",
+        "cingulate",
+        "thalamus"
+      ],
+      [
+        "Le cortecce uditive rappresentano le diverse fonti.",
+        "Reti parietali orientano l'attenzione.",
+        "Reti prefrontali mantengono l'obiettivo.",
+        "La cingolata partecipa al controllo delle interferenze.",
+        "Circuiti talamo-corticali contribuiscono alla selezione e alla vigilanza."
+      ],
+      "L'attenzione selettiva dipende da più reti, non da un singolo filtro anatomico."
+    ],
+    [
+      "decision",
+      "Decisione",
+      "Scegliere tra due strategie",
+      [
+        "hippocampus",
+        "ofc",
+        "accumbens",
+        "prefrontal",
+        "cingulate",
+        "basal"
+      ],
+      [
+        "Le reti della memoria forniscono informazioni sulle esperienze passate.",
+        "La corteccia orbitofrontale partecipa alla valutazione degli esiti.",
+        "Lo striato ventrale contribuisce alla motivazione.",
+        "Le reti prefrontali confrontano alternative e regole.",
+        "La cingolata partecipa al monitoraggio dei conflitti.",
+        "Circuiti dei gangli della base contribuiscono alla selezione dell'azione."
+      ],
+      "La decisione combina memoria, valore, controllo e selezione delle azioni; i pesi dipendono dalla situazione."
+    ],
+    [
+      "empathy",
+      "Empatia",
+      "Ascoltare il racconto doloroso di un'altra persona",
+      [
+        "temporal",
+        "insula",
+        "cingulate",
+        "parietal",
+        "prefrontal"
+      ],
+      [
+        "Reti temporali contribuiscono a interpretare il racconto e il contesto sociale.",
+        "L'insula contribuisce alla rappresentazione affettiva e corporea.",
+        "La cingolata partecipa alla salienza e ad aspetti affettivi.",
+        "Reti temporo-parietali contribuiscono alla distinzione tra prospettive.",
+        "Reti prefrontali contribuiscono alla comprensione e regolazione sociale."
+      ],
+      "L'empatia include componenti affettive e cognitive; non significa necessariamente provare la stessa emozione."
+    ],
+    [
+      "stress",
+      "Stress",
+      "Prepararsi a una situazione impegnativa",
+      [
+        "temporal",
+        "amygdala",
+        "hypothalamus",
+        "pons",
+        "hippocampus",
+        "prefrontal"
+      ],
+      [
+        "Reti associative valutano la situazione.",
+        "L'amigdala contribuisce alla salienza.",
+        "L'ipotalamo coordina componenti della risposta allo stress, inclusa la via neuroendocrina.",
+        "Il tronco contribuisce alle risposte autonomiche.",
+        "L'ippocampo contribuisce al contesto e alla regolazione.",
+        "Reti prefrontali partecipano alla valutazione e al controllo."
+      ],
+      "La risposta allo stress può essere adattativa; durata, contesto e regolazione contano. Il laboratorio non simula concentrazioni ormonali."
+    ],
     [
       "vision",
       "Vista",
@@ -383,28 +661,6 @@ export const DATA = {
         "La corteccia parietale contribuisce all'integrazione."
       ],
       "Localizzazione e discriminazione del contatto."
-    ],
-    [
-      "pain",
-      "Dolore",
-      "Stimolo nocivo sulla mano",
-      [
-        "hand",
-        "spinal",
-        "thalamus",
-        "somato",
-        "insula",
-        "amygdala"
-      ],
-      [
-        "I nocicettori rispondono allo stimolo nocivo.",
-        "Circuiti spinali possono attivare un riflesso; vie ascendenti si incrociano nel midollo.",
-        "La via anterolaterale raggiunge nuclei talamici e altre strutture.",
-        "La corteccia somatica contribuisce alla localizzazione.",
-        "L'insula contribuisce alla componente soggettiva.",
-        "Circuiti limbici partecipano alla risposta affettiva."
-      ],
-      "Dolore e risposta protettiva: il dolore è un'esperienza, non la sola attività dei nocicettori."
     ],
     [
       "heat",
@@ -684,6 +940,320 @@ export const DATA = {
       1,
       "I percorsi illustrano concetti e non predicono attività individuali.",
       "frontal"
+    ],
+    [
+      "La gioia è localizzata solo nel nucleo accumbens?",
+      [
+        "Sì",
+        "No, coinvolge reti distribuite"
+      ],
+      1,
+      "Il nucleo accumbens è parte dei circuiti della ricompensa, non un centro unico della gioia.",
+      "accumbens"
+    ],
+    [
+      "Quale rete è centrale nel ragionamento relazionale?",
+      [
+        "Frontoparietale",
+        "Solo occipitale",
+        "Solo cerebellare"
+      ],
+      0,
+      "Le regioni prefrontali e parietali cooperano nel rappresentare e integrare relazioni.",
+      "prefrontal"
+    ],
+    [
+      "Dolore e nocicezione sono sinonimi?",
+      [
+        "Sì",
+        "No"
+      ],
+      1,
+      "La nocicezione riguarda la codifica degli stimoli nocivi; il dolore è un'esperienza sensoriale ed emotiva.",
+      "cingulate"
+    ],
+    [
+      "Quale struttura contribuisce alla valutazione della rilevanza di una minaccia?",
+      [
+        "Amigdala",
+        "Ventricoli",
+        "Corpo calloso"
+      ],
+      0,
+      "L'amigdala partecipa a reti di minaccia e salienza; non produce da sola la paura.",
+      "amygdala"
     ]
-  ]
+  ],
+  "networks": {
+    "pain": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "fear": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "joy": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "abstract": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "attention": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "decision": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "empathy": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "stress": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ]
+    ]
+  },
+  "references": {
+    "fear": "https://doi.org/10.1038/nrn3945",
+    "joy": "https://doi.org/10.1016/j.neuron.2015.02.018",
+    "abstract": "https://doi.org/10.1162/jocn_a_01619",
+    "pain": "https://www.iasp-pain.org/resources/terminology/#pain"
+  }
 };
