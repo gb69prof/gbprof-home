@@ -1,0 +1,19 @@
+{
+  "name": "Brain Lab 3D · gbprof",
+  "short_name": "Brain Lab 3D",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "background_color": "#08111c",
+  "theme_color": "#0b1421",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
