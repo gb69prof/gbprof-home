@@ -230,3 +230,12 @@ Ripristinati sopra la scena animata parole, codici e segnali luminosi della vers
 - Griglia responsiva a quattro, tre, due o una colonna; su telefono schede orizzontali con foto intera e testo separato. Caricamento differito, dimensioni dichiarate e decodifica asincrona. Nessuna libreria esterna.
 - Conservati il ritratto introduttivo, gli otto indirizzi di accesso, la ricerca, i conteggi e le pagine dei singoli lavori. Modificati solo il generatore e la vetrina, senza toccare le pagine interne delle sezioni.
 - Il deploy verifica la riproducibilità della vetrina e la corrispondenza byte per byte delle otto fotografie pubblicate, oltre ai controlli precedenti. Nessuna prova su iPad o LIM fisici in questa sessione.
+
+
+## 5 dicembre 2026 — Copertine fotografiche per i cinque anni di Lezioni
+
+- Inserite esclusivamente le cinque copertine approvate dall'autore: I anno nella versione corretta (Grecia e Roma; i miti, Iliade ed Odissea), II anno nella versione corretta (Roma e Alto Medioevo; teatro, poesia e romanzo), III, IV e V anno nelle versioni già approvate. Nessuna nuova generazione o alterazione grafica: soltanto ridimensionamento e conversione WebP (qualità 70).
+- Dimensioni 640 × 360 pixel, 259.504 byte complessivi rispetto a 14.327.138 byte dei PNG originali (−98,2%). Anteprima delle cinque immagini compresse verificata visivamente; hash Git di ciascun file confrontato con l'hash locale.
+- Schede dei cinque anni con immagine panoramica intera e programma ripetuto in HTML accessibile, caricamento differito e adattamento responsivo. Gli altri percorsi didattici restano disponibili sotto le cinque classi. Conservati i testi preesistenti e tutti gli indirizzi.
+- La sezione delle due linee del tempo è identica byte per byte nel sorgente HTML; i relativi asset e collegamenti non sono stati modificati. Nessun intervento su altri progetti o sulla sezione Spazi e passioni.
+- Il deploy rigenera la home e controlla tutte le cinque immagini pubblicate per presenza nel markup, peso e integrità, oltre alla presenza delle icone originali delle timeline. Non effettuata una prova visiva su browser o dispositivi fisici in questa sessione.

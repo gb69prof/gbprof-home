@@ -112,3 +112,22 @@ img.scene-art{object-fit:contain;object-position:center}
 @media(max-width:520px){.lessons-redesign.wrap,#lezioni .directory-header,body:has(>main.lessons-redesign) .directory-header{width:calc(100% - 32px)}.lessons-redesign.wrap{padding-top:12px;padding-bottom:45px}.lessons-redesign.directory>h1{font-size:52px}.lessons-timelines{grid-template-columns:1fr;gap:12px}.lesson-timeline{grid-template-columns:100px minmax(0,1fr);gap:12px;text-align:left;min-height:158px;padding:12px}.lesson-timeline img{max-width:none}.lesson-timeline-copy{border-top:0;border-left:1px solid #ccac7a45;padding:4px 0 4px 12px}.lesson-timeline h2{font-size:23px}.lesson-timeline p{font-size:13px;margin-bottom:5px}.lesson-cta{font-size:14px;align-self:flex-start;min-height:38px}.lesson-divider{margin:17px 0}.lessons-redesign .projects{grid-template-columns:1fr}.lessons-redesign .project{padding:15px 18px 10px}.lessons-redesign .project h3{font-size:24px}.lessons-redesign .project p{font-size:14px}.lessons-redesign .project-group>.section-head p{font-size:16px}#lezioni,body:has(>main.lessons-redesign){background-size:100% 100%,auto 1050px}}
 @media(prefers-reduced-motion:reduce){.lesson-timeline:hover,.lessons-redesign .project:hover,.lesson-timeline:hover img{transform:none}}
 @media print{#lezioni,body:has(>main.lessons-redesign){background:white;color:black}.lessons-redesign .lesson-timeline,.lessons-redesign .project{background:white;border-color:#999;box-shadow:none;color:black}.lessons-redesign h1,.lessons-redesign h2,.lessons-redesign h3,.lessons-redesign p,.lessons-redesign a,.lessons-redesign .lesson-cta{color:black!important}.lesson-timeline img{max-width:120px}}
+
+
+/* Lezioni: cinque copertine WebP, solo nelle schede I–V anno. */
+.lessons-redesign .lesson-project-lists{min-width:0}
+.lessons-redesign .lesson-year-projects{grid-template-columns:repeat(6,minmax(0,1fr))}
+.lessons-redesign .project.lesson-year{grid-column:span 2;padding:0;display:flex;flex-direction:column}
+.lessons-redesign .lesson-year:before{display:none}
+.lessons-redesign .lesson-year-cover{width:100%;height:auto;aspect-ratio:16/9;display:block;object-fit:contain;background:#0b1a28;border-bottom:1px solid #bea06a65}
+.lessons-redesign .lesson-year-copy{padding:14px 16px 10px;flex:1;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.lessons-redesign .lesson-year-copy .tag{margin-bottom:5px}
+.lessons-redesign .lesson-year-copy h3{font-size:clamp(23px,2.1vw,29px);margin-bottom:9px}
+.lessons-redesign .lesson-year-program{font-size:13px;line-height:1.5;margin-bottom:8px}
+.lessons-redesign .lesson-year-program strong{color:var(--lesson-ivory);font-weight:650}
+.lessons-redesign .lesson-year-copy a{padding-top:10px;min-height:44px}
+.lessons-redesign .lesson-other-heading{font:normal clamp(24px,2.5vw,32px)/1.2 Georgia,serif;color:var(--lesson-ivory);margin:30px 0 15px;padding-top:17px;border-top:1px solid var(--lesson-line)}
+@media(min-width:1101px){.lessons-redesign .lesson-year-projects>.lesson-year:nth-child(4){grid-column:2/span 2}.lessons-redesign .lesson-year-projects>.lesson-year:nth-child(5){grid-column:4/span 2}}
+@media(max-width:1100px){.lessons-redesign .lesson-year-projects{grid-template-columns:repeat(2,minmax(0,1fr))}.lessons-redesign .project.lesson-year{grid-column:auto}}
+@media(max-width:520px){.lessons-redesign .lesson-year-projects{grid-template-columns:1fr}.lessons-redesign .lesson-year-copy{padding:14px 18px 10px}.lessons-redesign .lesson-year-copy h3{font-size:27px}.lessons-redesign .lesson-year-program{font-size:14px}.lessons-redesign .lesson-other-heading{margin-top:24px}}
+@media print{.lessons-redesign .lesson-year-cover{border:0}.lessons-redesign .lesson-year-program strong,.lessons-redesign .lesson-other-heading{color:#111!important}}
