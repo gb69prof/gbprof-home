@@ -10,7 +10,6 @@ threading.Thread(target=srv.serve_forever,daemon=True).start()
 base='http://127.0.0.1:'+str(srv.server_port)+'/'
 db=json.loads((Path(__file__).with_name('repertorio.json')).read_text())['figure']
 pub=[r for r in db if r['stato']=='pubblicata']
-all_count=len(db)
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get('DONNE_CHROME','/usr/bin/google-chrome'),args=['--no-sandbox'])
     for width,height in [(1440,900),(390,844),(768,1024)]:
@@ -25,18 +24,22 @@ with sync_playwright() as p:
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         if os.environ.get('DONNE_SCREENSHOT') and width==1440: page.screenshot(path=os.environ['DONNE_SCREENSHOT'])
         page.get_by_role('link',name='Esplora il repertorio').click()
-        test=next(r for r in pub if r['id']=='tiy') if any(r['id']=='tiy' for r in pub) else pub[0]
-        card=json.loads((Path(__file__).with_name('schede')/(test['id']+'.json')).read_text())
-        page.get_by_label('Cerca un nome o un tema').fill((card.get('varianti') or [test['nome']])[0])
-        assert page.get_by_role('link',name=test['nome'],exact=True).is_visible()
-        page.get_by_role('link',name=test['nome'],exact=True).click()
-        assert page.locator('#fonti li').count()==len(card['fonti'])
-        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-        page.get_by_role('link',name='Repertorio',exact=True).click()
+        test=next((r for r in pub if r['id']=='tiy'), pub[0] if pub else None)
+        if test:
+            card=json.loads((Path(__file__).with_name('schede')/(test['id']+'.json')).read_text())
+            page.get_by_label('Cerca un nome o un tema').fill((card.get('varianti') or [test['nome']])[0])
+            assert page.get_by_role('link',name=test['nome'],exact=True).is_visible()
+            page.get_by_role('link',name=test['nome'],exact=True).click()
+            assert page.locator('#fonti li').count()==len(card['fonti'])
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+            page.get_by_role('link',name='Repertorio',exact=True).click()
         page.get_by_label('Lavorazione').select_option('pubblicata')
         assert page.locator('tbody tr').count()==min(40,len(pub))
         page.get_by_label('Lavorazione').select_option('da studiare')
-        assert str(sum(r['stato']=='da studiare' for r in db)) in page.locator('.result-count').inner_text()
+        pending=sum(r['stato']=='da studiare' for r in db)
+        assert page.locator('tbody tr').count()==min(40,pending)
+        if pending:
+            assert str(pending) in page.locator('.result-count').inner_text()
         if page.get_by_role('button',name='Successiva').is_visible():
             page.get_by_role('button',name='Successiva').click()
             assert '2 di' in page.locator('.pager').inner_text()

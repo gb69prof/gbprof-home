@@ -18,6 +18,7 @@ jobs:
         run: |
           python3 content/donne-nel-tempo/archivio.py check
           python3 content/donne-nel-tempo/archivio.py coda
+          python3 -B content/donne-nel-tempo/test_ripresa.py
           python3 content/donne-nel-tempo/archivio.py build
           git diff --exit-code -- Spazi/donne-nel-tempo
       - name: Navigazione desktop, tablet, telefono e senza JavaScript
