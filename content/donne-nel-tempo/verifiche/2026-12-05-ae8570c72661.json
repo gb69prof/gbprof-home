@@ -1,0 +1,42 @@
+{
+  "lotto": "2026-12-05",
+  "verificato_il": "2026-12-05T19:58:48+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "hatshepsut-in-ginocchio.webp": "7625a9c03735acfacc697c2700f6df0561b382938f714502a005f442e3028ba8",
+    "hatshepsut-seduta.webp": "025c58a100fb58b3d9eb9001de9e13af412b1b9ade1b0861a32b342af7705215",
+    "index.html": "13ec390a2ac7d5eb3c2049b583a71a8f6ef9070c2621c9bf939ed539bfae589c",
+    "indice.json": "a7cad23eef6f82a858d06db607828ea8593bfd6939068896dd528ce18b6b1adb",
+    "metodo.html": "f9aa7e79bc4c28c081deecdbf93cf36bb0b13a54e06fdecb61645d98d5c5e46e",
+    "percorsi.html": "ed79d35d1c3553aaab60d17c751bd8590de9a04b6923ceec3858f294c6f9e4b8",
+    "repertorio.html": "df22be41aa8448314d18bd6524c6d4d5e2d2960c6a7322ced7173f9c43c5945e",
+    "scarabeo-tiy.webp": "135487a3f63aca1dc97edeaa3cd4460f7969df573dc8ec06af034e3533519a02",
+    "schede/enheduanna/index.html": "68b59130fcb8b11bdba399ace1706c722ecd42de03f61afb33cae647ed9a0ae9",
+    "schede/hatshepsut/index.html": "80cdf9d35b680bb127128d5d284678d5038060f39eed4c62202749ab3b9e8eca",
+    "schede/nefertiti/index.html": "93cc263236fa0453c945c8201ace58f4315d841c271420e7a3f85388f4fa825a",
+    "schede/puabi/index.html": "035e37bc8123538d9f01ee9debe3f332e567060c8312af909c6da0a4ff251c53",
+    "schede/tiy/index.html": "3383d78739d81929a37c5e8a9dde7159ae72c95c785634a0570da9e6baf09712",
+    "stile.css": "e2d0ff45079468e5bb5326e39c1ef6279728b5994d3793661a1dde5038d0e6bf"
+  },
+  "commit": "ae8570c726611d7ed0d37fb43c6a0e03ce143712",
+  "esito": "pubblicazione verificata",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/47556823152",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/47556763061",
+  "test": [
+    "Tutte le 13 pagine agli URL canonici hanno risposto HTTP 200 con contenuto identico alla copia verificata.",
+    "Navigazione reale sul sito pubblico a 390 px: dalla sezione Lezioni all’archivio, poi ricerca di Teye, apertura della scheda di Tiy e riscontro delle sue cinque fonti.",
+    "Collaudo dell’interfaccia a 1440, 768 e 390 px e paginazione senza JavaScript.",
+    "Importazione confrontata con il file originale: 100 + 395 nominativi, 8 tradizioni controverse e 4 dossier anonimi."
+  ],
+  "prossimi": [
+    "Puduhepa",
+    "Fu Hao",
+    "Naqi’a-Zakutu",
+    "Saffo",
+    "Gorgo di Sparta"
+  ],
+  "autonomia": "Verificati PR, controlli, deploy e lettura HTTP senza intervento di gbprof. L’identità del futuro incarico programmato deve ancora provare i propri permessi. Nessuna ricorrenza attivata."
+}
