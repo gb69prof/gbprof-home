@@ -152,6 +152,21 @@ jobs:
               test "$(curl -fsSL --max-time 20 -o /dev/null -w '%{http_code}' "https://gbprof.it/Spazi/lezioni-assets/timeline-$timeline.png")" = 200
             done
             echo "Cinque copertine Lezioni: $lessons_total byte complessivi; timeline originali presenti"
+            # Altri percorsi didattici: cinque copertine WebP, verifica dei file pubblicati.
+            other_total=0
+            for slug in filosofia letteratura-italiana figura-femminile competenze educazione-civica; do
+              cover="$repo/Spazi/lezioni-assets/$slug.webp"
+              test -s "$cover"
+              bytes="$(wc -c < "$cover")"
+              test "$bytes" -lt 55000
+              other_total=$((other_total + bytes))
+              grep -Fq "src=\"/Spazi/lezioni-assets/$slug.webp\"" "$repo/lezioni.html"
+              curl -fsSL --max-time 20 https://gbprof.it/ | grep -Fq "src=\"/Spazi/lezioni-assets/$slug.webp\""
+              test "$(sha256sum "$cover" | cut -d ' ' -f 1)" = "$(curl -fsSL --max-time 20 "https://gbprof.it/Spazi/lezioni-assets/$slug.webp" | sha256sum | cut -d ' ' -f 1)"
+              echo "Copertina Altri percorsi $slug ($bytes byte): integrità verificata"
+            done
+            test "$other_total" -lt 240000
+            echo "Cinque copertine Altri percorsi: $other_total byte complessivi"
             echo "Deploy gbprof-home e sezione Strumenti verificati"
             public_gravity=https://gbprof.it/Spazi/gravity-lab-3d/
             for asset in "" css/style.css js/main.js js/ui.js js/scene.js js/physics.js js/interaction.js js/canvas-renderer.js vendor/three.module.js vendor/three.core.js vendor/OrbitControls.js vendor/LICENSE; do

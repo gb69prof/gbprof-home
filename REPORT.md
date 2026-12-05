@@ -239,3 +239,11 @@ Ripristinati sopra la scena animata parole, codici e segnali luminosi della vers
 - Schede dei cinque anni con immagine panoramica intera e programma ripetuto in HTML accessibile, caricamento differito e adattamento responsivo. Gli altri percorsi didattici restano disponibili sotto le cinque classi. Conservati i testi preesistenti e tutti gli indirizzi.
 - La sezione delle due linee del tempo è identica byte per byte nel sorgente HTML; i relativi asset e collegamenti non sono stati modificati. Nessun intervento su altri progetti o sulla sezione Spazi e passioni.
 - Il deploy rigenera la home e controlla tutte le cinque immagini pubblicate per presenza nel markup, peso e integrità, oltre alla presenza delle icone originali delle timeline. Non effettuata una prova visiva su browser o dispositivi fisici in questa sessione.
+
+
+## 5 dicembre 2026 — Copertine per gli altri percorsi didattici
+
+- Inserite le cinque copertine approvate: Filosofia, Letteratura italiana, La figura femminile nella letteratura, Competenze, Educazione civica e cittadinanza.
+- Conversione in WebP qualità 72, dimensioni 640 × 360 pixel, 214.668 byte complessivi rispetto a 12.924.114 byte degli originali (−98,34%). Caricamento differito e decodifica asincrona; immagini intere, titoli e descrizioni HTML conservati.
+- Gli hash dei cinque blob pubblicati nel repository coincidono con quelli calcolati localmente. Verifica statica: tutti i collegamenti invariati, cinque schede delle classi e due timeline immutate; conservata anche la nota editoriale del percorso sulla figura femminile.
+- Aggiornato il workflow di deploy con controllo presenza delle copertine, peso complessivo e corrispondenza SHA-256 dei file online. Nessuna prova visiva su iPad/LIM fisici in questa sessione.

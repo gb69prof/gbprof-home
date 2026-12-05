@@ -131,3 +131,10 @@ img.scene-art{object-fit:contain;object-position:center}
 @media(max-width:1100px){.lessons-redesign .lesson-year-projects{grid-template-columns:repeat(2,minmax(0,1fr))}.lessons-redesign .project.lesson-year{grid-column:auto}}
 @media(max-width:520px){.lessons-redesign .lesson-year-projects{grid-template-columns:1fr}.lessons-redesign .lesson-year-copy{padding:14px 18px 10px}.lessons-redesign .lesson-year-copy h3{font-size:27px}.lessons-redesign .lesson-year-program{font-size:14px}.lessons-redesign .lesson-other-heading{margin-top:24px}}
 @media print{.lessons-redesign .lesson-year-cover{border:0}.lessons-redesign .lesson-year-program strong,.lessons-redesign .lesson-other-heading{color:#111!important}}
+
+
+/* Altri percorsi didattici: le cinque copertine approvate, nello stesso stile delle classi. */
+.lessons-redesign .project.lesson-other{padding:0;display:flex;flex-direction:column}
+.lessons-redesign .lesson-other:before{display:none}
+.lessons-redesign .lesson-other .lesson-year-cover{flex:none}
+.lessons-redesign .lesson-other .lesson-year-copy{flex:1}
