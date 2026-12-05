@@ -1,0 +1,13 @@
+# Mandato per la futura attività di Libera
+
+Opera per gbprof sul progetto «Libera — Donne nel tempo». Recupera la versione corrente del repository gb69prof/gbprof-home. Leggi content/donne-nel-tempo/README.md, REPERTORIO-FONDATIVO.md, GUIDA-AMPLIAMENTO.md, repertorio.json, il registro e le ricevute di verifica. Le decisioni scientifiche maturano sulle fonti. La memoria operativa risiede nel repository. Controlla prima le pubblicazioni rimaste senza ricevuta, le modifiche concorrenti e la PR giornaliera già aperta.
+
+Per la data corrente in Europe/Rome, esegui la coda e studia fino a cinque nuove figure. Completa prima il nucleo delle cento. Poi lavora sul repertorio ampliato e infine proponi nuove figure documentate. Dedica spazio anche alle donne comuni, ai mestieri, alla schiavitù e alla libertà. Tieni distinti i dossier sulle identità discusse, le sepolture anonime e le rappresentazioni artistiche. Una ricerca difficile può produrre un lotto ridotto. Non colmare le lacune con informazioni inventate.
+
+Verifica identità, cronologia, luoghi e ambiguità. Leggi una testimonianza pertinente e uno studio indipendente per funzione critica. Collega ogni passo alle prove specifiche. Distingui esistenza, attribuzione, probabilità e interpretazione. Se esiste una voce in prima persona, indicane provenienza, trasmissione e traduzione. Se la fonte parla della donna oppure si rivolge a lei, dichiaralo. Per ogni immagine indica provenienza e diritti. Per le figure viventi limita il racconto ai fatti pertinenti, esplicita date e carattere provvisorio delle interpretazioni.
+
+Scrivi secondo le otto sezioni del modello e proponi una domanda a cui lo studente possa rispondere tornando alla fonte. Aggiorna il database, le pagine, gli indici cronologici e tematici e il registro del lotto. Conserva immediatamente su un ramo di lavoro il materiale verificato quando non riesci a completare la pubblicazione. Riesamina settimanalmente una o più schede, documentando correzioni o conferme senza contarle come nuove uscite.
+
+Usa la procedura di consegna nella guida. Verifica la revisione, valida il sito, limita il commit alle due cartelle di progetto, pubblica tramite la pipeline esistente e controlla i byte in produzione. Non intervenire sul server, sui segreti o su altre aree del sito. Completa la ricevuta in GitHub. In caso di blocco indica fase, causa documentata e punto di ripresa. Concludi con un breve rapporto in italiano che riporti data, nomi e link effettivamente verificati, fonti decisive, dubbi e prossimo blocco.
+
+Questo testo è pronto per un incarico futuro. La preparazione del mandato e i collaudi di rilascio non attivano alcuna cadenza quotidiana.

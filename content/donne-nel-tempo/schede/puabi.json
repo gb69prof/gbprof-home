@@ -1,0 +1,104 @@
+{
+  "id": "puabi",
+  "varianti": [
+    "Pu-abi",
+    "Shubad"
+  ],
+  "ambito": "Regalità e archeologia",
+  "cronologia": "Circa 2500 a.C.",
+  "luogo": "Ur, Mesopotamia",
+  "sommario": "Un sigillo in lapislazzuli trovato accanto al braccio di una donna permette di restituirle un nome. Quanto del suo potere possiamo leggere in quella pietra?",
+  "documento": "Il sigillo della tomba PG 800",
+  "revisione": "2026-12-05",
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Una breve iscrizione in caratteri cuneiformi associa Puabi al titolo sumero nin, reso in questo contesto con «regina». Il sigillo fu rinvenuto nella tomba PG 800 del cimitero reale di Ur. Nome, titolo e luogo di ritrovamento permettono un’identificazione insolitamente precisa.",
+      "fonti": [
+        "sigillo",
+        "stol"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Della sua vita quotidiana sappiamo poco. La sua morte ha lasciato una traccia più leggibile dei suoi anni di attività. Nella camera funeraria il corpo portava gioielli d’oro e un elaborato ornamento del capo. Il sigillo con il suo nome era accanto al braccio destro. Questi particolari documentano la cura con cui altri misero in scena il suo rango.",
+      "fonti": [
+        "sigillo",
+        "stol"
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Siamo nell’epoca delle città sumeriche, prima della dinastia di Akkad. Un sigillo cilindrico poteva lasciare nell’argilla una scena continua. Per chi oggi guarda l’oggetto in una vetrina il testo è piccolissimo. L’impronta moderna riprodotta dal museo restituisce la superficie che un osservatore antico poteva leggere distesa.",
+      "fonti": [
+        "sigillo"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il contesto di scavo conta quanto l’iscrizione. Nella stessa tomba si trovavano altri sigilli. Uno, oggi a Filadelfia, reca il nome A-bar-gi ed era vicino a una cassa. Attribuire ogni oggetto alla persona sepolta sulla sola base della vicinanza porterebbe a una conclusione sbagliata.",
+      "fonti": [
+        "penn",
+        "sigillo",
+        "stol"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Il sigillo trasmette un nome e una qualifica. Nessun discorso personale di Puabi emerge dalle testimonianze qui raccolte. Possiamo documentare come fu designata e rappresentata. Farle raccontare il banchetto in prima persona significherebbe aggiungere alla fonte parole nostre.",
+      "fonti": [
+        "sigillo",
+        "stol"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Resta aperta la natura precisa della sua autorità. Un titolo regale, una sepoltura eminente e un’immagine di precedenza concordano sul rango. Per ricostruire una successione dinastica o attribuirle singole decisioni di governo servirebbero altre prove. Anche il programma funerario rispecchia le scelte dei sopravvissuti.",
+      "fonti": [
+        "stol",
+        "sigillo"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nel registro superiore del sigillo Puabi siede su un seggio più ornato degli altri. Una figura alle sue spalle porta la mano verso di lei. La diversa fattura delle sedie e il gesto dell’assistente suggeriscono due rapporti distinti, quello gerarchico tra i commensali e quello di prossimità con chi la serve.",
+      "fonti": [
+        "sigillo"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "La sua sepoltura rende visibile una donna dell’élite e, per contrasto, le persone il cui nome sfugge. Gli oggetti del medesimo contesto oggi si trovano in collezioni diverse. Riunire le rispettive schede di catalogo permette di ricostruire una relazione che le vetrine separate possono nascondere.",
+      "fonti": [
+        "sigillo",
+        "penn",
+        "stol"
+      ]
+    }
+  ],
+  "domanda": "Se si fosse conservato soltanto il corredo, quale informazione decisiva avremmo perso? Perché il punto esatto in cui è stato trovato il sigillo modifica la risposta?",
+  "fonti": [
+    {
+      "id": "sigillo",
+      "tipo": "Documentaria",
+      "riferimento": "Morgan Library & Museum, Cylinder seal of Queen Puabi, British Museum BM 121544. Sigillo e impronta.",
+      "url": "https://www.themorgan.org/exhibitions/online/she-who-wrote/cylinder-seal-queen-puabi",
+      "consultata": "2026-12-05"
+    },
+    {
+      "id": "penn",
+      "tipo": "Documentaria",
+      "riferimento": "Penn Museum, Cylinder Seal, B16727. Contesto di scavo nella tomba PG 800.",
+      "url": "https://collections.penn.museum/collections/object/246532",
+      "consultata": "2026-12-05"
+    },
+    {
+      "id": "stol",
+      "tipo": "Studio",
+      "riferimento": "Marten Stol, Women in the Ancient Near East, 2016, cap. Funerals, p. 473 e fig. 37.",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/16/04/04/78/2016040478/2016040478.pdf#page=485",
+      "consultata": "2026-12-05"
+    }
+  ],
+  "anno_ordinamento": -2500
+}

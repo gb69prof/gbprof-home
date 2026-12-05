@@ -1,0 +1,126 @@
+{
+  "id": "tiy",
+  "varianti": [
+    "Tiye",
+    "Teye",
+    "Tiyi"
+  ],
+  "ambito": "Diplomazia e corte",
+  "cronologia": "XIV secolo a.C.",
+  "luogo": "Egitto e corrispondenza con Mitanni",
+  "sommario": "Un sovrano straniero scrive direttamente alla madre del faraone. Il suo reclamo ci fa intravedere quanto contasse la memoria di una donna nei rapporti fra due corti.",
+  "documento": "La lettera di Tušratta alla regina madre",
+  "revisione": "2026-12-05",
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Grande sposa reale di Amenhotep III e madre di Akhenaton, Tiy compare con grafie moderne diverse, fra cui Tiye e Teye. Uno scarabeo commemorativo nomina anche suo padre Yuya e sua madre Tjuia. È un raro punto di partenza per una biografia: la corte scelse di diffondere proprio quei due nomi.",
+      "fonti": [
+        "scarabeo",
+        "testa"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Due serie di tracce la mostrano in momenti differenti. Nella comunicazione ufficiale del marito il suo nome accompagna i titoli regali. Dopo la successione, il re di Mitanni Tušratta si rivolge a lei per una questione rimasta aperta. La sua rilevanza a corte attraversò quindi il passaggio tra due regni.",
+      "fonti": [
+        "scarabeo",
+        "lettera"
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Fra le corti del Vicino Oriente doni, messaggeri e matrimoni contribuivano a mantenere i rapporti. Una promessa sulle statue d’oro poteva diventare un problema per il successore di chi l’aveva fatta. Serviva qualcuno che ricordasse le trattative precedenti e avesse accesso al nuovo interlocutore egizio.",
+      "fonti": [
+        "lettera",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Nella lettera EA 26 Tušratta chiama in causa la conoscenza che Tiy aveva degli scambi con il marito. Il mittente cerca di ottenere ciò che ritiene gli sia dovuto. Proprio il suo interesse ci rivela una circostanza concreta: per persuadere la corte egizia, il re di Mitanni ritenne sensato rivolgersi alla regina madre.",
+      "fonti": [
+        "lettera",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "In questa tavoletta Tiy è la destinataria. Le parole conservate sono di Tušratta e della sua cancelleria. Possiamo ricostruire l’aspettativa che la regina parlasse al figlio. Il contenuto di una sua risposta e l’effetto dell’intervento restano fuori dal documento.",
+      "fonti": [
+        "lettera"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Da qui nasce una distinzione importante. La capacità di essere informata e interpellata è documentata. L’idea che Tiy dirigesse da sola la diplomazia egizia richiederebbe un insieme di atti molto diverso. Anche la parola moderna «ministra» attribuirebbe alla corte della XVIII dinastia un ufficio che questa lettera non descrive.",
+      "fonti": [
+        "studio",
+        "lettera"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Alla testa di regina conservata a Berlino, ÄM 21834, si può accostare la fotografia dello scarabeo. La prima rende riconoscibile una dignità attraverso il volto e gli attributi regali. Il secondo la costruisce per iscritto, affiancando alla titolatura la genealogia. Cambia il supporto e cambia il pubblico immaginato.",
+      "fonti": [
+        "testa",
+        "scarabeo",
+        "met"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "La sua vicenda rende possibile una storia della diplomazia che comprende anche chi custodisce la memoria di un accordo. L’indizio decisivo è la scelta di un destinatario. È una domanda che si può rivolgere a qualunque archivio di lettere, prima ancora di leggerne il contenuto.",
+      "fonti": [
+        "lettera",
+        "studio"
+      ]
+    }
+  ],
+  "domanda": "Se la lettera fosse stata indirizzata soltanto al faraone, quale prova dell’influenza di Tiy verrebbe meno? Indica anche qualcosa che il documento non permette di stabilire.",
+  "fonti": [
+    {
+      "id": "scarabeo",
+      "tipo": "Documentaria",
+      "riferimento": "Bibliotheca Alexandrina, scarabeo commemorativo di Amenhotep III, iscrizione, righe 5–6.",
+      "url": "https://inscriptionslibrary.bibalex.org/presentation/Monument.aspx?INS_ID=13&Lang=en&MON_ID=2895",
+      "consultata": "2026-12-05"
+    },
+    {
+      "id": "lettera",
+      "tipo": "Documentaria",
+      "riferimento": "William L. Moran (trad.), The Amarna Letters, Johns Hopkins University Press, 1992, EA 26, To the Queen Mother.",
+      "url": "https://nuttersworld.com/pdfs/Moran_W_the_amarna_letters.pdf#page=132",
+      "consultata": "2026-12-05"
+    },
+    {
+      "id": "testa",
+      "tipo": "Documentaria",
+      "riferimento": "Ägyptisches Museum und Papyrussammlung, Berlino, Head of Queen Tiye, ÄM 21834, selezione della collezione.",
+      "url": "https://www.smb.museum/en/museums-institutions/aegyptisches-museum-und-papyrussammlung/collection-research/collection-highlights/",
+      "consultata": "2026-12-05"
+    },
+    {
+      "id": "studio",
+      "tipo": "Studio",
+      "riferimento": "Luiza Osorio G. da Silva, The Price of Gold and Loyalty, elaborato universitario, Brown University, pp. 3–4. Lettura della corrispondenza diplomatica.",
+      "url": "https://archaeology.brown.edu/sites/default/files/papers/Silva2015.pdf",
+      "consultata": "2026-12-05"
+    },
+    {
+      "id": "met",
+      "tipo": "Documentaria",
+      "riferimento": "The Met, Scarab Commemorating the King’s Marriage to Queen Tiye, scheda e fotografia Open Access.",
+      "url": "https://www.metmuseum.org/art/collection/search/548625",
+      "consultata": "2026-12-05"
+    }
+  ],
+  "immagini": [
+    {
+      "file": "scarabeo-tiy.webp",
+      "fonte": "met",
+      "didascalia": "Scarabeo commemorativo del matrimonio reale. The Metropolitan Museum of Art, Open Access, pubblico dominio."
+    }
+  ],
+  "anno_ordinamento": -1370
+}

@@ -1,0 +1,121 @@
+{
+  "id": "hatshepsut",
+  "varianti": [
+    "Hatschepsut"
+  ],
+  "ambito": "Governo e rappresentazione",
+  "cronologia": "Regno con Thutmosi III, circa 1473–1458 a.C.",
+  "luogo": "Tebe, Egitto",
+  "sommario": "A Deir el-Bahri una figura in ginocchio porta la barba cerimoniale del re. L’iscrizione permette di chiamarla per nome e cambia il modo di guardarla.",
+  "documento": "Due statue per una stessa sovrana",
+  "revisione": "2026-12-05",
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Hatshepsut apparteneva alla XVIII dinastia. Fu figlia di Thutmosi I e sposa di Thutmosi II. Dopo la morte di quest’ultimo esercitò la reggenza per il giovane Thutmosi III, suo nipote e figliastro. In seguito assunse la dignità di re e governò insieme a lui in posizione preminente.",
+      "fonti": [
+        "titoli",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Piccoli oggetti di fondazione consentono di seguire il cambiamento. Su scarabei e sigilli deposti presso il suo tempio si leggono i titoli che portò in momenti diversi della vita. La sequenza da figlia del re a sovrana si ricostruisce anche attraverso queste scritte minute, oltre che sulle grandi pareti dei templi.",
+      "fonti": [
+        "titoli"
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "A Deir el-Bahri, sulla riva occidentale del Nilo di fronte a Tebe, il tempio di Hatshepsut dava una forma pubblica al rapporto tra regalità e culto. Le statue inginocchiate lungo il percorso processionale facevano apparire l’offerta della sovrana come un gesto che si ripeteva a ogni passaggio rituale.",
+      "fonti": [
+        "statua",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La grande statua in granito oggi al Metropolitan Museum porta gli attributi tradizionali del faraone. Nelle iscrizioni di questo gruppo scultoreo compaiono il nome di Hatshepsut o forme grammaticali femminili. Un’altra statua la raffigura con una diversa resa del corpo. Il confronto impedisce di interpretare ogni immagine come un ritratto fisico.",
+      "fonti": [
+        "statua",
+        "seduta"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Il nome e i titoli incisi esprimono la sua identità pubblica nel linguaggio della corte. Un’iscrizione monumentale nasce dal lavoro di scribi e scultori e si rivolge a dei e uomini entro un rito. Il suo valore come testimonianza politica è alto. Non ci consegna i pensieri privati della donna raffigurata.",
+      "fonti": [
+        "statua",
+        "titoli"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "L’equazione tra barba cerimoniale e volontà di nascondere il proprio sesso regge male al confronto con i testi sulle stesse opere. Anche la successiva frammentazione di una statua permette di accertare un intervento materiale più facilmente di quanto permetta di ricostruire il movente personale di chi lo ordinò.",
+      "fonti": [
+        "statua",
+        "seduta"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Apri le immagini delle due sculture. Nella figura inginocchiata cerca il copricapo regale e la barba applicata. Poi osserva la statua seduta, riunita nel 1998 grazie al ricongiungimento del torso di Leida con i frammenti di New York. Anche la forma che oggi vediamo ha una storia.",
+      "fonti": [
+        "statua",
+        "seduta"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Il confronto tra grammatica, immagini e titoli aiuta a leggere una questione che attraversa molte epoche: quali segni appartengono alla persona, e quali alla carica? Nel caso di Hatshepsut le scelte degli scultori mostrano come un linguaggio del potere già antico potesse essere usato in più modi.",
+      "fonti": [
+        "statua",
+        "studio"
+      ]
+    }
+  ],
+  "domanda": "Prepara due didascalie per la statua inginocchiata. Scrivi la prima guardando soltanto la fotografia, poi correggila usando l’iscrizione. Quale informazione ha modificato la tua lettura?",
+  "fonti": [
+    {
+      "id": "titoli",
+      "tipo": "Documentaria",
+      "riferimento": "The Met, Scarab inscribed for the King’s Daughter Hatshepsut, depositi di fondazione di Deir el-Bahri.",
+      "url": "https://www.metmuseum.org/art/collection/search/547665",
+      "consultata": "2026-12-05"
+    },
+    {
+      "id": "statua",
+      "tipo": "Documentaria",
+      "riferimento": "The Met, Large Kneeling Statue of Hatshepsut, inv. 30.3.2.",
+      "url": "https://www.metmuseum.org/art/collection/search/544447",
+      "consultata": "2026-12-05"
+    },
+    {
+      "id": "seduta",
+      "tipo": "Documentaria",
+      "riferimento": "The Met, The Female Pharaoh Hatshepsut, inv. 29.3.3, torso da Leida.",
+      "url": "https://www.metmuseum.org/art/collection/search/544849",
+      "consultata": "2026-12-05"
+    },
+    {
+      "id": "studio",
+      "tipo": "Studio",
+      "riferimento": "Catharine H. Roehrig, con Renée Dreyfus e Cathleen A. Keller (a cura di), Hatshepsut: From Queen to Pharaoh, The Met, 2005.",
+      "url": "https://www.metmuseum.org/met-publications/hatshepsut-from-queen-to-pharaoh",
+      "consultata": "2026-12-05"
+    }
+  ],
+  "immagini": [
+    {
+      "file": "hatshepsut-in-ginocchio.webp",
+      "fonte": "statua",
+      "didascalia": "Hatshepsut inginocchiata, granito, inv. 30.3.2. The Metropolitan Museum of Art, Open Access, pubblico dominio."
+    },
+    {
+      "file": "hatshepsut-seduta.webp",
+      "fonte": "seduta",
+      "didascalia": "Hatshepsut seduta, granito, inv. 29.3.3. The Metropolitan Museum of Art, Open Access, pubblico dominio."
+    }
+  ],
+  "anno_ordinamento": -1473
+}

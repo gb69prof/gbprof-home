@@ -1,0 +1,27 @@
+name: Donne nel tempo — verifica editoriale
+on:
+  pull_request:
+    paths:
+      - 'content/donne-nel-tempo/**'
+      - 'Spazi/donne-nel-tempo/**'
+      - '.github/workflows/donne-verifica.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  archivio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verifica dati e pubblicazione riproducibile
+        run: |
+          python3 content/donne-nel-tempo/archivio.py check
+          python3 content/donne-nel-tempo/archivio.py coda
+          python3 content/donne-nel-tempo/archivio.py build
+          git diff --exit-code -- Spazi/donne-nel-tempo
+      - name: Navigazione desktop, tablet, telefono e senza JavaScript
+        run: |
+          python3 -m pip install playwright==1.56.0
+          python3 tools/bundle-home.py
+          python3 content/donne-nel-tempo/test_navigazione.py
