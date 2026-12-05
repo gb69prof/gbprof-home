@@ -50,6 +50,24 @@ class RipresaTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Identità'):
             archivio.load()
 
+    def test_iconography_required_and_restricted_image(self):
+        if not self.cards:
+            self.skipTest('Nessuna scheda pubblicata')
+        ident, card = next(iter(self.cards.items()))
+        icon = card['iconografia']
+        sources = {s['id'] for s in card['fonti']}
+        with self.assertRaisesRegex(ValueError, 'iconografia'):
+            archivio.check_iconography(None, sources, ident)
+        with self.assertRaisesRegex(ValueError, 'iconografia'):
+            archivio.check_iconography(dict(icon, miniatura='inesistente.webp'), sources, ident)
+        restricted = {k:v for k,v in icon.items() if k not in ('file', 'miniatura')}
+        restricted.update(tipo='Consultabile presso la fonte', motivo='Riproduzione riservata.')
+        archivio.check_iconography(restricted, sources, ident)
+        rendered = archivio.portrait(restricted, {s['id']:s['url'] for s in card['fonti']})
+        self.assertIn(restricted['motivo'], rendered)
+        self.assertIn(archivio.e(restricted['originale']), rendered)
+        self.assertNotIn('<img', rendered)
+
 
 if __name__ == '__main__':
     unittest.main()

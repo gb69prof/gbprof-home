@@ -1,9 +1,36 @@
 {
   "data": "2026-12-05",
-  "nuove": ["enheduanna", "puabi", "hatshepsut", "tiy", "nefertiti"],
-  "revisioni": [],
-  "attivita": ["Importazione integrale del documento fondativo fornito da gbprof. Le 100 figure fondative precedono le 395 aggiuntive. Otto tradizioni e quattro testimonianze senza nome hanno indici separati.", "Studio di cinque figure attraverso fonti materiali, testi ed edizioni scientifiche. Revisione delle attribuzioni, delle traduzioni e dei diritti delle tre fotografie museali.", "Preparazione del sito statico, della copertina editoriale, della scheda di accesso in Lezioni e del mandato operativo."],
-  "errori": ["Il recupero della conversazione a frammenti ometteva voci e qualificazioni. Il documento integrale consegnato dal curatore lo ha sostituito come fonte dell’importazione."],
-  "verifiche": ["Corrispondenza dei nomi, dei numeri e dei gruppi con il documento fondativo. Le tradizioni controverse e i dossier anonimi sono esclusi dal conteggio delle biografie."],
-  "da_fare": ["Verificare la pubblicazione su gbprof.it e conservare l’esito nella cronologia delle verifiche.", "Collaudare l’identità dell’attività futura nel suo contesto prima di abilitare la ricorrenza.", "Prossimo blocco: Puduhepa, Fu Hao, Naqi’a-Zakutu, Saffo e Gorgo di Sparta."]
+  "nuove": [
+    "enheduanna",
+    "puabi",
+    "hatshepsut",
+    "tiy",
+    "nefertiti"
+  ],
+  "revisioni": [
+    "enheduanna",
+    "puabi",
+    "hatshepsut",
+    "tiy",
+    "nefertiti"
+  ],
+  "attivita": [
+    "Importazione integrale del documento fondativo fornito da gbprof. Le 100 figure fondative precedono le 395 aggiuntive. Otto tradizioni e quattro testimonianze senza nome hanno indici separati.",
+    "Studio di cinque figure attraverso fonti materiali, testi ed edizioni scientifiche. Revisione delle attribuzioni, delle traduzioni e dei diritti delle tre fotografie museali.",
+    "Preparazione del sito statico, della copertina editoriale, della scheda di accesso in Lezioni e del mandato operativo.",
+    "Su mandato di gbprof è stata attivata la ricorrenza quotidiana alle 05:00 Europe/Rome, con primo avvio il 6 dicembre 2026.",
+    "Revisione iconografica delle cinque schede già pubblicate. L’apertura di ciascuna scheda presenta un reperto coevo con l’identificazione e le condizioni di riproduzione."
+  ],
+  "errori": [
+    "Il recupero della conversazione a frammenti ometteva voci e qualificazioni. Il documento integrale consegnato dal curatore lo ha sostituito come fonte dell’importazione."
+  ],
+  "verifiche": [
+    "Corrispondenza dei nomi, dei numeri e dei gruppi con il documento fondativo. Le tradizioni controverse e i dossier anonimi sono esclusi dal conteggio delle biografie.",
+    "Confronto tra i cinque originali fotografici e i cataloghi Penn Museum B16665, British Museum 121544 (lettura della Morgan Library), Met 29.3.3 e Ägyptisches Museum di Berlino ÄM 21834 e ÄM 21300. Verificati inquadrature, crediti e condizioni delle singole fotografie."
+  ],
+  "da_fare": [
+    "Conservare la ricevuta di produzione per la revisione iconografica sul ramo registro-donne-nel-tempo.",
+    "Il 6 dicembre collaudare le capacità di scrittura, ricerca, distribuzione e verifica dalla prima esecuzione programmata.",
+    "Prossimo blocco: Puduhepa, Fu Hao, Naqi’a-Zakutu, Saffo e Gorgo di Sparta."
+  ]
 }

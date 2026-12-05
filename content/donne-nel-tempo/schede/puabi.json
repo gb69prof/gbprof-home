@@ -100,5 +100,21 @@
       "consultata": "2026-12-05"
     }
   ],
-  "anno_ordinamento": -2500
+  "anno_ordinamento": -2500,
+  "iconografia": {
+    "tipo": "Raffigurazione coeva",
+    "titolo": "Il banchetto sul sigillo di Puabi",
+    "provenienza": "Ur, circa 2500 a.C. · British Museum, 121544.",
+    "lettura": "Nell’impronta moderna del sigillo antico, la Morgan Library & Museum identifica Puabi nella commensale sul seggio ornato. È la prima figura seduta da sinistra. Un’assistente le posa una mano sulla schiena.",
+    "fonte": "sigillo",
+    "file": "volto-puabi.webp",
+    "miniatura": "miniatura-puabi.webp",
+    "alt": "Registro superiore dell’impronta con Puabi seduta, una coppa in mano, accanto alle attendenti.",
+    "credito": "Fotografia di Nic McPhee, 2007.",
+    "licenza": "CC BY-SA 2.0",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "originale": "https://commons.wikimedia.org/wiki/File:Flickr_-_Nic%27s_events_-_British_Museum_with_Cory_and_Mary,_6_Sep_2007_-_185.jpg",
+    "modifiche": "Dettagli ritagliati e convertiti in WebP.",
+    "verificata": "2026-12-05"
+  }
 }

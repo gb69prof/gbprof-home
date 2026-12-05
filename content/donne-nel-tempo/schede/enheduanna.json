@@ -100,5 +100,22 @@
       "consultata": "2026-12-05"
     }
   ],
-  "anno_ordinamento": -2300
+  "anno_ordinamento": -2300,
+  "iconografia": {
+    "tipo": "Raffigurazione coeva",
+    "titolo": "Disco di Enheduanna",
+    "provenienza": "Ur, circa 2300 a.C. · Penn Museum, B16665.",
+    "lettura": "Nella fascia scolpita Enheduanna è la figura più alta, al centro, con la veste a balze. L’iscrizione sul retro del disco la nomina.",
+    "fonte": "disco",
+    "file": "volto-enheduanna.webp",
+    "miniatura": "miniatura-enheduanna.webp",
+    "alt": "Particolare del rilievo in calcite con Enheduanna al centro del corteo rituale.",
+    "credito": "Object B16665. Courtesy of the Penn Museum.",
+    "licenza": "Condizioni per uso didattico",
+    "licenza_url": "https://www.penn.museum/about/statements-and-policies/terms-and-conditions",
+    "originale": "https://collections.penn.museum/collections/object_images.php?irn=293415",
+    "modifiche": "Dettagli ritagliati e convertiti in WebP.",
+    "verificata": "2026-12-05",
+    "credito_url": "https://www.penn.museum"
+  }
 }

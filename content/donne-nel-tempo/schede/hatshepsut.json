@@ -117,5 +117,21 @@
       "didascalia": "Hatshepsut seduta, granito, inv. 29.3.3. The Metropolitan Museum of Art, Open Access, pubblico dominio."
     }
   ],
-  "anno_ordinamento": -1473
+  "anno_ordinamento": -1473,
+  "iconografia": {
+    "tipo": "Statua regale coeva",
+    "titolo": "Hatshepsut con il copricapo regale",
+    "provenienza": "Deir el-Bahri, circa 1473–1458 a.C. · The Metropolitan Museum of Art, 29.3.3.",
+    "lettura": "Sulla statua seduta, il nemes incornicia il volto. Le iscrizioni ai lati delle gambe conservano il nome di trono Maatkare e titoli regali al femminile.",
+    "fonte": "seduta",
+    "file": "volto-hatshepsut.webp",
+    "miniatura": "miniatura-hatshepsut.webp",
+    "alt": "Testa e busto in granito di Hatshepsut, vista frontale con il copricapo nemes.",
+    "credito": "The Metropolitan Museum of Art, Rogers Fund, 1929. Torso in prestito dal Rijksmuseum van Oudheden, Leida (L.1998.80).",
+    "licenza": "CC0 · Open Access",
+    "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originale": "https://images.metmuseum.org/CRDImages/eg/original/DT534.jpg",
+    "modifiche": "Dettagli ritagliati e convertiti in WebP.",
+    "verificata": "2026-12-05"
+  }
 }
