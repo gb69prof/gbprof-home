@@ -36,6 +36,26 @@ def unique(values, message):
     values = list(values)
     verify(len(set(values)) == len(values), message)
 
+def check_iconography(icon, sources, ident):
+    error = f'{ident}: iconografia'
+    verify(isinstance(icon, dict), error)
+    for key in ('tipo', 'titolo', 'provenienza', 'lettura', 'credito', 'licenza'):
+        verify(isinstance(icon.get(key), str) and icon[key].strip(), f'{error}: {key}')
+    verify(icon.get('fonte') in sources and valid_date(icon['verificata']), error)
+    for key in ('originale', 'licenza_url', 'credito_url'):
+        if key == 'credito_url' and key not in icon:
+            continue
+        url = urlsplit(icon.get(key, ''))
+        verify(url.scheme == 'https' and url.hostname, f'{error}: {key}')
+    if icon['tipo'] == 'Consultabile presso la fonte':
+        verify(icon.get('motivo') and not any(k in icon for k in ('file', 'miniatura')), error)
+        return
+    for key in ('alt', 'modifiche'):
+        verify(isinstance(icon.get(key), str) and icon[key].strip(), f'{error}: {key}')
+    for key in ('file', 'miniatura'):
+        filename = icon.get(key, '')
+        verify(re.fullmatch(r'[a-z0-9-]+\.webp', filename) and (SITE/filename).is_file(), f'{error}: {key}')
+
 def load():
     catalog = read(ROOT / 'repertorio.json')
     verify(catalog['versione'] == 1, 'Versione del repertorio sconosciuta')
@@ -68,6 +88,7 @@ def load():
         verify(tuple(s['titolo'] for s in c['sezioni']) == SECTIONS, f'{ident}: struttura incompleta')
         for s in c['sezioni']:
             verify(s['testo'].strip() and s['fonti'] and set(s['fonti'])<=sources.keys(), f"{ident}: {s['titolo']}")
+        check_iconography(c.get('iconografia'), sources, ident)
         for image in c.get('immagini',[]):
             verify(re.fullmatch(r'[a-z0-9-]+\.webp',image['file']) and (SITE/image['file']).is_file()
                    and image['didascalia'] and image['fonte'] in sources, f'{ident}: immagine')
@@ -95,6 +116,15 @@ def page(title, body, current='', prefix='', script=False):
         nav.append(f'<a href="{prefix}{path}"{active}>{label}</a>')
     return f"""<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#103b38"><title>{e(title)} · Donne nel tempo | gbprof</title><link rel="stylesheet" href="{prefix}stile.css">{'<script src="catalogo.js" defer></script>' if script else ''}</head><body><a class="skip" href="#lettura">Vai al contenuto</a><header><div class="wrap mast"><a class="brand" href="{prefix}index.html">Libera <span>/ Donne nel tempo</span></a><nav aria-label="Archivio">{''.join(nav)}</nav></div></header><main id="lettura" class="wrap">{body}</main><footer><div class="wrap foot"><a href="/#lezioni">← Lezioni di gbprof</a><span>Libera · Donne nel tempo</span><a href="{prefix}metodo.html">Metodo e crediti</a></div></footer></body></html>\n"""
 
+def portrait(icon, sources):
+    visual = ''
+    if icon.get('file'):
+        visual = f'<img class="portrait-image" src="../../{e(icon["file"])}" alt="{e(icon["alt"])}">'
+    credit = e(icon['credito'])
+    if icon.get('credito_url'):
+        credit = f'<a href="{e(icon["credito_url"])}">{credit}</a>'
+    return f'''<figure class="portrait">{visual}<figcaption><span class="source-type">{e(icon['tipo'])}</span><strong>{e(icon['titolo'])}</strong><span>{e(icon['provenienza'])}</span><p>{e(icon['lettura'])}</p><p class="image-credit">{credit} <a href="{e(icon['licenza_url'])}">{e(icon['licenza'])}</a>. {e(icon['modifiche'] if visual else icon['motivo'])}</p><div class="image-links"><a href="{e(sources[icon['fonte']])}">Scheda dell’opera</a><a href="{e(icon['originale'])}">Immagine originale</a></div></figcaption></figure>'''
+
 def card_page(row,c):
     src = {s['id']:i for i,s in enumerate(c['fonti'],1)}
     aside = ''.join(f'<a href="#s{i}">{e(t)}</a>' for i,t in enumerate(SECTIONS,1))
@@ -107,11 +137,14 @@ def card_page(row,c):
                 art+=f'<figure><img src="../../{e(im["file"])}" alt="{e(im["didascalia"].split(". ")[0])}" loading="lazy"><figcaption>{e(im["didascalia"])} <a href="#fonte-{e(im["fonte"])}">Catalogo</a></figcaption></figure>'
         text.append(f'<section id="s{i}"><h2>{e(s["titolo"])}</h2><p>{e(s["testo"])}</p><div class="refs">{refs}</div>'+ (f'<div class="illustrations">{art}</div>' if art else '')+'</section>')
     bib=''.join(f'<li id="fonte-{e(s["id"])}"><span class="source-type">{e(s["tipo"])}</span><a href="{e(s["url"])}">{e(s["riferimento"])}</a> <small>Consultata il {e(s["consultata"])}</small></li>' for s in c['fonti'])
-    body=f'''<div class="paperhead"><p class="eyebrow">{e(c['ambito'])}</p><h1>{e(row['nome'])}</h1><p class="lead">{e(c['sommario'])}</p><dl class="data"><div><dt>Quando</dt><dd>{e(c['cronologia'])}</dd></div><div><dt>Dove</dt><dd>{e(c['luogo'])}</dd></div></dl></div><div class="reading"><aside class="contents" aria-label="Indice della scheda"><p class="eyebrow">In questa scheda</p>{aside}<a href="#fonti">Fonti e studi</a></aside><article>{''.join(text)}<section class="note"><h2>Al lavoro con la fonte</h2><p>{e(c['domanda'])}</p></section><section id="fonti"><h2>Fonti e studi</h2><ol class="sources">{bib}</ol><small>Revisione scientifica del {e(c['revisione'])} · Libera per gbprof</small></section><a href="../../repertorio.html">Torna al repertorio →</a></article></div>'''
+    figure = portrait(c['iconografia'], {s['id']:s['url'] for s in c['fonti']})
+    body=f'''<div class="paperhead"><div><p class="eyebrow">{e(c['ambito'])}</p><h1>{e(row['nome'])}</h1><p class="lead">{e(c['sommario'])}</p><dl class="data"><div><dt>Quando</dt><dd>{e(c['cronologia'])}</dd></div><div><dt>Dove</dt><dd>{e(c['luogo'])}</dd></div></dl></div>{figure}</div><div class="reading"><aside class="contents" aria-label="Indice della scheda"><p class="eyebrow">In questa scheda</p>{aside}<a href="#fonti">Fonti e studi</a></aside><article>{''.join(text)}<section class="note"><h2>Al lavoro con la fonte</h2><p>{e(c['domanda'])}</p></section><section id="fonti"><h2>Fonti e studi</h2><ol class="sources">{bib}</ol><small>Revisione scientifica del {e(c['revisione'])} · Libera per gbprof</small></section><a href="../../repertorio.html">Torna al repertorio →</a></article></div>'''
     return page(row['nome'],body,'Schede','../../')
 
 def row_link(r,c):
-    return f'''<a class="row" href="schede/{e(r['id'])}/"><span><strong>{e(r['nome'])}</strong><small>{e(c['cronologia'])} · {e(c['luogo'])}</small></span><em>{e(c['documento'])}</em><span class="arrow" aria-hidden="true">↗</span></a>'''
+    thumb = c['iconografia'].get('miniatura')
+    image = f'<img src="{e(thumb)}" alt="" width="72" height="72" loading="lazy">' if thumb else ''
+    return f'''<a class="row" href="schede/{e(r['id'])}/"><span class="row-identity">{image}<span><strong>{e(r['nome'])}</strong><small>{e(c['cronologia'])} · {e(c['luogo'])}</small></span></span><em>{e(c['documento'])}</em><span class="arrow" aria-hidden="true">↗</span></a>'''
 
 def intro(tag,title,description):
     return f'<div class="intro"><p class="eyebrow">{e(tag)}</p><h1>{e(title)}</h1><p>{e(description)}</p></div>'
@@ -177,7 +210,7 @@ def outputs(rows, dossier, cards, runs):
     for theme,identifiers in sorted(themes.items()):
         route+=f'<h3>{e(theme)}</h3>'+links(identifiers)
     out['percorsi.html']=page('Cronologie e percorsi',route+'</div>','Percorsi')
-    out['metodo.html']=page('Il metodo',intro('Criteri editoriali','Il metodo','Ogni scheda parte da una traccia. La domanda storica nasce da ciò che quella traccia permette di conoscere della vita di una donna.')+'''<div class="block"><h2>Dal documento alla vita</h2><p>Una lettera può conservare parole proprie oppure quelle di chi scrive a una donna. Un atto di vendita può nominare una lavoratrice che le cronache ignorano. Per ogni affermazione indichiamo dove cercare la prova e quali domande restano aperte.</p><h2>Come leggere le fonti</h2><p><strong>Documentaria.</strong> Iscrizioni, lettere, reperti, atti e testimonianze materiali. Conta il rapporto fra il documento e la persona.</p><p><strong>Letteraria.</strong> Un’opera trasmessa dai manoscritti conserva una voce, un genere, una tradizione di attribuzione.</p><p><strong>Controversa.</strong> L’identificazione o l’interpretazione divide gli studiosi. La scheda spiega su quale punto e perché.</p><p><strong>Studio.</strong> Un’edizione critica, un catalogo scientifico o una ricerca aiutano a confrontare le testimonianze. I riferimenti sono consultabili sotto ogni sezione.</p><h2>Come cresce l’archivio</h2><p>Le prime cento figure aprono un percorso mondiale che comprende il lavoro, la schiavitù, la libertà, la cultura e la vita quotidiana. Per le persone viventi le interpretazioni sono datate e circoscritte ai fatti verificabili. Una scheda incerta resta in revisione. L’indice conserva il suo posto e il registro documenta ogni correzione.</p><h2>Crediti delle immagini</h2><p>La copertina è un’illustrazione editoriale realizzata con IA per questo archivio. Il volto sulla lastra è immaginario. Le immagini dei reperti portano una didascalia con museo e diritti. Dove l’immagine rimane nel catalogo dell’istituzione, la scheda rimanda all’originale.</p><h2>Curatela e correzioni</h2><p>Progetto di Gianfranco (gbprof), ricerca e redazione con Libera. Le segnalazioni possono indicare la scheda, il passo e la fonte da riesaminare.</p><p><a href="mailto:gb.prof.69@gmail.com">Scrivi a gbprof</a></p></div>''','Metodo')
+    out['metodo.html']=page('Il metodo',intro('Criteri editoriali','Il metodo','Ogni scheda parte da una traccia. La domanda storica nasce da ciò che quella traccia permette di conoscere della vita di una donna.')+'''<div class="block"><h2>Dal documento alla vita</h2><p>Una lettera può conservare parole proprie oppure quelle di chi scrive a una donna. Un atto di vendita può nominare una lavoratrice che le cronache ignorano. Per ogni affermazione indichiamo dove cercare la prova e quali domande restano aperte.</p><h2>Come leggere le fonti</h2><p><strong>Documentaria.</strong> Iscrizioni, lettere, reperti, atti e testimonianze materiali. Conta il rapporto fra il documento e la persona.</p><p><strong>Letteraria.</strong> Un’opera trasmessa dai manoscritti conserva una voce, un genere, una tradizione di attribuzione.</p><p><strong>Controversa.</strong> L’identificazione o l’interpretazione divide gli studiosi. La scheda spiega su quale punto e perché.</p><p><strong>Studio.</strong> Un’edizione critica, un catalogo scientifico o una ricerca aiutano a confrontare le testimonianze. I riferimenti sono consultabili sotto ogni sezione.</p><h2>Come cresce l’archivio</h2><p>Le prime cento figure aprono un percorso mondiale che comprende il lavoro, la schiavitù, la libertà, la cultura e la vita quotidiana. Per le persone viventi le interpretazioni sono datate e circoscritte ai fatti verificabili. Una scheda incerta resta in revisione. L’indice conserva il suo posto e il registro documenta ogni correzione.</p><h2>Crediti delle immagini</h2><p>La copertina è un’illustrazione editoriale realizzata con IA per questo archivio. Il volto sulla lastra è immaginario. Ogni scheda si apre con una fotografia o una raffigurazione identificata da un museo, un archivio o un’edizione scientifica. La didascalia indica data, provenienza, ragioni dell’identificazione e diritti. Per i ritratti postumi indichiamo la distanza dalla vita della protagonista. Se il volto è sconosciuto, presentiamo una traccia materiale della sua vita e spieghiamo che cosa resta ignoto. Se la riproduzione è riservata, si può consultare l’originale presso l’istituzione.</p><h2>Curatela e correzioni</h2><p>Progetto di Gianfranco (gbprof), ricerca e redazione con Libera. Le segnalazioni possono indicare la scheda, il passo e la fonte da riesaminare.</p><p><a href="mailto:gb.prof.69@gmail.com">Scrivi a gbprof</a></p></div>''','Metodo')
     return out
 
 def build(out, check=False):
@@ -218,6 +251,9 @@ def live(out,cards,runs,batch):
     for k in runs[batch]['nuove']+runs[batch]['revisioni']:
         if k in cards:
             paths.add(f'schede/{k}/index.html')
+            icon = cards[k]['iconografia']
+            if icon.get('file'):
+                paths.update((icon['file'], icon['miniatura']))
             paths.update(im['file'] for im in cards[k].get('immagini',[]))
     def check_file(path):
         local=(SITE/path).read_bytes()

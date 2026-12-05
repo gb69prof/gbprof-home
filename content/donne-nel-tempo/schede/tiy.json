@@ -96,8 +96,8 @@
     {
       "id": "testa",
       "tipo": "Documentaria",
-      "riferimento": "Ägyptisches Museum und Papyrussammlung, Berlino, Head of Queen Tiye, ÄM 21834, selezione della collezione.",
-      "url": "https://www.smb.museum/en/museums-institutions/aegyptisches-museum-und-papyrussammlung/collection-research/collection-highlights/",
+      "riferimento": "Staatliche Museen zu Berlin, La testa della regina Tiy, ÄM 21834.",
+      "url": "https://search.smb.museum/en/object/obj-606612",
       "consultata": "2026-12-05"
     },
     {
@@ -122,5 +122,21 @@
       "didascalia": "Scarabeo commemorativo del matrimonio reale. The Metropolitan Museum of Art, Open Access, pubblico dominio."
     }
   ],
-  "anno_ordinamento": -1370
+  "anno_ordinamento": -1370,
+  "iconografia": {
+    "tipo": "Ritratto regale coevo",
+    "titolo": "La testa della regina Tiy",
+    "provenienza": "Medinet el-Ghurob, regno di Amenofi III, XIV secolo a.C. · Berlino, ÄM 21834.",
+    "lettura": "Il piccolo volto in legno di tasso conserva occhi intarsiati e una parrucca. Il museo riconosce Tiy e invita alla cautela sulla somiglianza fra questa immagine di corte e il suo aspetto reale.",
+    "fonte": "testa",
+    "file": "volto-tiy.webp",
+    "miniatura": "miniatura-tiy.webp",
+    "alt": "Testa in legno scuro della regina Tiy, con occhi intarsiati e orecchino.",
+    "credito": "Staatliche Museen zu Berlin, Ägyptisches Museum und Papyrussammlung / Sandra Steiß.",
+    "licenza": "CC BY-SA 4.0",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "originale": "https://search.smb.museum/media/images/thumbs/extra_large/453/453718.jpg",
+    "modifiche": "Dettagli ritagliati e convertiti in WebP.",
+    "verificata": "2026-12-05"
+  }
 }

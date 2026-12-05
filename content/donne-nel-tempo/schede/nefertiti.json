@@ -93,10 +93,26 @@
     {
       "id": "busto",
       "tipo": "Documentaria",
-      "riferimento": "Ägyptisches Museum und Papyrussammlung, The Bust of Nefertiti, ÄM 21300. Storia del reperto e della sua ricezione.",
-      "url": "https://www.smb.museum/en/museums-institutions/aegyptisches-museum-und-papyrussammlung/collection-research/bust-of-nefertiti/",
+      "riferimento": "Staatliche Museen zu Berlin, Il busto dipinto di Nefertiti, ÄM 21300.",
+      "url": "https://search.smb.museum/en/object/obj-606189",
       "consultata": "2026-12-05"
     }
   ],
-  "anno_ordinamento": -1340
+  "anno_ordinamento": -1340,
+  "iconografia": {
+    "tipo": "Busto regale coevo",
+    "titolo": "Il busto dipinto di Nefertiti",
+    "provenienza": "Amarna, circa 1340 a.C. · Berlino, ÄM 21300.",
+    "lettura": "La corona azzurra, gli occhi delineati e il collo slanciato caratterizzano il busto proveniente dalla bottega dello scultore Thutmosi. La vista frontale lascia vedere la differenza fra i due occhi.",
+    "fonte": "busto",
+    "file": "volto-nefertiti.webp",
+    "miniatura": "miniatura-nefertiti.webp",
+    "alt": "Busto policromo di Nefertiti con alta corona azzurra, collare e un occhio privo di intarsio.",
+    "credito": "Staatliche Museen zu Berlin, Ägyptisches Museum und Papyrussammlung / Sandra Steiß.",
+    "licenza": "CC BY-SA 4.0",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "originale": "https://search.smb.museum/media/images/thumbs/extra_large/797/003/3797721.jpg",
+    "modifiche": "Dettagli ritagliati e convertiti in WebP.",
+    "verificata": "2026-12-05"
+  }
 }

@@ -21,6 +21,10 @@ with sync_playwright() as p:
         assert page.get_by_role('heading',name='Donne nel tempo').is_visible()
         assert page.locator('.hero img').evaluate('img=>img.complete && img.naturalWidth>0')
         assert page.locator('.row').count()==min(12,len(pub))
+        for thumb in page.locator('.row-identity img').all():
+            thumb.scroll_into_view_if_needed()
+            assert thumb.evaluate('async img => {await img.decode(); return img.naturalWidth > 0}')
+        page.evaluate('window.scrollTo({top:0,behavior:"instant"})')
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         if os.environ.get('DONNE_SCREENSHOT') and width==1440: page.screenshot(path=os.environ['DONNE_SCREENSHOT'])
         page.get_by_role('link',name='Esplora il repertorio').click()
@@ -31,6 +35,11 @@ with sync_playwright() as p:
             assert page.get_by_role('link',name=test['nome'],exact=True).is_visible()
             page.get_by_role('link',name=test['nome'],exact=True).click()
             assert page.locator('#fonti li').count()==len(card['fonti'])
+            assert page.get_by_role('link',name='Scheda dell’opera').is_visible()
+            assert page.get_by_role('link',name='Immagine originale').is_visible()
+            assert card['iconografia']['credito'] in page.locator('.portrait').inner_text()
+            if card['iconografia'].get('file'):
+                assert page.locator('.portrait-image').evaluate('async img => {await img.decode(); return img.naturalWidth > 0 && !!img.alt}')
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
             page.get_by_role('link',name='Repertorio',exact=True).click()
         page.get_by_label('Lavorazione').select_option('pubblicata')

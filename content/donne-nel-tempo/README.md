@@ -4,6 +4,8 @@ Archivio storico di gbprof curato con Libera. La redazione parte da una fonte, i
 
 [Apri l’archivio](https://gbprof.it/Spazi/donne-nel-tempo/) · [Ingresso Lezioni](https://gbprof.it/#lezioni) · [Mandato quotidiano](MANDATO-QUOTIDIANO.md)
 
+Il lavoro quotidiano parte alle 05:00 (Europe/Rome) dal 6 dicembre 2026. Ogni biografia pubblicata comprende una testimonianza iconografica identificata e i suoi crediti.
+
 ## Registro e ritrovamento del lavoro
 
 | Dove | Che cosa conserva |
