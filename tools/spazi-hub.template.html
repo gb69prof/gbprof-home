@@ -2,7 +2,7 @@
 <html lang="it">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#080e13"><meta name="description" content="Otto aree tematiche per esplorare i progetti di gbprof."><title>Spazi e passioni — gbprof</title><link rel="stylesheet" href="/assets/style.css">
 <style>
-/* Vetrina Spazi, anche nel bundle #spazi. Nessuna risorsa grafica esterna. */
+/* Vetrina Spazi, anche nel bundle #spazi. Grafica locale e leggera. */
 #spazi,body:has(>main.spaces-hub){background:radial-gradient(ellipse at 15% 0,#253a48,transparent 48%),linear-gradient(145deg,#102632,#08151f 75%);min-height:100vh;color:#f4ede2}
 #spazi .directory-header,body:has(>main.spaces-hub) .directory-header{width:min(1200px,calc(100% - 48px));padding-block:18px 8px}
 #spazi .directory-header>a,body:has(>main.spaces-hub) .directory-header>a{color:#e8c38a;text-decoration:none}
@@ -35,16 +35,30 @@
 @media(max-width:530px){.spaces-hub,#spazi .directory-header,body:has(>main.spaces-hub) .directory-header{width:calc(100% - 32px)}.spaces-hub .hub-grid{grid-template-columns:1fr}.spaces-hub .area-card{display:grid!important;grid-template-columns:92px minmax(0,1fr)}.spaces-hub .area-card[hidden]{display:none!important}.spaces-hub .area-art{height:auto;min-height:124px;border-bottom:0;border-right:1px solid #a6bdc426}.spaces-hub .area-art svg{width:82px;height:78px}.spaces-hub .area-number{left:10px;top:9px}.spaces-hub .area-copy{padding:14px}.spaces-hub .area-copy p{margin-bottom:9px}.spaces-hub .area-copy h3{font-size:24px}.spaces-hub .hub-filter{width:100%}}
 @media(prefers-reduced-motion:reduce){.spaces-hub a.area-card{transition:none}.spaces-hub .area-card:hover{transform:none}}
 @media print{.spaces-hub,.spaces-hub .area-card{color:#111!important;background:white!important}.spaces-hub .area-copy h3,.spaces-hub .area-copy p,.spaces-hub h1,.spaces-hub .hub-lead,.spaces-hub .hub-sub,.spaces-hub .area-end{color:#111!important}.spaces-hub .hub-filter{display:none!important}}
+
+/* Ritratto introduttivo: un'unica immagine WebP, proporzioni originali. */
+.spaces-hub .hub-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,36%);align-items:center;gap:clamp(24px,4vw,56px);margin-bottom:26px}
+.spaces-hub .hub-hero-copy{min-width:0}
+.spaces-hub .hub-hero .hub-sub{margin-bottom:0}
+.spaces-hub .hub-portrait{margin:0;min-width:0;width:100%;max-width:380px;justify-self:end}
+.spaces-hub .hub-portrait img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:15px;box-shadow:0 12px 32px #0004;border:1px solid #b49d734d;box-sizing:border-box}
+@media(max-width:760px){.spaces-hub .hub-hero{grid-template-columns:minmax(0,1fr) minmax(160px,35%);gap:20px}.spaces-hub .hub-hero h1{font-size:clamp(40px,7vw,62px)}}
+@media(max-width:530px){.spaces-hub .hub-hero{grid-template-columns:1fr;gap:18px;margin-bottom:22px}.spaces-hub .hub-portrait{justify-self:start;max-width:340px}.spaces-hub .hub-portrait img{border-radius:12px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#contenuto">Vai al contenuto</a>
 <header class="directory-header wrap"><a href="/#porte">← Le quattro porte</a><a class="footer-brand" href="/">gbprof</a></header>
 <main id="contenuto" class="spaces-hub" aria-labelledby="spaces-title">
-  <span class="hub-kicker">IDEE · ESPERIENZE · POSSIBILITÀ</span>
-  <h1 id="spaces-title">Spazi e passioni</h1>
-  <p class="hub-lead">Un universo di conoscenze da esplorare.</p>
-  <p class="hub-sub">Otto mondi, infinite possibilità. Scegli un’area: al suo interno troverai i progetti, i laboratori e i percorsi da visitare.</p>
+  <div class="hub-hero">
+    <div class="hub-hero-copy">
+      <span class="hub-kicker">IDEE · ESPERIENZE · POSSIBILITÀ</span>
+      <h1 id="spaces-title">Spazi e passioni</h1>
+      <p class="hub-lead">Un universo di conoscenze da esplorare.</p>
+      <p class="hub-sub">Otto mondi, infinite possibilità. Scegli un’area: al suo interno troverai i progetti, i laboratori e i percorsi da visitare.</p>
+    </div>
+    <figure class="hub-portrait"><img src="/Spazi/sezioni/passioni.webp" width="640" height="480" loading="lazy" decoding="async" alt="Un cammino tra natura, libri, arte, testimonianze della storia e cielo stellato."></figure>
+  </div>
   <div class="hub-toolbar"><h2>Esplora le otto aree</h2><div class="hub-filter" hidden><label for="spaces-filter">Cerca un tema o un progetto</label><input type="search" id="spaces-filter" placeholder="Es. cervello, Foscolo, DNA…" autocomplete="off"></div></div>
   <div class="hub-grid">%%CARDS%%</div>
   <p class="hub-empty" aria-live="polite" hidden>Nessuna area corrisponde alla ricerca. Prova un altro termine.</p>

@@ -107,9 +107,16 @@ jobs:
                 curl -fsSL --max-time 20 "$hub" | grep -Fq "href=\"/Spazi/sezioni/$area/\""
               done
             done
-            for asset in catalogo.css filter.js; do
+            for asset in catalogo.css filter.js passioni.webp; do
               test "$(curl -sSL --max-time 20 -o /dev/null -w '%{http_code}' "https://gbprof.it/Spazi/sezioni/$asset")" = 200
             done
+            # Ritratto: stessa immagine in entrambe le vetrine, verifica integrità e peso.
+            test "$(wc -c < "$repo/Spazi/sezioni/passioni.webp")" -lt 80000
+            test "$(sha256sum "$repo/Spazi/sezioni/passioni.webp" | cut -d ' ' -f 1)" = "$(curl -fsSL --max-time 20 https://gbprof.it/Spazi/sezioni/passioni.webp | sha256sum | cut -d ' ' -f 1)"
+            for hub in https://gbprof.it/ https://gbprof.it/Spazi/; do
+              curl -fsSL --max-time 20 "$hub" | grep -Fq 'src="/Spazi/sezioni/passioni.webp"'
+            done
+            echo "Ritratto Spazi: WebP ottimizzato, pubblicazione e integrità verificate"
             echo "Deploy gbprof-home e sezione Strumenti verificati"
             public_gravity=https://gbprof.it/Spazi/gravity-lab-3d/
             for asset in "" css/style.css js/main.js js/ui.js js/scene.js js/physics.js js/interaction.js js/canvas-renderer.js vendor/three.module.js vendor/three.core.js vendor/OrbitControls.js vendor/LICENSE; do

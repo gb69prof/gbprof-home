@@ -214,3 +214,10 @@ Ripristinati sopra la scena animata parole, codici e segnali luminosi della vers
 - Conservati i due collegamenti protetti alla biblioteca Nina, senza accesso ai contenuti riservati. Nessuna modifica a Caddy, server, autenticazione o ai progetti stessi.
 - Catalogo sorgente e generatore Python; aggiornate le asserzioni del workflow per controllare le nuove destinazioni, senza cambiare i permessi o il meccanismo di deploy.
 - Controlli statici prima del commit: otto destinazioni uniche, tutte le schede reali e tutti gli href originali conservati nelle pagine tematiche, marcatori workflow spostati. La verifica effettiva del deploy è affidata al workflow; il browser reale non è stato disponibile per l'anteprima in questa sessione.
+
+
+## 5 dicembre 2026 — Ritratto introduttivo di Spazi e passioni
+
+- Inserita la composizione fotografica generata su richiesta dell'autore, che cammina tra natura, libri, storia, arte e universo, accanto al titolo della vetrina. Nessun ritaglio o alterazione del soggetto; ridimensionamento da 1448 × 1086 a 640 × 480, conversione WebP (qualità 65), 71.982 byte rispetto ai 3.207.555 byte dell'originale (circa −97,8%).
+- Immagine locale unica per /#spazi e /Spazi/, larghezza massima 380 px, proporzioni dichiarate, caricamento differito e decodifica asincrona. Su telefono disposizione verticale, senza scorrimento orizzontale previsto.
+- Modificati sorgente e pagina generata, conservati tutti gli ingressi e i collegamenti. Verificata l'identità del blob Git con l'hash calcolato sul file ottimizzato. Aggiornato il collaudo automatico del deploy per presenza del markup, dimensione e integrità del file HTTP. Nessun test visivo su dispositivo fisico effettuato in questa sessione.
