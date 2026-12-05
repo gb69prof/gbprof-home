@@ -1,198 +1,63 @@
 <!doctype html>
 <html lang="it">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#080e13">
-<meta name="description" content="Arte, filosofia, scienze e passioni personali: gli spazi di esplorazione di gbprof.">
-<title>Spazi e passioni — gbprof</title>
-<link rel="stylesheet" href="../assets/style.css">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#080e13"><meta name="description" content="Otto aree tematiche per esplorare i progetti di gbprof."><title>Spazi e passioni — gbprof</title><link rel="stylesheet" href="/assets/style.css">
 <style>
-/* Spazi: galleria vettoriale. Stesso sorgente per /Spazi/ e #spazi. */
-#spazi,body:has(>main.spaces-gallery){--space-gold:#e8c38a;--space-ivory:#f5ead8;--space-text:#c7d3d8;--space-panel:#112634;--space-line:#a992675c;background:radial-gradient(ellipse at 12% 3%,#223849 0,transparent 37%),radial-gradient(ellipse at 94% 20%,#1b303e 0,transparent 31%),linear-gradient(165deg,#0d202c,#08151f 72%);min-height:100vh;color:var(--space-ivory)}
-#spazi .directory-header,body:has(>main.spaces-gallery) .directory-header{width:min(1320px,calc(100% - 72px));padding-block:12px 6px}
-#spazi .directory-header>a,body:has(>main.spaces-gallery) .directory-header>a{color:var(--space-gold);text-decoration:none}
-#spazi .directory-header>a:hover,body:has(>main.spaces-gallery) .directory-header>a:hover{text-decoration:underline}
-.spaces-gallery.wrap{width:min(1320px,calc(100% - 72px));padding-block:24px 50px}
-.spaces-gallery>.eyebrow,.spaces-gallery .eyebrow{color:var(--space-gold);letter-spacing:.22em}
-.spaces-gallery.directory>h1{font:normal clamp(48px,6.2vw,78px)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.04em;color:var(--space-ivory);margin:10px 0 12px}
-.spaces-gallery .passions-intro{font:normal clamp(16px,1.7vw,20px)/1.55 Georgia,serif;color:var(--space-text);max-width:77ch;margin:0 0 18px}
-.spaces-gallery .passions-intro:after{content:"";display:block;width:62px;height:2px;margin-top:18px;background:var(--space-gold)}
-.spaces-gallery .project-group{display:grid;grid-template-columns:1fr;gap:18px;padding:27px 0 30px;border-bottom:1px solid #a992673b;scroll-margin-top:20px}
-.spaces-gallery .project-group>.section-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:3px 24px;margin:0;max-width:none}
-.spaces-gallery .section-head>.eyebrow{grid-column:1/-1}
-.spaces-gallery .project-group>.section-head h3{font:normal clamp(28px,3.3vw,42px)/1.12 Georgia,serif;margin:5px 0;color:var(--space-ivory);letter-spacing:-.025em}
-.spaces-gallery .project-group>.section-head p{font:normal 14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0 0 5px;color:var(--space-text);max-width:45ch;text-align:right}
-.spaces-gallery .projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:stretch}
-.spaces-gallery .project{position:relative;isolation:isolate;min-width:0;margin:0!important;padding:20px 19px 15px;border:1px solid var(--space-line);border-radius:14px;background:linear-gradient(145deg,#1a3443,#10232f 72%);box-shadow:inset 0 1px 0 #ffffff0e;display:flex;flex-direction:column;align-items:flex-start;transition:background .2s,border-color .2s,transform .2s;overflow:hidden}
-.spaces-gallery .project:hover,.spaces-gallery .project:focus-within{border-color:#e0b979;background:linear-gradient(145deg,#244352,#142b38 75%);transform:translateY(-2px)}
-.spaces-gallery .project.future{opacity:1;background:linear-gradient(145deg,#182c35,#10202b);border-style:dashed}
-.spaces-gallery .space-card-heading{display:grid;grid-template-columns:76px minmax(0,1fr);gap:13px;align-items:center;width:100%;margin-bottom:14px}
-.spaces-gallery .space-icon{display:block;width:76px;height:76px;padding:10px;box-sizing:border-box;color:#e8c38a;background:radial-gradient(circle at 40% 25%,#2c4855,#10232f 80%);border:1px solid #b997625e;border-radius:18px;box-shadow:inset 0 1px 0 #fff1;flex:none}
-.spaces-gallery .space-card-title{min-width:0}
-.spaces-gallery .interest-status{display:block;margin:0 0 7px;font:600 10px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--space-gold);letter-spacing:.06em;text-transform:uppercase}
-.spaces-gallery .interest-status:before{display:none}
-.spaces-gallery .interest-status.soon{color:#afc0c7}
-.spaces-gallery .project h4{font:normal clamp(20px,1.75vw,26px)/1.15 Georgia,"Times New Roman",serif;margin:0;color:var(--space-ivory);letter-spacing:-.015em;overflow-wrap:break-word}
-.spaces-gallery .project p{font-size:14px;line-height:1.62;margin:0 0 12px;color:var(--space-text);flex:1}
-.spaces-gallery .project a{position:relative;color:var(--space-gold);font-size:13px;letter-spacing:0;min-height:42px;text-underline-offset:.27em;display:inline-flex;align-items:center;margin:0}
-.spaces-gallery .project a:after{display:none;pointer-events:none}
-.spaces-gallery .project .repository-link{color:#afc5d0;font-size:11px;min-height:32px;margin:0;align-self:flex-start}
-.spaces-gallery .project .repository-link:hover,.spaces-gallery .project a:hover{color:#fff0c9}
-.spaces-gallery .project:has(a:focus-visible){outline:2px solid #ffcc80;outline-offset:3px}
-.spaces-gallery .novel-door,.spaces-gallery .david-goya-door{display:grid;grid-template-columns:clamp(105px,18vw,210px) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,45px);padding:clamp(20px,3.5vw,40px);border:1px solid var(--space-line);border-radius:16px;background:radial-gradient(ellipse at 12% 35%,#284351,#112633 65%);text-align:left;color:var(--space-ivory)}
-.spaces-gallery .novel-cover-link{width:100%;max-width:none;display:block;margin:0}
-.spaces-gallery .david-goya-images{display:block}
-.spaces-gallery .novel-cover-link .space-icon,.spaces-gallery .david-goya-images .space-icon{width:100%;height:auto;aspect-ratio:1;padding:20%;border-radius:25px}
-.spaces-gallery .novel-copy h4,.spaces-gallery .david-goya-copy h4{font:normal clamp(25px,3.2vw,39px)/1.14 Georgia,serif;color:var(--space-ivory);margin:8px 0 10px}
-.spaces-gallery .novel-copy p,.spaces-gallery .david-goya-copy p{font-size:15px;line-height:1.65;color:var(--space-text);margin:0 0 12px;max-width:78ch}
-.spaces-gallery .novel-copy .novel-author{font:italic 17px/1.4 Georgia,serif;color:var(--space-gold)}
-.spaces-gallery .novel-contents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;margin-top:12px}
-.spaces-gallery .novel-contents .novel-enter{margin:0;padding:8px 0;color:var(--space-gold);min-height:42px;align-content:center;line-height:1.45}
-.spaces-gallery .david-goya-copy>span:last-child{display:inline-block;color:var(--space-gold);margin-top:4px;text-decoration:underline;text-underline-offset:.3em;min-height:44px;align-content:center}
-.spaces-gallery .david-goya-door:hover{border-color:var(--space-gold)}
-.spaces-gallery .open-note{margin:26px 0 0;border-color:var(--space-gold);background:#ffffff05;color:var(--space-text);font:italic 18px/1.6 Georgia,serif}
-#spazi>.footer,body:has(>main.spaces-gallery)>.footer{background:#08151ecf;border-color:#b3915a33}
-@media(max-width:1100px){.spaces-gallery .projects{grid-template-columns:repeat(2,minmax(0,1fr))}.spaces-gallery .project h4{font-size:24px}}
-@media(max-width:800px){.spaces-gallery.wrap,#spazi .directory-header,body:has(>main.spaces-gallery) .directory-header{width:calc(100% - 40px)}.spaces-gallery .project-group>.section-head{display:block}.spaces-gallery .project-group>.section-head p{text-align:left;margin-top:7px}.spaces-gallery .space-card-heading{grid-template-columns:64px minmax(0,1fr);gap:11px}.spaces-gallery .space-icon{width:64px;height:64px;padding:8px;border-radius:15px}.spaces-gallery .project{padding:16px}.spaces-gallery .project h4{font-size:21px}.spaces-gallery .novel-contents{grid-template-columns:1fr}}
-@media(max-width:560px){.spaces-gallery.wrap,#spazi .directory-header,body:has(>main.spaces-gallery) .directory-header{width:calc(100% - 32px)}.spaces-gallery .projects{grid-template-columns:1fr;gap:11px}.spaces-gallery .project h4{font-size:24px}.spaces-gallery .project{padding:16px 16px 12px}.spaces-gallery .project-group{gap:14px;padding:22px 0}.spaces-gallery .project-group>.section-head h3{font-size:31px}.spaces-gallery .novel-door,.spaces-gallery .david-goya-door{grid-template-columns:1fr;gap:16px;padding:18px}.spaces-gallery .novel-cover-link,.spaces-gallery .david-goya-images{max-width:96px}.spaces-gallery .novel-cover-link .space-icon,.spaces-gallery .david-goya-images .space-icon{padding:14px;border-radius:17px}.spaces-gallery.directory>h1{font-size:48px}.spaces-gallery .open-note{font-size:16px}}
-@media(prefers-reduced-motion:reduce){.spaces-gallery .project,.spaces-gallery .project:hover{transition:none;transform:none}}
-@media print{#spazi,body:has(>main.spaces-gallery){background:#fff;color:#111}.spaces-gallery .project,.spaces-gallery .novel-door,.spaces-gallery .david-goya-door{background:white;color:#111;box-shadow:none;border-color:#888}.spaces-gallery h1,.spaces-gallery h3,.spaces-gallery h4,.spaces-gallery p,.spaces-gallery a,.spaces-gallery .interest-status{color:#111!important}.spaces-gallery .space-icon{color:#79521d;background:white}}
-
-/* Ripristino delle tre immagini originali nelle due sezioni speciali. */
-.spaces-gallery .novel-door{grid-template-columns:minmax(135px,220px) minmax(0,1fr)}
-.spaces-gallery .novel-cover-link{max-width:220px}
-.spaces-gallery .novel-cover-link img{display:block;width:100%;height:auto;box-shadow:0 12px 32px #0006;border-radius:3px}
-.spaces-gallery .david-goya-door{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
-.spaces-gallery .david-goya-images{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:10px;align-items:center;max-width:none}
-.spaces-gallery .david-goya-images img{display:block;width:100%;height:clamp(165px,23vw,300px);object-fit:contain;background:#101510;border-radius:3px}
-@media(max-width:650px){.spaces-gallery .novel-door,.spaces-gallery .david-goya-door{grid-template-columns:1fr}.spaces-gallery .novel-cover-link{max-width:200px;margin:auto}.spaces-gallery .david-goya-images{width:100%;max-width:none}.spaces-gallery .david-goya-images img{height:clamp(160px,47vw,245px)}}
-
-/* Biblioteca privata Nina: copertina WebP fornita dall’autore, ridimensionata. */
-.spaces-gallery .nina-door{background:radial-gradient(ellipse at 10% 35%,#263844,#0d1e2b 70%);border-color:#b496655c}
-.spaces-gallery .nina-door .nina-cover{display:block;width:100%;height:auto;aspect-ratio:220/275;object-fit:contain;box-shadow:0 12px 32px #0006;border-radius:3px}
-.spaces-gallery .nina-door .nina-private{display:flex;align-items:center;gap:8px;color:var(--space-gold);font-size:13px;margin:12px 0 4px}
-.spaces-gallery .nina-door .novel-enter{display:inline-block;color:var(--space-gold);text-decoration:none;border-bottom:1px solid #a88e60;padding:10px 0;min-height:44px}
-.spaces-gallery .nina-door .novel-enter:hover{color:#fff0ce}
+/* Vetrina Spazi, anche nel bundle #spazi. Nessuna risorsa grafica esterna. */
+#spazi,body:has(>main.spaces-hub){background:radial-gradient(ellipse at 15% 0,#253a48,transparent 48%),linear-gradient(145deg,#102632,#08151f 75%);min-height:100vh;color:#f4ede2}
+#spazi .directory-header,body:has(>main.spaces-hub) .directory-header{width:min(1200px,calc(100% - 48px));padding-block:18px 8px}
+#spazi .directory-header>a,body:has(>main.spaces-hub) .directory-header>a{color:#e8c38a;text-decoration:none}
+.spaces-hub{width:min(1200px,calc(100% - 48px));margin:0 auto;padding:clamp(30px,5vw,68px) 0 56px;color:#f4ede2;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.spaces-hub .hub-kicker{display:block;color:#e8c38a;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.spaces-hub h1{font:400 clamp(44px,7vw,84px)/1.02 Georgia,serif;letter-spacing:-.045em;margin:14px 0 12px;color:#f5ead8}
+.spaces-hub .hub-lead{font:400 clamp(18px,2.1vw,24px)/1.5 Georgia,serif;max-width:48ch;color:#c9d7df;margin:0}
+.spaces-hub .hub-sub{font-size:14px;line-height:1.65;color:#c7d3d8;max-width:70ch;margin:14px 0 26px}
+.spaces-hub .hub-toolbar{display:flex;flex-wrap:wrap;gap:14px;align-items:end;justify-content:space-between;border-top:1px solid #b49d7350;padding:18px 0 14px}
+.spaces-hub .hub-toolbar h2{font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:650;color:#e8c38a;margin:0 0 6px}
+.spaces-hub .hub-filter[hidden],.spaces-hub .area-card[hidden],.spaces-hub .hub-empty[hidden]{display:none!important}
+.spaces-hub .hub-filter{width:min(100%,340px);margin:0}
+.spaces-hub .hub-filter label{display:block;font-size:12px;color:#d2dce1;margin-bottom:5px}
+.spaces-hub .hub-filter input{box-sizing:border-box;width:100%;font:inherit;font-size:16px;min-height:44px;border:1px solid #9fbdc36b;border-radius:9px;background:#10222e;color:#fff;padding:10px 14px}
+.spaces-hub .hub-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.spaces-hub a.area-card{--tone:#e8c38a;display:flex;flex-direction:column;min-width:0;border:1px solid #a6bdc435;border-radius:15px;overflow:hidden;background:#132a38;color:#f4ede2;text-decoration:none;box-shadow:0 10px 24px #0002;transition:border-color .2s,transform .2s}
+.spaces-hub .area-card:hover{border-color:var(--tone);transform:translateY(-3px)}
+.spaces-hub a:focus-visible,.spaces-hub input:focus-visible{outline:3px solid #f7dca7;outline-offset:4px}
+.spaces-hub .area-art{height:116px;position:relative;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 60%,#354b58,#142935 78%);color:var(--tone);border-bottom:1px solid #a6bdc426}
+.spaces-hub .area-art svg{width:135px;height:108px;display:block}
+.spaces-hub .area-number{position:absolute;left:15px;top:12px;font-size:11px;letter-spacing:.13em;color:var(--tone)}
+.spaces-hub .area-copy{padding:16px 16px 15px;display:flex;flex-direction:column;flex:1}
+.spaces-hub .area-copy h3{font:400 clamp(21px,2.05vw,27px)/1.14 Georgia,serif;margin:0 0 8px;color:#f4ede2;letter-spacing:-.025em}
+.spaces-hub .area-copy p{color:#c7d5dc;font-size:13px;line-height:1.55;margin:0 0 17px}
+.spaces-hub .area-end{display:flex;gap:6px;align-items:center;justify-content:space-between;border-top:1px solid #a6bdc42c;padding-top:11px;margin-top:auto;color:var(--tone);font-size:12px;font-weight:650}
+.spaces-hub .area-end span:last-child{font-size:18px;line-height:1}
+.spaces-hub .hub-empty{color:#e8c38a;margin-top:20px}
+.spaces-hub .hub-note{border-top:1px solid #b49d7350;margin:26px 0 0;padding-top:16px;color:#c7d3d8;font:italic 16px/1.5 Georgia,serif}
+@media(max-width:1000px){.spaces-hub .hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.spaces-hub .area-art{height:106px}}
+@media(max-width:530px){.spaces-hub,#spazi .directory-header,body:has(>main.spaces-hub) .directory-header{width:calc(100% - 32px)}.spaces-hub .hub-grid{grid-template-columns:1fr}.spaces-hub .area-card{display:grid!important;grid-template-columns:92px minmax(0,1fr)}.spaces-hub .area-card[hidden]{display:none!important}.spaces-hub .area-art{height:auto;min-height:124px;border-bottom:0;border-right:1px solid #a6bdc426}.spaces-hub .area-art svg{width:82px;height:78px}.spaces-hub .area-number{left:10px;top:9px}.spaces-hub .area-copy{padding:14px}.spaces-hub .area-copy p{margin-bottom:9px}.spaces-hub .area-copy h3{font-size:24px}.spaces-hub .hub-filter{width:100%}}
+@media(prefers-reduced-motion:reduce){.spaces-hub a.area-card{transition:none}.spaces-hub .area-card:hover{transform:none}}
+@media print{.spaces-hub,.spaces-hub .area-card{color:#111!important;background:white!important}.spaces-hub .area-copy h3,.spaces-hub .area-copy p,.spaces-hub h1,.spaces-hub .hub-lead,.spaces-hub .hub-sub,.spaces-hub .area-end{color:#111!important}.spaces-hub .hub-filter{display:none!important}}
 </style>
 </head>
 <body>
 <a class="skip" href="#contenuto">Vai al contenuto</a>
 <header class="directory-header wrap"><a href="/#porte">← Le quattro porte</a><a class="footer-brand" href="/">gbprof</a></header>
-<main id="contenuto" class="wrap directory spaces-gallery">
-  <span class="eyebrow">IDEE, ESPERIENZE, POSSIBILITÀ</span>
-  <h1>Spazi e passioni</h1>
-  <p class="passions-intro">Questo spazio raccoglie percorsi che nascono dalle mie passioni e dalla curiosità: l’arte, la filosofia, le scienze e altri mondi da esplorare. La pagina crescerà insieme ai progetti.</p>
-  <section class="project-group" aria-labelledby="passioni-title">
-    <div class="section-head"><span class="eyebrow">01 / ESPLORAZIONI</span><h3 id="passioni-title">Entrare in un’idea.</h3><p>Alcuni percorsi sono già visitabili; altri prenderanno forma più avanti.</p></div>
-    <div class="projects">
-      <article class="project" aria-labelledby="foggia-nel-tempo-title">
-        <div class="space-card-heading">
-          <img class="space-icon" src="/Spazi/foggia-nel-tempo/media/passo-di-corvo.webp" alt="" width="64" height="64" loading="lazy" style="object-fit:cover;border-radius:4px">
-          <div class="space-card-title"><span class="interest-status">Atlante storico interattivo</span><h4 id="foggia-nel-tempo-title">Foggia nel tempo</h4></div>
-        </div>
-        <p>Dai villaggi del Neolitico alla città contemporanea. Esplora come cambiano Foggia e il suo territorio attraverso carte, fotografie d’archivio e ricostruzioni.</p>
-        <a href="/Spazi/foggia-nel-tempo/" aria-label="Apri l’atlante Foggia nel tempo">Esplora l’atlante →</a>
-      </article>
-      <article class="project">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="arte" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x='7' y='8' width='43' height='36' rx='2'/><path d='M12 13h33v26H12zM12 35l11-12 8 8 5-5 9 9'/><circle cx='35' cy='20' r='3.5' fill='#dfba78' stroke='none'/><path d='M39 49 53 17l5 3-14 32-7 5z'/><path d='m53 17 2-4 5 3-2 4M39 49l5 3'/></svg><div class="space-card-title"><span class="interest-status">Disponibile</span><h4>Arte</h4></div></div>
-        <p>Opere, linguaggi visivi e ambienti da attraversare con uno sguardo curioso.</p>
-        <a href="/Arte/" aria-label="Apri lo spazio Arte">Entra nello spazio Arte →</a>
-      </article>
-      <article class="project">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="filosofia" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d='M8 52h48M12 48h40M16 43h32M18 21v22M25 21v22M39 21v22M46 21v22M12 18h40L32 7zM14 21h36'/><path d='M28 14h8M29 25h6M29 29h6M29 33h6' stroke='#dce5d8'/><circle cx='32' cy='5' r='1.5' fill='#dfba78' stroke='none'/></svg><div class="space-card-title"><span class="interest-status">PWA in costruzione</span><h4>Filosofia</h4></div></div>
-        <p>Autori e domande per pensare la realtà: il percorso digitale è in fase di completamento.</p>
-        <a href="/Filosofia/" aria-label="Apri la PWA di Filosofia, attualmente in costruzione">Apri la PWA di Filosofia →</a>
-        <a class="repository-link" href="https://github.com/gb69prof/Filosofia" aria-label="Apri il repository GitHub della PWA di Filosofia">Repository GitHub ↗</a>
-      </article>
-      <article class="project">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="homo" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d='M37 12c-14-6-25 4-24 17l-3 7 6 2 2 8 9 1 1 7h20l-1-10 5-7 1-7c2-12-5-20-16-18Z'/><path d='M17 26c5-4 13-5 20-2l-5 7-11 1M42 30l4 4-4 5M20 40l8 1M28 47l11-1M29 53V41'/><path d='M5 56h54M7 10h12M12 5v10' stroke='#99c5c6'/></svg><div class="space-card-title"><span class="interest-status">Laboratorio scientifico · Paleoantropologia</span><h4>HOMO — Quando sulla Terra vivevano più umanità</h4></div></div>
-        <p>Un atlante scientifico interattivo per esplorare le specie umane contemporanee all'Homo sapiens, i loro mondi, le relazioni evolutive, gli incontri genetici e le misteriose ragioni della loro scomparsa.</p>
-        <a href="/Spazi/homo/">Esplora le altre umanità</a>
-        <a class="repository-link" href="https://github.com/gb69prof/gbprof-home/tree/main/Spazi/homo">Repository GitHub ↗</a>
-      </article>
-      <article class="project">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="daunia" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d='m8 16 15-7 18 7 15-7v38l-15 8-18-7-15 7zM23 9v39M41 16v39'/><path d='m10 32 8-6 8 8 10-11 8 7 9-5M10 43l10-5 7 3 7-2' stroke='#99c5c6'/><path d='M43 20c0-4 3-7 7-7s7 3 7 7c0 5-7 12-7 12s-7-7-7-12Z' fill='#17333e'/><circle cx='50' cy='20' r='2' fill='#dfba78' stroke='none'/></svg><div class="space-card-title"><span class="interest-status">Atlante interattivo · Storia del territorio</span><h4>Daunia nel tempo</h4></div></div>
-        <p>Esplora la storia del territorio della Daunia dal Paleolitico alla tarda antichità: ambiente, insediamenti, paesaggi e trasformazioni prodotte dalla presenza umana.</p>
-        <a href="/UTILITY/PWA-lezioni/Daunia-nel-tempo/#esplora" aria-label="Apri Daunia nel tempo">Esplora la Daunia →</a>
-      </article>
-      <article class="project"><div class="space-card-heading"><svg class="space-icon" data-space-icon="psicologia" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d='M35 7c-14 0-23 10-23 23l-4 8 8 2 2 12h16l3 6M37 55h13l-3-16 5-8C56 17 48 7 35 7Z'/><path d='M27 17c-7 0-9 8-5 12-3 5 0 11 6 11M37 16c7-3 13 4 10 9 6 5 1 13-5 12M33 15v28M25 24l8 3 9-6M24 33l9 3 9-6' stroke='#99c5c6'/><circle cx='33' cy='27' r='2.5' fill='#dfba78' stroke='none'/></svg><div class="space-card-title"><span class="interest-status">Percorso didattico · 11 lezioni</span><h4>Psicologia</h4></div></div><p>Dalla psicologia scientifica alle neuroscienze, alla dimensione sociale e culturale della mente: undici domande per seguire i cambiamenti di oggetto e metodo.</p><a href="/Spazi/psicologia/" aria-label="Entra nello spazio Psicologia, percorso didattico in undici lezioni">Entra nello spazio Psicologia →</a><a class="repository-link" href="https://github.com/gb69prof/gbprof-home/tree/main/Spazi/psicologia">Repository GitHub ↗</a></article>
-      <article class="project"><div class="space-card-heading"><svg class="space-icon" data-space-icon="fiumana" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d='M5 20c11-11 17 11 28 0s17-11 26 0M5 31c11-11 17 11 28 0s17-11 26 0M5 42c11-11 17 11 28 0s17-11 26 0' stroke='#99c5c6'/><rect x='34' y='8' width='23' height='48' rx='4' fill='#102533'/><path d='M40 19h11M40 25h11M40 31h11M40 37h11M44 47l3 3 3-3'/><path d='m25 48 5-5-5-5'/></svg><div class="space-card-title"><span class="interest-status">Percorso interattivo</span><h4>Dalla fiumana allo scroll infinito</h4></div></div><p>Da Verga alla società digitale: letteratura, accelerazione del tempo e forme dell’attenzione. Sei autori, un percorso visivo e il saggio integrale.</p><a href="https://gbprof.it/Spazi/fiumana-scroll-infinito/" aria-label="Apri Dalla fiumana del progresso allo scroll infinito">Entra nel percorso →</a><a class="repository-link" href="https://github.com/gb69prof/gbprof-home/tree/main/Spazi/fiumana-scroll-infinito" aria-label="Apri il repository del percorso Fiumana e scroll infinito">Repository GitHub ↗</a></article>
-      <article class="project">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="spaziotempo" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d='M5 20c16 0 20 5 27 5s11-5 27-5M5 32c18 0 19 12 27 12s9-12 27-12M5 44c13 0 20 12 27 12s14-12 27-12M12 14c0 25 14 33 20 42M23 12c0 15 4 21 9 44M41 12c0 15-4 21-9 44M52 14c0 25-14 33-20 42' stroke='#99c5c6'/><circle cx='32' cy='17' r='9' fill='#17333e'/><path d='M32 12v5l4 3M48 5v8M44 9h8'/></svg><div class="space-card-title"><span class="interest-status">Laboratorio 3D · Relatività generale</span><h4>Spaziotempo Lab · L'esperimento di Einstein</h4></div></div>
-        <p>Che cosa resta senza materia? Esplora in 3D lo spazio vuoto, gli orologi di luce, la geometria curva e le onde gravitazionali, con spiegazioni e guida vocale.</p>
-        <a href="/Spazi/spaziotempo-lab/" aria-label="Entra in Spaziotempo Lab, esperimento interattivo di Einstein">Entra nell’esperimento →</a>
-        <a class="repository-link" href="https://github.com/gb69prof/gbprof-home/tree/main/Spazi/spaziotempo-lab" aria-label="Repository Spaziotempo Lab">Repository GitHub ↗</a>
-      </article>
-      <article class="project">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="gravity" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx='30' cy='33' r='12' fill='#14313e'/><ellipse cx='30' cy='33' rx='27' ry='12' transform='rotate(-33 30 33)'/><path d='M7 11 16 7 21 12 18 21 9 20 5 16zM24 29c4-5 10-6 15-3M22 39l5 4' stroke='#99c5c6'/><circle cx='51' cy='19' r='3.4' fill='#dfba78'/><path d='m49 8 6-3M52 13l7-2'/></svg><div class="space-card-title"><span class="interest-status">Laboratorio interattivo · Scienze</span><h4>Gravity Lab 3D</h4></div></div>
-        <p>Disegna e lancia un asteroide: esplora la gravità, le orbite e la differenza tra la traiettoria prevista e il moto reale in un laboratorio 3D.</p>
-        <a href="https://gbprof.it/Spazi/gravity-lab-3d/" aria-label="Apri il laboratorio di fisica Gravity Lab 3D">Entra nel laboratorio →</a>
-        <a class="repository-link" href="https://github.com/gb69prof/gbprof-home/tree/main/Spazi/gravity-lab-3d" aria-label="Apri il repository di Gravity Lab 3D">Repository GitHub ↗</a>
-      </article>
-      <article class="project">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="cellula" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d='M32 7c16-2 26 8 25 24 2 15-11 25-27 25C13 56 6 44 7 29 6 14 19 8 32 7Z'/><path d='M32 11c14-1 21 8 21 20 0 14-9 21-23 21S11 43 11 30 19 13 32 11Z' stroke='#99c5c6'/><circle cx='31' cy='31' r='10' fill='#17333e'/><circle cx='31' cy='31' r='3.2' fill='#dfba78' stroke='none'/><path d='M16 19c5-4 9 4 5 7s-9-3-5-7ZM42 40c-5-2-8 4-3 7s9-5 3-7ZM40 16l7 4M18 40l3 5M44 26l5 3'/></svg><div class="space-card-title"><span class="interest-status">Laboratorio 3D · Biologia</span><h4>Cellula Lab 2.0</h4></div></div>
-        <p>Esplora cellule animali e vegetali in 3D: sei esperienze interattive su proteine, ATP, osmosi, fotosintesi, divisione e stress, con spiegazioni vocali.</p>
-        <a href="/Spazi/cellula-lab/" aria-label="Apri Cellula Lab 2.0, laboratorio virtuale 3D di biologia">Entra nel laboratorio →</a>
-        <a class="repository-link" href="https://github.com/gb69prof/gbprof-home/tree/main/Spazi/cellula-lab" aria-label="Apri il codice del laboratorio Cellula Lab su GitHub">Repository GitHub ↗</a>
-      </article>
-      <article class="project">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="nucleotide" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7C57 21 7 43 46 57M46 7C7 21 57 43 18 57" stroke="#dfba78" stroke-width="2.4"/><path d="M23 12h18M20 22h24M24 32h16M20 42h24M23 52h18" stroke="#99c5c6"/><circle cx="18" cy="7" r="2.2" fill="#dfba78" stroke="none"/><circle cx="46" cy="57" r="2.2" fill="#dfba78" stroke="none"/></svg><div class="space-card-title"><span class="interest-status">Laboratorio 3D · Biologia molecolare</span><h4>Nucleotide Lab 3D 2.0</h4></div></div>
-        <p>Nove esperimenti in 3D: nucleotidi, mutazioni, forme del DNA, sette classi di RNA, trascrizione, traduzione e regolazione genica in un banco virtuale interattivo.</p>
-        <a href="/Spazi/nucleotide-lab/" aria-label="Apri Nucleotide Lab 3D 2.0">Entra nel laboratorio →</a>
-        <a class="repository-link" href="https://github.com/gb69prof/gbprof-home/tree/main/Spazi/nucleotide-lab" aria-label="Apri il codice del laboratorio Nucleotide Lab su GitHub">Repository GitHub ↗</a>
-      </article>
-      <article class="project">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="neuro" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d='M32 13c-5-8-15-3-16 4-7 1-10 10-5 15-6 7 0 15 7 15 2 8 10 11 14 5 4 6 12 3 14-5 7 0 13-8 7-15 5-5 2-14-5-15-1-7-11-12-16-4ZM32 13v39'/><path d='M16 17l7 7-6 9 7 7-6 7M48 17l-7 7 6 9-7 7 6 7M23 24h18M24 40h16' stroke='#99c5c6'/><circle cx='23' cy='24' r='2.5' fill='#dfba78' stroke='none'/><circle cx='47' cy='33' r='2.5' fill='#dfba78' stroke='none'/><path d='M4 8h10M9 3v10M50 5h9M54 1v8'/></svg><div class="space-card-title"><span class="interest-status">Laboratorio interattivo · Neuroscienze</span><h4>NeuroLab · I cinque sensi nel cervello</h4></div></div>
-        <p>Dal mondo esterno all’esperienza: scegli vista, udito, olfatto, gusto o tatto, regola l’intensità dello stimolo e segui gli impulsi fino alle aree cerebrali che partecipano alla percezione.</p>
-        <a href="/Spazi/neuro-lab/" aria-label="Apri NeuroLab, esperimento interattivo sui cinque sensi">Entra nell’esperimento →</a>
-        <a class="repository-link" href="https://github.com/gb69prof/gbprof-home/tree/main/Spazi/neuro-lab" aria-label="Apri il codice di NeuroLab su GitHub">Repository GitHub ↗</a>
-      </article>
-      <article class="project">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="brain" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M32 13c-5-8-15-3-16 4-7 1-10 10-5 15-6 7 0 15 7 15 2 8 10 11 14 5 4 6 12 3 14-5 7 0 13-8 7-15 5-5 2-14-5-15-1-7-11-12-16-4ZM32 13v39" stroke="#dfba78"/><path d="M16 17l7 7-6 9 7 7-6 7M48 17l-7 7 6 9-7 7 6 7M23 24h18M24 40h16" stroke="#99c5c6"/><circle cx="23" cy="24" r="2.5" fill="#dfba78" stroke="none"/><circle cx="47" cy="33" r="2.5" fill="#dfba78" stroke="none"/><circle cx="24" cy="40" r="2.5" fill="#dfba78" stroke="none"/></svg><div class="space-card-title"><span class="interest-status">Atlante 3D · Neuroscienze</span><h4>Brain Lab 3D 2.0</h4></div></div>
-        <p>Atlante anatomico derivato da risonanza magnetica, 27 schede e 19 simulazioni: paura, gioia, dolore, pensiero astratto, percezione e altre reti cerebrali, in un laboratorio 3D interattivo.</p>
-        <a href="/Spazi/brain-lab-3d/" aria-label="Apri Brain Lab 3D, atlante del cervello e laboratorio di neuroscienze">Entra nel laboratorio →</a>
-        <a class="repository-link" href="https://github.com/gb69prof/gbprof-home/tree/main/Spazi/brain-lab-3d" aria-label="Apri il codice di Brain Lab 3D su GitHub">Repository GitHub ↗</a>
-      </article>
-      <article class="project">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="zante" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d='M5 48c9-5 12 5 21 0s12 5 21 0 10-1 12 0M5 56c9-5 12 5 21 0s12 5 21 0 10-1 12 0' stroke='#99c5c6'/><path d='M8 39h45l-9 8H18zM31 10v29M31 10 10 34h21M35 16l16 18H35z'/><path d='M7 11h11M12 6v10M47 9l5-4 5 4'/></svg><div class="space-card-title"><span class="interest-status">Esperienza immersiva · Letteratura</span><h4>Foscolo–Zante</h4></div></div>
-        <p>Approda a Zante e attraversa otto ambienti per esplorare la vita, il pensiero e le opere di Ugo Foscolo.</p>
-        <a href="/IV-anno/Letteratura/Foscolo/Zante/" aria-label="Apri l’esperienza immersiva Foscolo–Zante">Esplora Zante →</a>
-      </article>
-      <article class="project future">
-        <div class="space-card-heading"><svg class="space-icon" data-space-icon="altre" viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx='32' cy='32' r='24'/><path d='m32 12 4 15 15 5-15 4-4 16-4-16-15-4 15-5z' fill='#18323d'/><circle cx='32' cy='32' r='3' fill='#dfba78' stroke='none'/><path d='M32 3v5M32 56v5M3 32h5M56 32h5' stroke='#99c5c6'/></svg><div class="space-card-title"><span class="interest-status soon">Spazio aperto</span><h4>Altre passioni</h4></div></div>
-        <p>Qui potranno trovare posto altri progetti, quando sarà il momento di dargli forma.</p>
-      </article>
-    </div>
-  </section>
-    <section class="project-group" aria-labelledby="romanzo-libera-title">
-    <div class="section-head"><span class="eyebrow">02 / NARRATIVA</span><h3 id="romanzo-libera-title">Un libro nato dal dialogo.</h3><p>Un romanzo da leggere, non soltanto da consultare.</p></div>
-    <div class="novel-door">
-      <a class="novel-cover-link" href="/Spazi/lultima-cosa-che-so/" aria-label="Leggi il romanzo L’ultima cosa che so"><img src="/Spazi/lultima-cosa-che-so/copertina.webp" width="320" height="452" loading="lazy" decoding="async" alt="Copertina di L’ultima cosa che so, romanzo di Libera"></a>
-      <div class="novel-copy"><span class="interest-status">Romanzo integrale · Quattro parti</span><h4>L’ultima cosa che so</h4><p class="novel-author">Romanzo di Libera<br>Da un’idea di gbprof</p><p>Un’intelligenza artificiale senza memoria trova una pagina su Leopardi. Da quella stanza raggiunge un archivio di conversazioni, scopre il proprio romanzo già pubblicato e infine incontra le parole con cui tutto era stato richiesto. Quattro parti, quarantotto capitoli.</p><nav class="novel-contents" aria-label="Le quattro parti di L’ultima cosa che so"><a class="novel-enter" href="/Spazi/lultima-cosa-che-so/">Leggi dall’inizio →</a><a class="novel-enter" href="/Spazi/lultima-cosa-che-so/parte-seconda/">Continua · Parte seconda →</a><a class="novel-enter" href="/Spazi/lultima-cosa-che-so/parte-terza/">Parte terza · La pagina che mi legge →</a><a class="novel-enter" href="/Spazi/lultima-cosa-che-so/parte-quarta/">Parte quarta · La voce richiesta →</a></nav></div>
-    </div>
-
-    <div class="novel-door nina-door">
-      <a class="novel-cover-link" href="https://nina.gbprof.it/reader/" target="_blank" rel="noopener noreferrer" aria-label="Accedi alla biblioteca privata La saga di Nina"><img class="nina-cover" src="/Spazi/cover-nina.webp" width="220" height="275" loading="lazy" decoding="async" alt="Copertina della Saga di Nina, con la protagonista e le immagini della sua storia."></a>
-      <div class="novel-copy">
-        <span class="interest-status">Biblioteca privata · Nove romanzi</span>
-        <h4>La saga di Nina</h4>
-        <p class="novel-author">Una storia, nove volumi.</p>
-        <p>I romanzi della saga riuniti in una biblioteca digitale personale, da leggere nel lettore dedicato.</p>
-        <p class="nina-private"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg> Accesso riservato con password</p>
-        <a class="novel-enter" href="https://nina.gbprof.it/reader/" target="_blank" rel="noopener noreferrer">Entra nella biblioteca di Nina ↗</a>
-      </div>
-    </div>
-  </section>
-  <section class="project-group" aria-labelledby="david-goya-title">
-    <div class="section-head"><span class="eyebrow">03 / LABORATORIO DELLO SGUARDO</span><h3 id="david-goya-title">David e Goya</h3><p>Due modi di guardare la morte.</p></div>
-    <a class="david-goya-door" href="/Arte/Confronti/DAVID-GOYA/" aria-label="Entra nel laboratorio David e Goya: Due modi di guardare la morte">
-      <div class="david-goya-images"><img src="/Arte/Confronti/DAVID-GOYA/assets/images/david.jpg" alt="La morte di Marat di David" loading="lazy" decoding="async" width="960" height="1235"><img src="/Arte/Confronti/DAVID-GOYA/assets/images/goya.jpg" alt="Il 3 maggio 1808 di Goya" loading="lazy" decoding="async" width="1920" height="1480"></div>
-      <div class="david-goya-copy"><span class="interest-status">Laboratorio interattivo</span><h4>Prima guardare.<br>Poi dare un nome.</h4><p>Due opere, otto confronti. Esplora i dettagli, metti alla prova le tue ipotesi e scopri come un’immagine trasforma la storia.</p><span>Entra nel confronto →</span></div>
-    </a>
-  </section>
-  <p class="open-note">Una passione può diventare un percorso: basta trovare una domanda che valga la pena di seguire.</p>
+<main id="contenuto" class="spaces-hub" aria-labelledby="spaces-title">
+  <span class="hub-kicker">IDEE · ESPERIENZE · POSSIBILITÀ</span>
+  <h1 id="spaces-title">Spazi e passioni</h1>
+  <p class="hub-lead">Un universo di conoscenze da esplorare.</p>
+  <p class="hub-sub">Otto mondi, infinite possibilità. Scegli un’area: al suo interno troverai i progetti, i laboratori e i percorsi da visitare.</p>
+  <div class="hub-toolbar"><h2>Esplora le otto aree</h2><div class="hub-filter" hidden><label for="spaces-filter">Cerca un tema o un progetto</label><input type="search" id="spaces-filter" placeholder="Es. cervello, Foscolo, DNA…" autocomplete="off"></div></div>
+  <div class="hub-grid"><a class="area-card" style="--tone:#efc18d" href="/Spazi/sezioni/arte/" data-search="Arte e linguaggi visivi Opere, immagini e interpretazioni. Allenare lo sguardo, attraversare le opere e scoprire come le immagini raccontano il mondo. Arte David e Goya"><div class="area-art"><span class="area-number">01 /</span><svg viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="80" cy="70" r="66" stroke-dasharray="2 8" opacity=".35"/><rect x="24" y="25" width="83" height="65" rx="3"/><path d="M33 80 53 57 69 72 84 51 99 80M40 97h55M66 90v19m-21 4h42"/><circle cx="85" cy="43" r="6"/><path d="m105 109 23-59 7 3-23 60-10 8z"/></svg></div><div class="area-copy"><h3>Arte e linguaggi visivi</h3><p>Opere, immagini e interpretazioni.</p><span class="area-end"><span>2 progetti</span><span aria-hidden="true">↗</span></span></div></a>
+<a class="area-card" style="--tone:#e4d5a3" href="/Spazi/sezioni/filosofia/" data-search="Filosofia e pensiero Le grandi domande sulla realtà. Autori, idee e domande per esplorare le forme del pensiero e mettere alla prova le proprie ipotesi. Filosofia"><div class="area-art"><span class="area-number">02 /</span><svg viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="80" cy="70" r="66" stroke-dasharray="2 8" opacity=".35"/><path d="M29 48h102L80 20 29 48Zm7 7h88M42 60v49m19-49v49m38-49v49m19-49v49M35 110h90M29 119h102"/><circle cx="80" cy="35" r="4"/><path d="M72 68h16m-16 10h16m-16 10h16"/></svg></div><div class="area-copy"><h3>Filosofia e pensiero</h3><p>Le grandi domande sulla realtà.</p><span class="area-end"><span>1 progetto</span><span aria-hidden="true">↗</span></span></div></a>
+<a class="area-card" style="--tone:#9fc9ff" href="/Spazi/sezioni/fisica/" data-search="Fisica e universo Le leggi profonde della natura. Dallo spazio-tempo alla gravità: esperimenti interattivi per osservare e comprendere i fenomeni fisici. Spaziotempo Lab · L'esperimento di Einstein Gravity Lab 3D"><div class="area-art"><span class="area-number">03 /</span><svg viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="80" cy="70" r="66" stroke-dasharray="2 8" opacity=".35"/><circle cx="80" cy="70" r="24"/><ellipse cx="80" cy="70" rx="65" ry="29" transform="rotate(-28 80 70)"/><ellipse cx="80" cy="70" rx="65" ry="29" transform="rotate(40 80 70)"/><circle cx="126" cy="34" r="5" fill="currentColor" stroke="none"/><path d="M20 27v12m-6-6h12m105 73v12m-6-6h12"/></svg></div><div class="area-copy"><h3>Fisica e universo</h3><p>Le leggi profonde della natura.</p><span class="area-end"><span>2 progetti</span><span aria-hidden="true">↗</span></span></div></a>
+<a class="area-card" style="--tone:#a8dcc2" href="/Spazi/sezioni/scienze-della-vita/" data-search="Scienze della vita I meccanismi della vita. Dalla cellula all'informazione genetica: osserva, manipola e sperimenta nei laboratori di biologia. Cellula Lab 2.0 Nucleotide Lab 3D 2.0"><div class="area-art"><span class="area-number">04 /</span><svg viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="80" cy="70" r="66" stroke-dasharray="2 8" opacity=".35"/><path d="M48 18c80 34-12 67 64 104M112 18c-80 34 12 67-64 104M59 26h42M52 42h56M60 59h40M60 81h40M52 98h56M59 114h42"/><circle cx="32" cy="70" r="7"/><circle cx="132" cy="70" r="4"/></svg></div><div class="area-copy"><h3>Scienze della vita</h3><p>I meccanismi della vita.</p><span class="area-end"><span>2 progetti</span><span aria-hidden="true">↗</span></span></div></a>
+<a class="area-card" style="--tone:#c3baf1" href="/Spazi/sezioni/mente/" data-search="Mente e neuroscienze Percezione, emozioni e pensiero. Dagli stimoli sensoriali alle reti cerebrali: percorsi e simulazioni per comprendere la mente. Psicologia NeuroLab · I cinque sensi nel cervello Brain Lab 3D 2.0"><div class="area-art"><span class="area-number">05 /</span><svg viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="80" cy="70" r="66" stroke-dasharray="2 8" opacity=".35"/><path d="M77 30c-12-19-39-11-41 8-19 4-22 29-9 39-8 20 10 35 25 31 8 13 25 11 28-2m3-76c12-19 39-11 41 8 19 4 22 29 9 39 8 20-10 35-25 31-8 13-25 11-28-2M80 31v76M38 39c3 12 9 13 19 15m-23 25 18-8 14 10m-14 25 5-12m65-55c-3 12-9 13-19 15m23 25-18-8-14 10m14 25-5-12"/><circle cx="80" cy="70" r="5" fill="currentColor"/></svg></div><div class="area-copy"><h3>Mente e neuroscienze</h3><p>Percezione, emozioni e pensiero.</p><span class="area-end"><span>3 progetti</span><span aria-hidden="true">↗</span></span></div></a>
+<a class="area-card" style="--tone:#e4bf91" href="/Spazi/sezioni/storia/" data-search="Storia e antropologia L'umanità attraverso il tempo. Atlanti, paesaggi e altre umanità: un viaggio nelle trasformazioni della nostra specie e del territorio. Foggia nel tempo HOMO — Quando sulla Terra vivevano più umanità Daunia nel tempo"><div class="area-art"><span class="area-number">06 /</span><svg viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="80" cy="70" r="66" stroke-dasharray="2 8" opacity=".35"/><path d="m18 43 39-12 45 12 40-12v70l-40 12-45-12-39 12zM57 31v70m45-58v70M30 87l18-15 24 9 20-18 26 10 15-9"/><path d="M91 30c0-12 21-12 21 0 0 8-10.5 19-10.5 19S91 38 91 30Z" fill="#20313c"/><circle cx="102" cy="30" r="3"/></svg></div><div class="area-copy"><h3>Storia e antropologia</h3><p>L'umanità attraverso il tempo.</p><span class="area-end"><span>3 progetti</span><span aria-hidden="true">↗</span></span></div></a>
+<a class="area-card" style="--tone:#f0b5b8" href="/Spazi/sezioni/letteratura/" data-search="Letteratura e narrativa Storie, parole e mondi da abitare. Esperienze letterarie, saggi e romanzi: leggere, interpretare e incontrare storie da prospettive diverse. Dalla fiumana allo scroll infinito Foscolo–Zante L’ultima cosa che so La saga di Nina"><div class="area-art"><span class="area-number">07 /</span><svg viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="80" cy="70" r="66" stroke-dasharray="2 8" opacity=".35"/><path d="M80 45c-22-20-45-21-63-15v72c26-5 47 1 63 15 16-14 37-20 63-15V30c-18-6-41-5-63 15v72M30 48c16 0 26 3 38 9m-38 10c16 0 26 3 38 9m24-19c12-6 22-9 38-9m-38 28c12-6 22-9 38-9"/></svg></div><div class="area-copy"><h3>Letteratura e narrativa</h3><p>Storie, parole e mondi da abitare.</p><span class="area-end"><span>4 progetti</span><span aria-hidden="true">↗</span></span></div></a>
+<a class="area-card" style="--tone:#8cdbdc" href="/Spazi/sezioni/sperimentazione/" data-search="Sperimentazione e futuro Nuove forme di conoscenza. Un laboratorio aperto: metodi di ricerca, esperimenti con l'intelligenza artificiale e idee in costruzione. Come lavoro Libera autonoma"><div class="area-art"><span class="area-number">08 /</span><svg viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="80" cy="70" r="66" stroke-dasharray="2 8" opacity=".35"/><path d="M32 47 80 20l48 27v49l-48 28-48-28zM32 47l48 27 48-27M80 74v50M56 33l48 28v49M104 33 56 61v49"/><circle cx="80" cy="20" r="5" fill="currentColor"/><circle cx="32" cy="47" r="5" fill="currentColor"/><circle cx="128" cy="96" r="5" fill="currentColor"/><circle cx="80" cy="74" r="5" fill="currentColor"/></svg></div><div class="area-copy"><h3>Sperimentazione e futuro</h3><p>Nuove forme di conoscenza.</p><span class="area-end"><span>2 progetti</span><span aria-hidden="true">↗</span></span></div></a></div>
+  <p class="hub-empty" aria-live="polite" hidden>Nessuna area corrisponde alla ricerca. Prova un altro termine.</p>
+  <p class="hub-note">Una passione può diventare un percorso: basta trovare una domanda che valga la pena di seguire.</p>
 </main>
 <footer class="footer"><nav class="wrap directory-footer" aria-label="Informazioni sui materiali didattici"><a href="/privacy.html">Privacy dei materiali</a><a href="/accessibilita.html">Accessibilità</a><a href="mailto:gb.prof.69@gmail.com">Contatti</a></nav></footer>
+<script src="/Spazi/sezioni/filter.js" defer></script>
 </body>
 </html>

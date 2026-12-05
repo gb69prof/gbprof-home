@@ -59,6 +59,7 @@ jobs:
           else:
               raise SystemExit('Edizione attesa non presente sul sito')
           for page in ['https://gbprof.it/', 'https://gbprof.it/Spazi/']:
-              assert 'href="/Spazi/homo/"' in urlopen(page,timeout=25).read().decode()
+              assert 'href="/Spazi/sezioni/storia/"' in urlopen(page,timeout=25).read().decode()
+          assert 'href="/Spazi/homo/"' in urlopen('https://gbprof.it/Spazi/sezioni/storia/',timeout=25).read().decode()
           PY
           python reports/homo/verifica-browser.py "${{ matrix.engine }}" https://gbprof.it/Spazi/homo/

@@ -41,7 +41,9 @@ jobs:
             fi
             git fetch origin
             git merge --ff-only origin/main
-            # Rigenera la homepage da Spazi/index.html, senza modificare le altre porte.
+            # Verifica le vetrine generate e rigenera la homepage, senza modificare le altre porte.
+            python3 tools/build-spazi.py
+            git diff --exit-code -- Spazi/index.html Spazi/sezioni
             python3 tools/bundle-home.py
             echo "DIAGNOSTICA CONTENUTO"
             sha256sum index.html /opt/gbprof/www/index.html
@@ -93,10 +95,21 @@ jobs:
             test "$(curl -sS -L --max-time 15 -o /dev/null -w '%{http_code}' https://gbprof.it/)" = 200
             curl -fsSL --max-time 15 https://gbprof.it/ | grep -Fq 'class="portal portal-spazi" href="#spazi"'
             curl -fsSL --max-time 15 https://gbprof.it/ | grep -Fq '<section id="spazi" class="directory-view"'
-            curl -fsSL --max-time 15 https://gbprof.it/ | grep -Fq 'PWA in costruzione'
+            curl -fsSL --max-time 15 https://gbprof.it/Spazi/sezioni/filosofia/ | grep -Fq 'PWA in costruzione'
             curl -fsSL --max-time 15 https://gbprof.it/ | grep -Fq 'Apri UTILITY →'
             ! curl -fsSL --max-time 15 https://gbprof.it/ | grep -Fq 'Spazio · Presentazioni'
-            curl -fsSL --max-time 15 https://gbprof.it/ | grep -Fq 'https://gbprof.it/Spazi/fiumana-scroll-infinito/'
+            curl -fsSL --max-time 15 https://gbprof.it/Spazi/sezioni/letteratura/ | grep -Fq 'https://gbprof.it/Spazi/fiumana-scroll-infinito/'
+            # Otto vetrine: gli ingressi sono identici nella home e nella pagina autonoma.
+            for area in arte filosofia fisica scienze-della-vita mente storia letteratura sperimentazione; do
+              test -s "$repo/Spazi/sezioni/$area/index.html"
+              test "$(curl -sSL --max-time 20 -o /dev/null -w '%{http_code}' "https://gbprof.it/Spazi/sezioni/$area/")" = 200
+              for hub in https://gbprof.it/ https://gbprof.it/Spazi/; do
+                curl -fsSL --max-time 20 "$hub" | grep -Fq "href=\"/Spazi/sezioni/$area/\""
+              done
+            done
+            for asset in catalogo.css filter.js; do
+              test "$(curl -sSL --max-time 20 -o /dev/null -w '%{http_code}' "https://gbprof.it/Spazi/sezioni/$asset")" = 200
+            done
             echo "Deploy gbprof-home e sezione Strumenti verificati"
             public_gravity=https://gbprof.it/Spazi/gravity-lab-3d/
             for asset in "" css/style.css js/main.js js/ui.js js/scene.js js/physics.js js/interaction.js js/canvas-renderer.js vendor/three.module.js vendor/three.core.js vendor/OrbitControls.js vendor/LICENSE; do
@@ -104,8 +117,7 @@ jobs:
               test "$code" = 200
               echo "Gravity Lab: ${asset:-index.html} HTTP $code"
             done
-            curl -fsSL --max-time 15 https://gbprof.it/ | grep -Fq 'https://gbprof.it/Spazi/gravity-lab-3d/'
-            curl -fsSL --max-time 15 https://gbprof.it/Spazi/ | grep -Fq 'https://gbprof.it/Spazi/gravity-lab-3d/'
+            curl -fsSL --max-time 15 https://gbprof.it/Spazi/sezioni/fisica/ | grep -Fq 'https://gbprof.it/Spazi/gravity-lab-3d/'
             echo "Gravity Lab pubblicato con tutte le risorse e collegamenti verificati"
             echo "Verifica pubblicazione del romanzo di Libera"
             public_novel=https://gbprof.it/Spazi/lultima-cosa-che-so/
@@ -118,8 +130,7 @@ jobs:
             curl -fsSL --max-time 20 "$public_novel_next" | grep -Fq 'id="cap-13"'
             curl -fsSL --max-time 20 "$public_novel_next" | grep -Fq 'id="cap-24"'
             curl -fsSL --max-time 20 "$public_novel" | grep -Fq 'href="parte-seconda/"'
-            curl -fsSL --max-time 20 https://gbprof.it/Spazi/ | grep -Fq 'Continua · Parte seconda'
-            curl -fsSL --max-time 20 https://gbprof.it/ | grep -Fq 'Continua · Parte seconda'
+            curl -fsSL --max-time 20 https://gbprof.it/Spazi/sezioni/letteratura/ | grep -Fq 'Continua · Parte seconda'
             echo "La parte seconda è pubblicata, integrale e raggiungibile dalla prima e dagli Spazi"
             # Terza e quarta parte: verifica dei testi e della continuità dei capitoli.
             public_novel_three=https://gbprof.it/Spazi/lultima-cosa-che-so/parte-terza/
@@ -134,11 +145,9 @@ jobs:
             curl -fsSL --max-time 25 "$public_novel_next" | grep -Fq 'href="../parte-terza/#cap-25"'
             curl -fsSL --max-time 25 "$public_novel_three" | grep -Fq 'href="../parte-quarta/#cap-37"'
             curl -fsSL --max-time 25 "$public_novel" | grep -Fq 'href="parte-quarta/"'
-            curl -fsSL --max-time 25 https://gbprof.it/Spazi/ | grep -Fq 'Parte quarta · La voce richiesta'
-            curl -fsSL --max-time 25 https://gbprof.it/ | grep -Fq 'Parte quarta · La voce richiesta'
+            curl -fsSL --max-time 25 https://gbprof.it/Spazi/sezioni/letteratura/ | grep -Fq 'Parte quarta · La voce richiesta'
             echo "Quattro parti, quarantotto capitoli e navigazione continua verificati"
-            curl -fsSL --max-time 20 https://gbprof.it/Spazi/ | grep -Fq 'romanzo-libera-title'
-            curl -fsSL --max-time 20 https://gbprof.it/ | grep -Fq 'romanzo-libera-title'
+            curl -fsSL --max-time 20 https://gbprof.it/Spazi/sezioni/letteratura/ | grep -Fq 'romanzo-libera-title'
             echo "Romanzo integrale, copertina e homepage verificati"
             echo "Verifica NeuroLab: file, collegamento e pubblicazione"
             test -s "$repo/Spazi/neuro-lab/index.html"
@@ -152,8 +161,7 @@ jobs:
             done
             curl -fsSL --max-time 25 "$public_neuro" | grep -Fq 'id="senseList"'
             curl -fsSL --max-time 25 "$public_neuro"main.js | grep -Fq 'const SENSES ='
-            curl -fsSL --max-time 25 https://gbprof.it/ | grep -Fq '/Spazi/neuro-lab/'
-            curl -fsSL --max-time 25 https://gbprof.it/Spazi/ | grep -Fq '/Spazi/neuro-lab/'
+            curl -fsSL --max-time 25 https://gbprof.it/Spazi/sezioni/mente/ | grep -Fq '/Spazi/neuro-lab/'
             # NeuroLab 3.0: ritratto realistico, percorsi interattivi e guida vocale.
             for asset in narration.js assets/anatomy-portrait.webp assets/stimuli.webp assets/neural-details.webp; do
               test -s "$repo/Spazi/neuro-lab/$asset"
@@ -186,7 +194,7 @@ jobs:
             echo "Libera autonoma: porte e risorse pubbliche verificate"
             # Nina: navigazione esterna e challenge HTTP Basic, senza credenziali.
             echo "Verifica accesso riservato Nina"
-            for url in https://gbprof.it/ https://gbprof.it/Spazi/; do
+            for url in https://gbprof.it/Spazi/sezioni/letteratura/; do
               count="$(curl -fsSL --max-time 20 "$url" | grep -oF 'href="https://nina.gbprof.it/reader/" target="_blank" rel="noopener noreferrer"' | wc -l)"
               test "$count" = 2
               echo "Nina: $url - due collegamenti esterni verificati"

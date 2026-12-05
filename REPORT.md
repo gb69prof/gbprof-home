@@ -205,3 +205,12 @@ Ripristinati sopra la scena animata parole, codici e segnali luminosi della vers
 **Fonti e verifiche:** richiesta utente, sorgenti correnti dei due repository, `tools/bundle-home.py` e workflow deploy. Riletti entrambi i sorgenti dopo i commit: nuovo link presente, vecchia scheda assente; file della PWA ancora presente. Nessuno stato CI disponibile per i due commit; accesso HTTP diretto al dominio non disponibile in questa sessione.
 
 **Esito:** modifiche salvate e verificate su GitHub; pubblicazione effettiva sul dominio non confermata. Nessuna modifica alle configurazioni del server.
+
+
+## 5 dicembre 2026 — Spazi e passioni, vetrine tematiche
+
+- Otto aree statiche responsive e un ingresso leggero comune a /#spazi e /Spazi/. Illustrazioni vettoriali originali inline, palette coerente con la home, navigazione trasversale e filtro locale facoltativo.
+- Trasferite senza alterare gli indirizzi tutte le schede precedenti (14 lavori, due opere narrative, confronto David/Goya); la scheda generica Altre passioni è sostituita dalla nota di apertura della vetrina. Aggiunti collegamenti a due pagine pubbliche preesistenti (Come lavoro e Libera autonoma). Il Laboratorio delle società possibili è indicato come in progettazione, non linkato.
+- Conservati i due collegamenti protetti alla biblioteca Nina, senza accesso ai contenuti riservati. Nessuna modifica a Caddy, server, autenticazione o ai progetti stessi.
+- Catalogo sorgente e generatore Python; aggiornate le asserzioni del workflow per controllare le nuove destinazioni, senza cambiare i permessi o il meccanismo di deploy.
+- Controlli statici prima del commit: otto destinazioni uniche, tutte le schede reali e tutti gli href originali conservati nelle pagine tematiche, marcatori workflow spostati. La verifica effettiva del deploy è affidata al workflow; il browser reale non è stato disponibile per l'anteprima in questa sessione.

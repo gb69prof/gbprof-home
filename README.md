@@ -38,3 +38,7 @@ Verifiche della modifica: build riproducibile, sezioni preesistenti identiche,
 ID e ancore validi nel bundle e nella pagina interna, sintassi JavaScript e shell,
 anteprima desktop e mobile a 390 px. Il deploy e Safari/iPad reali restano da
 verificare dopo approvazione; l'anteprima mobile usa un viewport iframe.
+
+## Vetrine Spazi e passioni
+
+Le otto aree sono definite in `tools/spazi-catalogo.json` (schede, titoli, link, descrizioni e SVG). Modificare il catalogo e, se necessario, i template in `tools/`; eseguire `python3 tools/build-spazi.py` e poi `python3 tools/bundle-home.py`. La prima operazione genera `Spazi/index.html` e le otto pagine statiche in `Spazi/sezioni/`. Il deploy controlla che le vetrine generate coincidano con i file versionati e ricostruisce la home. I percorsi dei singoli progetti e l'accesso riservato Nina restano invariati. Il filtro nella vetrina cerca per titolo, tema e descrizione della sezione, senza server o dipendenze JS esterne.

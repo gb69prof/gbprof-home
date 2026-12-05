@@ -1,0 +1,88 @@
+
+/* Spazi: galleria vettoriale. Stesso sorgente per /Spazi/ e #spazi. */
+#spazi,body:has(>main.spaces-gallery){--space-gold:#e8c38a;--space-ivory:#f5ead8;--space-text:#c7d3d8;--space-panel:#112634;--space-line:#a992675c;background:radial-gradient(ellipse at 12% 3%,#223849 0,transparent 37%),radial-gradient(ellipse at 94% 20%,#1b303e 0,transparent 31%),linear-gradient(165deg,#0d202c,#08151f 72%);min-height:100vh;color:var(--space-ivory)}
+#spazi .directory-header,body:has(>main.spaces-gallery) .directory-header{width:min(1320px,calc(100% - 72px));padding-block:12px 6px}
+#spazi .directory-header>a,body:has(>main.spaces-gallery) .directory-header>a{color:var(--space-gold);text-decoration:none}
+#spazi .directory-header>a:hover,body:has(>main.spaces-gallery) .directory-header>a:hover{text-decoration:underline}
+.spaces-gallery.wrap{width:min(1320px,calc(100% - 72px));padding-block:24px 50px}
+.spaces-gallery>.eyebrow,.spaces-gallery .eyebrow{color:var(--space-gold);letter-spacing:.22em}
+.spaces-gallery.directory>h1{font:normal clamp(48px,6.2vw,78px)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.04em;color:var(--space-ivory);margin:10px 0 12px}
+.spaces-gallery .passions-intro{font:normal clamp(16px,1.7vw,20px)/1.55 Georgia,serif;color:var(--space-text);max-width:77ch;margin:0 0 18px}
+.spaces-gallery .passions-intro:after{content:"";display:block;width:62px;height:2px;margin-top:18px;background:var(--space-gold)}
+.spaces-gallery .project-group{display:grid;grid-template-columns:1fr;gap:18px;padding:27px 0 30px;border-bottom:1px solid #a992673b;scroll-margin-top:20px}
+.spaces-gallery .project-group>.section-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:3px 24px;margin:0;max-width:none}
+.spaces-gallery .section-head>.eyebrow{grid-column:1/-1}
+.spaces-gallery .project-group>.section-head h3{font:normal clamp(28px,3.3vw,42px)/1.12 Georgia,serif;margin:5px 0;color:var(--space-ivory);letter-spacing:-.025em}
+.spaces-gallery .project-group>.section-head p{font:normal 14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0 0 5px;color:var(--space-text);max-width:45ch;text-align:right}
+.spaces-gallery .projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:stretch}
+.spaces-gallery .project{position:relative;isolation:isolate;min-width:0;margin:0!important;padding:20px 19px 15px;border:1px solid var(--space-line);border-radius:14px;background:linear-gradient(145deg,#1a3443,#10232f 72%);box-shadow:inset 0 1px 0 #ffffff0e;display:flex;flex-direction:column;align-items:flex-start;transition:background .2s,border-color .2s,transform .2s;overflow:hidden}
+.spaces-gallery .project:hover,.spaces-gallery .project:focus-within{border-color:#e0b979;background:linear-gradient(145deg,#244352,#142b38 75%);transform:translateY(-2px)}
+.spaces-gallery .project.future{opacity:1;background:linear-gradient(145deg,#182c35,#10202b);border-style:dashed}
+.spaces-gallery .space-card-heading{display:grid;grid-template-columns:76px minmax(0,1fr);gap:13px;align-items:center;width:100%;margin-bottom:14px}
+.spaces-gallery .space-icon{display:block;width:76px;height:76px;padding:10px;box-sizing:border-box;color:#e8c38a;background:radial-gradient(circle at 40% 25%,#2c4855,#10232f 80%);border:1px solid #b997625e;border-radius:18px;box-shadow:inset 0 1px 0 #fff1;flex:none}
+.spaces-gallery .space-card-title{min-width:0}
+.spaces-gallery .interest-status{display:block;margin:0 0 7px;font:600 10px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--space-gold);letter-spacing:.06em;text-transform:uppercase}
+.spaces-gallery .interest-status:before{display:none}
+.spaces-gallery .interest-status.soon{color:#afc0c7}
+.spaces-gallery .project h4{font:normal clamp(20px,1.75vw,26px)/1.15 Georgia,"Times New Roman",serif;margin:0;color:var(--space-ivory);letter-spacing:-.015em;overflow-wrap:break-word}
+.spaces-gallery .project p{font-size:14px;line-height:1.62;margin:0 0 12px;color:var(--space-text);flex:1}
+.spaces-gallery .project a{position:relative;color:var(--space-gold);font-size:13px;letter-spacing:0;min-height:42px;text-underline-offset:.27em;display:inline-flex;align-items:center;margin:0}
+.spaces-gallery .project a:after{display:none;pointer-events:none}
+.spaces-gallery .project .repository-link{color:#afc5d0;font-size:11px;min-height:32px;margin:0;align-self:flex-start}
+.spaces-gallery .project .repository-link:hover,.spaces-gallery .project a:hover{color:#fff0c9}
+.spaces-gallery .project:has(a:focus-visible){outline:2px solid #ffcc80;outline-offset:3px}
+.spaces-gallery .novel-door,.spaces-gallery .david-goya-door{display:grid;grid-template-columns:clamp(105px,18vw,210px) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,45px);padding:clamp(20px,3.5vw,40px);border:1px solid var(--space-line);border-radius:16px;background:radial-gradient(ellipse at 12% 35%,#284351,#112633 65%);text-align:left;color:var(--space-ivory)}
+.spaces-gallery .novel-cover-link{width:100%;max-width:none;display:block;margin:0}
+.spaces-gallery .david-goya-images{display:block}
+.spaces-gallery .novel-cover-link .space-icon,.spaces-gallery .david-goya-images .space-icon{width:100%;height:auto;aspect-ratio:1;padding:20%;border-radius:25px}
+.spaces-gallery .novel-copy h4,.spaces-gallery .david-goya-copy h4{font:normal clamp(25px,3.2vw,39px)/1.14 Georgia,serif;color:var(--space-ivory);margin:8px 0 10px}
+.spaces-gallery .novel-copy p,.spaces-gallery .david-goya-copy p{font-size:15px;line-height:1.65;color:var(--space-text);margin:0 0 12px;max-width:78ch}
+.spaces-gallery .novel-copy .novel-author{font:italic 17px/1.4 Georgia,serif;color:var(--space-gold)}
+.spaces-gallery .novel-contents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;margin-top:12px}
+.spaces-gallery .novel-contents .novel-enter{margin:0;padding:8px 0;color:var(--space-gold);min-height:42px;align-content:center;line-height:1.45}
+.spaces-gallery .david-goya-copy>span:last-child{display:inline-block;color:var(--space-gold);margin-top:4px;text-decoration:underline;text-underline-offset:.3em;min-height:44px;align-content:center}
+.spaces-gallery .david-goya-door:hover{border-color:var(--space-gold)}
+.spaces-gallery .open-note{margin:26px 0 0;border-color:var(--space-gold);background:#ffffff05;color:var(--space-text);font:italic 18px/1.6 Georgia,serif}
+#spazi>.footer,body:has(>main.spaces-gallery)>.footer{background:#08151ecf;border-color:#b3915a33}
+@media(max-width:1100px){.spaces-gallery .projects{grid-template-columns:repeat(2,minmax(0,1fr))}.spaces-gallery .project h4{font-size:24px}}
+@media(max-width:800px){.spaces-gallery.wrap,#spazi .directory-header,body:has(>main.spaces-gallery) .directory-header{width:calc(100% - 40px)}.spaces-gallery .project-group>.section-head{display:block}.spaces-gallery .project-group>.section-head p{text-align:left;margin-top:7px}.spaces-gallery .space-card-heading{grid-template-columns:64px minmax(0,1fr);gap:11px}.spaces-gallery .space-icon{width:64px;height:64px;padding:8px;border-radius:15px}.spaces-gallery .project{padding:16px}.spaces-gallery .project h4{font-size:21px}.spaces-gallery .novel-contents{grid-template-columns:1fr}}
+@media(max-width:560px){.spaces-gallery.wrap,#spazi .directory-header,body:has(>main.spaces-gallery) .directory-header{width:calc(100% - 32px)}.spaces-gallery .projects{grid-template-columns:1fr;gap:11px}.spaces-gallery .project h4{font-size:24px}.spaces-gallery .project{padding:16px 16px 12px}.spaces-gallery .project-group{gap:14px;padding:22px 0}.spaces-gallery .project-group>.section-head h3{font-size:31px}.spaces-gallery .novel-door,.spaces-gallery .david-goya-door{grid-template-columns:1fr;gap:16px;padding:18px}.spaces-gallery .novel-cover-link,.spaces-gallery .david-goya-images{max-width:96px}.spaces-gallery .novel-cover-link .space-icon,.spaces-gallery .david-goya-images .space-icon{padding:14px;border-radius:17px}.spaces-gallery.directory>h1{font-size:48px}.spaces-gallery .open-note{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.spaces-gallery .project,.spaces-gallery .project:hover{transition:none;transform:none}}
+@media print{#spazi,body:has(>main.spaces-gallery){background:#fff;color:#111}.spaces-gallery .project,.spaces-gallery .novel-door,.spaces-gallery .david-goya-door{background:white;color:#111;box-shadow:none;border-color:#888}.spaces-gallery h1,.spaces-gallery h3,.spaces-gallery h4,.spaces-gallery p,.spaces-gallery a,.spaces-gallery .interest-status{color:#111!important}.spaces-gallery .space-icon{color:#79521d;background:white}}
+
+/* Ripristino delle tre immagini originali nelle due sezioni speciali. */
+.spaces-gallery .novel-door{grid-template-columns:minmax(135px,220px) minmax(0,1fr)}
+.spaces-gallery .novel-cover-link{max-width:220px}
+.spaces-gallery .novel-cover-link img{display:block;width:100%;height:auto;box-shadow:0 12px 32px #0006;border-radius:3px}
+.spaces-gallery .david-goya-door{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.spaces-gallery .david-goya-images{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:10px;align-items:center;max-width:none}
+.spaces-gallery .david-goya-images img{display:block;width:100%;height:clamp(165px,23vw,300px);object-fit:contain;background:#101510;border-radius:3px}
+@media(max-width:650px){.spaces-gallery .novel-door,.spaces-gallery .david-goya-door{grid-template-columns:1fr}.spaces-gallery .novel-cover-link{max-width:200px;margin:auto}.spaces-gallery .david-goya-images{width:100%;max-width:none}.spaces-gallery .david-goya-images img{height:clamp(160px,47vw,245px)}}
+
+/* Biblioteca privata Nina: copertina WebP fornita dall’autore, ridimensionata. */
+.spaces-gallery .nina-door{background:radial-gradient(ellipse at 10% 35%,#263844,#0d1e2b 70%);border-color:#b496655c}
+.spaces-gallery .nina-door .nina-cover{display:block;width:100%;height:auto;aspect-ratio:220/275;object-fit:contain;box-shadow:0 12px 32px #0006;border-radius:3px}
+.spaces-gallery .nina-door .nina-private{display:flex;align-items:center;gap:8px;color:var(--space-gold);font-size:13px;margin:12px 0 4px}
+.spaces-gallery .nina-door .novel-enter{display:inline-block;color:var(--space-gold);text-decoration:none;border-bottom:1px solid #a88e60;padding:10px 0;min-height:44px}
+.spaces-gallery .nina-door .novel-enter:hover{color:#fff0ce}
+
+/* Vetrine tematiche: layout comune e navigazione trasversale. */
+.spaces-section{--tone:#e8c38a}
+.spaces-section .section-hero{display:grid;grid-template-columns:minmax(0,1fr) 158px;gap:20px;align-items:center;padding:18px 0 28px;border-bottom:1px solid #a9926750}
+.spaces-section .section-hero h1{font:400 clamp(40px,6.2vw,72px)/1.03 Georgia,serif;letter-spacing:-.04em;margin:12px 0 12px;color:#f5ead8}
+.spaces-section .section-hero .passions-intro{margin:0;max-width:66ch}
+.spaces-section .section-hero .passions-intro:after{background:var(--tone)}
+.spaces-section .section-hero .eyebrow{color:var(--tone)}
+.spaces-section .section-art{color:var(--tone);background:radial-gradient(ellipse,#304856,#122533 80%);border:1px solid #b49d7355;border-radius:20px;padding:10px;display:grid;place-items:center}
+.spaces-section .section-art svg{width:100%;max-width:138px;display:block}
+.spaces-section .project-group>.section-head h2{font:400 clamp(24px,3vw,35px)/1.15 Georgia,serif;color:#f5ead8;margin:0}
+.spaces-section .project-group .project h4{font-size:clamp(20px,2vw,26px)}
+.spaces-section .section-nav{padding-top:26px}
+.spaces-section .section-nav h2{font:400 25px/1.2 Georgia,serif;color:#f5ead8;margin:0 0 13px}
+.spaces-section .section-nav ul{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:0}
+.spaces-section .section-nav a{display:inline-flex;align-items:center;min-height:44px;padding:7px 13px;border:1px solid #a9926760;border-radius:8px;color:#e8c38a;text-decoration:none;font-size:13px}
+.spaces-section .section-nav a:hover{border-color:#e8c38a;background:#ffffff0b}
+.spaces-section a:focus-visible{outline:3px solid #f7dca7;outline-offset:4px}
+.spaces-section .planned{font-size:14px;color:#c7d3d8;padding:16px 0 0;margin:0;line-height:1.6}
+@media(max-width:560px){.spaces-section .section-hero{grid-template-columns:1fr;gap:10px;padding-top:12px}.spaces-section .section-art{display:none}.spaces-section .section-hero h1{font-size:42px}}
+@media print{.spaces-section .section-hero h1,.spaces-section .section-nav h2,.spaces-section .project-group>.section-head h2{color:#111!important}}
