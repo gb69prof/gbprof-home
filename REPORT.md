@@ -221,3 +221,12 @@ Ripristinati sopra la scena animata parole, codici e segnali luminosi della vers
 - Inserita la composizione fotografica generata su richiesta dell'autore, che cammina tra natura, libri, storia, arte e universo, accanto al titolo della vetrina. Nessun ritaglio o alterazione del soggetto; ridimensionamento da 1448 × 1086 a 640 × 480, conversione WebP (qualità 65), 71.982 byte rispetto ai 3.207.555 byte dell'originale (circa −97,8%).
 - Immagine locale unica per /#spazi e /Spazi/, larghezza massima 380 px, proporzioni dichiarate, caricamento differito e decodifica asincrona. Su telefono disposizione verticale, senza scorrimento orizzontale previsto.
 - Modificati sorgente e pagina generata, conservati tutti gli ingressi e i collegamenti. Verificata l'identità del blob Git con l'hash calcolato sul file ottimizzato. Aggiornato il collaudo automatico del deploy per presenza del markup, dimensione e integrità del file HTTP. Nessun test visivo su dispositivo fisico effettuato in questa sessione.
+
+
+## 5 dicembre 2026 — Otto accessi fotografici di Spazi e passioni
+
+- Utilizzata l'ultima tavola d'insieme approvata dall'autore; estratte le otto fotografie senza le scritte o gli elementi grafici sovrapposti della tavola. Titoli, numeri, descrizioni e collegamenti restano HTML accessibile.
+- Otto WebP locali, 400 × 304 pixel, qualità 72: 143.506 byte complessivi (circa 144 kB), da 13.320 a 25.630 byte ciascuno. Ritagli controllati visivamente in una tavola di anteprima; ogni immagine è associata all'area corrispondente e l'hash Git di ciascun blob coincide con quello calcolato localmente.
+- Griglia responsiva a quattro, tre, due o una colonna; su telefono schede orizzontali con foto intera e testo separato. Caricamento differito, dimensioni dichiarate e decodifica asincrona. Nessuna libreria esterna.
+- Conservati il ritratto introduttivo, gli otto indirizzi di accesso, la ricerca, i conteggi e le pagine dei singoli lavori. Modificati solo il generatore e la vetrina, senza toccare le pagine interne delle sezioni.
+- Il deploy verifica la riproducibilità della vetrina e la corrispondenza byte per byte delle otto fotografie pubblicate, oltre ai controlli precedenti. Nessuna prova su iPad o LIM fisici in questa sessione.

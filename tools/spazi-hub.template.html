@@ -44,6 +44,24 @@
 .spaces-hub .hub-portrait img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:15px;box-shadow:0 12px 32px #0004;border:1px solid #b49d734d;box-sizing:border-box}
 @media(max-width:760px){.spaces-hub .hub-hero{grid-template-columns:minmax(0,1fr) minmax(160px,35%);gap:20px}.spaces-hub .hub-hero h1{font-size:clamp(40px,7vw,62px)}}
 @media(max-width:530px){.spaces-hub .hub-hero{grid-template-columns:1fr;gap:18px;margin-bottom:22px}.spaces-hub .hub-portrait{justify-self:start;max-width:340px}.spaces-hub .hub-portrait img{border-radius:12px}}
+
+/* Otto accessi fotografici: ritagli della tavola approvata, testo HTML separato. */
+.spaces-hub .area-art{height:auto;aspect-ratio:25/19;display:block;overflow:hidden;background:#102532}
+.spaces-hub .area-art .area-photo{display:block;width:100%;height:100%;object-fit:cover}
+.spaces-hub .area-number{z-index:1;left:10px;top:10px;padding:5px 8px;border-radius:6px;background:#08151ee8;color:#fff;font-weight:650;font-size:11px;line-height:1.1;letter-spacing:.08em}
+.spaces-hub .area-card{border-top:2px solid var(--tone)}
+.spaces-hub .area-copy h3{font-size:clamp(21px,2.05vw,27px)}
+@media(min-width:761px) and (max-width:1000px){.spaces-hub .hub-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:531px) and (max-width:760px){.spaces-hub .hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:530px){
+  .spaces-hub .area-card{grid-template-columns:minmax(104px,39%) minmax(0,1fr)}
+  .spaces-hub .area-art{display:flex;align-items:center;aspect-ratio:auto;min-height:124px;background:#102532}
+  .spaces-hub .area-art .area-photo{width:100%;height:auto;object-fit:contain}
+  .spaces-hub .area-number{left:6px;top:6px;font-size:10px;padding:4px 6px}
+  .spaces-hub .area-copy{padding:12px}
+  .spaces-hub .area-copy h3{font-size:clamp(19px,5vw,24px)}
+  .spaces-hub .area-copy p{font-size:12px}
+}
 </style>
 </head>
 <body>

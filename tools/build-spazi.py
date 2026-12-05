@@ -17,7 +17,7 @@ def fill(t, m):
 def tile(c):
     search = esc(' '.join([c['name'], c['tagline'], c['intro'], *c['titles']]))
     count = str(len(c['titles'])) + (' progetto' if len(c['titles']) == 1 else ' progetti')
-    return f'<a class="area-card" style="--tone:{c["accent"]}" href="{href(c)}" data-search="{search}"><div class="area-art"><span class="area-number">{c["number"]} /</span>{svg(c)}</div><div class="area-copy"><h3>{esc(c["name"])}</h3><p>{esc(c["tagline"])}</p><span class="area-end"><span>{count}</span><span aria-hidden="true">↗</span></span></div></a>'
+    return f'<a class="area-card" style="--tone:{c["accent"]}" href="{href(c)}" data-search="{search}"><div class="area-art"><span class="area-number">{c["number"]} /</span><img class="area-photo" src="/Spazi/sezioni/foto/{c["slug"]}.webp" width="400" height="304" alt="" loading="lazy" decoding="async"></div><div class="area-copy"><h3>{esc(c["name"])}</h3><p>{esc(c["tagline"])}</p><span class="area-end"><span>{count}</span><span aria-hidden="true">↗</span></span></div></a>'
 def write(path, html):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(html, encoding='utf-8')
