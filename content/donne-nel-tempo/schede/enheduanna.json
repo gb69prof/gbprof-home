@@ -1,0 +1,104 @@
+{
+  "id": "enheduanna",
+  "varianti": [
+    "Enheduana",
+    "En-hedu-ana"
+  ],
+  "ambito": "Scrittura e sacerdozio",
+  "cronologia": "XXIII secolo a.C. circa",
+  "luogo": "Ur, Mesopotamia",
+  "sommario": "Un disco di calcite conserva il suo nome. Secoli dopo, gli scribi imparavano a scrivere copiando un inno in cui una donna si presenta con quel nome.",
+  "documento": "Il disco di Ur e una riga dell’inno",
+  "revisione": "2026-12-05",
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Il disco rinvenuto a Ur nomina Enheduanna e suo padre Sargon di Akkad. La tradizione la conosce come sacerdotessa en del dio lunare Nanna. Disponiamo dunque di due vie per incontrarla, quella di una donna investita di una carica e quella di una voce tramandata dagli scribi.",
+      "fonti": [
+        "disco",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Possiamo situare il suo servizio nel santuario di Ur intorno al 2300 a.C. Nell’Esaltazione di Inana la sacerdotessa racconta di essere stata allontanata dal luogo del culto e invoca la dea. Questo racconto appartiene alla storia della sua biografia letteraria. Per farne la cronaca di una crisi politica servirebbe una testimonianza indipendente.",
+      "fonti": [
+        "disco",
+        "inno",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Ur era una città della Mesopotamia meridionale, nell’attuale Iraq. La presenza di una figlia di Sargon in una carica religiosa locale permette di osservare da vicino il rapporto fra la dinastia di Akkad e i santuari delle città sumeriche. Il testo poetico ci raggiunge anche grazie alle scuole di scribi, che continuarono a copiarlo quando quella dinastia era scomparsa da secoli.",
+      "fonti": [
+        "disco",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il disco ha due facce. Su una compare una scena rituale in rilievo, sull’altra un’iscrizione. Il testo poetico è invece ricostruito confrontando tavolette differenti. Per la domanda «è esistita?» il reperto di Ur fornisce una risposta assai più diretta di quella che possiamo dare alla domanda «quale versione dell’inno compose?».",
+      "fonti": [
+        "disco",
+        "inno",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Nel passo 66–73 dell’Esaltazione la voce che parla si presenta con il proprio nome e con la propria carica. Ricorda l’ingresso nello spazio sacro prima di descrivere il rovesciamento della propria sorte. Il primo gesto del lettore può essere semplice: individuare il punto in cui la preghiera diventa racconto in prima persona. Qui leggiamo una parafrasi del passo. Il testo identifica così la voce: «Io, Enheduanna, la sacerdotessa en» (traduzione redazionale dal testo inglese ETCSL, vv. 66–67).",
+      "fonti": [
+        "inno"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Una firma interna al poema prova che il testo attribuisce la parola a Enheduanna. Le copie conservate sono posteriori alla sua vita. La distanza consente letture diverse sul contributo dell’autrice e su quello degli scribi. La formula «prima autrice della storia» condensa queste difficoltà e merita di essere discussa insieme alle prove.",
+      "fonti": [
+        "studio",
+        "inno"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nell’immagine incisa la sacerdotessa occupa un posto riconoscibile nel rito. Guardando la fotografia del disco nel catalogo Penn, osserva la posizione dei corpi prima di leggere l’iscrizione. Quali particolari, presi da soli, basterebbero a dare un nome a una figura?",
+      "fonti": [
+        "disco"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "La lunga trasmissione scolastica dell’inno documenta un fatto che riguarda la memoria: generazioni di scribi incontrarono un nome femminile proprio nel momento in cui imparavano un modello di scrittura. Anche lasciando aperta la questione della composizione, questo dato ha un peso nella storia della letteratura.",
+      "fonti": [
+        "studio",
+        "inno"
+      ]
+    }
+  ],
+  "domanda": "Indica un’affermazione sostenuta dal disco e una sostenuta soltanto dall’inno. Per quale delle due cambia di più il giudizio se cambia la data della fonte?",
+  "fonti": [
+    {
+      "id": "disco",
+      "tipo": "Documentaria",
+      "riferimento": "Penn Museum, Disc of Enheduanna, B16665. Fotografie, provenienza, iscrizione.",
+      "url": "https://collections.penn.museum/collections/object/293415",
+      "consultata": "2026-12-05"
+    },
+    {
+      "id": "inno",
+      "tipo": "Letteraria",
+      "riferimento": "University of Oxford, ETCSL, The exaltation of Inana, 4.07.2, vv. 66–73. Testo e traduzione.",
+      "url": "https://etcsl.orinst.ox.ac.uk/edition2/etcslgloss.php?charenc=&lookup=c4072.66&sn=OFF",
+      "consultata": "2026-12-05"
+    },
+    {
+      "id": "studio",
+      "tipo": "Studio",
+      "riferimento": "Klaus Wagensonner, Between History and Fiction, in Women at the Dawn of History, Yale Babylonian Collection, 2020, pp. 41–47.",
+      "url": "https://babylonian-collection.yale.edu/sites/default/files/files/Lassen_Wagensonner_Women_at_the_Dawn_of_History_2020%20reduced.pdf#page=44",
+      "consultata": "2026-12-05"
+    }
+  ],
+  "anno_ordinamento": -2300
+}
