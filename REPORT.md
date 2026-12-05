@@ -247,3 +247,10 @@ Ripristinati sopra la scena animata parole, codici e segnali luminosi della vers
 - Conversione in WebP qualità 72, dimensioni 640 × 360 pixel, 214.668 byte complessivi rispetto a 12.924.114 byte degli originali (−98,34%). Caricamento differito e decodifica asincrona; immagini intere, titoli e descrizioni HTML conservati.
 - Gli hash dei cinque blob pubblicati nel repository coincidono con quelli calcolati localmente. Verifica statica: tutti i collegamenti invariati, cinque schede delle classi e due timeline immutate; conservata anche la nota editoriale del percorso sulla figura femminile.
 - Aggiornato il workflow di deploy con controllo presenza delle copertine, peso complessivo e corrispondenza SHA-256 dei file online. Nessuna prova visiva su iPad/LIM fisici in questa sessione.
+
+
+## 5 dicembre 2026 — Copertine dei due ingressi dell'Archivio
+
+- Inserite le due immagini approvate: Conversazioni con Libera (dialogo tra il docente e la figura digitale) e Libera autonoma (figura digitale sola alla scrittura). Conservata la rappresentazione olografica blu di Libera della fotografia di riferimento. Nessun nuovo ritaglio o alterazione grafica.
+- Conversione WebP, qualità 73, 768 × 432 pixel: 110.844 byte complessivi rispetto a 4.843.881 byte dei PNG originali (−97,7%). Verificata la corrispondenza degli hash Git delle due immagini.
+- Schede responsive con copertina panoramica, testo HTML e caricamento differito. Titoli, descrizioni, collegamenti e contenuti dei due archivi invariati; nessuna modifica a Lezioni o Spazi e passioni. Aggiunti controlli di pubblicazione per peso, markup e integrità HTTP delle copertine. Verifica estetica su dispositivo reale non effettuata in questa sessione.

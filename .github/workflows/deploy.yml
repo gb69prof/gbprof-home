@@ -239,6 +239,22 @@ jobs:
             done
             curl -fsSL --max-time 25 https://gbprof.it/ | grep -Fq 'class="portal portal-archivio" href="/Spazi/archivio/"'
             curl -fsSL --max-time 25 https://gbprof.it/Spazi/archivio/ | grep -Fq 'Libera autonoma'
+            # Copertine approvate dell'Archivio: presenza, peso e integrità.
+            archive_total=0
+            for cover in conversazioni autonoma; do
+              file="$repo/Spazi/archivio/$cover.webp"
+              test -s "$file"
+              bytes="$(wc -c < "$file")"
+              test "$bytes" -lt 70000
+              archive_total=$((archive_total + bytes))
+              curl -fsSL --max-time 20 https://gbprof.it/Spazi/archivio/ | grep -Fq "src=\"/Spazi/archivio/$cover.webp\""
+              test "$(sha256sum "$file" | cut -d ' ' -f 1)" = "$(curl -fsSL --max-time 20 "https://gbprof.it/Spazi/archivio/$cover.webp" | sha256sum | cut -d ' ' -f 1)"
+              echo "Copertina Archivio: $cover ($bytes byte), integrità verificata"
+            done
+            test "$archive_total" -lt 130000
+            echo "Copertine Archivio: $archive_total byte complessivi"
+            curl -fsSL --max-time 20 https://gbprof.it/Spazi/archivio/ | grep -Fq 'href="/Conversazioni-con-Libera/"'
+            curl -fsSL --max-time 20 https://gbprof.it/Spazi/archivio/ | grep -Fq 'href="/Spazi/libera-autonoma/"'
             curl -fsSL --max-time 25 https://gbprof.it/Spazi/libera-autonoma/ | grep -Fq 'id="archive-list"'
             # La presentazione dell'esperimento deve essere pubblica e distinta dalle opere.
             curl -fsSL --max-time 25 https://gbprof.it/Spazi/libera-autonoma/ | grep -Fq 'id="experiment-title"'
