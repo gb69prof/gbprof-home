@@ -1,0 +1,27 @@
+{
+  "data": "2026-12-06",
+  "nuove": [
+    "puduhepa",
+    "fu-hao",
+    "naqi-a-zakutu",
+    "saffo",
+    "gorgo-di-sparta"
+  ],
+  "revisioni": [
+    "puabi"
+  ],
+  "attivita": [
+    "Studiate cinque figure del nucleo fondativo attraverso monumenti, documenti, testi ed edizioni critiche. Integrate cinque fotografie o scansioni riutilizzabili con provenienza e condizioni specifiche.",
+    "Revisione settimanale di Puabi: la Morgan Library conferma il gesto dell’assistente, la datazione e il numero BM 121544; aggiornamento della data di revisione."
+  ],
+  "errori": [
+    "Durante il controllo HTTP ORACC ha risposto 503 e Smarthistory 403. Per il giuramento è presente anche la trascrizione della traduzione SAA 2; per il parto di Fu Hao la traduzione accessibile nella pubblicazione dello Smithsonian."
+  ],
+  "verifiche": [
+    "Verificata l’assenza di un lotto duplicato e di PR aperte. Confrontate le fotografie con i cataloghi e la scansione di Erodoto con la pagina 44. Il ritratto di Saffo è postumo; per Gorgo e Fu Hao la testimonianza è indiretta."
+  ],
+  "da_fare": [
+    "Prossime: Artemisia I di Alicarnasso, Aspasia di Mileto, Cinisca di Sparta, Fanostrate, Neera.",
+    "Continuare la ricerca di iconografia personale sicura per Fu Hao e Gorgo. Prossima revisione settimanale entro il 13 dicembre."
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "saffo",
+  "varianti": [
+    "Sappho",
+    "Psappho"
+  ],
+  "anno_ordinamento": -600,
+  "ambito": "Poesia e trasmissione",
+  "cronologia": "Tra VII e VI secolo a.C.",
+  "luogo": "Lesbo, Egeo orientale",
+  "sommario": "Una voce ricorda quando le ginocchia la portavano leggere nella danza. Per leggere oggi quei versi occorre mettere in relazione papiri copiati in epoche differenti.",
+  "documento": "Il poema di Titono tra due papiri",
+  "domanda": "Nel frammento 58 individua il punto in cui l’io lascia spazio al racconto di Titono. Quale esperienza permette di collegare i due?",
+  "revisione": "2026-12-06",
+  "fonti": [
+    {
+      "id": "opera",
+      "tipo": "Documentaria",
+      "riferimento": "Perseus Art and Archaeology Browser, Munich 2416, lato A, Alceo e Saffo.",
+      "url": "https://perseus-aa.github.io/items/aa_4293.html",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "testo",
+      "tipo": "Letteraria",
+      "riferimento": "Classics@, Sappho Fragments 58–59: Text, Apparatus Criticus, and Translation, testo greco e apparato.",
+      "url": "https://classics-at.chs.harvard.edu/classics4-dirk-obbink-text-apparatus-criticus-and-translation/",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "studio",
+      "tipo": "Studio",
+      "riferimento": "A. Bierl, studio sulla tradizione papiracea del canto di Titono, in The Newest Sappho, 2016, p. 308 e seguenti.",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/50/72/2020715072/2020715072.pdf#page=320",
+      "consultata": "2026-12-06"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Saffo è la poetessa di Lesbo alla quale la tradizione greca attribuisce canti in dialetto eolico. Nel vaso di Monaco compare accanto ad Alceo: due poeti già riconoscibili per un pubblico vissuto diverse generazioni dopo di loro.",
+      "fonti": [
+        "opera",
+        "testo",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "La sua attività si colloca fra la fine del VII e l’inizio del VI secolo a.C. Ricostruire una vita dai frammenti richiede cautela: un corpo che danza, un destinatario o una scena di desiderio appartengono anzitutto alla situazione costruita dal singolo canto.",
+      "fonti": [
+        "testo",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nel mondo greco arcaico i versi potevano essere cantati e accompagnati da uno strumento. Per immaginare questa dimensione disponiamo di parole che evocano danza e musica, ma anche di immagini posteriori, realizzate per altri luoghi e pubblici.",
+      "fonti": [
+        "testo",
+        "opera"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il papiro di Colonia, copiato nel III secolo a.C., conserva parte del canto sulla vecchiaia già noto da un papiro molto più tardo di Ossirinco. I tratti d’inchiostro dei due testimoni si sovrappongono solo in parte. È il confronto a rendere leggibili alcuni passaggi.",
+      "fonti": [
+        "testo",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Le ginocchia non mi reggono», dice la voce del frammento 58 nella nostra resa del greco. Subito dopo ricorda l’agilità della danza. Il passaggio a Titono, amato da Aurora eppure raggiunto dalla vecchiaia, porta l’esperienza individuale dentro un racconto condiviso.",
+      "fonti": [
+        "testo"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Dove terminava il canto? Il testimone di Colonia e quello di Ossirinco hanno alimentato letture differenti dei versi successivi al mito. Un’edizione deve indicare sia le lettere leggibili sia le integrazioni proposte dagli studiosi.",
+      "fonti": [
+        "testo",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il pittore del vaso accosta Saffo e Alceo e li identifica attraverso iscrizioni. La scena attesta il modo in cui i due poeti venivano ricordati nel V secolo a.C. La distanza cronologica impedisce di ricavarne i lineamenti reali di Saffo.",
+      "fonti": [
+        "opera"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Fra la composizione del canto e i lettori di oggi si incontrano cantori, copisti, collezioni e filologi. Un frammento relativamente piccolo può cambiare un testo studiato da secoli, come è accaduto con il papiro di Colonia.",
+      "fonti": [
+        "testo",
+        "studio"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione postuma",
+    "titolo": "Saffo e Alceo sul vaso di Monaco",
+    "provenienza": "Ceramica attica da Agrigento, circa 470 a.C., attribuita al Pittore di Brygos. Monaco, Staatliche Antikensammlungen, inv. 2416.",
+    "lettura": "Sul lato A Saffo, a destra, è di fronte ad Alceo. Il pittore lavora oltre un secolo dopo la stagione dei due poeti.",
+    "alt": "Sul lato A Saffo, a destra, è di fronte ad Alceo. Il pittore lavora oltre un secolo dopo la stagione dei due poeti.",
+    "file": "volto-saffo.webp",
+    "miniatura": "miniatura-saffo.webp",
+    "fonte": "opera",
+    "originale": "https://commons.wikimedia.org/wiki/File:Alkaios_Sappho_Staatliche_Antikensammlungen_2416_n1.jpg",
+    "credito": "Bibi Saint-Pol, Staatliche Antikensammlungen.",
+    "licenza": "Pubblico dominio",
+    "licenza_url": "https://commons.wikimedia.org/wiki/File:Alkaios_Sappho_Staatliche_Antikensammlungen_2416_n1.jpg",
+    "modifiche": "Ridimensionamento e conversione in WebP; miniatura ritagliata.",
+    "verificata": "2026-12-06"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "fu-hao",
+  "varianti": [
+    "Fuhao",
+    "婦好"
+  ],
+  "anno_ordinamento": -1250,
+  "ambito": "Guerra, divinazione e memoria funeraria",
+  "cronologia": "Tarda dinastia Shang, XIII secolo a.C. circa",
+  "luogo": "Anyang, Henan, Cina",
+  "sommario": "Due segni all’interno di un vaso a forma di gufo legano un nome a una tomba. Altre iscrizioni mostrano la corte interrogarsi sulle spedizioni militari e sui parti di Fu Hao.",
+  "documento": "Il nome inscritto in un bronzo rituale",
+  "domanda": "Chi formula la domanda sul parto? Che cosa possiamo apprendere su Fu Hao e che cosa apprendiamo invece su chi interroga l’oracolo?",
+  "revisione": "2026-12-06",
+  "fonti": [
+    {
+      "id": "opera",
+      "tipo": "Documentaria",
+      "riferimento": "Henan Museum, Bronze owl-shaped Zun with inscriptions of Fu Hao, vaso da vino alto 45,9 cm.",
+      "url": "https://english.chnmus.net/en/collection/details.html?id=7052473239225765888",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "scavo",
+      "tipo": "Studio",
+      "riferimento": "University of Washington, A Visual Sourcebook of Chinese Civilization. Shang Tomb of Fu Hao.",
+      "url": "https://depts.washington.edu/chinaciv/archae/tfuhmain.htm",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "ossa",
+      "tipo": "Studio",
+      "riferimento": "Smarthistory, War and Sacrifice: The Tomb of Fu Hao. Iscrizioni oracolari e sepoltura M5.",
+      "url": "https://smarthistory.org/tomb-of-fu-hao/",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "dibattito",
+      "tipo": "Controversa",
+      "riferimento": "Art Historical Issues Arising from the M5 Burial at Anyang, Early China.",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/352C2ADF5BA34ADBE4CA03D42E30DC23/S0362502800002959a.pdf",
+      "consultata": "2026-12-06"
+    },
+    {
+      "consultata": "2026-12-06",
+      "id": "parto",
+      "tipo": "Documentaria",
+      "riferimento": "Smithsonian Institution, Art and Archaeology of Ancient China. Dragon-Bone Soup Worksheet, traduzione dell’iscrizione sul parto (PDF, p. 100).",
+      "url": "https://asia-archive.si.edu/wp-content/uploads/2020/05/Art-and-Archaeology-of-Ancient-China.pdf#page=100"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Fu Hao compare nelle iscrizioni oracolari del regno di Wu Ding. Gli studiosi collegano generalmente questa consorte del re alla donna sepolta nella tomba M5 di Anyang, dove più bronzi recano il suo nome.",
+      "fonti": [
+        "scavo",
+        "ossa"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Le consultazioni della corte la associano alla guerra e al parto. Il corredo comprende armi e recipienti cerimoniali. I testi collocano Fu Hao fra le persone a cui il re poteva affidare una spedizione; la tomba mostra come venne commemorata.",
+      "fonti": [
+        "scavo",
+        "ossa"
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Alla corte Shang si rivolgevano quesiti agli antenati attraverso la divinazione. Le iscrizioni su ossa e gusci consentono talvolta di leggere insieme la domanda, il pronostico e l’esito registrato. Era la corte a scegliere quali incertezze mettere per iscritto.",
+      "fonti": [
+        "scavo",
+        "ossa",
+        "parto"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La tomba, scavata nel 1976, conservava il corredo. Il museo dello Henan identifica il vaso a gufo attraverso lo scavo e l’iscrizione interna. Il recipiente serviva al vino rituale. La figura animale e il nome umano svolgono quindi funzioni differenti.",
+      "fonti": [
+        "opera",
+        "scavo"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Una consultazione registra il parto di Fu Hao e giudica sfavorevole la nascita di una bambina. Quel giudizio appartiene al documento della corte. Del modo in cui la madre accolse la figlia il testo tace.",
+      "fonti": [
+        "ossa",
+        "parto"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "L’identificazione della defunta nasce dall’incrocio fra corredo, iscrizioni e cronologia. Una lettura alternativa ha discusso se i segni sui bronzi potessero designare più donne dello stesso gruppo. Perciò attribuire un atto individuale richiede attenzione alla fonte precisa.",
+      "fonti": [
+        "dibattito",
+        "scavo"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Le ali ripiegate e la coda modellano il corpo del recipiente. Il nome inciso all’interno lega il vaso alla sepoltura. Tra le testimonianze qui esaminate manca un ritratto personale identificabile.",
+      "fonti": [
+        "opera",
+        "ossa"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Ritrovare la camera con il suo contenuto ha permesso di ricostruire le relazioni fra oggetti che, dispersi in collezioni diverse, avrebbero conservato assai meno informazioni sulla defunta.",
+      "fonti": [
+        "scavo"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Documento funerario coevo",
+    "titolo": "Il recipiente a gufo di Fu Hao",
+    "provenienza": "Anyang, Yinxu, tomba M5, scavo 1976. Henan Museum, scheda 7052473239225765888.",
+    "lettura": "Vaso di bronzo a forma di gufo dalla tomba di Fu Hao. Il legame con lei viene dal contesto e dall’iscrizione interna.",
+    "alt": "Vaso di bronzo a forma di gufo dalla tomba di Fu Hao. Il legame con lei viene dal contesto e dall’iscrizione interna.",
+    "file": "volto-fu-hao.webp",
+    "miniatura": "miniatura-fu-hao.webp",
+    "fonte": "opera",
+    "originale": "https://commons.wikimedia.org/wiki/File:20210220_Bronze_owl-shaped_Zun_with_inscriptions_of_Fu_Hao,_Henan_Museum.jpg",
+    "credito": "Windmemories, Henan Museum, 2021.",
+    "licenza": "CC BY-SA 4.0",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifiche": "Ridimensionamento e conversione in WebP; miniatura ritagliata.",
+    "verificata": "2026-12-06"
+  }
+}
