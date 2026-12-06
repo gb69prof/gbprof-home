@@ -1,0 +1,43 @@
+{
+  "lotto": "2026-12-06",
+  "verificato_il": "2026-12-06T05:06:30+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "75beb3e448b98799d97a435a65f087a47cd88b7ab4d1818012c099ce10fb6f81",
+    "indice.json": "fce9ad0e5f2eeddc01c802f0c458790b9a380ae81d3683c55662b880bd7b496a",
+    "metodo.html": "496aba2888cd39b7b86005e585aaab7ccb2475649a7e5cf77c59b98d041877d8",
+    "miniatura-fu-hao.webp": "e35d3bc2eb78ad6c4a8add38e11258ead3467c475d6d4c21646728d60c0303c2",
+    "miniatura-gorgo-di-sparta.webp": "701ad0536e90e862d97241d771795cc0d4ea36bb4e805154d4cc44c3a7a90274",
+    "miniatura-naqi-a-zakutu.webp": "443fa22406d9498b004a27334021228b22cb28082e362418751f2af75e78444b",
+    "miniatura-puabi.webp": "41b1b968b6ae3ed37285739098435ebf7112f5dd24d4ac20a4ee60c1d49b74c8",
+    "miniatura-puduhepa.webp": "7b8a26180d467e6fd6b12f588375dc7702b4995a6350806b10daa15dc5d24859",
+    "miniatura-saffo.webp": "c9114bf823349da71556e31208932d527b945fb9a78102e7d897603ef7a59c58",
+    "percorsi.html": "6a551214e31feb0eb903c7c9e91188c01080c3415920ffecb37b3333597fd974",
+    "repertorio.html": "7fdf6e7e889b85b5884cfb22db4b52fff57fb9d40cfe6b3df4a0196be58d7b42",
+    "schede/fu-hao/index.html": "bd501923d64810d46602a36e5f32520caef3d5e3e4216e9ee9bd6d36ef8373a9",
+    "schede/gorgo-di-sparta/index.html": "fdb9f5557384a9e3cc45bc39e089c7499f5a0d050abb3519d1f5692aff1c96c3",
+    "schede/naqi-a-zakutu/index.html": "04af20b5099f6eb08981afbf4ba760f6108125da48fcda696dfc769d12d8dfb1",
+    "schede/puabi/index.html": "334bace1fa09b64f105dc3b36cd4ab64ba89e46cf0eb2b4cc557686c79ba86d9",
+    "schede/puduhepa/index.html": "6952f8a56d9b723bfdd4aee4c3155a4c87eb39837d70c84f68069e2c66402c72",
+    "schede/saffo/index.html": "373e880f9cbc8e71f2cb53f2f40e08f6bcd656f6d0c6b84769337709da388af8",
+    "stile.css": "20db5ddde428d7ea4eb4aa160ce4e5f80adb1ad0c27245aa692d0be5fc0f37d7",
+    "volto-fu-hao.webp": "bb9fb3a065863ead087faed6a9db18437156fd31de7b477e609f22925ccd3ea3",
+    "volto-gorgo-di-sparta.webp": "0df7825e8eb86164d136847c48bce18750e4d8828641a5c219efa8e78dfa59e2",
+    "volto-naqi-a-zakutu.webp": "59df21939398783695ded4a083c6c6d4036beec08fb690e7e14d54f79d8a0486",
+    "volto-puabi.webp": "b70bf031af2ec7863480930c23ffd039dcdde82b62f31547d475e12669388ea1",
+    "volto-puduhepa.webp": "1a3311f3f4e41968bdc0203ce02cbffc77d03f3e49dee709f61fe5ea6805da35",
+    "volto-saffo.webp": "2095c31fea01ea7b9c843f04460b0bc7c042461e9fdc46d2d8231e414d0c5d38"
+  },
+  "commit": "80e845d3ce40e16d7d1f00879557e1ffe81de31b",
+  "esito": "Pubblicate cinque nuove biografie; confermata Puabi nella revisione settimanale.",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/47606492943",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/47606455135",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/12",
+  "prova": [
+    "Validatore, ripresa e navigazione superati; verificati singolarmente anche i cinque URL canonici.",
+    "Collaudati lettura, scrittura sul ramo giornaliero, PR, merge, deploy, controllo delle impronte pubbliche e scrittura sul registro."
+  ]
+}
