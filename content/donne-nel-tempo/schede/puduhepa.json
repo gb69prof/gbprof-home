@@ -1,0 +1,115 @@
+{
+  "id": "puduhepa",
+  "varianti": [
+    "Puduḫepa"
+  ],
+  "anno_ordinamento": -1250,
+  "ambito": "Religione e diplomazia",
+  "cronologia": "XIII secolo a.C.",
+  "luogo": "Kizzuwatna e regno di Hatti, Anatolia",
+  "sommario": "Sulla roccia di Fraktin un gesto rituale si ripete due volte. A versare l’offerta nella seconda scena è una donna che l’iscrizione chiama Grande Regina.",
+  "documento": "Una libagione scolpita nella roccia",
+  "domanda": "Accosta il rilievo alla preghiera. In quale fonte Puduhepa viene nominata da altri, e in quale prende la parola?",
+  "revisione": "2026-12-06",
+  "fonti": [
+    {
+      "id": "opera",
+      "tipo": "Documentaria",
+      "riferimento": "Monumento rupestre di Fraktin, scena destra e iscrizioni geroglifiche. Hittite Monuments.",
+      "url": "https://www.hittitemonuments.com/fraktin/",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "preghiera",
+      "tipo": "Letteraria",
+      "riferimento": "KUB XXI 27, CTH 384, col. III. Testo tradotto e discusso in Trevor Bryce, The Kingdom of the Hittites, 2005.",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/Hittites-Bryce2005.pdf#page=309",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "studio",
+      "tipo": "Studio",
+      "riferimento": "Archaeology, Iron Ladies of the Ancient World. Puduhepa, con il contributo dell’ittitologo Gary Beckman.",
+      "url": "https://archive.archaeology.org/online/features/iron_ladies/puduhepa.html",
+      "consultata": "2026-12-06"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Originaria del Kizzuwatna, Puduhepa fu sacerdotessa e sposò Hattusili III. A Fraktin il suo nome è accompagnato dal titolo di Grande Regina. Chi passava davanti al rilievo poteva riconoscere il suo ruolo nella scena rituale.",
+      "fonti": [
+        "opera",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Il matrimonio la portò alla corte di Hatti. Le sue attività si seguono lungo due percorsi che si incrociano spesso: il culto, in cui intercede per il marito, e i rapporti con le altre corti, in cui compare come interlocutrice.",
+      "fonti": [
+        "preghiera",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Dopo il lungo confronto con l’Egitto per il controllo della Siria, le due corti costruirono una pace dinastica. La copia egiziana del trattato conserva la descrizione del sigillo di Puduhepa. Un sigillo dava riconoscibilità e autorità al documento.",
+      "fonti": [
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La regina egizia Nefertari scrisse a Puduhepa chiamandola sorella. Nella corrispondenza diplomatica il termine stabiliva una relazione di rango fra le due donne. La lettera conserva la voce della mittente egizia.",
+      "fonti": [
+        "studio"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Nella preghiera a Lelwani Puduhepa chiede «lunghi anni, mesi e giorni» per sé e per Hattusili (resa italiana dalla traduzione ripresa da Bryce). La supplica passa dal timore per la salute del marito a una richiesta che comprende entrambi. È una voce rituale trasmessa su tavoletta.",
+      "fonti": [
+        "preghiera"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Una formula di parentela tra regine documenta un linguaggio diplomatico. Per ricostruire chi prese una singola decisione occorre una prova ulteriore. Preghiera, sigillo e lettera permettono di seguire azioni diverse della stessa persona.",
+      "fonti": [
+        "preghiera",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nella scena di destra la regina in piedi versa una libagione davanti a una dea seduta. L’iscrizione permette di dare un nome alla celebrante anche dove la pietra lascia appena intravedere i lineamenti.",
+      "fonti": [
+        "opera"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "A Fraktin le azioni rituali del re e della regina occupano due campi contigui. La sopravvivenza di entrambe le scene permette di studiare come la monarchia ittita rappresentava pubblicamente l’autorità femminile.",
+      "fonti": [
+        "opera",
+        "studio"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione coeva riprodotta in un calco moderno",
+    "titolo": "Puduhepa davanti alla dea",
+    "provenienza": "Fraktin, presso Gümüşören, metà del XIII secolo a.C. Originale rupestre in situ. Replica al Museo archeologico di Kayseri.",
+    "lettura": "Nella copia del pannello destro Puduhepa è la figura in piedi davanti all’altare. La dea siede di fronte a lei.",
+    "alt": "Nella copia del pannello destro Puduhepa è la figura in piedi davanti all’altare. La dea siede di fronte a lei.",
+    "file": "volto-puduhepa.webp",
+    "miniatura": "miniatura-puduhepa.webp",
+    "fonte": "opera",
+    "originale": "https://commons.wikimedia.org/wiki/File:Kayseri_Archaeological_Museum_rock_relief_of_Fraktin_replica_2528.jpg",
+    "credito": "Dosseman, Kayseri, 2003.",
+    "licenza": "CC BY-SA 4.0",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifiche": "Ridimensionamento e conversione in WebP; miniatura ritagliata.",
+    "verificata": "2026-12-06"
+  }
+}

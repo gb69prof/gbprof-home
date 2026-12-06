@@ -1,0 +1,122 @@
+{
+  "id": "gorgo-di-sparta",
+  "varianti": [
+    "Gorgò",
+    "Γοργώ"
+  ],
+  "anno_ordinamento": -490,
+  "ambito": "Decisione politica e memoria narrativa",
+  "cronologia": "Tra la fine del VI e l’inizio del V secolo a.C.",
+  "luogo": "Sparta, Laconia",
+  "sommario": "Una bambina ascolta un uomo offrire denaro a suo padre. In un altro racconto una donna capisce perché una tavoletta apparentemente vuota sia arrivata a Sparta. Erodoto dà a entrambe lo stesso nome.",
+  "documento": "Due interventi nelle Storie di Erodoto",
+  "domanda": "Nel libro VII cerca la formula con cui Erodoto segnala come gli è arrivato il racconto. Come cambia il valore delle parole che attribuisce a Gorgo?",
+  "revisione": "2026-12-06",
+  "fonti": [
+    {
+      "id": "opera",
+      "tipo": "Letteraria",
+      "riferimento": "Erodoto, Storie V, 51. Edizione greca con note di Evelyn Abbott, Oxford, Clarendon Press, 1893, p. 44, copia digitalizzata.",
+      "url": "https://archive.org/details/herodotusbooksvv00heroiala/page/44/mode/1up",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "tavoletta",
+      "tipo": "Letteraria",
+      "riferimento": "Erodoto, Storie VII, 239, testo greco e traduzione a fronte.",
+      "url": "https://reader.humanitext.ai/en/read/urn%3Acts%3AgreekLit%3Atlg0016.tlg001.humanitext-grc2%3A7.239.1-7.239.4",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "studio",
+      "tipo": "Studio",
+      "riferimento": "O. R. Baker, Gorgo: Sparta’s Woman of Autonomy, Authority, and Agency, Athens Journal of Humanities & Arts 9, 2022, pp. 145–158.",
+      "url": "https://www.athensjournals.gr/humanities/2022-9-2-3-Baker.pdf",
+      "consultata": "2026-12-06"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Erodoto la identifica come figlia del re spartano Cleomene e moglie di Leonida. Sono due indicazioni precise con cui lo storico mette in relazione episodi ambientati a distanza di anni.",
+      "fonti": [
+        "opera",
+        "tavoletta"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Da bambina compare accanto al padre mentre Aristagora di Mileto cerca sostegno spartano. Da adulta ritorna nella vicenda del messaggio attribuito a Demarato. Fra i due episodi le fonti qui utilizzate lasciano ampi intervalli della sua vita scoperti.",
+      "fonti": [
+        "opera",
+        "tavoletta",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "La richiesta di Aristagora appartiene alla crisi che portò alla rivolta delle città ioniche contro la Persia. Il messaggio di Demarato si colloca più tardi, alla vigilia dell’invasione di Serse. La casa regale spartana compare così dentro due decisioni che riguardano molte città.",
+      "fonti": [
+        "opera",
+        "tavoletta",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Nel libro V Aristagora aumenta la somma offerta a Cleomene. La bambina comprende dove sta andando il colloquio. Nel libro VII il legno di una tavoletta reca una scritta nascosta sotto la cera: Gorgo suggerisce di raschiare la superficie.",
+      "fonti": [
+        "opera",
+        "tavoletta"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Erodoto fa dire alla bambina, in sostanza, che lo straniero finirà per corrompere suo padre se questi resterà ad ascoltarlo. È il dialogo costruito dallo storico a conservarci l’avvertimento. Nessuno scritto personale di Gorgo è alla base di questa scheda.",
+      "fonti": [
+        "opera",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Nel racconto della tavoletta Erodoto segnala di riferire quanto ha appreso. I due episodi fanno emergere il giudizio di Gorgo proprio quando gli adulti esitano. Questa scelta narrativa merita attenzione prima di estendere il caso a tutte le donne spartane.",
+      "fonti": [
+        "tavoletta",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Le fonti esaminate non permettono di identificarne il volto. La pagina in apertura mostra il capitolo V, 51 nell’edizione di Oxford del 1893. La nota marginale aiuta a trovare Gorgo nel testo greco.",
+      "fonti": [
+        "opera"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Gorgo è ricordata per due atti di interpretazione: riconoscere una pressione politica nelle parole di un ospite e sospettare che un oggetto nasconda un messaggio. Leggere gli episodi per intero permette di vedere anche chi ascolta il suo consiglio e con quali conseguenze.",
+      "fonti": [
+        "opera",
+        "tavoletta",
+        "studio"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Documento testuale postumo",
+    "titolo": "Gorgo nel libro V di Erodoto",
+    "provenienza": "Erodoto, Storie V, 51. Oxford, Clarendon Press, 1893, p. 44. Internet Archive, esemplare herodotusbooksvv00heroiala.",
+    "lettura": "Pagina stampata del racconto sull’incontro fra Cleomene e Aristagora. Il nome di Gorgo compare nella scena e nella nota marginale.",
+    "alt": "Pagina stampata del racconto sull’incontro fra Cleomene e Aristagora. Il nome di Gorgo compare nella scena e nella nota marginale.",
+    "file": "volto-gorgo-di-sparta.webp",
+    "miniatura": "miniatura-gorgo-di-sparta.webp",
+    "fonte": "opera",
+    "originale": "https://commons.wikimedia.org/wiki/File:Herodotus,_books_V_and_VI._Terpsichore_and_Erato-_(IA_herodotusbooksvv00heroiala).pdf",
+    "credito": "Evelyn Abbott (curatore), Clarendon Press, 1893. Scansione Internet Archive, riproduzione via Wikimedia Commons.",
+    "licenza": "Pubblico dominio",
+    "licenza_url": "https://commons.wikimedia.org/wiki/File:Herodotus,_books_V_and_VI._Terpsichore_and_Erato-_(IA_herodotusbooksvv00heroiala).pdf",
+    "modifiche": "Ridimensionamento e conversione in WebP; miniatura ritagliata.",
+    "verificata": "2026-12-06"
+  }
+}
