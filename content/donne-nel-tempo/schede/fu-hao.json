@@ -47,6 +47,34 @@
       "tipo": "Documentaria",
       "riferimento": "Smithsonian Institution, Art and Archaeology of Ancient China. Dragon-Bone Soup Worksheet, traduzione dell’iscrizione sul parto (PDF, p. 100).",
       "url": "https://asia-archive.si.edu/wp-content/uploads/2020/05/Art-and-Archaeology-of-Ancient-China.pdf#page=100"
+    },
+    {
+      "id": "armi",
+      "tipo": "Studio",
+      "riferimento": "Chen Fang-mei, The Bronze Weapons of the Late Shang Period, tesi di dottorato, SOAS, University of London, 1997. Iscrizioni Heji 6412 e Kufang 310, nota 44. DOI 10.25501/SOAS.00034056.",
+      "url": "https://soas-repository.worktribe.com/OutputFile/382286#page=193",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "uchida",
+      "tipo": "Studio",
+      "riferimento": "Uchida Junko, Gender Structure in Pre-Qin China with Focus on Anyang Yinxu, Japanese Journal of Archaeology 10, pp. 3–34, in particolare §§ 3-3-3 e 4.",
+      "url": "https://jjarchaeology.jp/contents/pdf/vol010/10-1_003-034.pdf",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "malattia",
+      "tipo": "Studio",
+      "riferimento": "David N. Keightley, The “Science” of the Ancestors: Divination, Curing, and Bronze-Casting in Late Shang China, Asia Major, pp. 143 ss.; consultazioni sul piastrone Heji 709. JSTOR 41645579.",
+      "url": "https://www11.ihp.sinica.edu.tw/storage/w2_file/1498TVgfzRI.pdf#page=17",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "riscoperta",
+      "tipo": "Studio",
+      "riferimento": "Governo della provincia dello Henan, Tomb of Fu Hao. Ritrovamento di Zheng Zhenxiang e scavo di Anyang.",
+      "url": "https://english.henan.gov.cn/2019/10-22/989951.html",
+      "consultata": "2026-12-06"
     }
   ],
   "sezioni": [
@@ -60,10 +88,45 @@
     },
     {
       "titolo": "Biografia",
-      "testo": "Le consultazioni della corte la associano alla guerra e al parto. Il corredo comprende armi e recipienti cerimoniali. I testi collocano Fu Hao fra le persone a cui il re poteva affidare una spedizione; la tomba mostra come venne commemorata.",
+      "testo": "A Yin, presso l’odierna Anyang, la corte del re Wu Ding doveva decidere a chi affidare una spedizione contro i Tu Fang. Su un osso fu incisa anche la possibilità di rinunciare a mandare Fu Hao. È uno dei primi punti fermi della sua biografia: nel XIII secolo a.C. questa donna era già una delle consorti del sovrano Shang, e quando si discuteva di una campagna il suo nome entrava fra quelli dei possibili comandanti. Della bambina che era stata, della famiglia in cui crebbe e di chi le insegnò a guidare uomini, i documenti esaminati tacciono. La incontriamo per la prima volta adulta, attraverso una responsabilità che altri erano pronti a riconoscerle.\n\nLe iscrizioni permettono di precisare la scala del suo comando. Nel testo catalogato come Kufang 310, studiato da Chen Fang-mei, il nome di Fu Hao è associato al reclutamento di tremila persone per una spedizione contro i Qiang. Si coglie qui un aspetto del suo potere che una scena di combattimento difficilmente mostrerebbe: mobilitare un contingente significava poter disporre degli uomini prima ancora di arrivare allo scontro. I due testi, quello sui Tu Fang e quello sui Qiang, riguardano avversari distinti. Il primo conserva una decisione ancora aperta. Da quelle righe sarebbe impossibile dedurre da quale strada partì l’esercito o quante persone tornarono.\n\nLa stessa corte che si interrogava sul suo impiego in guerra seguì una sua gravidanza. Un indovino di nome Que formulò il quesito sul parto. Wu Ding esaminò le incrinature e legò il proprio pronostico al giorno in cui sarebbe nato il bambino. Trentuno giorni dopo, chi teneva il registro tornò sul pezzo e annotò che Fu Hao aveva dato alla luce una figlia. Questa aggiunta cambia ciò che possiamo raccontare: alla previsione segue un evento effettivamente registrato. Il giudizio sfavorevole che lo accompagna rivela le attese di chi scriveva alla corte. Il nome della bambina e le parole con cui sua madre la accolse restano fuori dal racconto.\n\nUn’altra serie di incisioni ci porta accanto a Fu Hao malata. Sullo stesso guscio di tartaruga si succedono consultazioni sui disturbi del sovrano, sulla possibilità che la consorte guarisca e sulle offerte da presentare agli antenati. Fra le destinatarie dei riti compare una donna della casa reale morta da tempo, l’antenata Geng. Per quella famiglia anche una defunta poteva influire sulla salute dei vivi. Lo storico David Keightley ha confrontato le due facce del guscio per ricostruire la sequenza delle richieste. La malattia precisa di Fu Hao resta incerta, così come il rapporto cronologico fra questo episodio, il parto e le spedizioni.\n\nDopo la morte, la posizione di Fu Hao nella famiglia cambiò ancora. Un grande recipiente di bronzo del corredo reca una dedica a «Madre Xin», il nome con cui viene identificata nel culto familiare. Nei testi sulla malattia si cercava l’aiuto di chi l’aveva preceduta; adesso era lei l’antenata alla quale i discendenti potevano offrire cibo e bevande. Sopra la sua tomba gli archeologi hanno riconosciuto tracce interpretate come i resti di un edificio per commemorazioni. La data e la causa della sua morte non si possono ricavare da queste testimonianze.\n\nNel 1976 l’archeologa Zheng Zhenxiang individuò la tomba che oggi porta la sigla M5. Era vicina alla zona dei palazzi di Xiaotun, fuori dal grande cimitero dei re. La camera aveva conservato il corredo: fra le armi si trovavano due grandi asce di bronzo con il nome di Fu Hao, fra i vasi il recipiente a forma di gufo che apre questa scheda. Le asce erano anche insegne di autorità. Prese da sole, parlerebbero del rango che la comunità volle attribuire alla morta. Accostate alle domande incise durante il regno di Wu Ding, permettono di intravedere la responsabilità concreta che quel rango aveva comportato in vita. L’identificazione della defunta con la consorte delle iscrizioni è largamente accolta, benché siano state proposte altre letture dei segni sui bronzi.",
       "fonti": [
+        "armi",
+        "ossa",
+        "uchida",
+        "parto",
+        "malattia",
         "scavo",
-        "ossa"
+        "riscoperta",
+        "opera",
+        "dibattito"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "armi",
+          "ossa"
+        ],
+        [
+          "armi",
+          "uchida"
+        ],
+        [
+          "parto"
+        ],
+        [
+          "malattia"
+        ],
+        [
+          "uchida",
+          "scavo",
+          "ossa"
+        ],
+        [
+          "riscoperta",
+          "scavo",
+          "uchida",
+          "opera",
+          "dibattito"
+        ]
       ]
     },
     {
@@ -85,7 +148,7 @@
     },
     {
       "titolo": "La sua voce",
-      "testo": "Una consultazione registra il parto di Fu Hao e giudica sfavorevole la nascita di una bambina. Quel giudizio appartiene al documento della corte. Del modo in cui la madre accolse la figlia il testo tace.",
+      "testo": "Nel documento sul parto prendono la parola l’indovino che propone il quesito, il re che interpreta le incrinature e infine chi annota l’esito. La formula «era una bambina» (resa italiana dalla traduzione pubblicata dallo Smithsonian) conclude la registrazione. Fu Hao vi compare come madre. La sua valutazione dell’evento e la voce della figlia ci sfuggono.",
       "fonti": [
         "ossa",
         "parto"

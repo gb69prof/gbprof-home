@@ -68,6 +68,14 @@ class RipresaTest(unittest.TestCase):
         self.assertIn(archivio.e(restricted['originale']), rendered)
         self.assertNotIn('<img', rendered)
 
+    def test_each_biographical_paragraph_has_sources(self):
+        ident, card = next(iter(self.cards.items()))
+        biography = next(s for s in card['sezioni'] if s['titolo'] == 'Biografia')
+        biography['riferimenti_paragrafi'].pop()
+        (archivio.ROOT/'schede'/f'{ident}.json').write_text(json.dumps(card))
+        with self.assertRaisesRegex(ValueError, 'paragrafo biografico'):
+            archivio.load()
+
 
 if __name__ == '__main__':
     unittest.main()

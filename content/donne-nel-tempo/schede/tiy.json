@@ -10,7 +10,7 @@
   "luogo": "Egitto e corrispondenza con Mitanni",
   "sommario": "Un sovrano straniero scrive direttamente alla madre del faraone. Il suo reclamo ci fa intravedere quanto contasse la memoria di una donna nei rapporti fra due corti.",
   "documento": "La lettera di Tušratta alla regina madre",
-  "revisione": "2026-12-05",
+  "revisione": "2026-12-06",
   "sezioni": [
     {
       "titolo": "Identità",
@@ -22,10 +22,49 @@
     },
     {
       "titolo": "Biografia",
-      "testo": "Due serie di tracce la mostrano in momenti differenti. Nella comunicazione ufficiale del marito il suo nome accompagna i titoli regali. Dopo la successione, il re di Mitanni Tušratta si rivolge a lei per una questione rimasta aperta. La sua rilevanza a corte attraversò quindi il passaggio tra due regni.",
+      "testo": "Di Tiy, vissuta nel XIV secolo a.C., conosciamo persino i nomi del padre e della madre. Li dobbiamo a una scelta insolita della corte egizia. Quando Amenhotep III fece distribuire grandi scarabei con il proprio nome e quello della grande sposa reale, volle che sull’oggetto si potesse leggere che il padre di lei si chiamava Yuya e la madre Tuya. La famiglia proveniva da Akhmim, nel Medio Egitto, dove il padre aveva incarichi nel culto del dio Min. Tiy entrò dunque nella famiglia del faraone da un ambiente già legato alle istituzioni templari. Le vicende del corteggiamento e le ragioni che portarono al matrimonio rimangono sconosciute.\n\nTiy divenne la principale sposa del sovrano. L’espressione «grande sposa reale» aveva un peso preciso anche quando il marito contrasse altri matrimoni. La lunga titolatura di Amenhotep III occupa buona parte dello scarabeo cosiddetto nuziale. Seguono il nome e i genitori di Tiy, poi i confini del dominio del marito. Chi riceveva quel piccolo oggetto conosceva così la posizione della regina e la dimensione del regno al quale apparteneva. Nella generazione successiva uno dei figli della coppia, il futuro Akhenaton, sarebbe salito sul trono.\n\nL’undicesimo anno di regno offre un raro episodio datato. Amenhotep ordinò lo scavo di un lago artificiale per Tiy nella sua città di Djarukha. Lo scarabeo che ne celebra l’inaugurazione registra perfino le misure in cubiti e il giorno della festa, il sedicesimo del terzo mese dell’inondazione. Quel giorno il re navigò sul bacino a bordo della barca reale. Si può immaginare il lavoro necessario per aprire il lago, ma l’iscrizione precisa chi comandò, per chi si scavò e chi partecipò in barca alla cerimonia. Sarebbe arbitrario aggiungere Tiy fra i passeggeri, per quanto naturale ci sembri la sua presenza.\n\nIl rango di Tiy si poteva leggere anche lontano dalla corte. A Sedeinga, sulla riva occidentale del Nilo nell’attuale Sudan, sorgeva un tempio a lei dedicato. Il culto associava la regalità egizia a uno spazio ben più vasto della valle intorno a Tebe. Anche una statuetta proveniente da Medinet el-Ghurob conserva tracce di questa dignità religiosa: la corona a due piume, il disco solare e le corna bovine richiamano la dea Hathor. In questi luoghi pubblici il nome di Tiy indicava una donna della dinastia alla quale spettava una funzione nel culto.\n\nQuando Amenhotep III morì, la vedova rimase un punto di riferimento per chi aveva trattato con lui. Lo si vede nella tavoletta d’argilla EA 26, scritta per Tiy dal re di Mitanni, Tušratta. Il re straniero le ricorda che lei e due messaggeri, Keliya e Mane, conoscevano gli scambi avvenuti con il marito. Per ottenere dal nuovo faraone la continuità dei rapporti e dei doni, richiamava una testimone che poteva ricordare parole dette prima della successione. Il carteggio comprende una disputa su statue d’oro promesse. Nella richiesta interessata di Tušratta affiora così una competenza di Tiy che nessun titolo sullo scarabeo avrebbe potuto misurare.\n\nDurante il regno del figlio, che prese il nome di Akhenaton e trasferì la corte ad Akhetaton, Tiy compare di nuovo in pubblico. Huya, amministratore dei suoi beni, fece rappresentare nella propria tomba un banchetto. La regina madre siede di fronte ad Akhenaton e Nefertiti. Attorno a loro stanno principesse, servitori e musicisti. In un’altra scena il figlio conduce Tiy per mano verso un santuario solare. Huya volle conservare il ricordo di aver servito una donna che manteneva personale, beni e un posto nelle cerimonie del nuovo regno. Nella stessa tomba è raffigurato un ricevimento datato all’anno dodicesimo. La vicinanza sulla parete non basta a datare con sicurezza la visita di Tiy a quell’occasione.\n\nLa data esatta della morte rimane incerta. Nel 1898, nella tomba di Amenhotep II, gli archeologi trovarono il corpo di una donna adulta, poi chiamata «la Dama anziana». L’identificazione proposta con Tiy fu oggetto di uno studio pubblicato nel 1978. Anche accettandola, la storia degli spostamenti di una mummia resta distinta dall’ultima stagione vissuta dalla regina. Per quei suoi anni da madre del re parlano con maggiore precisione il posto a tavola raffigurato da Huya e la lettera che Tušratta decise di indirizzare proprio a lei.",
       "fonti": [
+        "testa",
         "scarabeo",
-        "lettera"
+        "met",
+        "lettera",
+        "lago",
+        "sedeinga",
+        "studio",
+        "huya",
+        "mummia"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "testa",
+          "scarabeo",
+          "met"
+        ],
+        [
+          "scarabeo",
+          "met",
+          "testa",
+          "lettera"
+        ],
+        [
+          "lago"
+        ],
+        [
+          "sedeinga",
+          "testa"
+        ],
+        [
+          "lettera",
+          "studio"
+        ],
+        [
+          "huya"
+        ],
+        [
+          "mummia",
+          "huya",
+          "lettera"
+        ]
       ]
     },
     {
@@ -46,7 +85,7 @@
     },
     {
       "titolo": "La sua voce",
-      "testo": "In questa tavoletta Tiy è la destinataria. Le parole conservate sono di Tušratta e della sua cancelleria. Possiamo ricostruire l’aspettativa che la regina parlasse al figlio. Il contenuto di una sua risposta e l’effetto dell’intervento restano fuori dal documento.",
+      "testo": "«Tu sei colei che sa», dice in sostanza Tušratta rivolgendosi a Tiy in EA 26 (resa italiana del passo nella traduzione di William L. Moran). Il mittente le riconosce la conoscenza di precedenti colloqui e conta sulla parola che lei può rivolgere al figlio. La tavoletta conserva il tentativo di persuaderla. La risposta di Tiy, qualunque sia stata, rimane fuori da questo scambio così come ci è pervenuto.",
       "fonti": [
         "lettera"
       ]
@@ -113,6 +152,34 @@
       "riferimento": "The Met, Scarab Commemorating the King’s Marriage to Queen Tiye, scheda e fotografia Open Access.",
       "url": "https://www.metmuseum.org/art/collection/search/548625",
       "consultata": "2026-12-05"
+    },
+    {
+      "id": "lago",
+      "tipo": "Documentaria",
+      "riferimento": "UCL, Digital Egypt for Universities, scarabeo del lago, UC 12262. Traduzione dell’iscrizione.",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/seals/comm.html",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "sedeinga",
+      "tipo": "Studio",
+      "riferimento": "CNRS, Ancient Nubia (present-day Sudan), missione di Sedeinga. Il tempio della regina Tiy, p. 1.",
+      "url": "https://www.cnrs.fr/sites/default/files/press_info/2018-08/pr_sedeinga_ok.pdf#page=1",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "huya",
+      "tipo": "Documentaria",
+      "riferimento": "Amarna Project, The North Tombs, tomba 1 di Huya. Banchetto e visita al tempio, scene 3–4 e 10.",
+      "url": "https://www.amarnaproject.com/wp-content/uploads/Amarna-Guide-North-Tombs.pdf#page=3",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "mummia",
+      "tipo": "Studio",
+      "riferimento": "J. E. Harris e altri, Mummy of the “Elder Lady” in the tomb of Amenhotep II: Egyptian museum catalog number 61070, Science, 1978.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/349693/",
+      "consultata": "2026-12-06"
     }
   ],
   "immagini": [

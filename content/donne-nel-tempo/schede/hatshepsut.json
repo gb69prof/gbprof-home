@@ -8,7 +8,7 @@
   "luogo": "Tebe, Egitto",
   "sommario": "A Deir el-Bahri una figura in ginocchio porta la barba cerimoniale del re. L’iscrizione permette di chiamarla per nome e cambia il modo di guardarla.",
   "documento": "Due statue per una stessa sovrana",
-  "revisione": "2026-12-05",
+  "revisione": "2026-12-06",
   "sezioni": [
     {
       "titolo": "Identità",
@@ -20,9 +20,48 @@
     },
     {
       "titolo": "Biografia",
-      "testo": "Piccoli oggetti di fondazione consentono di seguire il cambiamento. Su scarabei e sigilli deposti presso il suo tempio si leggono i titoli che portò in momenti diversi della vita. La sequenza da figlia del re a sovrana si ricostruisce anche attraverso queste scritte minute, oltre che sulle grandi pareti dei templi.",
+      "testo": "Quando morì Thutmosi II, il trono d’Egitto passò a un bambino. Per Hatshepsut quel bambino era insieme il figlio di suo marito e il figlio di suo fratello: lei e il sovrano defunto avevano lo stesso padre, Thutmosi I. Il nuovo re, Thutmosi III, era nato da un’altra donna. Hatshepsut aveva già occupato il rango di grande sposa reale e aveva avuto una figlia, Neferura. La morte del marito le affidò una responsabilità diversa. Il regno continuava a datare i documenti dagli anni del nuovo re, mentre a governare per lui era la vedova del predecessore.\n\nLa reggenza avrebbe potuto esaurirsi con la crescita del ragazzo. Hatshepsut scelse invece di assumere i titoli completi della regalità. Entro il settimo anno di Thutmosi III i documenti la presentano come re dell’Alto e del Basso Egitto, con il nome di trono Maatkare. Il giovane mantenne la propria titolatura. Per anni l’Egitto ebbe dunque due sovrani, e il posto preminente spettò a lei. Le iscrizioni permettono di seguire il mutamento della carica. Le trattative con cui la reggente ottenne l’appoggio dei dignitari sono rimaste fuori dal racconto ufficiale.\n\nUna scultura proveniente da Karnak conserva qualcosa della corte che rese possibile quel governo. Raffigura il funzionario Senenmut accovacciato, avvolto in una veste dalla quale emerge la testa della piccola Neferura. A chi guardava la statua, la vicinanza fisica diceva quale incarico gli era stato affidato: custodire ed educare la figlia della sovrana. Sui fianchi del blocco i titoli del dignitario ricordano anche i suoi compiti al palazzo e nel culto di Amon. La persona cui era affidata l’educazione della principessa operava dunque nei due ambienti dai quali dipendeva buona parte dell’autorità della madre.\n\nNel nono anno della cronologia comune, Hatshepsut organizzò una spedizione verso Punt. Ai partecipanti bisognava procurare navi, carichi da scambiare e mezzi per riportare in Egitto merci e piante vive. Il portico del suo tempio a Deir el-Bahri conserva la sequenza del viaggio. All’arrivo è l’inviato egizio Nehes a incontrare i capi locali, fra i quali compaiono Parehu e sua moglie Iti. Al ritorno gli scultori rappresentano il carico delle navi e la presentazione dei prodotti a Hatshepsut. La sovrana entra nella storia del viaggio nel punto che le competeva: lo aveva promosso e ne riceveva i frutti per il culto.\n\nA Tebe il governo lasciò tracce sulle due rive del Nilo. A occidente, le terrazze del tempio di Deir el-Bahri offrirono spazio al racconto di Punt e a lunghe file di statue della sovrana nell’atto di porgere offerte. A oriente, nel santuario di Amon a Karnak, Hatshepsut fece innalzare obelischi di granito di Assuan. L’iscrizione sulla base di quello ancora in piedi attribuisce sette mesi al lavoro di cava per una coppia di monoliti. La precisione del conteggio appartiene al messaggio che la regina volle lasciare accanto al monumento: chi lo guardava doveva capire quale impresa avessero compiuto gli uomini al suo servizio.\n\nCome appariva chi governava? Una statua seduta conserva il corpo e l’abito di una donna insieme al copricapo del faraone. Le grandi figure inginocchiate lungo il percorso delle processioni la mostrano con il corpo maschile e la barba cerimoniale del re. In entrambi i casi le iscrizioni consentivano di riconoscerla. Il pubblico che passava davanti alle statue conosceva una principessa divenuta sposa, reggente e infine sovrana. Quei diversi modi di raffigurarla rendevano visibili aspetti diversi della sua funzione, dal ricevere offerte al presentarle alla divinità.\n\nLa sua morte, collocata intorno al 1458 a.C. nella cronologia adottata qui, lasciò Thutmosi III unico re. Trascorsero circa vent’anni prima che un intervento sistematico colpisse molte delle sue immagini e iscrizioni. La distanza fra i due eventi è importante: priva di fondamento la scena, facile da immaginare, di un giovane che alla morte della matrigna si precipita a vendicarsi. Restano le tracce delle cancellazioni, i frammenti delle statue e i testi sfuggiti alla distruzione. Fra questi sopravvive la domanda che Hatshepsut aveva affidato all’obelisco sul giudizio di chi sarebbe venuto dopo di lei.",
       "fonti": [
-        "titoli"
+        "studio",
+        "titoli",
+        "seduta",
+        "tutore",
+        "punt",
+        "obelisco",
+        "statua"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "studio",
+          "titoli"
+        ],
+        [
+          "studio",
+          "titoli",
+          "seduta"
+        ],
+        [
+          "tutore",
+          "studio"
+        ],
+        [
+          "punt",
+          "studio"
+        ],
+        [
+          "punt",
+          "obelisco",
+          "statua"
+        ],
+        [
+          "seduta",
+          "statua",
+          "studio"
+        ],
+        [
+          "studio",
+          "obelisco"
+        ]
       ]
     },
     {
@@ -43,10 +82,9 @@
     },
     {
       "titolo": "La sua voce",
-      "testo": "Il nome e i titoli incisi esprimono la sua identità pubblica nel linguaggio della corte. Un’iscrizione monumentale nasce dal lavoro di scribi e scultori e si rivolge a dei e uomini entro un rito. Il suo valore come testimonianza politica è alto. Non ci consegna i pensieri privati della donna raffigurata.",
+      "testo": "«Che cosa diranno le persone che vedranno il mio monumento negli anni a venire?» Sulla base dell’obelisco di Karnak la sovrana pone questa domanda ai suoi futuri lettori (resa italiana dalla traduzione di Miriam Lichtheim). Subito dopo insiste che ciascun obelisco è un solo blocco di granito. Chi parla rivendica una decisione precisa e vuole che se ne riconosca la difficoltà. È la prima persona di un’iscrizione pubblica, composta nella lingua solenne della corte e destinata al tempio di Amon.",
       "fonti": [
-        "statua",
-        "titoli"
+        "obelisco"
       ]
     },
     {
@@ -103,6 +141,27 @@
       "riferimento": "Catharine H. Roehrig, con Renée Dreyfus e Cathleen A. Keller (a cura di), Hatshepsut: From Queen to Pharaoh, The Met, 2005.",
       "url": "https://www.metmuseum.org/met-publications/hatshepsut-from-queen-to-pharaoh",
       "consultata": "2026-12-05"
+    },
+    {
+      "id": "tutore",
+      "tipo": "Documentaria",
+      "riferimento": "Global Egyptian Museum, statua di Senenmut con Neferura, Museo Egizio del Cairo, JE 37438 bis.",
+      "url": "https://www.globalegyptianmuseum.org/record.aspx?id=14859",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "punt",
+      "tipo": "Documentaria",
+      "riferimento": "Missione archeologica polacco-egiziana a Deir el-Bahri, Middle Portico South (Portico of Punt). Lettura delle singole pareti.",
+      "url": "https://templeofhatshepsut.pcma.uw.edu.pl/en/middle-portico-south-portico-of-punt/",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "obelisco",
+      "tipo": "Documentaria",
+      "riferimento": "Miriam Lichtheim, Ancient Egyptian Literature, II. The New Kingdom, «Obelisk Inscriptions of Queen Hatshepsut», testo della base di Karnak, pp. 27–29.",
+      "url": "https://storage.googleapis.com/wzukusers/user-34249773/documents/5bbc4a2750370sOGaUYS/Karnak%20Obelisk%20Inscriptions%20of%20Hatshepsut.pdf",
+      "consultata": "2026-12-06"
     }
   ],
   "immagini": [

@@ -40,6 +40,14 @@ with sync_playwright() as p:
             assert card['iconografia']['credito'] in page.locator('.portrait').inner_text()
             if card['iconografia'].get('file'):
                 assert page.locator('.portrait-image').evaluate('async img => {await img.decode(); return img.naturalWidth > 0 && !!img.alt}')
+            page.get_by_role('link',name='Leggi la biografia').click()
+            assert page.url.endswith('#s2')
+            paragraphs = page.locator('#s2 > p')
+            assert paragraphs.count() == len(card['sezioni'][1]['riferimenti_paragrafi'])
+            first_note = paragraphs.first.get_by_role('link').first
+            target = first_note.get_attribute('href')
+            first_note.click()
+            assert page.url.endswith(target) and page.locator(target).is_visible()
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
             page.get_by_role('link',name='Repertorio',exact=True).click()
         page.get_by_label('Lavorazione').select_option('pubblicata')

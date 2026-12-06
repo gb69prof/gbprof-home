@@ -17,3 +17,8 @@
 .row-identity strong{overflow-wrap:anywhere}
 @media(max-width:760px){.paperhead{grid-template-columns:1fr;gap:1.3rem;padding-top:2rem}.portrait-image{height:auto;max-height:21rem}.row-identity{gap:.75rem}.row-identity img{width:56px;height:56px;flex-basis:56px}}
 @media print{.portrait{break-inside:avoid}.portrait-image{max-height:12rem}}
+
+.reading section p+p{margin-top:1em}
+.richiami{font:.78rem/1.4 var(--sans);color:var(--muted)}
+.richiami a{white-space:nowrap}
+.salta-biografia{margin-top:1.5rem}

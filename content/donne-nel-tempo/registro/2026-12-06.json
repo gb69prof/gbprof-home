@@ -8,17 +8,30 @@
     "gorgo-di-sparta"
   ],
   "revisioni": [
-    "puabi"
+    "enheduanna",
+    "fu-hao",
+    "gorgo-di-sparta",
+    "hatshepsut",
+    "naqi-a-zakutu",
+    "nefertiti",
+    "puabi",
+    "puduhepa",
+    "saffo",
+    "tiy"
   ],
   "attivita": [
     "Studiate cinque figure del nucleo fondativo attraverso monumenti, documenti, testi ed edizioni critiche. Integrate cinque fotografie o scansioni riutilizzabili con provenienza e condizioni specifiche.",
-    "Revisione settimanale di Puabi: la Morgan Library conferma il gesto dell’assistente, la datazione e il numero BM 121544; aggiornamento della data di revisione."
+    "Revisione settimanale di Puabi: la Morgan Library conferma il gesto dell’assistente, la datazione e il numero BM 121544; aggiornamento della data di revisione.",
+    "Su richiesta di Gianfranco, revisione narrativa di tutte le dieci biografie edite e aggiornamento del mandato quotidiano. Ciascun paragrafo biografico collega le proprie fonti.",
+    "Corretto il riferimento bibliografico al saggio di Anton Bierl sul papiro di Colonia nella scheda di Saffo."
   ],
   "errori": [
-    "Durante il controllo HTTP ORACC ha risposto 503 e Smarthistory 403. Per il giuramento è presente anche la trascrizione della traduzione SAA 2; per il parto di Fu Hao la traduzione accessibile nella pubblicazione dello Smithsonian."
+    "Durante il controllo HTTP ORACC ha risposto 503 e Smarthistory 403. Per il giuramento è presente anche la trascrizione della traduzione SAA 2; per il parto di Fu Hao la traduzione accessibile nella pubblicazione dello Smithsonian.",
+    "Nella revisione biografica alcuni archivi hanno limitato l’accesso diretto ai PDF. Per Fu Hao si conservano anche il DOI della tesi di Chen e l’identificativo JSTOR dello studio di Keightley. Per Puabi è stato corretto il collegamento al fascicolo di Chicago."
   ],
   "verifiche": [
-    "Verificata l’assenza di un lotto duplicato e di PR aperte. Confrontate le fotografie con i cataloghi e la scansione di Erodoto con la pagina 44. Il ritratto di Saffo è postumo; per Gorgo e Fu Hao la testimonianza è indiretta."
+    "Verificata l’assenza di un lotto duplicato e di PR aperte. Confrontate le fotografie con i cataloghi e la scansione di Erodoto con la pagina 44. Il ritratto di Saffo è postumo; per Gorgo e Fu Hao la testimonianza è indiretta.",
+    "Revisione estesa: tutte le dieci biografie presentano sei o sette paragrafi con rimandi puntuali; controllati il passaggio dalla testata al racconto e dai paragrafi alla bibliografia su telefono, tablet e desktop."
   ],
   "da_fare": [
     "Prossime: Artemisia I di Alicarnasso, Aspasia di Mileto, Cinisca di Sparta, Fanostrate, Neera.",

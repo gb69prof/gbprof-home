@@ -7,7 +7,7 @@
   "ambito": "Regalità e archeologia",
   "cronologia": "Circa 2500 a.C.",
   "luogo": "Ur, Mesopotamia",
-  "sommario": "Un sigillo in lapislazzuli trovato accanto al braccio di una donna permette di restituirle un nome. Quanto del suo potere possiamo leggere in quella pietra?",
+  "sommario": "A Ur una donna aveva un sigillo che la identificava con il suo nome e il titolo di regina. Tornare dal letto funerario al piccolo cilindro permette di distinguere la Puabi celebrata alla sua morte dal rango che ebbe da viva.",
   "documento": "Il sigillo della tomba PG 800",
   "revisione": "2026-12-06",
   "sezioni": [
@@ -21,10 +21,38 @@
     },
     {
       "titolo": "Biografia",
-      "testo": "Della sua vita quotidiana sappiamo poco. La sua morte ha lasciato una traccia più leggibile dei suoi anni di attività. Nella camera funeraria il corpo portava gioielli d’oro e un elaborato ornamento del capo. Il sigillo con il suo nome era accanto al braccio destro. Questi particolari documentano la cura con cui altri misero in scena il suo rango.",
+      "testo": "Di Puabi possiamo seguire la vita fino alla corte di Ur, nell’attuale Iraq meridionale, intorno al 2500 a.C. Era una donna adulta quando morì. Gli scavatori stimarono la sua età intorno ai quarant’anni. Nessuna delle testimonianze qui note ricorda chi fossero i suoi genitori, come fosse entrata nella casa regnante o a chi fosse succeduta. Tuttavia, a differenza di quasi tutte le persone sepolte con lei, possediamo il nome con cui fu identificata nel suo mondo. Lo dobbiamo a un piccolo cilindro di lapislazzuli che portava vicino alla spalla destra.\n\nIl sigillo associa il nome di Puabi al titolo sumero nin, «signora», qui inteso come titolo regale. Manca un particolare che aiuterebbe a inserirla in un albero genealogico: lo scriba non aggiunse il nome di un marito o di un padre. Per identificare la proprietaria bastavano il suo nome e il suo rango. Il dettaglio ha suggerito che potesse esercitare un’autorità propria. Non conosciamo però un provvedimento promulgato da lei, la durata di un eventuale regno o una sequenza di sovrani che fissi il suo posto. La certezza riguarda il riconoscimento pubblico di cui godeva.\n\nChe cosa significava essere riconosciuta come regina? Facendo rotolare il piccolo cilindro sull’argilla si ottenevano due file di personaggi a banchetto. In quella superiore la donna identificata con Puabi siede davanti a un altro commensale. Tra i seggi incisi il suo spicca per la decorazione; alle sue spalle una delle assistenti le appoggia una mano sul dorso. Per dichiarare il rango della proprietaria l’incisore scelse una relazione fra persone: chi può sedere, chi riceve il servizio, chi ha il privilegio di starle così vicino. Il sigillo restituisce il modo in cui Puabi doveva essere riconosciuta ogni volta che ne appariva l’impronta. Sarebbe azzardato assegnare un nome all’altro commensale o una data a quel banchetto.\n\nL’ultimo episodio ricostruibile è la sua sepoltura. Fu deposta supina su un letto di legno, dentro una camera costruita in muratura. Aveva anelli alle dita e grandi orecchini d’oro a mezzaluna. Dalle spalle alla cintura scendevano fili di perle di pietra e metallo. Tra gli ornamenti del capo sono state contate venti foglie d’oro; un pettine sovrastava fasce, lapislazzuli e cornaline. Quegli oggetti furono recuperati intorno al corpo. È questo rapporto materiale, più del loro valore, a dirci come fu presentata per l’ultima volta. Rimane ignoto quali ornamenti avesse portato da viva e in quali occasioni.\n\nAltre persone furono deposte intorno al suo letto. Nella ricostruzione dello scavo si distinguono figure presso il capo e i piedi, e altre ancora nella fossa associata alla camera. È un documento impegnativo sul potere che circondava Puabi: il funerale di una sola persona coinvolse molti corpi, ai quali oggi riusciamo ad attribuire assai meno che alla regina. La loro posizione fa parte del rito allestito dai sopravvissuti. Da questa disposizione non si ricavano né la volontà delle singole persone né un ordine impartito da Puabi prima della morte.\n\nNel 1928 l’apertura della camera riportò la regina davanti a un pubblico. Il cranio era troppo deteriorato perché se ne potessero ricostruire con sicurezza i tratti. Per esporre i gioielli Katharine Woolley modellò un volto in cera servendosi del calco di un altro cranio femminile. Quel busto avrebbe circolato a lungo nelle fotografie, dando a molti lettori la sensazione di conoscere il viso di Puabi. L’immagine antica da cui possiamo ripartire è più piccola e più informativa: la donna seduta sul sigillo, riconoscibile per il posto che occupa, gli oggetti che la circondano e il nome inciso accanto alla scena.",
       "fonti": [
         "sigillo",
-        "stol"
+        "scavo",
+        "stol",
+        "corredo",
+        "ricezione"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "sigillo",
+          "scavo"
+        ],
+        [
+          "sigillo",
+          "stol"
+        ],
+        [
+          "sigillo"
+        ],
+        [
+          "corredo",
+          "scavo"
+        ],
+        [
+          "scavo",
+          "stol"
+        ],
+        [
+          "ricezione",
+          "sigillo"
+        ]
       ]
     },
     {
@@ -98,6 +126,27 @@
       "riferimento": "Marten Stol, Women in the Ancient Near East, 2016, cap. Funerals, p. 473 e fig. 37.",
       "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/16/04/04/78/2016040478/2016040478.pdf#page=485",
       "consultata": "2026-12-05"
+    },
+    {
+      "id": "corredo",
+      "tipo": "Documentaria",
+      "riferimento": "Penn Museum, Queen Puabi’s Headdress. Ornamenti del capo e del corpo rinvenuti nella tomba PG 800.",
+      "url": "https://collections.penn.museum/collections/highlights/neareast/puabi.php",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "scavo",
+      "tipo": "Studio",
+      "riferimento": "Oriental Institute, University of Chicago, Treasures from the Royal Tombs of Ur, News & Notes 167, pp. 3–4, pianta e discussione di PG 800.",
+      "url": "https://isac.uchicago.edu/publications/news-notes-167-winter",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "ricezione",
+      "tipo": "Studio",
+      "riferimento": "Hélène Maloigne, The Flapper of Ur: Archaeology and the Image of the Young Woman in Inter-war Britain, Twentieth Century British History 33, 2022, pp. 230–253, in particolare 242–244.",
+      "url": "https://gala.gre.ac.uk/id/eprint/45151/7/45151_MALOIGNE_The_Flapper_of_Ur_Archaeology_and_the_Image_of_the_Young_Woman.pdf#page=13",
+      "consultata": "2026-12-06"
     }
   ],
   "anno_ordinamento": -2500,
