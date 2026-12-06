@@ -32,6 +32,27 @@
       "riferimento": "Archaeology, Iron Ladies of the Ancient World. Puduhepa, con il contributo dell’ittitologo Gary Beckman.",
       "url": "https://archive.archaeology.org/online/features/iron_ladies/puduhepa.html",
       "consultata": "2026-12-06"
+    },
+    {
+      "id": "apologia",
+      "tipo": "Studio",
+      "riferimento": "Ada Taggar Cohen, Queen Puduḫepa of the Hittites, The New Historia. Con passi dell’Apologia di Hattusili III tradotti da Theo van den Hout e delle lettere edite da Harry A. Hoffner Jr.",
+      "url": "https://thenewhistoria.org/editorial/queen-puduhepa-of-the-hittites/",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "dote",
+      "tipo": "Documentaria",
+      "riferimento": "KUB 21.38 = CTH 176. Izabella Czyzewska, A Letter from Puduhepa Queen of Hatti to Ramses II Pharaoh of Egypt, Concordia University, 2007. Traslitterazione, traduzione e commento.",
+      "url": "https://spectrum.library.concordia.ca/id/eprint/975808/1/MR34740.pdf",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "ufficio",
+      "tipo": "Studio",
+      "riferimento": "Tayfun Bilgin, Bureaucracy and Bureaucratic Change in Hittite Administration, University of Michigan, 2015. Discussione della funzione della Tawananna e della successione di Tudhaliya IV.",
+      "url": "https://openalex.org/works/W2341967482",
+      "consultata": "2026-12-06"
     }
   ],
   "sezioni": [
@@ -45,10 +66,41 @@
     },
     {
       "titolo": "Biografia",
-      "testo": "Il matrimonio la portò alla corte di Hatti. Le sue attività si seguono lungo due percorsi che si incrociano spesso: il culto, in cui intercede per il marito, e i rapporti con le altre corti, in cui compare come interlocutrice.",
+      "testo": "Puduhepa compare per la prima volta in un santuario dell’Anatolia meridionale. Era figlia di Pentipšarri, sacerdote di Lawazantiya, nel paese di Kizzuwatna, ed esercitava a sua volta il sacerdozio. Qui, di ritorno dalla campagna contro gli Egizi culminata nella battaglia di Qadesh, intorno al 1274 a.C., il principe ittita Hattusili si fermò per offrire un sacrificio. È lui, molti anni dopo, a raccontare di averla presa in moglie per volontà della dea e di aver avuto da lei figli e figlie. La sua memoria conserva il nome del padre di Puduhepa e il luogo delle nozze. Dell’età della sposa e del modo in cui visse quella scelta il racconto tace.\n\nAllora il trono di Hatti apparteneva al fratello di Hattusili, Muwatalli II. I due sposi governarono dapprima a Hakpis, a nord della capitale. Dopo la morte di Muwatalli, Hattusili entrò in conflitto con il sovrano che gli era succeduto, suo nipote, e lo depose. Per Puduhepa la vittoria segnò il trasferimento al centro dell’impero, a Hattusa, con il titolo di Grande Regina. Nel racconto con cui Hattusili difese il proprio diritto al trono, la dea si era rivolta anche a Puduhepa in sogno. Chi ascoltava quell’argomento doveva riconoscere alla donna l’autorità di ricevere e riferire un messaggio divino dal quale dipendeva la legittimità della nuova dinastia.\n\nLa formazione ricevuta in Kizzuwatna tornò visibile in un momento di fragilità del marito. Hattusili soffriva di problemi di salute e Puduhepa intervenne presso le divinità in suo favore. Nella preghiera a Lelwani prende in esame perfino l’eventualità che qualcuno abbia pronunciato parole ostili al re o compiuto un’offerta contro di lui. Chiede alla dea di far prevalere una parola favorevole nell’assemblea divina. Alla fine include sé stessa nella richiesta di una lunga vita. Sul rilievo di Fraktin la si vede compiere un’offerta in piedi davanti a una dea. Sono due occasioni diverse in cui possiamo seguirla nell’esercizio di un mestiere che conosceva da prima delle nozze.\n\nDall’Egitto arrivano altre tracce del suo lavoro. Quando Hattusili e Ramses II conclusero la pace, circa quindici anni dopo Qadesh, sul documento ittita inviato al faraone figurava anche il sigillo della regina. La versione egizia descrive la figura divina che abbraccia Puduhepa e ricorda il paese dal quale proveniva. Con Nefertari scambiò messaggi da una corte all’altra. La regina egizia le si rivolgeva chiamandola sorella. Quel titolo rendeva possibile scriversi come interlocutrici di pari rango proprio mentre i loro mariti cercavano di consolidare la pace.\n\nLa trattativa per mandare una figlia in sposa al faraone mise alla prova quella parità. In una lettera frammentaria attribuita a Puduhepa, la regina discute ciò che dovrà accompagnare la principessa: vi compaiono persone, bestiame e altri beni. Alle pressioni sulla dote risponde ricordando la ricchezza del suo interlocutore. Nella stessa lettera rivendica il lavoro svolto entro la casa reale, dove aveva allevato anche bambini che vi aveva già trovato e seguito le unioni delle principesse. In questo caso possiamo ascoltare quali esperienze Puduhepa ritenesse opportuno ricordare a un faraone nel corso di una controversia. La perdita dell’intestazione impone una precisazione: mittente e destinatario si ricostruiscono dal contenuto e dal confronto con il carteggio.\n\nLa morte di Hattusili cambiò il suo posto nella famiglia, ma Puduhepa conservò l’ufficio di Grande Regina durante il regno del figlio Tudhaliya IV. Il titolo di Tawananna, legato anche alla direzione del culto, poteva spettare alla stessa donna attraverso una successione. Manca una data sicura per la sua morte. L’ultimo tratto della sua vita documentata permette comunque di misurare il cammino dalla piccola corte di Hakpis: Puduhepa aveva ormai esercitato le proprie funzioni accanto a due re, trattato direttamente con l’Egitto e lasciato il proprio nome sugli strumenti che rendevano riconoscibile un atto di governo.",
       "fonti": [
+        "apologia",
+        "studio",
         "preghiera",
-        "studio"
+        "opera",
+        "dote",
+        "ufficio"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "apologia",
+          "studio"
+        ],
+        [
+          "apologia"
+        ],
+        [
+          "preghiera",
+          "opera"
+        ],
+        [
+          "studio",
+          "apologia",
+          "preghiera"
+        ],
+        [
+          "dote",
+          "apologia"
+        ],
+        [
+          "ufficio",
+          "preghiera",
+          "apologia"
+        ]
       ]
     },
     {

@@ -41,6 +41,20 @@
       "tipo": "Documentaria",
       "riferimento": "SAA 2, n. 8. Trascrizione della traduzione del giuramento di Zakūtu, consultabile anche nella raccolta Neo-Assyrian Treaties and Loyalty Oaths.",
       "url": "https://tianmu.org/good-work-library/assyrian/state-archives-of-assyria/neo-assyrian-treaties-and-loyalty-oaths-state-archives-of-assyria-2"
+    },
+    {
+      "id": "stol",
+      "tipo": "Studio",
+      "riferimento": "Marten Stol, Women in the Ancient Near East, De Gruyter, 2016, pp. 538–541. Nomi, corrispondenza, profezia di Arbela e successione.",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/16/04/04/78/2016040478/2016040478.pdf#page=551",
+      "consultata": "2026-12-06"
+    },
+    {
+      "id": "palazzo",
+      "tipo": "Documentaria",
+      "riferimento": "Erle Leichty, The Royal Inscriptions of Esarhaddon, King of Assyria (680–669 BC), RINAP 4, 2011, testi 2003–2005. Iscrizioni di Ninive in nome di Zakūtu/Naqi’a. Riproduzione della traduzione inglese RINAP, con segnature e numeri di edizione.",
+      "url": "https://tianmu.org/good-work-library/assyrian/royal-inscriptions-of-the-neo-assyrian-period/the-royal-inscriptions-of-esarhaddon-royal-inscriptions-of-the-neo-assyrian-period-4",
+      "consultata": "2026-12-06"
     }
   ],
   "sezioni": [
@@ -54,10 +68,44 @@
     },
     {
       "titolo": "Biografia",
-      "testo": "Durante il regno del figlio la sua presenza pubblica è attestata da una placca in bronzo. Alla successione del nipote, nel 669 a.C., la troviamo in un altro ruolo: stipula un accordo che impegna i destinatari a difendere il nuovo sovrano.",
+      "testo": "Naqi’a portava due nomi, uno aramaico e l’altro accadico. Zakūtu rende in accadico un significato vicino a quello di Naqi’a: «pura». Anche la sorella, Abi-rami, portava un nome aramaico. Sono indizi sull’ambiente linguistico della famiglia, insufficienti per collocare la nascita della donna in una città precisa. Entra nella storia della dinastia assira come moglie di Sennacherib e madre di Assarhaddon. Delle circostanze del matrimonio e della sua vita quotidiana durante il regno del marito conosciamo assai meno che dei rapporti che avrebbe intrattenuto, da madre del re, con funzionari, sacerdoti e membri della famiglia.\n\nIl primo passaggio decisivo della sua vita di corte fu la designazione di Assarhaddon, più giovane di altri figli del re, alla successione. Quando Sennacherib fu assassinato nel 681 a.C., quella designazione divenne terreno di scontro. Il figlio dovette conquistare il trono con le armi e riuscì a insediarsi nel 680. Una raccolta di oracoli conserva l’eco della crisi. Per bocca della profetessa Ahat-abiša di Arbela, la dea Ištar ricorda la protesta di una madre il cui figlio si trova lontano e promette che il potere apparterrà alla sua casa. Gli studiosi riconoscono in quella madre Naqi’a. Le parole sono incorniciate dalla risposta rituale della dea: è attraverso questa doppia mediazione che ci arriva la sua preoccupazione.\n\nDurante il regno di Assarhaddon, Naqi’a fece costruire per lui un palazzo a Ninive. Il racconto della costruzione è uno dei rari luoghi in cui possiamo seguire con precisione un’iniziativa che rivendicò a proprio nome. Gli abitanti di territori conquistati, assegnatile dal re, furono messi a fabbricare mattoni. Per gli ingressi ordinò porte di cipresso. A edificio compiuto convocò gli dèi, fece presentare offerte e invitò il figlio a entrare nella sua nuova dimora. Nella formula del dono si vede anche chi ne aveva sostenuto il costo materiale: lavoratori deportati dei quali il testo celebra la fatica soltanto attribuendone il risultato alla committente.\n\nAltre tracce permettono di guardare oltre la cerimonia inaugurale. Un funzionario poteva rivolgersi direttamente alla madre del re, e la sua casa disponeva di personale e proprietà. Una dedica riferisce che fece preparare un pettorale d’oro intarsiato di pietre per la dea di Ninive. Fra gli scopi elencati compaiono la vita di Assarhaddon, la propria e il benessere dei discendenti. La placca di bronzo del Louvre aggiunge un gesto a questi testi: Naqi’a, con diadema e specchio, partecipa a una scena di preghiera accanto al sovrano. La frattura del reperto lascia aperta l’identità della divinità davanti alla quale si trovavano.\n\nAlla morte di Assarhaddon, nel 669 a.C., Naqi’a si trovò per la seconda volta davanti al problema di una successione. Stavolta era la nonna del nuovo re. Il giuramento che porta il suo nome impegnava i destinatari a sostenere Assurbanipal. Al primo posto fra gli obbligati figura suo fratello Šamaš-šumu-ukin, destinato a regnare su Babilonia. Seguono altri principi, dignitari e uomini del seguito. Naqi’a compare come persona capace di chiedere un vincolo solenne a esponenti della famiglia con interessi propri. L’elenco mostra anche quanto lontano dovesse arrivare l’impegno, dai parenti più prossimi fino a chi frequentava il palazzo senza appartenere alla dinastia.\n\nLe clausole si spingono fino a ciò che un funzionario avrebbe dovuto fare venendo a conoscenza di una congiura: riferirla, invece di proteggerne gli autori con il silenzio. L’atto consegna così una risposta concreta al rischio che aveva segnato l’ascesa di suo figlio. Il ricordo dell’assassinio di Sennacherib aiuta a capire la posta politica del giuramento; le motivazioni intime della nonna ci sfuggono. La sua morte resta senza una data sicura. L’ultima immagine saldamente documentabile è quella di una donna che impegnò la propria autorità personale perché il nipote, già chiamato re nel testo, potesse governare.",
       "fonti": [
+        "stol",
+        "patto",
+        "studio",
+        "palazzo",
         "opera",
-        "patto"
+        "traduzione"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "stol",
+          "patto"
+        ],
+        [
+          "stol",
+          "studio"
+        ],
+        [
+          "palazzo",
+          "stol"
+        ],
+        [
+          "palazzo",
+          "studio",
+          "opera",
+          "stol"
+        ],
+        [
+          "patto",
+          "traduzione",
+          "stol"
+        ],
+        [
+          "patto",
+          "traduzione",
+          "stol"
+        ]
       ]
     },
     {
