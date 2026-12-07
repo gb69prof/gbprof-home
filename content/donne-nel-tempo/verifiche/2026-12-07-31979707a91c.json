@@ -1,0 +1,59 @@
+{
+  "lotto": "2026-12-07",
+  "verificato_il": "2026-12-07T05:09:43+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "1f0cda51fb49fec9b81a93320f68ff61efde046aa7e3062851e81ae290b55adb",
+    "indice.json": "e80d75a634daabaa6c9b7d81f3f34e28412e1b1342813bd313412ff73a5917f9",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-artemisia-i-di-alicarnasso.webp": "8d8f840e5cabbf7b3aa74bb120d47521c3fe9b57084727b888e794faafb56c2d",
+    "miniatura-aspasia-di-mileto.webp": "8d3081f3bc838da9b2ffb538cad229a6e60410790592d31da08e3762dcda75a4",
+    "miniatura-cinisca-di-sparta.webp": "599bb15c068ef41e0a8e56b2080d266fcd50fa3bbd661a912f0a4616264805b6",
+    "miniatura-fanostrate.webp": "8461967f9291cba61d63ffc216eef9471345ba8d0e1d4705775b1490afb681b6",
+    "miniatura-neera.webp": "c85a66303c09d57e1c72aa3ba5e0f9bf5d4df4fa38d304c83cd4280ed9ed00f4",
+    "percorsi.html": "0c3a0e131e6a13c9613102871d5da14d4f17e8df58b8a16bae4cf3d363926cb5",
+    "repertorio.html": "d57826bbbec2775ebd6fd60a6665d9008ad954a3dbeefc187c71fc8e486b2cfa",
+    "schede/artemisia-i-di-alicarnasso/index.html": "d249ad2a5493d2eab1c1531aa4807c25e1a55c3b07af85b61131692b835e5ec9",
+    "schede/aspasia-di-mileto/index.html": "6f8cc65ce26940d4e89132b54ba8e62d3b5f97b4229e6a55661ac0d6c39d405d",
+    "schede/cinisca-di-sparta/index.html": "f22da66e01c665bf4536139568f3ad3072c77a16e8702bdf3b44b853ce2a0689",
+    "schede/fanostrate/index.html": "8496eb823a2f9a04c93102a92c389eeaad5f10b72e7be7f86f4d4008b219433f",
+    "schede/neera/index.html": "8e925da096b39589a11b6ceb527516f7a798a7208f2ca11978bac5b343b64013",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-artemisia-i-di-alicarnasso.webp": "fac57dd266907dae0824f7f18ff45371c0677ff29309792eb8ff4c86187a9488",
+    "volto-aspasia-di-mileto.webp": "58866b8ba5930ad19bb3e71bf67c93571317f3ad8946dcd87e3a40428bf777a5",
+    "volto-cinisca-di-sparta.webp": "e58da3587ff6f078e460cf11771e41a78c4a43753eba72618e3e2d2c0bad5e9d",
+    "volto-fanostrate.webp": "f6a09d16559bca11edd43f5cf6451979906644c96484f26dcbe2fc519acc6e04",
+    "volto-neera.webp": "81a81f5403ca136649c8fed1be0d44e24efc5be7b0a1ae06eee6bd0fa02be89e"
+  },
+  "commit": "31979707a91c8d453bc31b40c518b2ae2c005aaf",
+  "esito": "Confronto SHA-256 positivo per 24 risorse pubbliche. Verificati anche le cinque pagine agli indirizzi canonici, i riferimenti dei paragrafi e l’ingresso da Lezioni.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/47747066359",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/47747163075",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/14",
+  "archivio": "https://gbprof.it/Spazi/donne-nel-tempo/",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/artemisia-i-di-alicarnasso/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/aspasia-di-mileto/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/cinisca-di-sparta/",
+      "paragrafi_verificati": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/fanostrate/",
+      "paragrafi_verificati": 5
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/neera/",
+      "paragrafi_verificati": 7
+    }
+  ]
+}
