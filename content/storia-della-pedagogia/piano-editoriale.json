@@ -1,0 +1,561 @@
+{
+  "epochs": [
+    {
+      "id": "antichi",
+      "title": "Mondi antichi",
+      "period": "Dal III millennio a.C. all’età imperiale romana",
+      "intro": "Una scrittura che si conserva rende visibile un esercizio antico. Altri apprendimenti passavano per la voce, il gesto e l’osservazione. Si comincia dalle tracce che possiamo interrogare, poi si confrontano società nelle quali padroneggiare una tecnica, un testo sacro o la parola pubblica dava accesso a posizioni diverse.",
+      "modules": [
+        {
+          "title": "Scrivere, ricordare, imparare un mestiere",
+          "lessons": [
+            {
+              "id": "mesopotamia",
+              "title": "Imparare a scrivere in Mesopotamia",
+              "question": "Che cosa ci racconta una tavoletta scolastica?",
+              "description": "Si legge un esercizio su argilla e si misura la distanza fra ciò che il manufatto conserva e ciò che possiamo ricostruire della relazione con il maestro."
+            },
+            {
+              "id": "egitto",
+              "title": "La formazione dello scriba in Egitto",
+              "question": "Che cosa prometteva a un giovane la padronanza della scrittura?",
+              "description": "Gli esercizi su ostraka e la rappresentazione dei mestieri nella Satira dei mestieri consentono di confrontare l’addestramento della mano, l’elogio dello scriba e il lavoro da cui egli prendeva le distanze."
+            },
+            {
+              "id": "gesto",
+              "title": "Imparare guardando, ascoltando, facendo",
+              "question": "Come riconoscere la presenza di un apprendista quando manca un testo?",
+              "description": "Una sequenza di lavorazione artigianale permette di discutere imitazione, ripetizione e abilità. Si valutano spiegazioni concorrenti di un oggetto incompiuto, dall’inesperienza al difetto del materiale."
+            }
+          ]
+        },
+        {
+          "title": "Trasmettere un canone in Asia",
+          "lessons": [
+            {
+              "id": "india",
+              "title": "Voce, memoria e autorità nell’India vedica",
+              "question": "Che cosa proteggeva la precisione della recitazione?",
+              "description": "Le tecniche di trasmissione orale introducono al rapporto fra maestro e discepolo. Si esaminano le condizioni rituali e sociali di accesso al sapere e la distanza tra prescrizione e diffusione."
+            },
+            {
+              "id": "confucio",
+              "title": "Studiare e governarsi nella Cina di Confucio",
+              "question": "Come si riconosce chi ha davvero imparato?",
+              "description": "Nei Dialoghi apprendere, riprendere quanto si è appreso e interrogare la propria condotta sono operazioni legate. Gli scambi con discepoli diversi aprono il problema del giudizio del maestro."
+            }
+          ]
+        },
+        {
+          "title": "La città greca e la parola romana",
+          "lessons": [
+            {
+              "id": "polis",
+              "title": "Sparta e Atene. Infanzie nella polis",
+              "question": "Che cosa poteva chiedere la città al corpo e alla voce dei giovani?",
+              "description": "Educazione domestica, palestra, canto e addestramento si distribuiscono secondo sesso e condizione. La distanza cronologica fra testi e istituzioni impone un esame dei testimoni sul caso spartano."
+            },
+            {
+              "id": "sofisti",
+              "title": "Insegnare a parlare e insegnare la virtù",
+              "question": "Quale promessa poteva fare un maestro a pagamento?",
+              "description": "Sofisti e Socrate affrontano la competenza necessaria per agire nella polis. Il Protagora di Platone diventa insieme una fonte filosofica e un ritratto costruito di una controversia."
+            },
+            {
+              "id": "filosofi",
+              "title": "Platone, Isocrate e Aristotele",
+              "question": "Quale educazione rende possibile il buon giudizio politico?",
+              "description": "La caverna della Repubblica, la formazione dell’oratore e i libri educativi della Politica portano a distinguere conoscenza del bene, esperienza del discorso e abitudine all’azione."
+            },
+            {
+              "id": "roma",
+              "title": "Roma. Dalla casa alla scuola del retore",
+              "question": "Chi poteva diventare una voce autorevole nello spazio pubblico?",
+              "description": "Il primo libro dell’Institutio oratoria di Quintiliano si legge accanto alle testimonianze sul lavoro scolastico. Emergeranno i costi della formazione, il ruolo degli schiavi istruiti e i problemi della correzione."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medioevi",
+      "title": "Trasmissioni tardoantiche e medievali",
+      "period": "Dal III al XV secolo, secondo i contesti",
+      "intro": "Le reti religiose ridefiniscono luoghi, lingue e autorità dell’insegnamento. I monasteri buddhisti dell’Asia meridionale, gli esami cinesi, le madrase e le università latine seguono cronologie proprie. Approfondiamo alcuni punti di contatto senza presupporre che quelle istituzioni siano equivalenti.",
+      "modules": [
+        {
+          "title": "Ereditare un testo e formare un lettore",
+          "lessons": [
+            {
+              "id": "agostino",
+              "title": "Agostino. Segni, parole e maestro interiore",
+              "question": "Che cosa può insegnare una parola a chi ancora ne ignora il significato?",
+              "description": "Il De magistro permette di distinguere indicazione, riconoscimento e comprensione. Il dialogo con Adeodato interroga anche il modo in cui una voce giovanile entra in un testo d’autore."
+            },
+            {
+              "id": "monastero",
+              "title": "Scrivere e leggere nel monastero latino",
+              "question": "Come entrava la lettura nella giornata di una comunità?",
+              "description": "La Regola di Benedetto e le tracce materiali dei manoscritti pongono domande diverse sulla ripartizione dei tempi, sull’ascolto collettivo e sul lavoro dei copisti."
+            },
+            {
+              "id": "geniza",
+              "title": "Una lezione nella comunità ebraica del Cairo",
+              "question": "Quali voci scolastiche può conservare una genizah?",
+              "description": "Esercizi infantili e lettere della Genizah del Cairo permettono di esplorare ebraico, arabo e giudeo-arabo, il pagamento del maestro e i rapporti tra famiglie e comunità."
+            }
+          ]
+        },
+        {
+          "title": "Viaggi del sapere in Asia e nel Mediterraneo",
+          "lessons": [
+            {
+              "id": "nalanda",
+              "title": "Nālandā e i viaggi dei monaci buddhisti",
+              "question": "Come cambiava un sapere attraversando lingue e monasteri?",
+              "description": "Le relazioni dei viaggiatori cinesi e i resti del complesso monastico forniscono accessi diversi alla formazione buddhista, al dibattito e alla circolazione dei testi."
+            },
+            {
+              "id": "keju",
+              "title": "Gli esami nella Cina imperiale",
+              "question": "Quali capacità diventavano visibili in una prova per l’accesso agli uffici?",
+              "description": "Fra età Tang e Song si segue il rapporto fra canone, composizione scritta, famiglie e reclutamento. Una prova selettiva illumina le risorse richieste per potervisi presentare."
+            },
+            {
+              "id": "islam",
+              "title": "Maestri, libri e autorizzazioni nel mondo islamico",
+              "question": "Da chi derivava l’autorità di trasmettere un testo?",
+              "description": "Il confronto tra insegnamento elementare, circoli di studio e madrasa chiarisce il ruolo dell’oralità, dell’ijāza e dei viaggi di studio. Le reti di trasmissione rendono visibile anche la presenza di donne studiose."
+            },
+            {
+              "id": "traduzioni",
+              "title": "Tradurre un sapere tra Baghdad e il Mediterraneo latino",
+              "question": "Che cosa deve inventare un traduttore quando cambia la lingua di studio?",
+              "description": "Due contesti di traduzione, in arabo e in latino, introducono ai mediatori, ai committenti e alla costruzione del lessico scientifico. Il percorso segue trasformazioni e appropriazioni."
+            }
+          ]
+        },
+        {
+          "title": "Le città europee. Imparare, disputare, lavorare",
+          "lessons": [
+            {
+              "id": "universita",
+              "title": "Bologna e Parigi. Chi governa lo studio?",
+              "question": "Come si otteneva il diritto di insegnare?",
+              "description": "Statuti, associazioni di studenti e maestri, lezione e disputa ricostruiscono due storie istituzionali. Si considera il divario fra il percorso del titolo e l’accesso effettivo allo studio."
+            },
+            {
+              "id": "bottega",
+              "title": "Il banco d’abaco, la bottega e la corte",
+              "question": "Chi sceglieva che cosa conveniva imparare?",
+              "description": "Contratti di apprendistato, problemi mercantili e libri d’istruzione cortese fanno emergere tempi, linguaggi e aspettative diverse nelle città italiane ed europee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moderni",
+      "title": "Scuole, libri e imperi della prima età moderna",
+      "period": "Dal XIV al XVIII secolo, con sovrapposizioni",
+      "intro": "Nelle città italiane l’Umanesimo precede la stampa a caratteri mobili europea. Nelle Americhe la conquista modifica chi controlla alfabeti e luoghi di istruzione. Si studia come questi cambiamenti arrivarono nei libri di scuola, nei collegi e nell’esperienza delle famiglie.",
+      "modules": [
+        {
+          "title": "Umanesimo e alfabeti in circolazione",
+          "lessons": [
+            {
+              "id": "umanesimo",
+              "title": "Imparare il latino, diventare umanisti",
+              "question": "Chi aveva il tempo e i mezzi per formarsi sui classici?",
+              "description": "Vittorino da Feltre e l’esperienza intellettuale di Isotta Nogarola aprono due prospettive sulla cultura umanistica, sui suoi ambienti sociali e sulla credibilità concessa a chi vi prendeva la parola."
+            },
+            {
+              "id": "stampa",
+              "title": "L’alfabeto entra in tipografia",
+              "question": "Un libro più riproducibile rendeva più facile imparare a leggere?",
+              "description": "Abbecedari e pagine annotate permettono di seguire il rapporto tra formato, prezzo, lingua e uso del libro. Le pratiche domestiche spiegano perché le cifre della produzione dicono poco, da sole, sulla lettura."
+            },
+            {
+              "id": "tlatelolco",
+              "title": "Tlatelolco. Il latino dei maestri nahua",
+              "question": "Come poteva un collegio missionario diventare un luogo di produzione intellettuale indigena?",
+              "description": "Nel Messico coloniale gli studenti del collegio di Santa Cruz divennero anche traduttori e maestri. Le pagine del Codice fiorentino aiutano a interrogare attribuzioni, mediazioni e rapporti di forza."
+            }
+          ]
+        },
+        {
+          "title": "Educare i fedeli, organizzare l’insegnamento",
+          "lessons": [
+            {
+              "id": "riforme",
+              "title": "Riforme religiose e alfabetizzazione popolare",
+              "question": "Che cosa doveva saper fare un fedele con il catechismo?",
+              "description": "Lettura, memorizzazione e interrogazione prendono forme diverse nelle scuole confessionali europee. Un confronto tra programmi consente di distinguere l’ordine prescritto dalla sua realizzazione locale."
+            },
+            {
+              "id": "collegi",
+              "title": "La classe e l’esercizio nei collegi gesuitici",
+              "question": "Come si organizzava una competizione scolastica?",
+              "description": "La Ratio studiorum permette di ricostruire ruoli, scansioni e criteri degli esercizi retorici. I collegi diventano un caso per comprendere insieme disciplina del gruppo e promozione del singolo."
+            },
+            {
+              "id": "merici",
+              "title": "Angela Merici e l’istruzione femminile",
+              "question": "Chi poteva stabilire i fini della formazione di una ragazza?",
+              "description": "Si distinguono l’esperienza originaria della Compagnia di Sant’Orsola e i successivi sviluppi delle scuole orsoline. Regole e trasformazioni istituzionali interrogano famiglia, autonomia e vita religiosa."
+            },
+            {
+              "id": "comenio",
+              "title": "Comenio. Un mondo in una pagina",
+              "question": "Quali condizioni materiali richiede la promessa di insegnare a tutti?",
+              "description": "Una pagina dell’Orbis sensualium pictus introduce al rapporto tra cose, figure, parole e ordine del sapere. Il confronto con la Didactica magna mette alla prova la portata del progetto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rivoluzioni",
+      "title": "Infanzia, cittadinanza e sistemi scolastici",
+      "period": "Dalla fine del XVII all’inizio del XX secolo",
+      "intro": "L’educazione diventa oggetto di progetti pubblici, discussioni sull’esperienza infantile e conflitti sul lavoro. Il diritto di entrare in aula dipende anche dagli edifici, dal reddito, dal sesso, dalle gerarchie di casta e dagli ordinamenti coloniali. I capitoli italiani seguono la costruzione di una rete nazionale dentro queste tensioni.",
+      "modules": [
+        {
+          "title": "Educare la libertà, distribuire l’istruzione",
+          "lessons": [
+            {
+              "id": "locke",
+              "title": "Locke. Abitudine e giudizio del gentiluomo",
+              "question": "Quale libertà prepara una disciplina precoce delle abitudini?",
+              "description": "I Pensieri sull’educazione si leggono a partire dal destinatario, dal ruolo del precettore e dal rapporto fra ragione, esempio e autorità familiare."
+            },
+            {
+              "id": "rousseau",
+              "title": "Rousseau. La libertà preparata dal precettore",
+              "question": "Chi dispone le circostanze in cui Emilio si crede libero di scegliere?",
+              "description": "L’Émile consente di osservare l’autorità indiretta del maestro e la messa in scena dell’esperienza. L’educazione di Sofia interroga l’estensione effettiva del progetto."
+            },
+            {
+              "id": "cittadine",
+              "title": "Condorcet e Wollstonecraft. Il diritto di ragionare",
+              "question": "Chi resta escluso quando l’istruzione si proclama universale?",
+              "description": "I progetti rivoluzionari francesi e la critica di Mary Wollstonecraft collegano indipendenza del giudizio, formazione femminile e cittadinanza."
+            }
+          ]
+        },
+        {
+          "title": "Oggetti, gioco e organizzazione della lezione",
+          "lessons": [
+            {
+              "id": "pestalozzi",
+              "title": "Pestalozzi. Dall’intuizione alla parola",
+              "question": "Come può un bambino passare dall’osservazione alla conoscenza ordinata?",
+              "description": "Oggetto, numero, forma e lingua vengono letti sullo sfondo degli istituti di Pestalozzi. Si interroga il passaggio dall’esperimento educativo alla prescrizione del metodo."
+            },
+            {
+              "id": "froebel",
+              "title": "Fröbel. Che cosa si impara giocando?",
+              "question": "Quale iniziativa rimane al bambino quando l’adulto sceglie materiali e sequenze?",
+              "description": "I doni del Kindergarten permettono di osservare il rapporto tra gesto, simbolo e guida educativa. La circolazione dei giardini d’infanzia apre alla storia del lavoro delle educatrici."
+            },
+            {
+              "id": "herbart",
+              "title": "Herbart. Interesse, istruzione e carattere",
+              "question": "In quale senso una lezione può contribuire alla formazione morale?",
+              "description": "La nozione di interesse permette di ricostruire la relazione fra rappresentazioni e decisione. Si distingue la proposta di Herbart dalle successive codificazioni scolastiche dei suoi seguaci."
+            }
+          ]
+        },
+        {
+          "title": "Scuola di Stato, differenze sociali e imperi",
+          "lessons": [
+            {
+              "id": "nazione",
+              "title": "Fare scuola nell’Italia unita",
+              "question": "Che cosa occorreva affinché l’obbligo scolastico diventasse frequenza effettiva?",
+              "description": "Leggi Casati e Coppino, bilanci comunali, lavoro minorile e condizioni delle maestre permettono di ricostruire le differenze territoriali, con attenzione al Mezzogiorno."
+            },
+            {
+              "id": "tecnici",
+              "title": "La scuola del mestiere nell’Italia industriale",
+              "question": "Quale posto spettava alla cultura generale nella formazione professionale?",
+              "description": "Le scuole tecniche e le scuole d’arti e mestieri introducono ai conflitti fra mobilità sociale, bisogni delle imprese e dignità dei saperi pratici."
+            },
+            {
+              "id": "phule",
+              "title": "Savitribai e Jyotirao Phule. Scuola, genere e casta",
+              "question": "Che cosa implicava aprire una scuola per ragazze a Pune nell’India coloniale?",
+              "description": "La fondazione di scuole e gli scritti di Savitribai collocano il diritto allo studio all’incrocio fra gerarchie locali, attivismo sociale e governo coloniale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "novecento",
+      "title": "Esperienza, classe e autorità politica",
+      "period": "Dalla fine dell’Ottocento alla metà del Novecento",
+      "intro": "Negli stessi decenni si sperimentano nuovi modi di stare in classe e nuovi strumenti per governare intere popolazioni scolastiche. Il lavoro sui materiali di scuola consente di mettere a confronto proposte didattiche, ricerca psicologica e decisioni dei regimi politici.",
+      "modules": [
+        {
+          "title": "Fare esperienza a scuola",
+          "lessons": [
+            {
+              "id": "dewey",
+              "title": "Dewey. Quando un’esperienza educa?",
+              "question": "Che cosa trasforma un’attività svolta insieme in una ricerca condivisa?",
+              "description": "Le occupazioni della scuola di Chicago e il concetto di indagine permettono di collegare esperienza, continuità e vita democratica. Un’attività pratica può anche consolidare un’abitudine sterile."
+            },
+            {
+              "id": "agazzi",
+              "title": "Rosa e Carolina Agazzi. Le cose portate dai bambini",
+              "question": "Come può un oggetto di tasca diventare occasione di linguaggio e classificazione?",
+              "description": "Dalla scuola di Mompiano si ricostruiscono l’uso dei contrassegni e la raccolta degli oggetti quotidiani. Il confronto con i materiali montessoriani precisa il ruolo assegnato all’ambiente."
+            },
+            {
+              "id": "montessori",
+              "title": "Montessori. L’ambiente e il controllo dell’errore",
+              "question": "Chi verifica un’azione quando il materiale rende percepibile la difficoltà?",
+              "description": "La Casa dei bambini, i materiali sensoriali e l’osservazione dell’adulto permettono di discutere autonomia, progettazione e limiti del trasferimento del metodo."
+            },
+            {
+              "id": "pizzigoni",
+              "title": "Giuseppina Pizzigoni. L’aula si apre alla città",
+              "question": "Come si organizza un’esperienza che diventi oggetto di studio?",
+              "description": "La Rinnovata di Milano porta il metodo sperimentale nel rapporto fra spazio, osservazione e lavoro. L’analisi distingue l’iniziativa dell’allievo dalla regia dell’insegnante."
+            },
+            {
+              "id": "freinet",
+              "title": "Freinet. Scrivere per un lettore reale",
+              "question": "Chi stabilisce che un testo della classe è pronto per la stampa?",
+              "description": "Testo libero, tipografia e corrispondenza scolastica mostrano come la revisione cambi quando la pagina ha una destinazione pubblica. Si considera anche il ruolo di Élise Freinet nel lavoro cooperativo."
+            }
+          ]
+        },
+        {
+          "title": "Psicologia dello sviluppo e apprendimento",
+          "lessons": [
+            {
+              "id": "piaget",
+              "title": "Piaget. Capire il ragionamento di chi sbaglia",
+              "question": "Che cosa si può inferire dalla spiegazione che un bambino dà della propria risposta?",
+              "description": "Il colloquio clinico e i problemi di conservazione introducono alla costruzione delle operazioni. Si discute il passaggio delicato da un risultato sperimentale al suo uso in aula."
+            },
+            {
+              "id": "vygotskij",
+              "title": "Vygotskij. Risolvere un compito con un altro",
+              "question": "Che cosa distingue un aiuto che sviluppa capacità da uno che sostituisce l’allievo?",
+              "description": "Linguaggio, mediazione e zona di sviluppo prossimale ricostruiscono il rapporto fra prestazione condivisa e prestazione autonoma. Si esamina che cosa occorra osservare per documentarne il passaggio."
+            }
+          ]
+        },
+        {
+          "title": "Educazione socialista, conflitti politici e regimi",
+          "lessons": [
+            {
+              "id": "gramsci",
+              "title": "Gramsci. La scuola unitaria",
+              "question": "Come superare la divisione precoce tra chi è formato per dirigere e chi per eseguire?",
+              "description": "Nei Quaderni del carcere l’educazione degli intellettuali incontra il problema del lavoro e della cultura comune. La lettura impone di distinguere gli appunti carcerari da un programma ministeriale."
+            },
+            {
+              "id": "socialismo",
+              "title": "Krupskaja e Makarenko. Educare nel collettivo",
+              "question": "Quale autorità esercita un gruppo sui suoi membri?",
+              "description": "La scuola politecnica e l’esperienza delle colonie educative sovietiche permettono di distinguere progetti politici, istituzioni e generi documentari nel confronto fra i due autori."
+            },
+            {
+              "id": "regimi",
+              "title": "Scuola, fascismo e nazionalsocialismo",
+              "question": "Come si trasformano un libro di testo e il diritto di sedersi in aula sotto una dittatura?",
+              "description": "Manuali, organizzazioni giovanili ed esclusioni razziali permettono un confronto situato fra Italia e Germania. Si distinguono la riforma Gentile, i successivi interventi fascisti e le esperienze degli esclusi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "presente",
+      "title": "Diritti, disuguaglianze e nuovi ambienti di apprendimento",
+      "period": "Dal secondo dopoguerra al presente",
+      "intro": "Ricostruzione e decolonizzazioni aprono conflitti sulla lingua di scuola, sulla selezione e sul valore dei titoli. L’ultima parte segue la distanza tra frequentare un’aula e avere effettive possibilità d’imparare. Per i problemi aperti distingueremo le scelte di valore dalle affermazioni verificabili attraverso la ricerca.",
+      "modules": [
+        {
+          "title": "Rifondare la scuola e prendere la parola",
+          "lessons": [
+            {
+              "id": "repubblica",
+              "title": "Dalla Costituzione alla scuola media unica",
+              "question": "Che cosa cambia quando ragazzi destinati a percorsi diversi siedono nella stessa classe?",
+              "description": "Gli articoli 33 e 34 e la riforma del 1962 aprono il confronto su obbligo, selezione e cultura comune. Si ricostruisce il peso delle condizioni familiari nell’esercizio del diritto allo studio."
+            },
+            {
+              "id": "barbiana",
+              "title": "Barbiana. Chi parla nella Lettera a una professoressa?",
+              "question": "Come diventa un’accusa pubblica l’esperienza privata di una bocciatura?",
+              "description": "La scrittura collettiva degli allievi e il ruolo di don Milani permettono di analizzare statistiche, lingua e costruzione del destinatario. Il caso interroga il rapporto fra autorità del maestro e voce del gruppo."
+            },
+            {
+              "id": "cooperazione",
+              "title": "Lodi e il Movimento di Cooperazione Educativa",
+              "question": "Come si trasforma un’osservazione dei bambini in un testo condiviso?",
+              "description": "Giornali di classe, conversazioni e scritture collettive documentano la rielaborazione italiana delle tecniche cooperative. Si considerano anche il lavoro di Bruno Ciari e il ruolo delle maestre nel movimento."
+            },
+            {
+              "id": "freire",
+              "title": "Freire. Alfabetizzazione degli adulti e parola generatrice",
+              "question": "Chi sceglie le parole da cui un adulto comincia a leggere il proprio mondo?",
+              "description": "L’esperienza brasiliana permette di leggere il rapporto fra dialogo, tema generatore e azione politica. Si discute quando un educatore rischia di attribuire ai partecipanti la propria interpretazione."
+            },
+            {
+              "id": "decolonizzazione",
+              "title": "Educare dopo l’indipendenza. Il caso della Tanzania",
+              "question": "Quale società si intendeva costruire attraverso scuola, lingua e lavoro?",
+              "description": "Education for Self-Reliance di Julius Nyerere apre al confronto fra progetto di autosufficienza, istruzione rurale e attese delle famiglie per il futuro dei figli."
+            }
+          ]
+        },
+        {
+          "title": "Sviluppo, accessibilità e lingua",
+          "lessons": [
+            {
+              "id": "bruner",
+              "title": "Bruner. Rappresentare e ritornare su un problema",
+              "question": "Che cosa rende diverso il secondo incontro di un allievo con la stessa idea?",
+              "description": "La struttura delle discipline e il curricolo a spirale si confrontano con il successivo interesse per narrazione e cultura. Si torna sui rapporti fra psicologia e decisioni curricolari."
+            },
+            {
+              "id": "inclusione",
+              "title": "Dall’istituto separato alla classe comune",
+              "question": "Che cosa permette a un alunno presente in aula di partecipare al lavoro comune?",
+              "description": "Le battaglie italiane per l’integrazione, la legge 517 del 1977 e le successive elaborazioni sull’inclusione permettono di distinguere collocazione, partecipazione e apprendimento."
+            },
+            {
+              "id": "lingue",
+              "title": "Le lingue di casa e la lingua della scuola",
+              "question": "Quando una correzione facilita l’accesso a una lingua e quando svaluta chi parla?",
+              "description": "Le Dieci tesi per l’educazione linguistica democratica incontrano i repertori plurilingui delle classi. Un elaborato scolastico permette di distinguere comprensibilità, registro e conformità alla norma."
+            }
+          ]
+        },
+        {
+          "title": "Capire le decisioni scolastiche di oggi",
+          "lessons": [
+            {
+              "id": "professionali",
+              "title": "Italiano, Storia e laboratorio negli istituti professionali",
+              "question": "Quali conoscenze divengono visibili quando un compito intreccia cultura generale e mestiere?",
+              "description": "Un caso di accoglienza turistica mette a confronto scrittura professionale, uso critico delle fonti e giudizi sulla prestazione. Si riprende la lunga storia della separazione fra studio e lavoro."
+            },
+            {
+              "id": "valutazione",
+              "title": "Voto, giudizio e restituzione",
+              "question": "Quale evidenza consente di dire che uno studente è progredito?",
+              "description": "Una medesima produzione viene letta secondo scopi diversi, dalla certificazione all’orientamento della revisione. Si distinguono attendibilità della misura, validità dell’interpretazione e conseguenze della scelta."
+            },
+            {
+              "id": "media",
+              "title": "Dal sussidio audiovisivo alla piattaforma",
+              "question": "Che cosa cambia quando il mezzo di insegnamento registra anche le azioni di chi impara?",
+              "description": "La televisione educativa e gli ambienti digitali consentono di confrontare pubblico, tempi, interazione e possibilità di osservare il lavoro svolto."
+            },
+            {
+              "id": "ia",
+              "title": "Scrivere, studiare e giudicare con l’intelligenza artificiale",
+              "question": "Quali osservazioni permettono di attribuire allo studente un apprendimento in un compito assistito?",
+              "description": "Due produzioni della stessa classe aprono una ricerca su progettazione del compito, provenienza delle affermazioni e trasferimento a una prova nuova. Risultati di ricerca e scelte del docente hanno pesi distinti."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "title": "Storia dell’errore",
+      "description": "Da una traccia corretta nell’argilla al controllo incorporato in un materiale e al colloquio sul ragionamento. Per ogni caso chiediti chi rileva lo scarto, rispetto a quale attesa e con quali conseguenze per l’allievo.",
+      "lessonIds": [
+        "mesopotamia",
+        "roma",
+        "montessori",
+        "piaget",
+        "valutazione"
+      ]
+    },
+    {
+      "title": "Libertà e disciplina",
+      "description": "Segui le scelte che l’adulto lascia al giovane e quelle che prepara al suo posto. Metti alla prova l’idea di autonomia davanti al governo del collegio, del precettore, del gruppo e dell’ambiente.",
+      "lessonIds": [
+        "polis",
+        "collegi",
+        "rousseau",
+        "montessori",
+        "socialismo",
+        "barbiana"
+      ]
+    },
+    {
+      "title": "Memoria e comprensione",
+      "description": "Una recitazione esatta, una disputa e una lezione ripresa a distanza chiedono prestazioni diverse. Cerca ogni volta una prova che autorizzi a passare dalla riproduzione del sapere al suo uso in una situazione nuova.",
+      "lessonIds": [
+        "india",
+        "confucio",
+        "universita",
+        "comenio",
+        "piaget",
+        "bruner",
+        "ia"
+      ]
+    },
+    {
+      "title": "Educazione e lavoro",
+      "description": "Dallo scriba all’allievo di un istituto professionale, chiediti a chi serve la competenza acquisita e chi ne decide il valore. Confronta il lavoro come destinazione sociale, come metodo di studio e come attività da comprendere.",
+      "lessonIds": [
+        "egitto",
+        "bottega",
+        "tecnici",
+        "dewey",
+        "gramsci",
+        "decolonizzazione",
+        "professionali"
+      ]
+    },
+    {
+      "title": "Lingua e potere",
+      "description": "Segui chi ha il diritto di tradurre, correggere e scrivere per un pubblico. Ricostruisci che cosa accade alle parole della famiglia quando la scuola richiede una varietà più prestigiosa.",
+      "lessonIds": [
+        "geniza",
+        "traduzioni",
+        "tlatelolco",
+        "barbiana",
+        "freire",
+        "lingue"
+      ]
+    },
+    {
+      "title": "Accesso al sapere",
+      "description": "Segui il percorso di chi avrebbe voluto studiare. A ogni tappa identifica una porta concreta, il prezzo dei libri, un requisito di sesso o di casta, una scelta ordinamentale o una barriera nella classe stessa.",
+      "lessonIds": [
+        "universita",
+        "umanesimo",
+        "merici",
+        "cittadine",
+        "phule",
+        "repubblica",
+        "inclusione"
+      ]
+    },
+    {
+      "title": "Valutazione e selezione",
+      "description": "Confronta una prova che apre l’accesso a un ufficio, una gara fra compagni, una bocciatura e una restituzione formativa. Osserva chi giudica, che cosa viene misurato e quali opportunità dipendono dal risultato.",
+      "lessonIds": [
+        "keju",
+        "collegi",
+        "nazione",
+        "barbiana",
+        "valutazione",
+        "ia"
+      ]
+    }
+  ]
+}
