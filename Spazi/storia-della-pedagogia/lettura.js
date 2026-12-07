@@ -23,3 +23,10 @@ window.addEventListener('beforeprint', () => {
 window.addEventListener('afterprint', () => {
   closedBeforePrint.forEach(element => { element.open = false; });
 });
+
+function openTheme() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target?.matches('details.theme')) target.open = true;
+}
+window.addEventListener('hashchange', openTheme);
+openTheme();
