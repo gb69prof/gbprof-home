@@ -1,0 +1,50 @@
+:root {
+  color-scheme: light;
+  --paper: #fcf8ee;
+  --ink: #172f49;
+  --red: #943322;
+  --rule: #cec6b6;
+  --sans: "Instrument Sans", "Segoe UI", Arial, sans-serif;
+  --serif: "Source Serif 4", Georgia, serif;
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.1rem/1.65 var(--sans) }
+a { color: inherit; text-underline-offset: .2em }
+a:focus-visible, button:focus-visible, summary:focus-visible, textarea:focus-visible, input:focus-visible { outline: 3px solid #a93d1c; outline-offset: 3px }
+header, footer, main { width: min(1120px, 91vw); margin: auto }
+header, footer { padding: 1.15rem 0; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--ink); font-size: .95rem }
+header strong { font: bold 1.45rem var(--serif) }
+footer { margin-top: 4rem; border-top: 1px solid var(--ink); border-bottom: none; flex-wrap: wrap }
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem,4vw,4rem); align-items: center; padding: 3rem 0 }
+.hero img { width: 100%; height: auto; display: block; border-radius: 2px }
+h1,h2,h3,blockquote { font-family: var(--serif); font-weight: normal; line-height: 1.13; text-wrap: pretty }
+h1 { font-size: clamp(2.6rem,6.1vw,5.8rem); margin: .25em 0; letter-spacing: -.048em }
+h1 em { color: var(--red) }
+h2 { font-size: clamp(1.7rem,3vw,2.4rem); margin: 1.2em 0 .55em }
+h3 { font-size: 1.5rem }
+.hero p, .deck { max-width: 46ch }
+.list { display: grid; grid-template-columns: repeat(2,1fr); column-gap: 2.5rem }
+.card { display: block; position: relative; padding: 1.25rem 2rem 1.4rem 0; border-top: 1px solid var(--rule); text-decoration: none }
+.card strong { font: normal clamp(1.35rem,2.5vw,1.9rem)/1.22 var(--serif); display: block }
+.card:hover strong { text-decoration: underline }
+.card::after { content: '→'; position: absolute; right: .15rem; top: 40%; color: var(--red) }
+.topic { display: block; font-size: .8rem; font-weight: 700; color: var(--red); letter-spacing: .04em; margin-bottom: .35rem }
+.reading { max-width: 790px; padding-top: 2.5rem }
+.reading h1 { font-size: clamp(2.5rem,5vw,4.2rem) }
+blockquote { border-left: 4px solid var(--red); padding: .6rem 1.2rem; margin: 1.6rem 0; font-size: clamp(1.45rem,3.8vw,2.05rem); line-height: 1.35; color: var(--red) }
+.go { display: flex; flex-wrap:wrap; gap: .75rem 1.5rem; font-size: .95rem }
+.source { font-size: .94rem; border-top: 1px solid var(--rule); padding-top: .8rem }
+.writing { background: #f0e9d8; padding: clamp(1.1rem,3vw,2rem); margin: 2.5rem 0 }
+.writing h2 { margin-top: 0 }
+textarea { width: 100%; padding: .8rem; font: inherit; border: 1px solid #8e887b; background: #fffdf7; border-radius: 4px; min-height: 7rem; resize: vertical }
+summary { cursor: pointer; font-weight: 650; padding: .6rem 0 }
+fieldset { margin: 1.2rem 0; padding: .7rem 1rem 1rem; border: 1px solid var(--rule); min-width: 0 }
+legend { padding: 0 .35rem; font-weight: 650; max-width: 100% }
+label.option { display: flex; align-items: baseline; gap: .7rem; padding: .5rem; cursor: pointer }
+label.option:has(input:checked) { background: #e6ebeb }
+input { accent-color: var(--ink) }
+button { font: 650 1rem var(--sans); background: var(--ink); color: white; padding: .85rem 1.2rem; border: 0; border-radius: 4px; cursor: pointer }
+.feedback { background: #ede6d7; padding: .75rem 1rem; margin: .5rem 0 0 }
+.result { font-weight: bold }
+[hidden] { display:none !important }
+@media(max-width: 680px) { .hero,.list { grid-template-columns: 1fr } .hero { gap: .7rem; padding: 1.5rem 0 .6rem } .hero img { max-height: 15rem; object-fit: cover } header { font-size: .88rem } }
