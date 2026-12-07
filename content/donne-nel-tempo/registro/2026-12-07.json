@@ -1,0 +1,67 @@
+{
+  "data": "2026-12-07",
+  "nuove": [
+    "artemisia-i-di-alicarnasso",
+    "aspasia-di-mileto",
+    "cinisca-di-sparta",
+    "fanostrate",
+    "neera"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Redatte le cinque biografie di priorità 11–15. Ricostruite le azioni di Artemisia nei due consigli di Serse, la vita di Aspasia ad Atene, le vittorie della scuderia di Cinisca, le tracce del lavoro di Fanostrate e le vicende di Neera secondo il suo accusatore.",
+    "Collegati i 32 paragrafi biografici ai relativi documenti e studi. Tutte le schede distinguono la voce della protagonista da quanto le attribuiscono gli altri."
+  ],
+  "errori": [
+    "Il PDF di Lockwood su PhilArchive ha risposto HTTP 403 al controllo automatico. Il riferimento pubblico rimanda all’articolo definitivo (2023) tramite DOI. Anche il deposito di Cardiff ha limitato il controllo automatico del PDF di Totelin (HTTP 403). Testo e metadati sono stati riscontrati attraverso la copia indicizzata e il DOI 10.19272/202010501010.",
+    "Il lanciatore Chromium di sistema rimanda a un eseguibile assente. Collaudo locale ripetuto con Chromium headless 138 e concluso con successo."
+  ],
+  "verifiche": [
+    "Controllati il ramo principale, le precedenti ricevute, la pagina pubblica e l’assenza di un lotto o di una PR già aperti per il 7 dicembre.",
+    "Confrontati il dipinto di Kaulbach con il catalogo del Parlamento bavarese, l’erma romana di Aspasia (inv. 272) con gli studi che ne discutono l’attribuzione e il frammento della dedica di Cinisca con l’edizione epigrafica.",
+    "Identificati la stele ateniese di Fanostrate (NM 993) e, per Neera, la pagina 517 della stampa greco-latina conservata a Basilea (UBH Rd 181).",
+    "Eseguiti build e check, cinque prove di ripresa e i test di navigazione a 390, 768 e 1440 pixel e senza JavaScript. Controllati i rimandi delle cinque pagine e le dieci immagini WebP."
+  ],
+  "da_fare": [
+    "Prossime figure del nucleo fondativo: Olimpiade d’Epiro, Ipparchia di Maronea, Cleopatra VII, Cornelia, madre dei Gracchi, Ortensia.",
+    "Cinisca: il numero d’inventario museale resta da documentare. Restano utilizzabili la segnatura epigrafica e la fotografia della base.",
+    "Prossima revisione periodica delle schede edite entro il 13 dicembre 2026. Riprendere anche le ricerche iconografiche aperte per Gorgo e Fu Hao."
+  ],
+  "iconografie": [
+    {
+      "id": "artemisia-i-di-alicarnasso",
+      "tipo": "Raffigurazione postuma · XIX secolo",
+      "collezione_o_edizione": "https://www.bayern.landtag.de/en/maximilianeum/saele/raeume/der-senatssaal/",
+      "riproduzione": "https://commons.wikimedia.org/wiki/File:Artemisia_at_the_Battle_of_Salamis.jpg",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "aspasia-di-mileto",
+      "tipo": "Ritratto postumo, identificazione discussa",
+      "collezione_o_edizione": "https://www.treccani.it/enciclopedia/aspasia_(Enciclopedia-dell%27-Arte-Antica)/",
+      "riproduzione": "https://commons.wikimedia.org/wiki/File:Aspasie_Pio-Clementino_Inv272.jpg",
+      "diritti": "https://commons.wikimedia.org/wiki/File:Aspasie_Pio-Clementino_Inv272.jpg"
+    },
+    {
+      "id": "cinisca-di-sparta",
+      "tipo": "Documento epigrafico coevo",
+      "collezione_o_edizione": "https://fdz.bib.uni-mannheim.de/cynisca/items/show/134",
+      "riproduzione": "https://commons.wikimedia.org/wiki/File:Statue_base_of_Kyniska_(close_up_of_inscription),_Museum_of_the_Olympic_Games_in_Antiquity,_Ancient_Olympia.jpg",
+      "diritti": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "fanostrate",
+      "tipo": "Raffigurazione funeraria coeva, riprodotta in un disegno del 1893",
+      "collezione_o_edizione": "https://www.athenian-democracy.gr/en/homepage-2/%CE%B5%CE%B9%CE%BA-26-%CE%B3-993-_nak2513f-%CF%83-%CE%BC%CE%B1%CF%85%CF%81%CE%BF%CE%BC%CE%AC%CF%84%CE%B7%CF%82-3/",
+      "riproduzione": "https://digi.ub.uni-heidelberg.de/diglitData/image/conze1893a/4/084.jpg",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "neera",
+      "tipo": "Documento testuale postumo",
+      "collezione_o_edizione": "https://doi.org/10.3931/e-rara-143980",
+      "riproduzione": "https://www.e-rara.ch/download/pdf/31370215.pdf#page=2",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ]
+}
