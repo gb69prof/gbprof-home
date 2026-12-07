@@ -1,0 +1,179 @@
+{
+  "id": "fanostrate",
+  "varianti": [
+    "Phanostrate",
+    "Φανοστράτη"
+  ],
+  "anno_ordinamento": -350,
+  "ambito": "Medicina e assistenza al parto",
+  "cronologia": "Metà del IV secolo a.C. circa",
+  "luogo": "Attica, Grecia. La stele proviene da Menidi, l’antica Acarne.",
+  "sommario": "Sulla tomba di Fanostrate, tra i nomi di due donne e le figure di quattro bambini, si leggono due mestieri. La donna seduta sulla destra era insieme levatrice e medico.",
+  "documento": "Due versi incisi sotto la stretta di mano tra Fanostrate e Antifile",
+  "domanda": "Se sulla stele fossero rimaste soltanto le figure, come avremmo interpretato la presenza dei bambini? Quali parole cambiano la nostra lettura?",
+  "revisione": "2026-12-07",
+  "fonti": [
+    {
+      "id": "stele",
+      "tipo": "Documentaria",
+      "riferimento": "Attic Inscriptions Online, epitaffio di Fanostrate, IG II² 6873 = CEG 2, 569. Testo greco, traduzione e commento di Stephen Lambert e Laurence Totelin.",
+      "url": "https://www.atticinscriptions.com/inscription/Samama/2",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "museo",
+      "tipo": "Documentaria",
+      "riferimento": "Museo Archeologico Nazionale di Atene, mostra Athenian Democracy, scheda della stele di Fanostrate con fotografia, inv. Γ 993.",
+      "url": "https://www.athenian-democracy.gr/en/homepage-2/%CE%B5%CE%B9%CE%BA-26-%CE%B3-993-_nak2513f-%CF%83-%CE%BC%CE%B1%CF%85%CF%81%CE%BF%CE%BC%CE%AC%CF%84%CE%B7%CF%82-3/",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "totelin",
+      "tipo": "Studio",
+      "riferimento": "Laurence Totelin, Do No Harm: Phanostrate’s Midwifery Practice, Technai 11, pp. 129–143, DOI 10.19272/202010501010. Testo dell’autrice depositato a Cardiff.",
+      "url": "https://orca.cardiff.ac.uk/id/eprint/134799/1/Do%20no%20harm.pdf",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "dasen",
+      "tipo": "Studio",
+      "riferimento": "Véronique Dasen, L’ars medica au féminin, Eugesta 6 (2016), specialmente § 1.2 e fig. 1. DOI 10.54563/eugesta.624.",
+      "url": "https://www.peren-revues.fr/eugesta/624",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "dedica",
+      "tipo": "Controversa",
+      "riferimento": "Attic Inscriptions Online, dedica su base di statua, IG II³ 4, 700 = CEG 2, 772. Traduzione e commento di Stephen Lambert. Identificazione proposta.",
+      "url": "https://www.atticinscriptions.com/inscription/CEG2/772",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "conze",
+      "tipo": "Documentaria",
+      "riferimento": "Alexander Conze (a cura di), Die attischen Grabreliefs I, Berlino, 1893, tav. LXXXIV, n. 340. Esemplare della Universitätsbibliothek Heidelberg, scansione 0085.",
+      "url": "https://doi.org/10.11588/diglit.754#0085",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "heidelberg",
+      "tipo": "Documentaria",
+      "riferimento": "Universitätsbibliothek Heidelberg, manifesto IIIF di Die attischen Grabreliefs I, tavole. Il campo license indica il Public Domain Mark 1.0.",
+      "url": "https://digi.ub.uni-heidelberg.de/diglit/iiif/conze1893a/manifest.json",
+      "consultata": "2026-12-07"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Fanostrate esercitò nell’Attica del IV secolo a.C. La sua stele è tra le più antiche testimonianze greche che chiamano per nome una donna e le attribuiscono insieme i titoli di levatrice e medico. La metà del secolo è la datazione approssimativa del monumento.",
+      "fonti": [
+        "stele",
+        "totelin"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "A Menidi, nell’Attica settentrionale, fu ritrovata una stele di marmo con il nome di una donna e il ricordo del suo lavoro. Nel IV secolo a.C. quel luogo apparteneva ad Acarne, uno dei demi, le comunità locali in cui si articolava il territorio di Atene. Il nome di Fanostrate compare anche nella parte alta del monumento, accanto a un riferimento a Melite, un altro demo, questa volta dentro la città. Il nome dell’uomo di Melite è perduto. Poteva essere suo padre o suo marito. Sarebbe allettante seguire Fanostrate dalla casa di origine a una nuova famiglia ad Acarne, ma una pietra ritrovata in un luogo e un nome di luogo inciso su quella pietra non bastano a documentare il viaggio.\n\nQuello che sappiamo del suo lavoro viene da due parole che chi preparò il monumento volle incidere una accanto all’altra. La prima, maia, la presenta come levatrice, una persona alla quale altre donne si affidavano al momento del parto. La seconda, iatros, è la stessa parola che i Greci usavano per un medico uomo. Il lettore antico incontrava entrambi i titoli prima ancora del nome della defunta. Possiamo dunque attribuirle una competenza medica riconosciuta da chi la commemorò. Restano aperte domande concrete: da chi aveva imparato, quali disturbi curava, se visitava anche uomini, come veniva ricompensata.\n\nUna scoperta epigrafica apre uno spiraglio su una possibile paziente. Sul versante meridionale dell’Acropoli di Atene sorgeva il santuario di Asclepio, il dio al quale ci si rivolgeva per ottenere la guarigione. Da lì proviene una base per statua, databile anch’essa alla metà del IV secolo. Vi si leggono i nomi di Fanostrate, di un dedicante chiamato Delofane e di una donna chiamata Lisimache. Secondo la ricostruzione proposta dagli editori, la famiglia di Lisimache potrebbe avere dedicato una statua della nostra levatrice per ricordare delle cure ricevute, rendendo grazie al dio. Il testo è frammentario. L’identità fra le due Fanostrate è plausibile, così come un problema di natura ginecologica. La diagnosi, il trattamento e perfino le parole complete della dedica ci sfuggono.\n\nAl momento di ricordarla sulla tomba, chi commissionò il rilievo scelse un gesto di relazione fra due adulte. Fanostrate è seduta, Antifile in piedi davanti a lei. Si stringono la destra. Le figure più piccole occupano anche spazi che un primo sguardo può trascurare: un neonato è sotto la sedia, una bambina tocca la veste di Antifile. Sono quattro bambini in tutto. Per chi conosceva il mestiere della defunta, la loro presenza poteva evocare le nascite a cui aveva assistito. Antifile ebbe un posto abbastanza importante nel suo ricordo da comparire con il proprio nome. Il genere del monumento e la stretta di mano non permettono di stabilire se le due fossero parenti, colleghe o unite da un rapporto di cura.\n\nDi Fanostrate non conosciamo l’età alla morte. Conosciamo invece il giudizio che qualcuno volle rendere pubblico sulla sua vita. Nei due versi ai piedi del rilievo, l’elogio insiste sul dolore che la donna non procurò a nessuno e sul desiderio di riaverla suscitato dalla sua scomparsa. Letto sulla tomba di chi assisteva ai parti, il riferimento al dolore poteva toccare un ricordo preciso in chi passava. Poteva anche dire, nel linguaggio comune, che la sua presenza non aveva ferito chi le stava vicino. La pietra custodisce questa reputazione e conserva un nome che altrimenti sarebbe quasi scomparso dalla storia della medicina greca.",
+      "fonti": [
+        "stele",
+        "museo",
+        "totelin",
+        "dasen",
+        "dedica"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "stele",
+          "museo"
+        ],
+        [
+          "stele",
+          "totelin",
+          "dasen"
+        ],
+        [
+          "dedica",
+          "totelin"
+        ],
+        [
+          "stele",
+          "totelin",
+          "dasen"
+        ],
+        [
+          "stele",
+          "totelin"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Quando Platone, nel Teeteto, fa paragonare a Socrate il proprio modo di interrogare all’arte di sua madre, indica per nome la levatrice Fenarete. È un esempio di quanto quel mestiere potesse risultare riconoscibile ad Atene. Il dialogo adopera il parto per spiegare come nasce un’idea. La tomba di Fanostrate ci restituisce il punto di vista diverso di chi volle ricordare una donna proprio attraverso il lavoro che aveva svolto.",
+      "fonti": [
+        "stele",
+        "dasen"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Sulla stele si distinguono tre scritte. La prima, lacunosa, lega Fanostrate a un uomo di Melite. La seconda assegna un nome alle due figure adulte del rilievo. La terza, incisa sotto la scena, è un epigramma di due esametri. La base votiva conservata al Museo Epigrafico di Atene (EM 9007) è un oggetto distinto: il nome inciso vi era stato letto al maschile, Fanostrato. La lettura al femminile ha reso possibile il confronto con la stele.",
+      "fonti": [
+        "stele",
+        "dedica",
+        "totelin"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Qui giace Fanostrate, levatrice e medico» (traduzione nostra dal greco). Il verbo è alla terza persona. La defunta viene indicata a chi passa davanti alla tomba. L’elogio che segue ci fa ascoltare il giudizio espresso da chi la commemorò. Nessuna delle iscrizioni conserva una frase che Fanostrate abbia scritto o pronunciato in prima persona.",
+      "fonti": [
+        "stele",
+        "dedica"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il mantello e il sedile richiamano il modo in cui le stele ateniesi rappresentavano donne rispettabili. Da qui l’ipotesi frequente che Fanostrate fosse una donna libera. Il ritratto funerario esprime però anche aspirazioni sociali e l’iscrizione danneggiata lascia aperto lo stato giuridico. Analogamente, il confronto fra l’elogio della sua delicatezza e i testi della raccolta ippocratica illumina un tema comune ai curanti. Una sua appartenenza a una scuola o un suo giuramento personale restano indimostrati.",
+      "fonti": [
+        "stele",
+        "totelin"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il rilievo antico identifica Fanostrate con il nome inciso sopra la figura seduta a destra. È un’immagine funeraria coeva che ne conserva la posizione nella scena. La somiglianza dei lineamenti con la donna in vita rimane ignota. Il disegno archeologico qui riprodotto documenta la stele ateniese come fu pubblicata nel 1893. La scheda del museo permette di confrontarlo con la fotografia del marmo.",
+      "fonti": [
+        "museo",
+        "stele",
+        "conze",
+        "heidelberg"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Tradurre con precisione i mestieri cambia la storia che possiamo scrivere. Véronique Dasen ha documentato come, in età moderna, alcune denominazioni antiche di donne medico siano state rese con parole come «infermiera», restringendone il significato. Nel caso di Fanostrate basta tornare alla riga sul marmo: chi le dedicò i versi giudicò necessario nominare due competenze.",
+      "fonti": [
+        "stele",
+        "dasen"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione funeraria coeva, riprodotta in un disegno del 1893",
+    "titolo": "Fanostrate porge la mano ad Antifile",
+    "provenienza": "Stele di marmo da Menidi (antica Acarne), metà del IV secolo a.C. circa. Atene, Museo Archeologico Nazionale, inv. Γ 993.",
+    "lettura": "La donna seduta a destra è identificata dall’iscrizione. Il disegno ottocentesco riproduce il rilievo sulla stele. La testimonianza riguarda il modo in cui Fanostrate fu commemorata. La fedeltà dei tratti al suo aspetto è sconosciuta.",
+    "alt": "Disegno della stele con Fanostrate seduta a destra, Antifile in piedi a sinistra e quattro bambini intorno a loro.",
+    "file": "volto-fanostrate.webp",
+    "miniatura": "miniatura-fanostrate.webp",
+    "fonte": "museo",
+    "originale": "https://digi.ub.uni-heidelberg.de/diglitData/image/conze1893a/4/084.jpg",
+    "credito": "Alexander Conze (a cura di), Die attischen Grabreliefs I, Berlino 1893, tav. LXXXIV, n. 340. Scansione della Universitätsbibliothek Heidelberg.",
+    "credito_url": "https://digi.ub.uni-heidelberg.de/diglit/iiif/conze1893a/manifest.json",
+    "licenza": "Pubblico dominio (Public Domain Mark 1.0)",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Ritaglio della figura 340 dalla tavola, dettaglio della scena per la miniatura e conversione in WebP.",
+    "verificata": "2026-12-07"
+  }
+}

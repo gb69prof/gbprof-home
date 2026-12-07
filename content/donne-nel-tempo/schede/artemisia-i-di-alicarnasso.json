@@ -1,0 +1,232 @@
+{
+  "id": "artemisia-i-di-alicarnasso",
+  "varianti": [
+    "Artemisia di Caria",
+    "Artemisia di Alicarnasso",
+    "Ἀρτεμισία"
+  ],
+  "anno_ordinamento": -480,
+  "ambito": "Governo, comando navale e consiglio politico",
+  "cronologia": "Attestata nel 480 a.C.",
+  "luogo": "Alicarnasso e le isole della Caria, Eubea, Salamina, Efeso",
+  "sommario": "Alla testa di cinque navi, la sovrana di Alicarnasso partecipò alla spedizione di Serse in Grecia. Prima di Salamina sconsigliò al re di combattere. Dopo la sconfitta Serse tornò a consultarla.",
+  "documento": "I due consigli a Serse nelle Storie di Erodoto, libro VIII",
+  "domanda": "Che cosa credono di avere visto il comandante ateniese e gli uomini di Serse quando affonda la nave di Calinda? Quale dubbio conserva invece Erodoto?",
+  "revisione": "2026-12-07",
+  "fonti": [
+    {
+      "id": "erodoto",
+      "tipo": "Letteraria",
+      "riferimento": "Erodoto, Storie VII, 99 e VIII, 68–69, 87–88. Testi raccolti in Artemisia at Salamis, Fordham University, Ancient History Sourcebook, traduzione inglese di George Rawlinson.",
+      "url": "https://sourcebooks.fordham.edu/ancient/480artemisia.asp",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "iranica",
+      "tipo": "Studio",
+      "riferimento": "Rüdiger Schmitt, «Artemisia», Encyclopædia Iranica, 2000, aggiornamento 2018. Ricostruzione del dominio e della spedizione, discussione delle tradizioni successive.",
+      "url": "https://www.iranicaonline.org/articles/artemisia-queen-of-caria-see-caria-achaemenid-province/",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "lockwood",
+      "tipo": "Studio",
+      "riferimento": "Thornton C. Lockwood, Artemisia of Halicarnassus: Herodotus’ Excellent Counsel, Classical World 116/2 (2023), pp. 147–172. Analisi dei due discorsi e del contesto greco-cario.",
+      "url": "https://doi.org/10.1353/clw.2023.0001",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "calinda",
+      "tipo": "Letteraria",
+      "riferimento": "Erodoto, Storie VIII, 87. La nave di Damasitimo e gli interrogativi sulle intenzioni di Artemisia. Traduzione inglese di G. C. Macaulay.",
+      "url": "https://lexundria.com/hdt/8.87/mcly",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "serse",
+      "tipo": "Letteraria",
+      "riferimento": "Erodoto, Storie VIII, 88. L’interpretazione dei testimoni e di Serse. Traduzione inglese di G. C. Macaulay.",
+      "url": "https://lexundria.com/hdt/8.88/mcly",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "ateniesi",
+      "tipo": "Letteraria",
+      "riferimento": "Erodoto, Storie VIII, 93. Aminia di Pallene e la ricompensa ateniese. Traduzione inglese di G. C. Macaulay.",
+      "url": "https://lexundria.com/hdt/8.93/mcly",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "ritorno",
+      "tipo": "Letteraria",
+      "riferimento": "Erodoto, Storie VIII, 102. Artemisia spiega a Serse perché può lasciare la Grecia. Traduzione inglese di G. C. Macaulay.",
+      "url": "https://lexundria.com/hdt/8.102/mcly",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "efeso",
+      "tipo": "Letteraria",
+      "riferimento": "Erodoto, Storie VIII, 103. La decisione di Serse e l’incarico di accompagnarne i figli a Efeso. Traduzione inglese di G. C. Macaulay.",
+      "url": "https://lexundria.com/hdt/8.103/mcly",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "portico",
+      "tipo": "Letteraria",
+      "riferimento": "Pausania, Periegesi della Grecia III, 11, 3. Il portico persiano nell’agorà di Sparta. Traduzione inglese di W. H. S. Jones, Theoi Classical Texts Library.",
+      "url": "https://ftp.theoi.com/Text/Pausanias3A.html",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "opera",
+      "tipo": "Documentaria",
+      "riferimento": "Bayerischer Landtag, Der Senatssaal. Wilhelm von Kaulbach, Die Seeschlacht bei Salamis, olio su tela, 560 × 980 cm, Maximilianeum, Monaco di Baviera.",
+      "url": "https://www.bayern.landtag.de/en/maximilianeum/saele/raeume/der-senatssaal/",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "schulze",
+      "tipo": "Studio",
+      "riferimento": "Harald Schulze, Wilhelm von Kaulbach. Aus W. von Kaulbach. Nachlass, Winckelmann Akademie für Kunstgeschichte München, n. 67, 2025, pp. 29–30. Identificazione di Artemisia nella tela monumentale.",
+      "url": "https://www.winckelmann-akademie.de/wp-content/uploads/Kaulbach_Zeichnungen_aus_dem_Nachlass.pdf#page=29",
+      "consultata": "2026-12-07"
+    },
+    {
+      "id": "riproduzione",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Artemisia at the Battle of Salamis, particolare digitale del dipinto di Kaulbach. Scheda della riproduzione, file di origine e condizioni di riuso.",
+      "url": "https://commons.wikimedia.org/wiki/File:Artemisia_at_the_Battle_of_Salamis.jpg",
+      "consultata": "2026-12-07"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Sovrana di Alicarnasso sotto l’autorità del re di Persia, Artemisia compare per nome nell’elenco dei comandanti di Serse. Il numero I distingue la figlia di Ligdami dall’omonima legata al Mausoleo di Alicarnasso un secolo più tardi.",
+      "fonti": [
+        "erodoto",
+        "iranica"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Nel 480 a.C., mentre Serse raccoglieva le forze per invadere la Grecia, arrivarono anche cinque navi da un piccolo dominio della costa anatolica. Le comandava Artemisia. Governava Alicarnasso, l’odierna Bodrum, e le isole di Cos, Nisiro e Calimno. Era figlia di Ligdami, originario di Alicarnasso, e di una donna cretese di cui ignoriamo il nome. La città era cresciuta dall’incontro fra coloni greci e abitanti della Caria ed era ormai compresa nell’impero persiano. Fu così che navi provenienti da città di cultura greca presero parte alla spedizione del Gran Re contro altre città greche.\n\nArtemisia aveva assunto il potere alla morte del marito, del quale Erodoto tace il nome. Aveva un figlio, chiamato Pisindeli in una tradizione più tarda. Queste poche indicazioni permettono di intravedere la continuità di una casa regnante. Restano sconosciuti l’anno dell’ascesa al governo e gli accordi che le permisero di conservarlo. Quando compare nella flotta, la sua autorità è già riconosciuta. Erodoto le attribuisce una scelta personale precisa, quella di partecipare alla spedizione pur potendo restare a casa. Nel suo giudizio, solo le navi della città fenicia di Sidone godevano di maggior prestigio delle cinque triremi portate da Artemisia.\n\nUn primo indizio della sua esperienza in mare viene dalle parole che Erodoto le attribuisce prima di Salamina. Al consiglio ricorda di aver già combattuto al largo dell’Eubea. Adesso i Persiani hanno raggiunto Atene e il re vuole sapere se convenga affrontare la flotta greca. Mardonio interroga a turno i comandanti alleati. Artemisia è la sola a esprimere un parere contrario. Nel discorso invita il sovrano a considerare ciò che ha già ottenuto e la diversa situazione dei suoi avversari. Se l’esercito persiano avesse proseguito verso il Peloponneso, prevede, molte città greche avrebbero richiamato le navi a difesa delle loro case. L’intesa che teneva insieme la flotta avversaria poteva venir meno anche senza una battaglia.\n\nI presenti, racconta Erodoto, cercarono di indovinare quanto sarebbe costato ad Artemisia aver parlato con tanta libertà. I suoi amici temevano per lei, i suoi rivali speravano in un castigo. Serse lodò il suo parere, poi seguì quello della maggioranza. Artemisia prese dunque parte proprio allo scontro che aveva sconsigliato. A Salamina, mentre la flotta del re subiva la sconfitta, una nave ateniese la inseguì. Davanti a lei si trovava un’imbarcazione alleata con a bordo Damasitimo, re di Calinda, un’altra città della Caria. La nave di Artemisia la colpì e la affondò. Erodoto ha sentito parlare di un dissidio precedente fra i due sovrani. Lascia aperto se Artemisia avesse scelto proprio quel bersaglio o se la nave si fosse trovata sulla sua strada.\n\nIn quel momento almeno due persone si fecero un’idea opposta di ciò che era accaduto. Il comandante ateniese, che Erodoto identifica con Aminia di Pallene, vide affondare un’unità persiana e lasciò andare Artemisia, credendola dalla propria parte o passata ai Greci. Fra coloro che osservavano lo scontro accanto a Serse, qualcuno riconobbe l’insegna di Artemisia e scambiò per greca la nave colpita. Il re ebbe così una ragione in più per ammirare la sua alleata. Dei marinai di Calinda, scrive Erodoto, nessuno sopravvisse per raccontare al re chi li avesse affondati. Alla fama di Artemisia contribuirono anche quelle voci perdute.\n\nDopo la sconfitta, Serse la consultò di nuovo. Mardonio si era offerto di proseguire la guerra con un esercito scelto. Nel racconto di Erodoto, Artemisia invita il re a domandarsi su chi ricadranno il merito di una vittoria e il peso di un fallimento. Un successo di Mardonio resterà un successo del suo sovrano. Una sconfitta del generale, invece, lascerà il re al sicuro. Questa volta Serse seguì il consiglio. Lo storico aggiunge che, a suo giudizio, il re desiderava già tornare in Asia. Resta dunque aperta la questione di quanto il consiglio di Artemisia avesse pesato nella decisione. Prima di partire, Serse affidò ad Artemisia alcuni dei propri figli perché li accompagnasse a Efeso. È l’ultimo incarico che le fonti permettono di seguire. Ignoriamo quando finì il suo governo e quando morì.\n\nIl suo nome continuò a essere ricordato anche dalla parte di chi l’aveva combattuta. Nel II secolo d.C., descrivendo l’agorà di Sparta, il viaggiatore Pausania segnalò una figura di Artemisia nel portico detto persiano, che gli Spartani avevano costruito con il bottino di guerra e poi rimaneggiato. La chiamò figlia di Ligdami e regina di Alicarnasso. Questa indicazione consente di distinguerla anche a distanza di secoli dall’altra Artemisia di Caria, sorella e moglie di Mausolo, vissuta nel IV secolo a.C.",
+      "fonti": [
+        "erodoto",
+        "iranica",
+        "lockwood",
+        "calinda",
+        "serse",
+        "ateniesi",
+        "ritorno",
+        "efeso",
+        "portico"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "erodoto",
+          "iranica",
+          "lockwood"
+        ],
+        [
+          "erodoto",
+          "iranica"
+        ],
+        [
+          "erodoto",
+          "lockwood"
+        ],
+        [
+          "erodoto",
+          "calinda"
+        ],
+        [
+          "calinda",
+          "serse",
+          "ateniesi"
+        ],
+        [
+          "ritorno",
+          "efeso",
+          "iranica"
+        ],
+        [
+          "portico",
+          "iranica"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nell’Egeo del V secolo a.C. la lingua di una città e la sua appartenenza politica potevano indicare direzioni diverse. Alicarnasso rivendicava un’origine dorica e faceva parte del sistema di potere achemenide. Alla guerra di Serse parteciparono così, dalla parte persiana, comunità che condividevano lingua e tradizioni con le città greche schierate dalla parte opposta.",
+      "fonti": [
+        "erodoto",
+        "lockwood"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Erodoto, anch’egli di Alicarnasso, introduce Artemisia nominando padre, madre, città e numero delle navi. In un altro passo riferisce che gli Ateniesi avevano promesso diecimila dracme a chi l’avesse presa viva, indignati che una donna partecipasse alla spedizione contro di loro. Sia la cifra sia il motivo di quella ricompensa ci giungono attraverso il suo racconto.",
+      "fonti": [
+        "erodoto",
+        "ateniesi",
+        "iranica"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Di Artemisia non possediamo lettere o discorsi scritti di suo pugno. Erodoto le dà la parola due volte al consiglio di Serse. Nel primo intervento la fa partire dalla sua esperienza in Eubea, nel secondo le fa pesare le conseguenze di un’eventuale sconfitta. I ragionamenti si possono ricostruire dal testo, mentre la formulazione appartiene allo storico. Anche la celebre battuta sugli uomini divenuti donne e le donne uomini è attribuita da Erodoto a Serse.",
+      "fonti": [
+        "erodoto",
+        "ritorno",
+        "serse",
+        "lockwood"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Fra l’episodio di Calinda e l’elogio del re c’è uno scarto che Erodoto rende visibile. Chi assiste dalla riva identifica la nave di Artemisia, ma attribuisce la nave colpita al campo sbagliato. Lo storico registra inoltre il proprio dubbio sul motivo dell’urto. Trasformare il suo racconto in una prova di vendetta personale vorrebbe dire sciogliere una questione che la fonte lascia aperta.",
+      "fonti": [
+        "calinda",
+        "serse",
+        "iranica"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il particolare in apertura proviene dalla grande tela di Wilhelm von Kaulbach conservata a Monaco. Nel passaggio da uno studio preparatorio alla composizione definitiva il pittore sostituì la figura di Poseidone con l’imbarcazione di Artemisia. Harald Schulze ha documentato questa scelta confrontando i disegni con il dipinto. Il volto e il gesto dell’arciera appartengono alla pittura di storia dell’Ottocento. Del monumento antico descritto da Pausania possediamo qui soltanto la testimonianza scritta.",
+      "fonti": [
+        "opera",
+        "schulze",
+        "riproduzione",
+        "portico"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Il portico spartano offriva la sua figura agli occhi dei vincitori. Kaulbach, molti secoli dopo, le assegnò arco e frecce in una scena di battaglia. Fra quei due modi di rappresentarla rimangono le pagine nelle quali la sovrana esercita una capacità meno facile da dipingere: espone a un re un parere sgradito e ne sostiene le ragioni davanti agli altri comandanti.",
+      "fonti": [
+        "portico",
+        "schulze",
+        "erodoto",
+        "lockwood"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione postuma · XIX secolo",
+    "titolo": "Artemisia sulla sua nave a Salamina",
+    "provenienza": "Wilhelm von Kaulbach, Die Seeschlacht bei Salamis, anni Sessanta dell’Ottocento (1868 secondo Harald Schulze). Olio su tela, 560 × 980 cm, già nella Historische Galerie, oggi nel Senatssaal del Maximilianeum, Monaco di Baviera. Il catalogo del Parlamento bavarese non indica un numero d’inventario.",
+    "lettura": "Il dipinto mostra Artemisia con l’arco. La figura identifica la sovrana nella composizione ottocentesca. I suoi lineamenti sono un’interpretazione del pittore, a oltre duemila anni dai fatti.",
+    "alt": "Una donna con l’elmo, il mantello bianco e l’arco teso appare fra i marinai su una nave, nel dipinto di Wilhelm von Kaulbach.",
+    "file": "volto-artemisia-i-di-alicarnasso.webp",
+    "miniatura": "miniatura-artemisia-i-di-alicarnasso.webp",
+    "fonte": "opera",
+    "originale": "https://commons.wikimedia.org/wiki/File:Artemisia_at_the_Battle_of_Salamis.jpg",
+    "credito": "Wilhelm von Kaulbach. Particolare da una riproduzione fotografica fedele dell’opera, autore della fotografia non nominato, via Wikimedia Commons.",
+    "licenza": "Pubblico dominio · Public Domain Mark 1.0",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Ridimensionamento e conversione in WebP del particolare. Miniatura ritagliata.",
+    "verificata": "2026-12-07"
+  }
+}
