@@ -1,0 +1,58 @@
+{
+  "lotto": "2026-12-08",
+  "verificato_il": "2026-12-08T05:09:42+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "605461402be131869e3dd7b487b58500120e142ccfeb660b68c8180632a74efc",
+    "indice.json": "809798b40c9ee3ef71e0510cb4d73d190c692e3c7b07b425ebd48134406e7a76",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-cleopatra-vii.webp": "81e86b1fa3ec9083ab28e24f2abc5cddc0007fc90d8dd1a5ccd20db0fb870f8c",
+    "miniatura-cornelia-madre-dei-gracchi.webp": "24c5bd8adf901caf3e55614fbac09e182a998da381e53000696e9f7b73c11179",
+    "miniatura-ipparchia-di-maronea.webp": "78f7d0580aa5b17fe6aed0c583d98ab9398782be963b50815306cbf98ecc8acf",
+    "miniatura-olimpiade-d-epiro.webp": "1d089dcc0ec25f4769dcb41cc0c13023bf56c62ecc1c08b0dde4655bb213fb35",
+    "miniatura-ortensia.webp": "b788330f6e28c3aa3ce0a15ffc8cf5da9877372b17abf4c23e5d63a66e25f84e",
+    "percorsi.html": "a7856e5dbfd17066d422b093b4243ebd293f499f737066d1c87b09f1700ffea7",
+    "repertorio.html": "003652ffe185c0b304b61e771f09035a57286d6cc919891a7033752d3f7a76cf",
+    "schede/cleopatra-vii/index.html": "08d1c603da3144a49084c572f7b2e9ca806f105f314a7a97df88a02e04f3a159",
+    "schede/cornelia-madre-dei-gracchi/index.html": "abd10052754652bcf1cd4a41afcecbc48f9792ea6cbdc87a136034af9d17fd6f",
+    "schede/ipparchia-di-maronea/index.html": "e0f833563a82c21e7670492d31b27d826428a806af382cad0ab0fdf4c4251dac",
+    "schede/olimpiade-d-epiro/index.html": "ce2608f8c88f969c0343b60956df36c082d3521f4908144445e234235ab80308",
+    "schede/ortensia/index.html": "88af1814e2dd87963d86873c00931971c0f47da72622ef23a46ee1faa3b066a7",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-cleopatra-vii.webp": "48b2f194b6076d824ec4ef584fd5a39d61515978f4f0b97f9bb0eebd10c292f4",
+    "volto-cornelia-madre-dei-gracchi.webp": "41e49a9d9212d4b879442f75f0debb0cfccee659aa2a7b51104a8b285edcf61e",
+    "volto-ipparchia-di-maronea.webp": "e871445b6eb6468cc58ff2aedc5cd44f719a4964df5d7f6bdf775966cc8418fa",
+    "volto-olimpiade-d-epiro.webp": "871ab110476ebba0919d4c422466486806e272daf585925dea2aadf1fcbc0d84",
+    "volto-ortensia.webp": "048a61c5774552cf85846636c840c67fb5352f36a060805cff4ae338575521c4"
+  },
+  "commit": "4b9c9580905761a8055ec460a42cea9aaed12c7c",
+  "esito": "Deploy riuscito. Riscontrate le pagine canoniche, i rimandi alle fonti, le risorse locali e l’accesso dalla homepage.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/47984159363",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/47984277821",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/15",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/olimpiade-d-epiro/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/ipparchia-di-maronea/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/cleopatra-vii/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/cornelia-madre-dei-gracchi/",
+      "paragrafi_verificati": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/ortensia/",
+      "paragrafi_verificati": 6
+    }
+  ]
+}
