@@ -1,0 +1,213 @@
+{
+  "id": "cornelia-madre-dei-gracchi",
+  "varianti": [
+    "Cornelia Africana",
+    "Cornelia, figlia di Scipione l’Africano",
+    "Cornelia mater Gracchorum"
+  ],
+  "anno_ordinamento": -133,
+  "ambito": "Educazione, epistolografia e vita politica nella repubblica romana",
+  "cronologia": "II secolo a.C. Sopravvisse alla morte di Gaio nel 121 a.C. ed era già morta nel 100 a.C.",
+  "luogo": "Roma e Miseno, sul golfo di Napoli",
+  "sommario": "Prima che i Gracchi prendessero la parola davanti al popolo, avevano imparato ad ascoltare la madre. Cicerone riconduceva la loro eloquenza alle conversazioni di casa e poteva ancora leggere le lettere di Cornelia. Due frammenti attribuiti a Cornelia mettono in discussione il prezzo della vendetta politica.",
+  "documento": "Una lettera a Gaio tramandata in due estratti e una base romana con il nome di Cornelia",
+  "domanda": "Che differenza c’è tra sapere da Cicerone che circolavano lettere di Cornelia e riconoscere come suo un testo preciso?",
+  "revisione": "2026-12-08",
+  "fonti": [
+    {
+      "id": "polibio",
+      "tipo": "Letteraria",
+      "riferimento": "Polibio, Storie 31, 26–27. Dote delle figlie di Scipione Africano. Edizione Loeb, traduzione di W. R. Paton, LacusCurtius.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/31*.html#27",
+      "consultata": "2026-12-08"
+    },
+    {
+      "id": "tiberio",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Tiberio Gracco 1, 8–10 e 19–20. Edizione Loeb, traduzione di Bernadotte Perrin, LacusCurtius.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Tiberius_Gracchus*.html",
+      "consultata": "2026-12-08"
+    },
+    {
+      "id": "gaio",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Gaio Gracco 4, 16–19. Edizione Loeb, traduzione di Bernadotte Perrin, LacusCurtius.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caius_Gracchus*.html",
+      "consultata": "2026-12-08"
+    },
+    {
+      "id": "cicerone",
+      "tipo": "Letteraria",
+      "riferimento": "Cicerone, Brutus 104 e 210–211. Testo latino. L’educazione greca di Tiberio e la testimonianza sulle lettere di Cornelia.",
+      "url": "https://www.thelatinlibrary.com/cicero/brut.shtml",
+      "consultata": "2026-12-08"
+    },
+    {
+      "id": "lettera",
+      "tipo": "Controversa",
+      "riferimento": "Cornelio Nepote, fr. 59 Marshall. I due estratti latini riprodotti in Joseph Farrell, Latin Language and Latin Culture (Cambridge, 2001), p. 134.",
+      "url": "https://www.cambridge.org/core/books/abs/latin-language-and-latin-culture/appendix-nepos-fr-59-in-the-edition-of-marshall-1977/0EE6E9FBCA3DD7743CD03690E6D043BC",
+      "consultata": "2026-12-08"
+    },
+    {
+      "id": "oxford",
+      "tipo": "Studio",
+      "riferimento": "Alan E. Astin e Ernst Badian, Cornelia (1), mother of Tiberius Gracchus (3) and Gaius Gracchus, Oxford Classical Dictionary (2015). DOI 10.1093/acrefore/9780199381135.013.1829.",
+      "url": "https://academic.oup.com/edited-volume/61673/chapter-abstract/548753832",
+      "consultata": "2026-12-08"
+    },
+    {
+      "id": "capitolini",
+      "tipo": "Documentaria",
+      "riferimento": "Musei Capitolini, Roma, Base della statua di Cornelia, madre dei Gracchi, inv. scu 179, NCE 2925. Iscrizione CIL VI 10043 = 31610.",
+      "url": "https://museicapitolini.comune.roma.it/assetdet/2828",
+      "consultata": "2026-12-08"
+    },
+    {
+      "id": "valerio",
+      "tipo": "Letteraria",
+      "riferimento": "Valerio Massimo, Fatti e detti memorabili 4, 4, premessa. L’aneddoto dei gioielli come esempio morale. Testo latino, Packard Humanities Institute.",
+      "url": "https://latin.packhum.org/loc/1038/1/45",
+      "consultata": "2026-12-08"
+    },
+    {
+      "id": "met",
+      "tipo": "Documentaria",
+      "riferimento": "The Metropolitan Museum of Art, New York, Gillis Mostaert il Vecchio, Cornelia, Mother of the Gracchi, Pointing to her Children as her Most Precious Ornaments, inv. 2015.33.",
+      "url": "https://www.metmuseum.org/art/collection/search/629067",
+      "consultata": "2026-12-08"
+    },
+    {
+      "id": "diritti",
+      "tipo": "Documentaria",
+      "riferimento": "The Metropolitan Museum of Art, Open Access at The Met. Condizioni CC0 per le immagini delle opere contrassegnate Public Domain.",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "consultata": "2026-12-08"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Cornelia, figlia del vincitore di Annibale a Zama, appartenne a due fra le principali famiglie della repubblica romana, gli Scipioni per nascita e i Semproni Gracchi per matrimonio. Possiamo seguirla come amministratrice della casa, educatrice e corrispondente. Fu anche madre di Sempronia, spesso lasciata in ombra dal racconto delle vite dei due fratelli tribuni.",
+      "fonti": [
+        "polibio",
+        "tiberio",
+        "cicerone",
+        "oxford"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Quando Tiberio Sempronio Gracco si presentò dal banchiere per riscuotere una parte della dote di sua moglie, credette che ci fosse un errore. Si aspettava una rata. L’erede aveva ordinato di versargli subito tutti i venticinque talenti ancora dovuti. È una delle circostanze più concrete in cui entriamo nella vita di Cornelia, la minore delle due figlie di Scipione l’Africano e di Emilia. Lo storico greco Polibio, contemporaneo e vicino alla famiglia, racconta che per ciascuna sorella il padre aveva promesso cinquanta talenti. La madre ne aveva versata la metà alle nozze. L’episodio mostra quante persone e quanta ricchezza legasse un matrimonio nella Roma aristocratica. Della giovane Cornelia al momento delle nozze, invece, Polibio non registra una parola.\n\nIl marito, che aveva rivestito due volte il consolato ed era stato censore, le premorì. Secondo la tradizione Cornelia ebbe dodici figli. Ne raggiunsero l’età adulta tre: Sempronia, che sposò Scipione Emiliano, e i suoi fratelli Tiberio e Gaio. Plutarco attribuisce alla vedova la cura sia dei figli sia del patrimonio. Riferisce anche che un re d’Egitto, Tolomeo, le offrì di sposarlo e che lei declinò. Lo racconta per mostrare quanto fosse ferma nella scelta di rimanere vedova. Di quella proposta non conserviamo uno scambio diplomatico o una lettera di rifiuto. Abbiamo maggiori elementi per capire che cosa Cornelia fece della propria posizione a Roma.\n\nUn nome aiuta a vedere come organizzò l’educazione dei figli. Nel Brutus Cicerone scrive che, grazie alla cura di Cornelia, Tiberio studiò letteratura greca e frequentò insegnanti venuti dalla Grecia, fra cui il retore Diofane di Mitilene. Saper persuadere un uditorio sarebbe diventato decisivo per chi voleva parlare nell’assemblea dei cittadini. Nello stesso dialogo Cicerone si domanda dove un oratore impari il latino che gli esce di bocca con naturalezza. Richiama proprio i Gracchi e il modo di parlare ascoltato in casa. Aveva letto lettere della loro madre: poteva quindi formulare un giudizio sulla sua lingua anche a distanza di generazioni.\n\nNel 133 a.C. Tiberio, eletto tribuno della plebe, propose di assegnare a cittadini poveri una parte delle terre pubbliche occupate oltre i limiti consentiti. Per superare il veto del collega Marco Ottavio ne ottenne la destituzione. Pochi mesi dopo Tiberio fu ucciso sul Campidoglio. Quale parte aveva avuto Cornelia nella sua decisione di sfidare uomini dello stesso ambiente a cui apparteneva la famiglia? Plutarco riporta l’opinione di chi le attribuiva il desiderio di essere chiamata madre dei Gracchi, oltre che figlia dell’Africano. La colloca accanto ad altre spiegazioni della scelta di Tiberio. L’aneddoto testimonia che il suo ascendente era discusso. Sarebbe un passo ulteriore fare di lei l’autrice della riforma.\n\nDieci anni dopo Gaio tornò su quella ferita. Divenuto a sua volta tribuno, propose di escludere dalle magistrature chi ne fosse già stato deposto dal popolo. Il bersaglio era riconoscibile: Marco Ottavio. Gaio ritirò la proposta e, secondo Plutarco, spiegò di avere accolto una richiesta della madre. Qui si vede un effetto preciso dell’autorità che le si riconosceva. Una decisione annunciata in assemblea poteva essere giustificata richiamando il parere di Cornelia. Il racconto conserva la spiegazione data da Gaio davanti ai cittadini. Quel che madre e figlio si dissero in privato rimane ignoto.\n\nAnche Gaio morì durante la repressione del suo movimento, nel 121 a.C. Plutarco conclude la sua biografia lontano da Roma, nella casa di Cornelia sul promontorio di Miseno. Racconta di ospiti greci, letterati e messaggi scambiati con sovrani. Chi arrivava alla sua tavola poteva sentirle raccontare del padre e chiederle conto delle azioni dei figli. È l’ultima attività che le fonti le attribuiscono: essere, per altri, testimone di una storia ancora contesa. Al biografo preme che raccontasse senza piangere. Di lei possiamo conservare il gesto di raccontare, lasciando a Plutarco il giudizio su come una madre dovesse mostrare il proprio dolore. L’anno della morte resta incerto. Nel 100 a.C. Cornelia era già morta.",
+      "fonti": [
+        "polibio",
+        "oxford",
+        "tiberio",
+        "cicerone",
+        "gaio"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "polibio",
+          "oxford"
+        ],
+        [
+          "tiberio",
+          "oxford"
+        ],
+        [
+          "cicerone",
+          "tiberio"
+        ],
+        [
+          "tiberio",
+          "oxford"
+        ],
+        [
+          "gaio",
+          "oxford"
+        ],
+        [
+          "gaio",
+          "oxford"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Una famiglia senatoria poteva mettere a disposizione dei figli maestri greci, denaro e relazioni. I Gracchi usarono queste risorse per sostenere progetti che divisero il loro stesso ambiente. Nel conflitto sulla terra pubblica il tribunato permetteva tanto di presentare una legge alla plebe quanto di bloccarla con il veto di un collega. Il contrasto fra Tiberio e Marco Ottavio mise questi due poteri l’uno contro l’altro. Anni dopo Gaio dovette decidere se colpire ancora Ottavio. È dentro questo conflitto che Plutarco colloca l’intervento di Cornelia.",
+      "fonti": [
+        "polibio",
+        "tiberio",
+        "gaio"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Polibio scriveva nel II secolo a.C. Cicerone, nel secolo successivo, poteva ancora leggere lettere di Cornelia. Plutarco compose le vite dei figli in età imperiale. Una testimonianza materiale ha una storia distinta: sulla base conservata a Roma si legge CORNELIA AFRICANI F / GRACCHORVM. La F abbrevia «figlia», mentre «madre», normalmente sottinteso nella seconda riga, non è inciso. Il catalogo dei Musei Capitolini assegna le lettere all’età augustea, parecchi decenni dopo la sua morte.",
+      "fonti": [
+        "polibio",
+        "cicerone",
+        "gaio",
+        "capitolini",
+        "oxford"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Quando sarò morta, candidati al tribunato» (traduzione nostra dal latino «ubi ego mortua ero, petito tribunatum»). In uno dei due estratti tramandati con l’opera di Cornelio Nepote, la voce che si presenta come quella di Cornelia chiede a Gaio di rinviare la candidatura. Nell’altro estratto ammette il desiderio di vendetta per Tiberio e gli pone un limite: la salvezza della repubblica. I manoscritti attribuiscono i passi alla madre dei Gracchi. L’autenticità dei due brani rimane discussa. Cicerone conferma che circolavano sue lettere, senza citare queste frasi.",
+      "fonti": [
+        "lettera",
+        "cicerone",
+        "oxford"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "La madre ambiziosa che avrebbe spronato i figli, la donna che chiede clemenza per Ottavio e la voce severa dei frammenti epistolari rispondono a situazioni diverse. Anche ammettendo l’autenticità della lettera, il dissenso su tempi, mezzi e vendetta lascerebbe aperta la sua posizione sulla distribuzione delle terre. Per darle un orientamento politico preciso occorrerebbero parole o azioni riconducibili alle singole proposte.",
+      "fonti": [
+        "tiberio",
+        "gaio",
+        "lettera",
+        "oxford"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "A Roma fu onorata con una statua di bronzo ricordata da Plutarco. Ai Musei Capitolini ne resta la base. Il disegno conservato al Metropolitan mostra invece come nel Cinquecento si immaginò un episodio narrato da Valerio Massimo. Cornelia è in piedi a sinistra accanto ai bambini. La donna seduta è l’ospite che mostra un gioiello. L’opera dà un volto alla fortuna della storia e non consente di riconoscere i lineamenti della donna vissuta nella Roma repubblicana.",
+      "fonti": [
+        "gaio",
+        "capitolini",
+        "met",
+        "valerio",
+        "diritti"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Valerio Massimo, nel I secolo d.C., racconta che una visitatrice campana aveva esibito i propri gioielli. Cornelia avrebbe atteso il ritorno dei figli da scuola per indicarli come i propri ornamenti. L’autore dichiara di riprendere la scena da una raccolta precedente e la colloca fra esempi morali. Secoli dopo quella breve storia fornì ai pittori un gesto immediatamente leggibile. La fortuna dell’aneddoto aiuta a capire perché ancora oggi sia più facile incontrare l’immagine di Cornelia con i bambini che il testo della donna adulta che discute di vendetta e di repubblica.",
+      "fonti": [
+        "valerio",
+        "met",
+        "lettera"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Immagine postuma del Cinquecento",
+    "titolo": "Cornelia indica i figli come i propri gioielli",
+    "provenienza": "Gillis Mostaert il Vecchio, artista attivo ad Anversa, dalla metà alla fine del XVI secolo. Penna e inchiostro bruno, pennello e acquerellatura azzurra. New York, The Metropolitan Museum of Art, inv. 2015.33.",
+    "lettura": "A sinistra Cornelia è in piedi accanto ai bambini. L’ospite seduta a destra mostra un anello. Il disegno interpreta un racconto di età imperiale, a oltre sedici secoli dalla vita di Cornelia. I suoi lineamenti restano sconosciuti.",
+    "alt": "Disegno a inchiostro. Una donna in piedi indica i due bambini al suo fianco. Davanti a lei una visitatrice seduta mostra un gioiello.",
+    "file": "volto-cornelia-madre-dei-gracchi.webp",
+    "miniatura": "miniatura-cornelia-madre-dei-gracchi.webp",
+    "fonte": "met",
+    "originale": "https://images.metmuseum.org/CRDImages/dp/original/DP842167.jpg",
+    "credito": "The Metropolitan Museum of Art, Frits and Rita Markus Fund, 2015. Immagine digitale del museo.",
+    "credito_url": "https://www.metmuseum.org/hubs/open-access",
+    "licenza": "CC0 1.0",
+    "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifiche": "Immagine intera ridimensionata e convertita in WebP. Miniatura ritagliata sul volto e sul gesto di Cornelia.",
+    "verificata": "2026-12-08"
+  }
+}

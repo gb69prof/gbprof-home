@@ -1,0 +1,78 @@
+{
+  "data": "2026-12-08",
+  "nuove": [
+    "olimpiade-d-epiro",
+    "ipparchia-di-maronea",
+    "cleopatra-vii",
+    "cornelia-madre-dei-gracchi",
+    "ortensia"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Olimpiade d’Epiro — Il rendiconto del grano di Cirene e la protesta per il santuario di Dodona. Biografia in 7 paragrafi con rimandi puntuali.",
+    "Ipparchia di Maronea — Il dialogo con Teodoro nel libro VI di Diogene Laerzio. Biografia in 7 paragrafi con rimandi puntuali.",
+    "Cleopatra VII — Il decreto fiscale conservato a Berlino e il denario con il titolo di regina dei re. Biografia in 8 paragrafi con rimandi puntuali.",
+    "Cornelia, madre dei Gracchi — Una lettera a Gaio tramandata in due estratti e una base romana con il nome di Cornelia. Biografia in 6 paragrafi con rimandi puntuali.",
+    "Ortensia — L’orazione per le matrone nella testimonianza di Quintiliano e nella versione di Appiano. Biografia in 6 paragrafi con rimandi puntuali."
+  ],
+  "errori": [
+    "Controllo HTTP automatizzato delle 50 voci bibliografiche: 42 risposte 200. Oxford (tre voci), Smithsonian e Museums Victoria hanno restituito 403, il Metropolitan Museum 429 (due URL), il DOI dello studio sulle lettere ciniche 202. Consultati separatamente cataloghi, riproduzioni e riferimenti."
+  ],
+  "verifiche": [
+    "Controllati main, la ricevuta del 7 dicembre, la coda fondativa e le PR aperte. L’archivio conteneva 15 schede prima del lotto.",
+    "Controllati i richiami dei 34 paragrafi, la corrispondenza fra immagini e soggetti, e la decodifica dei dieci WebP. Superate la rigenerazione, la validazione, cinque prove di ripresa, i controlli desktop, tablet, telefono e senza JavaScript. Controllate le cinque pagine a 390 pixel."
+  ],
+  "da_fare": [
+    "Prossime figure fondative: Giulia Felice, Claudia Severa, Vibia Perpetua, Ipazia di Alessandria, Galla Placidia.",
+    "Riesame settimanale entro il 13 dicembre.",
+    "Nel riesame di Cornelia confrontare i giudizi sull’autenticità dei frammenti epistolari. Per Ortensia mantenere distinta la versione di Appiano dalle parole dell’orazione perduta.",
+    "Ipparchia: confermare il numero di inventario del singolo frammento della Farnesina rispetto all’intero gruppo 1195–1212. L’identificazione tradizionale delle figure rimane discussa."
+  ],
+  "iconografie": [
+    {
+      "id": "olimpiade-d-epiro",
+      "tipo": "Ritratto postumo di età romana",
+      "opera": "Olimpiade sul diritto di un medaglione d’oro",
+      "provenienza": "The Walters Art Museum, Baltimora, inv. 59.2. Circa 215–243 d.C. Dal ritrovamento di Abukir in Egitto (1902), collezione Henry Walters, lascito al museo nel 1931.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Roman_-_Medallion_with_Olympias_-_Walters_592_-_Obverse.jpg",
+      "licenza": "CC BY-SA 3.0 per la fotografia e le versioni derivate",
+      "diritti": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "ipparchia-di-maronea",
+      "tipo": "Scena postuma, identificazione discussa",
+      "opera": "Una donna e un viandante, tradizionalmente identificati con Ipparchia e Cratete",
+      "provenienza": "Roma, villa romana della Farnesina, criptoportico A. Pittura murale di età augustea, fine del I secolo a.C. Museo Nazionale Romano, Palazzo Massimo. Gruppo inv. 1195–1212, catalogo n. 284. Il numero individuale del frammento non è accertato.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Finto_quadro_dall%27ambiente_A_(criptoportico),_Villa_della_Farnesina,_I_sec._a.C._Palazzo_Massimo_alle_Terme_-FG9.jpg",
+      "licenza": "CC0 1.0 Universale",
+      "diritti": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "cleopatra-vii",
+      "tipo": "Ritratto ufficiale coevo · moneta",
+      "opera": "Cleopatra con il diadema sul denario di Marco Antonio",
+      "provenienza": "Denario d’argento, 32 a.C., tipo Crawford 543/1. Museums Victoria, Melbourne, inv. NU 2197. Esemplare trasferito dalla National Gallery of Victoria il 15 marzo 1976.",
+      "originale": "https://collections.museumsvictoria.com.au/content/media/5/1777255-large.jpg",
+      "licenza": "Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)",
+      "diritti": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "cornelia-madre-dei-gracchi",
+      "tipo": "Immagine postuma del Cinquecento",
+      "opera": "Cornelia indica i figli come i propri gioielli",
+      "provenienza": "Gillis Mostaert il Vecchio, artista attivo ad Anversa, dalla metà alla fine del XVI secolo. Penna e inchiostro bruno, pennello e acquerellatura azzurra. New York, The Metropolitan Museum of Art, inv. 2015.33.",
+      "originale": "https://images.metmuseum.org/CRDImages/dp/original/DP842167.jpg",
+      "licenza": "CC0 1.0",
+      "diritti": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "ortensia",
+      "tipo": "Raffigurazione postuma",
+      "opera": "Ortensia perora la causa delle matrone davanti ai triumviri",
+      "provenienza": "Giovanni Boccaccio, De mulieribus claris, versione tedesca di Heinrich Steinhöwel, Ulm, Johannes Zainer, circa 1474. Penn Libraries, Kislak Center, Inc B-720, f. CX recto ([m]10r).",
+      "originale": "https://commons.wikimedia.org/wiki/File:Woodcut_illustration_of_Hortensia_pleading_her_case_before_the_triumvirs_-_Penn_Provenance_Project.jpg",
+      "licenza": "Creative Commons Attribuzione 2.0 Generica (CC BY 2.0)",
+      "diritti": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  ]
+}
