@@ -29,7 +29,13 @@ Continuità del gruppo, efficacia delle norme e bene delle persone sono distinti
 - Il confronto dei paragrafi, esclusa la rinumerazione dei richiami, conferma la conservazione del testo argomentativo precedente; sono riformulati soltanto due paragrafi conclusivi che richiedevano una qualificazione. I nuovi blocchi restano riconoscibili nelle sezioni aggiunte. La prima stesura e la copertina sono invariate.
 - Il PDF è ricavato dalla stessa HTML: 60 pagine, 573 collegamenti, 72 segnalibri. Controllate le destinazioni dei collegamenti interni, l’assenza di pagine vuote e la presenza dei nuovi passaggi e riferimenti. Verificata visivamente l’impaginazione di copertina, abstract, indice, capitoli, note e bibliografia.
 - Impronta SHA-256 del PDF ampliato: `3fb39b1ed3d94220581a1b6107acf6370abc67b7145d017e1ade7dabafd21981`.
-- La revisione riguarda soltanto `index.html`, `verga-equilibrio-fragile.pdf` e questo rapporto nella cartella del saggio. Utilizza la procedura di pubblicazione già presente nel repository; non modifica configurazione, home o infrastruttura. I riscontri in produzione riportati più avanti documentano la precedente edizione e sono mantenuti come cronologia.
+- La revisione riguarda soltanto `index.html`, `verga-equilibrio-fragile.pdf` e questo rapporto nella cartella del saggio. Utilizza la procedura di pubblicazione già presente nel repository; non modifica configurazione, home o infrastruttura. I riscontri delle due edizioni sono conservati separatamente come cronologia.
+
+## Riscontro in produzione dell’edizione ampliata
+
+Il 9 dicembre 2026 la revisione è stata pubblicata con il [commit 528684b](https://github.com/gb69prof/gbprof-home/commit/528684bcc4bd5f551367921ebd12c31bc16f7d18). La procedura automatica di distribuzione n. 260 si è conclusa con successo. La pagina canonica, il PDF, il rapporto, la prima stesura e la copertina sono stati richiesti via HTTPS: tutte le risposte hanno restituito HTTP 200 e contenuti identici byte per byte ai file verificati. Il PDF riscaricato contiene 60 pagine e mantiene l’impronta indicata sopra. L’impronta SHA-256 dell’HTML è `c858dbe2662fdd0646c74e3eb8cdb8830bc3dd5f6d1d64c1bb50214df0567780`.
+
+In Chrome sono stati verificati l’indicazione «Edizione ampliata», i tredici capitoli nell’indice, il salto ai due capitoli nuovi e l’apertura e chiusura delle note 18 e 68. La nota 18 mostra il riferimento alla lettera a Cameroni e alla trascrizione di Vitale; la nota 68 mostra il riferimento al congedo di ’Ntoni. L’indice evidenzia il capitolo corrente. Nel controllo a 1348 pixel la larghezza del documento coincide con quella del viewport, senza scorrimento orizzontale. Il collegamento al PDF punta all’edizione ampliata verificata. Questo riscontro riguarda il browser e la larghezza osservati; i controlli della precedente edizione rimangono descritti più avanti.
 
 ## Criteri della verifica
 
