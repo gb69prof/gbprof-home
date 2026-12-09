@@ -51,6 +51,16 @@ dialog::backdrop{background:#10272980}#pop header{display:flex;align-items:cente
 @media(max-width:405px){.tools{gap:15px}.tools a{font-size:.813rem}.home span{font-size:1.39rem}.tools .minipdf{font-size:.813rem}.cta{gap:20px}.cta a{font-size:.93rem}.read{padding:12px 15px}h1{font-size:clamp(2.24rem,10.9vw,2.7rem)}}
 @media(max-width:360px){.tools{gap:17px}.tools .minipdf{display:none}.cta{gap:15px}.cta .down svg{display:none}.cta a{font-size:.89rem}.read{padding:12px}.label{font-size:.64rem;gap:9px}article{font-size:1.12rem}}
 @media print{.ribbon,aside,footer,.cta,dialog,.skip{display:none}.edition,.hero{display:block;margin:0;width:100%;padding:0}.hero{break-after:page}.hero:before{display:none}figure img{height:12cm;width:auto;margin:2rem auto}h1{font-size:34pt}article{font-size:11pt;color:black}article h2{font-size:22pt}h2,h3{break-after:avoid}#note,#bibliografia{break-before:page}.notes li,#bibliografia p{break-inside:avoid}details:not([open])>*:not(summary){display:block}summary{display:none}}
+.tools,.cta a,.indexbtn,.home{gap:0}
+.tools a,.cta a{flex:none;white-space:nowrap}
+.home b{margin-left:19px}
+.tools a+a{margin-left:2.1rem}
+.indexbtn svg{margin-right:10px}
+.read span{margin-left:10px}.down svg{margin-right:10px}
+@media(max-width:930px){.tools a+a{margin-left:1.6rem}.read span{margin-left:6px}.down svg{margin-right:6px}}
+@media(max-width:720px){.tools a+a{margin-left:20px}.ribbon .indexbtn{gap:0}.indexbtn svg{margin-right:6px}}
+@media(max-width:405px){.tools a+a{margin-left:15px}}
+@media(max-width:360px){.tools a+a{margin-left:17px}}
 </style></head><body id="inizio">
 <a class="skip" href="#introduzione">Vai al testo</a>
 <header class="ribbon"><div class="bar"><a class="home" href="/#lezioni"><span>gbprof</span><b>Lezioni</b></a><div class="tools"><a href="prima-stesura.html">Prima stesura</a><a href="verga-equilibrio-fragile.pdf" type="application/pdf" class="minipdf">PDF ↓</a><a class="indexbtn" href="#indice"><svg width="18" height="16" viewBox="0 0 18 16" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 3h16M1 8h16M1 13h16"/></svg>Indice</a></div></div><div id="progress" aria-hidden="true"></div></header>

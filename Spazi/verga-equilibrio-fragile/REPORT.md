@@ -48,6 +48,16 @@ L’[apparato delle note](https://gbprof.it/Spazi/verga-equilibrio-fragile/#note
 - PDF con indice collegato, 54 segnalibri, rimandi reciproci alle note, intestazioni e paginazione. Verifica delle destinazioni e delle aree di testo su tutte le pagine. Controllo visivo di copertina, abstract, indice, testo, note e bibliografia.
 - L’accesso esistente nell’HTML principale indicava ancora la prima parte. La sorgente `lezioni.html`, dalla quale la procedura di pubblicazione rigenera la home, non conteneva la scheda. È stata aggiornata soltanto la voce del saggio nei due file. Nessun cambiamento a procedura di pubblicazione, altre schede o configurazione del server.
 
+## Riscontro in produzione
+
+Il 9 dicembre 2026, dopo la [pubblicazione del saggio](https://github.com/gb69prof/gbprof-home/commit/ac4e4bc297c8cd804e438d6db031eca2c71b0df3), sono stati richiesti via HTTPS la pagina canonica, il PDF, la copertina, l’archivio della prima stesura e il rapporto. Tutte le risposte hanno restituito HTTP 200 e il contenuto atteso, verificato byte per byte. Il PDF scaricato è stato nuovamente sottoposto ai controlli di paginazione, indice e note. La sua impronta SHA-256 è `6da43aa8458ccf5d89764f2ed65350a8c68b78db8988f6051199ea149cb8f323`.
+
+La home pubblica contiene un solo accesso al saggio dentro la sezione `#lezioni`. Il confronto con la home precedente, esclusa la scheda aggiunta, ha restituito due documenti identici. Il percorso da usare è [gbprof.it/#lezioni](https://gbprof.it/#lezioni). Il file sorgente `lezioni.html` non è esposto dal server come pagina autonoma.
+
+In Chrome si è seguito l’accesso dalla home, controllando il frontespizio, l’inizio della lettura, l’apertura e la chiusura della nota 1, i suoi rinvii al capitolo XV e alla p. 339, il salto al capitolo 5 con l’indice, la prima stesura, il PDF e il rapporto. È stato provato anche il ritorno dal rapporto all’edizione integrale.
+
+Un controllo separato della composizione a 320, 390, 768 e 900 pixel, simulando le regole di impaginazione con un motore tipografico, ha segnalato un possibile sconfinamento della voce Indice. È stata corretta la spaziatura fra i comandi. Nella seconda prova nessuno dei testi del campione è uscito dalla larghezza assegnata. Il campione comprende copertina, apertura, note rappresentative e bibliografia. Queste simulazioni non coprono le differenze fra dispositivi fisici o fra tutte le versioni dei browser.
+
 ## Limiti scientifici
 
 L’edizione è un saggio di ricerca pubblicato sul sito dell’autore. Non ha ricevuto una revisione tra pari. Restano da completare una collazione sistematica con l’Edizione Nazionale e la verifica sulle diverse redazioni di ciascun testo. Le interpretazioni attribuite a opere consultate indirettamente richiedono il controllo dei volumi integrali prima dell’invio a una rivista scientifica. Il frammento della *Duchessa* non consente previsioni conclusive sul destino di Isabella.
