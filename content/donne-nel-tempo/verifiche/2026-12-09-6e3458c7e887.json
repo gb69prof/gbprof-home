@@ -1,0 +1,64 @@
+{
+  "lotto": "2026-12-09",
+  "verificato_il": "2026-12-09T05:13:02+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "e7b743b463106c1e5833ddaa44865923a2935dfb19e12d21d2713f9db8682d2d",
+    "indice.json": "3bc41bbdb52bb6bcacb6e1106360260d3d3c17b4288a938905c51eaba77d49f9",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-claudia-severa.webp": "a98d6e611aebe26d165f3783b00cb32fdb2ee982a0c326c29d0cf2348615fdfc",
+    "miniatura-cornelia-madre-dei-gracchi.webp": "24c5bd8adf901caf3e55614fbac09e182a998da381e53000696e9f7b73c11179",
+    "miniatura-galla-placidia.webp": "5f18287980efa569b85e5e9093db2213e0326afcf49039be9a69c730c7040d8a",
+    "miniatura-giulia-felice.webp": "c1e87843a616ef629666e57be9584cbdfb549344189ad016bc1a720e81b77930",
+    "miniatura-ipazia-di-alessandria.webp": "acbe6a5e449c1daf3b9846c881cd510a1ca1ed046c49c5bb483f7e8aa5fed7d7",
+    "miniatura-vibia-perpetua.webp": "c7e3e2c6d6dbfe7605f0e8ecf005698ac4989c3c204142e939229fbaf69ba202",
+    "percorsi.html": "d4d9e2b47c39d6401e93b60f86f49af02eaa4d23a02e01fb2783904e48e7c1ad",
+    "repertorio.html": "8cc7467c644d1c87e58b876428ff8be68807f03964632d062f385efa0b330796",
+    "schede/claudia-severa/index.html": "94b9cc5e5d2c6e58d6d0065dddb43d946327554b3524f4f61d428e674a71647e",
+    "schede/cornelia-madre-dei-gracchi/index.html": "a510a069b36101623db6ec3dafcbdb2d653568788923565172a1022daf815fd1",
+    "schede/galla-placidia/index.html": "8ed15db77103db0dd9a90d5556c78ee96035be2975d76961c9846e056fa13d15",
+    "schede/giulia-felice/index.html": "e57d05c291d7d8cd89d5ec969ce8977620b29cff4819000f54bcc3db65baba2f",
+    "schede/ipazia-di-alessandria/index.html": "a90e17ecaa38f60a637a5cfe4cc84c3ebb1a032e9ee7d9d9a08587deaac80e1d",
+    "schede/vibia-perpetua/index.html": "7df2d3373ec457079b9f74c297d82ad1b65c8b05bcae3b2724ce520bb46a4820",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-claudia-severa.webp": "b8366ebb1bff9892124cdd713201ee22cb94e50b2c8b334b2e5c20dfb8645e15",
+    "volto-cornelia-madre-dei-gracchi.webp": "41e49a9d9212d4b879442f75f0debb0cfccee659aa2a7b51104a8b285edcf61e",
+    "volto-galla-placidia.webp": "4454162c1ffc278294dd89e5c9a4fa95b02f4c08dd4bcff9761e8f565b81005c",
+    "volto-giulia-felice.webp": "92fd0bb7d230aa315bde322eb9681f7a4177b7261ec40045decd1292a63294a7",
+    "volto-ipazia-di-alessandria.webp": "4ce78c7bbec484a18c2dbfdcfe73e38c5ff612c7d229ff4e8dc8a6ca82691a90",
+    "volto-vibia-perpetua.webp": "6d2f307d17291f9a7b7f46a5a9e0d0198d808a9d1d90461058fa945c50dabddb"
+  },
+  "commit": "6e3458c7e887a45ca35be7705546874924c81bef",
+  "esito": "Deploy riuscito. Riscontrate le pagine canoniche, i rimandi alle fonti, le risorse locali e l’accesso dalla homepage.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/48226577701",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/48226666288",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/16",
+  "revisioni": [
+    "https://gbprof.it/Spazi/donne-nel-tempo/schede/cornelia-madre-dei-gracchi/"
+  ],
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/giulia-felice/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/claudia-severa/",
+      "paragrafi_verificati": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/vibia-perpetua/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/ipazia-di-alessandria/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/galla-placidia/",
+      "paragrafi_verificati": 9
+    }
+  ]
+}
