@@ -1,0 +1,197 @@
+{
+  "id": "vibia-perpetua",
+  "varianti": [
+    "Perpetua",
+    "Perpetua di Cartagine",
+    "Santa Perpetua"
+  ],
+  "anno_ordinamento": 203,
+  "ambito": "Cristianesimo, famiglia e scrittura",
+  "cronologia": "Inizi del III secolo d.C. Morte datata generalmente al 7 marzo 203.",
+  "luogo": "Cartagine, Africa proconsolare, nell’odierna Tunisia",
+  "sommario": "Dal carcere di Cartagine una giovane madre racconta il sollievo di poter allattare il figlio, i tentativi del padre di salvarla e quattro visioni. La Passione di Perpetua e Felicita conserva in prima persona il racconto che attribuisce a Vibia Perpetua, fino alla vigilia della sua esecuzione.",
+  "documento": "La Passione di Perpetua e Felicita, in particolare i capitoli 3–10",
+  "domanda": "Confronta l’ultima frase del capitolo 10 con l’inizio dell’11 e con il capitolo 20. Chi racconta in ciascun punto? Quali indizi ti permettono di distinguere le parole attribuite a Perpetua da quelle scritte su di lei?",
+  "revisione": "2026-12-09",
+  "fonti": [
+    {
+      "id": "passio",
+      "tipo": "Letteraria",
+      "riferimento": "Passio sanctarum Perpetuae et Felicitatis, 1–21. Testo latino da Herbert Musurillo (a cura di), The Acts of the Christian Martyrs, Oxford, 1972, pp. 106–130. Presentazione al cap. 2, racconto attribuito a Perpetua ai capp. 3–10, visione di Saturo ai capp. 11–13 e conclusione ai capp. 14–21.",
+      "url": "https://www.tertullian.org/latin/perpetua.htm",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "cobb",
+      "tipo": "Studio",
+      "riferimento": "L. Stephanie Cobb, General Introduction, in The Passion of Perpetua and Felicitas in Late Antiquity, con Andrew S. Jacobs, University of California Press, Oakland, 2021, in particolare pp. 1–8 e 12–14. Famiglia, trasmissione del testo, cronologia e luoghi.",
+      "url": "https://content.ucpress.edu/title/9780520379039/9780520379039_intro.pdf",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "kolbeck",
+      "tipo": "Studio",
+      "riferimento": "Ben Kolbeck, Pudens, optio carceris: Roman Military Figures and Their Narrative Function in the Passion of Perpetua and Felicitas, The Classical Quarterly 74.2, 2024, pp. 691–707. Il carcere, le visite e la costruzione del racconto.",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5EEC4C97CBA630F767C477CE63D090C1/S0009838824000788a.pdf/pudens-optio-carceris-roman-military-figures-and-their-narrative-function-in-the-passion-of-perpetua-and-felicitas.pdf",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "calendario",
+      "tipo": "Documentaria",
+      "riferimento": "Cronografo del 354, parte XII, Depositio martyrum, mese di marzo, None di marzo. Commemorazione di Perpetua e Felicita in Africa. Testo latino.",
+      "url": "https://www.tertullian.org/fathers/chronography_of_354_12_depositions_martyrs.htm",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "agostino",
+      "tipo": "Letteraria",
+      "riferimento": "Agostino d’Ippona, Discorso 282, Nel natale delle martiri Perpetua e Felicita, in particolare § 1. Nuova Biblioteca Agostiniana, versione italiana.",
+      "url": "https://www.augustinus.it/italiano/discorsi/discorso_396_testo.htm",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "ravenna",
+      "tipo": "Documentaria",
+      "riferimento": "Regione Emilia-Romagna, catalogo PatER, scheda MOS 176863. Sottarco con Crismon e sante martiri, Cappella Arcivescovile di Ravenna, sottarco meridionale, 494–519. Include la trascrizione dei nomi.",
+      "url": "https://bbcc.regione.emilia-romagna.it/dettaglio-mos?s_id=176863",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "medaglioni",
+      "tipo": "Documentaria",
+      "riferimento": "Visual Museum, Women Martyrs, Cappella di Sant’Andrea, Ravenna. Identificazione di Perpetua di Cartagine nel gruppo delle sei martiri.",
+      "url": "https://www.visualmuseum.gallery/gallery/six-women-martyrs-in-ravenna/",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "GFreihalter, Ravenna Cappella Arcivescovile 169, fotografia del 3 novembre 2015. Wikimedia Commons, originale e licenza CC BY-SA 3.0.",
+      "url": "https://commons.wikimedia.org/wiki/File:Ravenna_Cappella_Arcivescovile_169.jpg",
+      "consultata": "2026-12-09"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Vibia Perpetua è il nome che il redattore della Passione dà alla giovane madre cristiana condannata a Cartagine. La compagna Felicita, nominata con lei nel titolo, è una persona distinta. Si riconoscono anche dalle storie dei figli. Perpetua allattava un bambino quando fu arrestata. Felicita diede alla luce una bambina in carcere.",
+      "fonti": [
+        "passio",
+        "cobb"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Quando suo padre cercò di convincerla a rinunciare al nome di cristiana, Perpetua gli indicò un piccolo recipiente che avevano davanti. Gli chiese se lo si potesse chiamare con un nome diverso da quello dell’oggetto che era. Il padre rispose di no. Anche lei, gli disse, poteva chiamarsi soltanto con il nome di ciò che era. È la prima conversazione che la Passione di Perpetua e Felicita le attribuisce in prima persona. Perpetua era già in custodia. Nel breve periodo di vita che il testo permette di seguire, il padre sarebbe tornato più volte a chiederle di cambiare quella risposta.\n\nDi ciò che aveva preceduto l’arresto sappiamo poco. Chi introduce il racconto la presenta come una donna di circa ventidue anni, di buona famiglia, istruita e sposata. Allattava ancora un figlio. Il marito scompare dal quadro appena tracciato, tanto che ignoriamo persino se fosse ancora vivo. Aveva entrambi i genitori e due fratelli, uno dei quali, come lei, si preparava al battesimo. Un altro fratello, Dinocrate, era morto a sette anni. Alcuni testimoni del testo situano l’arresto a Thuburbo Minus, nell’odierna Tunisia. Il luogo resta discusso. Per il processo e l’esecuzione gli indizi convergono su Cartagine, capitale dell’Africa proconsolare romana.\n\nCon Perpetua furono arrestati Felicita e Revocato, entrambi in schiavitù, Saturnino e Secondulo. Saturo, che li aveva istruiti nella fede ed era assente al momento dell’arresto, si consegnò in seguito. Nel giro di pochi giorni i catecumeni ricevettero il battesimo. Poi venne il trasferimento in carcere. Perpetua ricorda lo spavento davanti a un buio mai sperimentato, il caldo della folla e le estorsioni dei soldati. A tormentarla era soprattutto la lontananza del figlio. Due diaconi, Terzo e Pomponio, pagarono perché i prigionieri trascorressero alcune ore in una parte più confortevole dell’edificio. Lì riuscì ad allattare il bambino, ormai indebolito dalla fame, e parlò con la madre e il fratello.\n\nDopo giorni di incertezza ottenne di tenere il piccolo con sé. Il mutamento, a leggerla, fu immediato. Riprese le forze e il carcere le parve un palazzo. Fu allora che un fratello le chiese di domandare a Dio una visione per sapere se dovessero aspettarsi la morte o la liberazione. La notte Perpetua vide una scala tanto stretta che vi si saliva uno alla volta. Un drago stava ai suoi piedi. Saturo era arrivato in cima e la incoraggiava. Lei salì e raggiunse un giardino dove un pastore le offrì un boccone di formaggio. Al risveglio sentiva ancora in bocca un sapore dolce. Raccontò la visione al fratello ed entrambi vi lessero l’annuncio del martirio.\n\nAlla notizia dell’imminente interrogatorio il padre tornò a trovarla. Le ricordò di averla prediletta fra i figli, le baciò le mani e le si gettò ai piedi. Nel foro comparve di nuovo, questa volta con il bambino in braccio. Il procuratore Ilariano, che esercitava le funzioni giudiziarie del proconsole morto, riprese gli argomenti del padre. Per rispetto della sua vecchiaia e della tenera età del figlio, Perpetua avrebbe dovuto offrire un sacrificio per la salute degli imperatori. Rifiutò e si dichiarò cristiana. Il padre, che insisteva, fu fatto allontanare e colpito. Perpetua scrive di aver sentito quel colpo come se l’avesse ricevuto lei. Ilariano condannò il gruppo all’esposizione alle belve.\n\nDi ritorno in prigione mandò subito Pomponio a chiedere il bambino. Il padre rifiutò di consegnarlo. Qui perdiamo le tracce del figlio. Qualche giorno dopo, durante la preghiera, a Perpetua affiorò alle labbra il nome di Dinocrate. Lo racconta come una sorpresa. Rivide in sogno il fratellino con la ferita al volto che aveva alla morte. Aveva sete, ma il bordo di una vasca era troppo alto perché potesse bere. Continuò a pregare per lui anche durante il trasferimento al carcere militare. In una seconda visione il bordo della vasca si era abbassato. Il bambino bevve a sazietà e si mise a giocare. Perpetua ne concluse che la sofferenza di Dinocrate era finita.\n\nNel carcere militare il responsabile della custodia, Pudente, lasciava entrare molti visitatori. Il padre fece ancora un tentativo, strappandosi la barba davanti alla figlia. L’ultima pagina attribuita a Perpetua racconta invece un sogno della vigilia dei giochi. Si trovava al centro dell’arena, trasformata in un uomo, e vinceva una gara di lotta contro un avversario egiziano. Al risveglio interpretò il combattimento come una lotta contro il diavolo e si disse certa della vittoria. Per gli avvenimenti del giorno seguente lasciò espressamente il compito di scrivere a chi avesse voluto farlo.\n\nÈ il redattore della Passione a raccontare la fine. Secondulo era morto in prigione. Felicita, incinta all’arresto, aveva partorito una bambina che una donna della comunità prese con sé. Durante i giochi in onore di Geta, figlio di Settimio Severo, Perpetua e Felicita furono esposte insieme a una vacca selvaggia. Il narratore si sofferma sul momento in cui Perpetua, rialzatasi da terra, vide Felicita caduta e le tese la mano. Le due rimasero in piedi insieme. I condannati superstiti vennero poi uccisi nell’anfiteatro. La data più accolta per la morte di Perpetua è il 7 marzo 203. Il giorno è tramandato da un antico calendario romano, mentre per l’anno occorre confrontare gli indizi della Passione con la cronologia dei funzionari imperiali.",
+      "fonti": [
+        "passio",
+        "cobb",
+        "kolbeck",
+        "calendario"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "passio",
+          "cobb"
+        ],
+        [
+          "passio",
+          "cobb",
+          "kolbeck"
+        ],
+        [
+          "passio",
+          "kolbeck"
+        ],
+        [
+          "passio"
+        ],
+        [
+          "passio",
+          "cobb"
+        ],
+        [
+          "passio"
+        ],
+        [
+          "passio",
+          "kolbeck"
+        ],
+        [
+          "passio",
+          "calendario",
+          "cobb"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nel racconto dell’interrogatorio il procuratore chiede un atto pubblico di lealtà religiosa, il sacrificio per il benessere degli imperatori. Il padre e il magistrato chiedono alla giovane lo stesso gesto per ragioni diverse. Per il padre ne dipende la possibilità di tenere insieme la famiglia. Per Ilariano il rifiuto e la dichiarazione di appartenenza cristiana precedono immediatamente la sentenza. Sul modo in cui le autorità individuarono il gruppo e sulle circostanze della denuncia il testo tace.",
+      "fonti": [
+        "passio",
+        "cobb"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il redattore anonimo presenta i prigionieri, introduce il racconto attribuito a Perpetua e poi quello di Saturo. Dal capitolo 14 riprende la narrazione fino alle esecuzioni. Della Passione sopravvivono manoscritti medievali in latino e in greco. Un altro documento, la Depositio martyrum conservata nel Cronografo del 354, associa i nomi di Perpetua e Felicita all’Africa e alle None di marzo. Attesta così la commemorazione delle due donne a Roma.",
+      "fonti": [
+        "passio",
+        "cobb",
+        "calendario"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Et factus est mihi carcer subito praetorium», «E all’improvviso il carcere divenne per me un palazzo» (Passione 3, 9, traduzione di Libera dal latino). La frase segue il permesso di tenere il figlio con sé. Appartiene ai capitoli 3–10, che il redattore dichiara scritti di pugno da Perpetua. La sua attribuzione è discussa e l’autografo è perduto. Le parole che leggiamo dopo l’ingresso nell’arena, invece, le vengono attribuite da un’altra voce narrante.",
+      "fonti": [
+        "passio",
+        "cobb",
+        "kolbeck"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Chiamare «diario» il racconto suggerisce una successione di annotazioni quotidiane. Nel testo mancano le date delle singole pagine e il racconto è organizzato attorno a quattro visioni. Le differenze linguistiche rispetto alla cornice hanno convinto alcuni studiosi che il redattore abbia incorporato uno scritto indipendente. Altri osservano che anche un solo autore poteva costruire più voci. Un particolare come la disponibilità di Pudente a far entrare visitatori aiuta a capire come uno scritto avrebbe potuto uscire dal carcere. Non basta a stabilire chi lo avesse composto.",
+      "fonti": [
+        "cobb",
+        "kolbeck",
+        "passio"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nel sottarco meridionale della Cappella Arcivescovile di Ravenna sei martiri sono raffigurate in medaglioni. Perpetua si trova fra Daria e Felicita. Le lettere del nome sono distribuite ai lati della parte superiore del tondo. Il fondo dorato, il velo e gli ornamenti seguono un linguaggio figurativo che il catalogo regionale riconduce ai ritratti imperiali. Sono indizi del prestigio attribuito alla martire circa tre secoli dopo la morte. Non conosciamo i suoi lineamenti reali.",
+      "fonti": [
+        "ravenna",
+        "medaglioni",
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "In un sermone per la festa delle due martiri, Agostino d’Ippona accosta i loro nomi fino a ricavarne la promessa di una «felicità perpetua» per tutti i compagni. Nel calendario liturgico due nomi riassumono così la vicenda di un gruppo. La lettura della Passione restituisce a ciascuno un posto distinto, dal racconto che Saturo fa della propria visione al ricordo di Secondulo, morto prima dei giochi.",
+      "fonti": [
+        "agostino",
+        "calendario",
+        "passio"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione postuma",
+    "titolo": "Perpetua nel mosaico della Cappella Arcivescovile di Ravenna",
+    "provenienza": "Maestranze ravennati, 494–519. Ravenna, Oratorio di Sant’Andrea, sottarco meridionale, medaglione fra Daria e Felicita. Catalogo PatER, scheda MOS 176863.",
+    "lettura": "La scritta PERPETVA identifica la martire. Il mosaico, eseguito circa tre secoli dopo la morte, documenta la venerazione di Perpetua e offre un’immagine idealizzata del suo volto.",
+    "alt": "Il nome PERPETVA è diviso ai due lati del medaglione blu. La figura frontale, con velo chiaro e collana, si staglia sul fondo dorato del sottarco.",
+    "file": "volto-vibia-perpetua.webp",
+    "miniatura": "miniatura-vibia-perpetua.webp",
+    "fonte": "ravenna",
+    "originale": "https://commons.wikimedia.org/wiki/File:Ravenna_Cappella_Arcivescovile_169.jpg",
+    "credito": "Fotografia di GFreihalter, Ravenna Cappella Arcivescovile 169, 3 novembre 2015, Wikimedia Commons.",
+    "licenza": "CC BY-SA 3.0, anche per i due ritagli",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modifiche": "Ritaglio del medaglione con iscrizione e dettaglio del volto per la miniatura. Ridimensionamento e conversione in WebP.",
+    "verificata": "2026-12-09"
+  }
+}

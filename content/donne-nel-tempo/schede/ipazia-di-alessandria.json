@@ -1,0 +1,262 @@
+{
+  "id": "ipazia-di-alessandria",
+  "varianti": [
+    "Ipazia",
+    "Hypatia",
+    "Ὑπατία"
+  ],
+  "anno_ordinamento": 400,
+  "ambito": "Filosofia, matematica, astronomia e vita pubblica",
+  "cronologia": "Seconda metà del IV secolo – marzo 415 d.C.",
+  "luogo": "Alessandria d’Egitto",
+  "sommario": "Figlia del matematico Teone, Ipazia insegnò filosofia ad Alessandria. Gli allievi continuarono a chiederle consiglio sui loro scritti e a contare sul suo aiuto presso i magistrati. Durante il conflitto fra il prefetto e il vescovo della città, un gruppo di cristiani la uccise.",
+  "documento": "Le lettere di Sinesio alla maestra e la nota di Teone sul terzo libro dell’Almagesto",
+  "domanda": "Nella lettera 81 Sinesio chiede a Ipazia di aiutare due giovani. Che cosa permette di capire la richiesta sui suoi rapporti con i magistrati? Quale parte della vicenda resta sconosciuta?",
+  "revisione": "2026-12-09",
+  "fonti": [
+    {
+      "id": "socrate",
+      "tipo": "Letteraria",
+      "riferimento": "Socrate Scolastico, Storia ecclesiastica VII, 13–15. Il conflitto ad Alessandria, l’insegnamento e la morte di Ipazia. Traduzione inglese di A. C. Zenos, Nicene and Post-Nicene Fathers, seconda serie, II.",
+      "url": "https://www.newadvent.org/fathers/26017.htm",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "acerbi",
+      "tipo": "Studio",
+      "riferimento": "Fabio Acerbi, «Hypatia», Complete Dictionary of Scientific Biography, 2008. Testo dell’intestazione di Teone, tradizione della Suda e problemi di attribuzione. Copia presso la University of St Andrews.",
+      "url": "https://mathshistory.st-andrews.ac.uk/DSB/Hypatia.pdf",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "celkyte",
+      "tipo": "Studio",
+      "riferimento": "Aistė Čelkytė, «Hypatia of Alexandria (c. 350–415 CE): Letter from Synesius of Cyrene to Paeonius», in Hannah Wills e altri (a cura di), Women in the History of Science, UCL Press, 2023, cap. 5.",
+      "url": "https://research-portal.uu.nl/en/publications/hypatia-of-alexandria-c-350415-ce-letter-from-synesius-of-cyrene-/",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "st-andrews",
+      "tipo": "Studio",
+      "riferimento": "J. J. O’Connor ed E. F. Robertson, «Hypatia of Alexandria», MacTutor History of Mathematics, University of St Andrews. Cronologia e contesto matematico.",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "allievi",
+      "tipo": "Studio",
+      "riferimento": "Livius, «Synesius of Cyrene». Gli studi ad Alessandria con il fratello, l’attività pubblica e l’episcopato in Cirenaica.",
+      "url": "https://www.livius.org/articles/person/synesius-of-cyrene",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "scritti",
+      "tipo": "Letteraria",
+      "riferimento": "Sinesio di Cirene, Lettera 154, in particolare §§ 1–3 e 9–12. Libri inviati a Ipazia prima della pubblicazione, traduzione inglese di Augustine Fitzgerald riveduta da Livius.",
+      "url": "https://www.livius.org/sources/content/synesius/synesius-letter-154",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "astrolabio",
+      "tipo": "Letteraria",
+      "riferimento": "Sinesio di Cirene, Sul dono di un astrolabio, §§ 14–15. Dedica a Peonio e contributo della maestra, traduzione inglese di Augustine Fitzgerald, Livius.",
+      "url": "https://www.livius.org/sources/content/synesius/synesius-on-an-astrolabe/synesius-on-an-astrolabe-3/",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "densimetro",
+      "tipo": "Letteraria",
+      "riferimento": "Sinesio di Cirene, Lettera 15, §§ 1–2. Richiesta di un idroscopio alla filosofa, traduzione inglese di Augustine Fitzgerald riveduta da Livius.",
+      "url": "https://www.livius.org/sources/content/synesius/synesius-letter-015/",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "raccomandazione",
+      "tipo": "Letteraria",
+      "riferimento": "Sinesio di Cirene, Lettera 81, §§ 1–3. Raccomandazione di Niceo e Filolao, traduzione inglese di Augustine Fitzgerald, Livius.",
+      "url": "https://www.livius.org/sources/content/synesius/synesius-letter-081",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "saluto",
+      "tipo": "Letteraria",
+      "riferimento": "Sinesio di Cirene, Lettera 16, §§ 1–3. Il saluto a Ipazia e ai suoi compagni, traduzione inglese di Augustine Fitzgerald, Livius.",
+      "url": "https://www.livius.org/sources/content/synesius/synesius-letter-016/",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "tradizioni",
+      "tipo": "Studio",
+      "riferimento": "James Grout, «Hypatia», Encyclopaedia Romana, LacusCurtius, University of Chicago. Confronto fra le testimonianze di Socrate, Filostorgio, Damascio e Giovanni di Nikiu.",
+      "url": "https://penelope.uchicago.edu/encyclopaedia_romana/greece/paganism/hypatia.html",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "watts",
+      "tipo": "Studio",
+      "riferimento": "Edward J. Watts, «Alexandrian Schools of the Fifth Century», City and School in Late Antique Athens and Alexandria, University of California Press, 2006, cap. 8. Sintesi sulla continuità dell’insegnamento filosofico.",
+      "url": "https://doi.org/10.1525/california/9780520244214.003.0008",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "opera",
+      "tipo": "Documentaria",
+      "riferimento": "Elbert Hubbard, Little Journeys to the Homes of the Great, vol. X, Great Teachers, Memorial Edition, New York, 1916, tavola di apertura del capitolo «Hypatia». Project Gutenberg, eBook 18936, immagine img0422.jpg.",
+      "url": "https://www.gutenberg.org/files/18936/18936-h/18936-h.htm#HYPATIA",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "edizione",
+      "tipo": "Documentaria",
+      "riferimento": "Project Gutenberg, eBook 18936. Catalogo, responsabilità della digitalizzazione e indicazione del pubblico dominio per l’edizione di Elbert Hubbard.",
+      "url": "https://www.gutenberg.org/ebooks/18936",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Hypatia portrait.png. Identificazione di Jules Maurice Gaspard, prima edizione del 1908, confronto con la tavola digitalizzata da Project Gutenberg e stato dei diritti.",
+      "url": "https://commons.wikimedia.org/wiki/File:Hypatia_portrait.png",
+      "consultata": "2026-12-09"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Ipazia era una filosofa di lingua greca attiva ad Alessandria, nell’Egitto dell’Impero romano d’Oriente. Le testimonianze indipendenti del padre Teone, dell’allievo Sinesio e dello storico Socrate Scolastico permettono di riconoscere la stessa donna nel lavoro sui testi, nell’insegnamento e nella vita cittadina.",
+      "fonti": [
+        "acerbi",
+        "socrate",
+        "scritti"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "In una lettera indirizzata a Ipazia, il suo antico allievo Sinesio di Cirene le annunciava l’invio di due libri ancora inediti. Nel primo difendeva il diritto di un filosofo a coltivare la letteratura e a scrivere con eleganza. Alcuni lo avevano accusato di perdere tempo dietro le parole. Se anche lei avesse giudicato quel libro indegno di circolare, prometteva Sinesio, nessuno ne avrebbe più sentito parlare. Per il secondo, dedicato ai sogni, voleva sapere se l’esperienza che descriveva fosse capitata anche ad altri. La lettera si è conservata. Della risposta della maestra, che avrebbe potuto decidere la sorte di un libro, abbiamo perso le tracce.\n\nAd Alessandria d’Egitto, dove Ipazia si formò e insegnò, leggere il lavoro altrui con questa attenzione era già un mestiere di famiglia. Suo padre Teone, matematico e astronomo, spiegava agli studenti testi che richiedevano una notevole familiarità con i calcoli. Delle prime lezioni di Ipazia possiamo dire poco. Ignoriamo anche il suo anno di nascita. Le ricostruzioni oscillano di circa una generazione, dalla metà del IV secolo agli anni intorno al 370. Quando incontriamo il suo nome accanto a quello di Teone in un testo scientifico, il padre la qualifica già come filosofa.\n\nL’indicazione si legge in apertura del commento di Teone al terzo libro dell’Almagesto, il grande trattato di astronomia di Claudio Tolomeo. L’intestazione attribuisce a Ipazia la revisione di un’edizione. Che cosa controllò di preciso? Secondo una lettura, preparò il testo di Tolomeo che serviva al padre per le lezioni. Secondo un’altra, verificò la stesura finale del commento paterno. In entrambi i casi un errore in una cifra o in un passaggio poteva impedire al lettore di rifare un calcolo. Il lavoro affidato a Ipazia richiedeva di saper seguire la dimostrazione fino in fondo.\n\nNegli ultimi anni del IV secolo la sua scuola attirava giovani da altre regioni dell’impero. Dalla Cirenaica, sulla costa dell’attuale Libia, vennero Sinesio e il fratello Euopzio. Lo storico cristiano Socrate Scolastico collega l’insegnamento di Ipazia alla tradizione di Platone e Plotino. Per capire come lo studio degli astri potesse trovar posto in una scuola di filosofia, possiamo ascoltare Sinesio. A suo giudizio la geometria e l’aritmetica insegnavano a riconoscere una dimostrazione sicura. Dall’ordine dei movimenti celesti si poteva poi risalire col pensiero a ciò che rende intelligibile il mondo. È il percorso descritto da un allievo, con le conclusioni che egli ne trasse.\n\nQuando volle offrire a Peonio un astrolabio, uno strumento per rappresentare il cielo, Sinesio si preoccupò di distribuire i meriti. Rivendicò il progetto, riconobbe quanto vi aveva apportato la maestra e ricordò l’abilità dell’argentiere che lo aveva realizzato. In un’altra occasione si rivolse direttamente a Ipazia per farsi procurare un idroscopio. Nella lettera le descrisse un tubo graduato che galleggiava e permetteva di confrontare la densità dei liquidi. A distanza, i due continuavano dunque a discutere di strumenti e di misure. Da queste richieste è nata molto più tardi la fama di Ipazia come inventrice di entrambi gli apparecchi. Le lettere documentano la collaborazione e lasciano aperta la parte precisa che le spettò.\n\nSinesio divenne vescovo cristiano di Tolemaide. Il legame con la sua maestra pagana durò fino agli ultimi anni della sua vita. In una lettera dettata dal letto di malattia le mandò i saluti per gli amici di Alessandria, estendendoli perfino a chi si fosse aggiunto al gruppo dopo la sua partenza. Un’altra volta le raccomandò due giovani parenti fra loro, Niceo e Filolao, che cercavano di rientrare in possesso dei loro beni. Le chiedeva di coinvolgere le persone che conosceva, semplici privati e magistrati. Ignoriamo se i due giovani riuscirono a recuperare le proprietà. Conosciamo però il motivo per cui Sinesio si fidava di lei anche fuori dalla scuola. Ad Alessandria Ipazia aveva accesso a chi amministrava la città.\n\nFra le persone che frequentava c’era Oreste, il prefetto imperiale. Dal 412 la sede vescovile di Alessandria era occupata da Cirillo. I due uomini, entrambi cristiani, si scontrarono su chi avesse facoltà di intervenire nei disordini cittadini. Dopo una serie di violenze fra cristiani ed ebrei, Cirillo guidò l’occupazione delle sinagoghe e l’espulsione di ebrei dalla città. Oreste protestò presso l’imperatore. Alcuni monaci giunti dalla Nitria aggredirono il prefetto. Uno di loro, Ammonio, lo ferì e morì sotto tortura per ordine di Oreste. In questo clima cominciò a circolare fra i cristiani una voce che Socrate giudica calunniosa. Sarebbe stata Ipazia, con le sue frequenti conversazioni con il prefetto, a impedire una riconciliazione.\n\nNel marzo del 415, durante la Quaresima, un gruppo di cristiani guidato da Pietro, un lettore della Chiesa di Alessandria, fermò Ipazia mentre rientrava a casa. La trascinarono dalla carrozza fino alla chiesa del Cesareo, dove la uccisero. I resti del suo corpo furono bruciati. Socrate, che scrisse a pochi decenni dai fatti, condannò gli assassini e osservò quanto il delitto avesse screditato Cirillo e la Chiesa alessandrina. La stessa familiarità con i magistrati sulla quale Sinesio aveva contato per aiutare due giovani era diventata, nelle accuse dei suoi avversari, una colpa politica.",
+      "fonti": [
+        "scritti",
+        "celkyte",
+        "acerbi",
+        "st-andrews",
+        "tradizioni",
+        "allievi",
+        "socrate",
+        "astrolabio",
+        "densimetro",
+        "saluto",
+        "raccomandazione"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "scritti",
+          "celkyte"
+        ],
+        [
+          "acerbi",
+          "celkyte",
+          "st-andrews",
+          "tradizioni"
+        ],
+        [
+          "acerbi",
+          "celkyte"
+        ],
+        [
+          "allievi",
+          "socrate",
+          "astrolabio",
+          "celkyte"
+        ],
+        [
+          "astrolabio",
+          "densimetro",
+          "celkyte"
+        ],
+        [
+          "allievi",
+          "saluto",
+          "raccomandazione",
+          "socrate"
+        ],
+        [
+          "socrate",
+          "tradizioni",
+          "st-andrews"
+        ],
+        [
+          "socrate",
+          "tradizioni",
+          "raccomandazione"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Il prefetto rispondeva all’imperatore dell’ordine pubblico. Il vescovo guidava una comunità capace di mobilitare migliaia di persone. Nei giorni della crisi entrambi scrissero alla corte per difendere la propria condotta. Socrate racconta che alcuni cristiani rifiutarono di onorare come martire il monaco morto dopo avere ferito Oreste. Anche fra i fedeli di Cirillo c’era spazio per il dissenso.",
+      "fonti": [
+        "socrate",
+        "tradizioni"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La Suda, un lessico bizantino del X secolo che raccoglie anche notizie più antiche, attribuisce a Ipazia lavori su Diofanto e sulle Coniche di Apollonio. Menziona inoltre un’opera astronomica di incerta natura. La prima indicazione rinvia a problemi sui numeri, la seconda alla geometria delle curve ottenute sezionando un cono. I titoli tramandati non bastano a riconoscere con certezza la mano di Ipazia nei testi matematici che leggiamo oggi.",
+      "fonti": [
+        "acerbi",
+        "celkyte"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Tu stessa mi chiamavi la provvidenza degli altri», ricorda Sinesio alla maestra nella lettera 81 (resa italiana dalla traduzione inglese di Augustine Fitzgerald). È un raro indizio di come Ipazia si esprimesse a proposito di un allievo che aiutava gli amici. La frase è riferita da lui proprio quando spera di ottenere il suo aiuto. Anche le parole «madre, sorella, maestra» della lettera 16 appartengono a Sinesio. Non abbiamo una risposta conservata di Ipazia da affiancare alle sue lettere.",
+      "fonti": [
+        "raccomandazione",
+        "saluto",
+        "tradizioni"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Chi ordinò l’assassinio? Socrate identifica il capo del gruppo che uccise Ipazia e attribuisce un grave discredito al vescovo. Una tradizione più tarda, risalente al filosofo Damascio e conservata nella Suda, attribuisce direttamente a Cirillo un piano omicida nato dall’invidia. La distanza fra i racconti e la mancanza di una conferma indipendente impediscono di presentare un ordine del vescovo come un fatto accertato.",
+      "fonti": [
+        "socrate",
+        "tradizioni"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nella raccolta di biografie di insegnanti curata da Elbert Hubbard, il nome di Ipazia introduce la tavola di Jules Maurice Gaspard. Il titolo stabilisce chi l’artista intendeva raffigurare. Il profilo giovanile e l’acconciatura raccolta sono scelte di un illustratore del primo Novecento. Le fonti utilizzate non offrono un ritratto coevo identificabile con sicurezza.",
+      "fonti": [
+        "opera",
+        "ritratto",
+        "edizione"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Ad Alessandria lo studio della filosofia platonica continuò anche dopo il 415. Della scuola di Ipazia sopravvive un’eredità più personale nelle pagine dei suoi allievi. Nel presentare a un uomo di corte l’astrolabio che aveva progettato, Sinesio volle ricordare fra chi lo aveva reso possibile «la mia veneratissima maestra» (resa italiana dalla traduzione di Augustine Fitzgerald).",
+      "fonti": [
+        "watts",
+        "astrolabio",
+        "celkyte"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione postuma · 1908",
+    "titolo": "Ipazia nella galleria dei grandi maestri di Elbert Hubbard",
+    "provenienza": "Jules Maurice Gaspard, Hypatia, 1908. Tavola ripresa nella Memorial Edition di Little Journeys to the Homes of the Great, vol. X, New York, 1916. Project Gutenberg, eBook 18936, img0422.jpg.",
+    "lettura": "L’illustrazione è intitolata a Ipazia. È un’interpretazione del suo aspetto realizzata quasi quindici secoli dopo la morte.",
+    "alt": "Illustrazione in bianco e nero di una donna di profilo verso sinistra, con i capelli raccolti sulla nuca e un nastro sulla fronte.",
+    "file": "volto-ipazia-di-alessandria.webp",
+    "miniatura": "miniatura-ipazia-di-alessandria.webp",
+    "fonte": "opera",
+    "originale": "https://www.gutenberg.org/files/18936/18936-h/images/img0422.jpg",
+    "credito": "Jules Maurice Gaspard. Edizione digitale di Juliet Sutherland, Janet Blenkinship e Online Distributed Proofreading Team per Project Gutenberg. Autore della scansione non specificato.",
+    "credito_url": "https://www.gutenberg.org/ebooks/18936",
+    "licenza": "Pubblico dominio",
+    "licenza_url": "https://www.gutenberg.org/ebooks/18936",
+    "modifiche": "Conversione in WebP. Miniatura ritagliata e ridimensionata.",
+    "verificata": "2026-12-09"
+  }
+}

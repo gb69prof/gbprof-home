@@ -1,0 +1,197 @@
+{
+  "id": "giulia-felice",
+  "varianti": [
+    "Iulia Felix",
+    "Julia Felix",
+    "Iulia Spuri filia Felix"
+  ],
+  "anno_ordinamento": 70,
+  "ambito": "Proprietà immobiliare, affitti e servizi termali",
+  "cronologia": "I secolo d.C., prima dell’eruzione del 79",
+  "luogo": "Pompei, Regio II, insula 4, presso l’anfiteatro",
+  "sommario": "Sulla facciata dei suoi beni a Pompei Giulia Felice offrì in affitto per cinque anni bagni, botteghe e alloggi. L’annuncio e le stanze conservate permettono di seguire il lavoro di chi serviva i clienti e le scelte della proprietaria.",
+  "documento": "L’avviso di affitto dipinto su via dell’Abbondanza, CIL IV, 1136",
+  "domanda": "Quali parole dell’annuncio consentono di calcolare la durata dell’affitto? Quale dato manca per sapere se sarebbe terminato prima dell’eruzione?",
+  "revisione": "2026-12-09",
+  "fonti": [
+    {
+      "id": "avviso",
+      "tipo": "Documentaria",
+      "riferimento": "Pompei, CIL IV, 1136, avviso di locazione dipinto fra gli ingressi II 4, 5 e 6. Napoli, Museo Archeologico Nazionale, inv. 4713. Documentazione fotografica e trascrizione con letture alternative in Pompeii in Pictures, II.4.6.",
+      "url": "https://www.pompeiiinpictures.org/R2/2%2004%2006%20p1.htm",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "epigrafia",
+      "tipo": "Studio",
+      "riferimento": "Sonja Kirchhoffer, «Spatial terminology from the Nin inscription (CIL 3, 14322⁴)», Miscellanea Hadriatica et Mediterranea 9, 2022 (2023), pp. 9–32. Confronto fra gli avvisi pompeiani CIL IV, 138 e 1136, con discussione della filiazione e delle idi di agosto.",
+      "url": "https://hrcak.srce.hr/file/442557#page=15",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "scavi",
+      "tipo": "Studio",
+      "riferimento": "Anna Anguissola e Riccardo Olivito, «I Praedia di Iulia Felix alla luce delle nuove acquisizioni: una sintesi», in Edizione degli scavi nei Praedia di Iulia Felix e studi sulla Regio II di Pompei, Pisa University Press, 2022. In particolare pp. 78–80, 87, 97, 105 e fig. 2, fotografia dell’avviso di Sophie Hay.",
+      "url": "https://arpi.unipi.it/retrieve/f4be0d0b-6324-432c-8c43-6eeac5d28d99/ANGUISSOLA_PRAEDIA.%20Edizione%20degli%20scavi%20nei%20Praedia.pdf#page=79",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "parco",
+      "tipo": "Documentaria",
+      "riferimento": "Parco Archeologico di Pompei, Guida agli scavi di Pompeii, p. 32, Regio II, n. 3, «Praedia di Giulia Felice». Descrizione del complesso, cronologia, decorazione del giardino e storia degli scavi.",
+      "url": "https://pompeiisites.org/wp-content/uploads/Guida_agli_scavi_di_Pompeii.pdf#page=32",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "mostra",
+      "tipo": "Documentaria",
+      "riferimento": "Parco Archeologico di Pompei, «Giulia Felice». Testo divulgativo in prima persona e scheda archeologica sul percorso dei clienti nel settore termale.",
+      "url": "https://pompeiisites.org/mostre-ed-eventi/giulia-felice/",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "ciardiello",
+      "tipo": "Studio",
+      "riferimento": "Rosaria Ciardiello, «Donne imprenditrici a Pompei: Eumachia e Giulia Felice», in The Material Sides of Marriage. Women and Domestic Economies in Antiquity, pp. 229–230, figg. 3–4. Iscrizione, inventario del MANN e rilievo settecentesco di Karl Weber.",
+      "url": "https://www.academia.edu/30182051/Donne_imprenditrici_a_Pompei_Eumachia_e_Giulia_Felice_in_THE_MATERIAL_SIDES_OF_MARRIAGE_Women_and_domestic_economies_in_antiquity",
+      "consultata": "2026-12-09"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Carole Raddato (Following Hadrian), House of Julia Felix, Pompeii, 27 maggio 2019, Flickr 48000626917. Scheda della fotografia e licenza su Wikimedia Commons.",
+      "url": "https://commons.wikimedia.org/wiki/File:House_of_Julia_Felix,_Pompeii_-_48000626917.jpg",
+      "consultata": "2026-12-09"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Iulia Felix, in italiano Giulia Felice, è la donna a cui un’iscrizione pompeiana attribuisce i praedia, ossia le proprietà, dell’isolato oggi contrassegnato II 4. Il suo nome entra nella storia economica romana attraverso un atto quotidiano, la ricerca di affittuari.",
+      "fonti": [
+        "avviso",
+        "epigrafia",
+        "scavi"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "A Pompei, lungo la strada che oggi chiamiamo via dell’Abbondanza, chi si avvicinava all’ingresso dei bagni trovava dipinto sul muro il nome di una donna. Era la prima informazione che si dava a chi cercava un locale in affitto. Seguivano un verbo, «si affittano», l’elenco degli spazi disponibili e la durata dell’impegno. Da questo avviso sappiamo che nel I secolo d.C. Giulia Felice era proprietaria di un complesso di edifici e giardini vicino all’anfiteatro, nella zona orientale della città. Il nome serviva ai passanti per identificare i beni offerti. Per noi è il punto dal quale comincia la sua storia.\n\nFra il nome di famiglia, Iulia, e il cognome, Felix, chi dipinse la scritta inserì due abbreviazioni, «Sp. f.». La lettura abituale è «figlia di Spurio». Potrebbe sembrare di avere trovato anche il padre. Gli studiosi di iscrizioni romane conoscono però casi in cui la stessa formula si usava per i nati senza una paternità legalmente riconosciuta. Anche l’ipotesi che Giulia discendesse da schiavi liberati si fonda su indizi ricavati dal nome. La famiglia, il luogo di nascita e il modo in cui entrò in possesso degli immobili rimangono incerti.\n\nQuando il suo nome comparve sulla facciata, la proprietà aveva già una lunga storia. La casa con l’atrio risaliva all’età repubblicana. I saggi condotti sotto i bagni ne fanno risalire la costruzione ai primi tempi di Augusto, decenni prima del terremoto che danneggiò Pompei nel 62 d.C. La guida del Parco colloca l’avviso negli anni successivi a quel disastro, quando furono rinnovate anche molte decorazioni. Si comprende così quale risorsa Giulia potesse offrire in una città impegnata nei restauri. Aveva a disposizione un impianto già esistente, raggiungibile dalla strada senza passare per le stanze della casa.\n\nFra i beni da affittare, il bagno occupava il primo posto. A chi avesse voluto prenderlo in gestione si presentava una sequenza di ambienti che gli archeologi hanno potuto seguire. Dalla strada si entrava in una corte porticata dove i clienti potevano attendere. All’interno c’erano sale per il bagno freddo, tiepido e caldo e un vano circolare per sudare. Chi gestiva il servizio doveva quindi assicurare acqua e calore a più ambienti. La scritta rende visibile il ruolo di Giulia come proprietaria. Lascia nell’ombra le persone che avrebbero dovuto riscuotere gli ingressi, alimentare i fuochi e mantenere in funzione i bagni.\n\nGiulia offriva anche botteghe, spazi abitabili collegati agli esercizi e appartamenti ai piani superiori. Una finestra larga e bassa mostra quanto potessero dipendere l’una dall’altra attività che sull’avviso occupavano poche parole distinte. Si apriva fra il banco della locanda e la corte dei bagni. Sul lato della corte, proprio sotto l’apertura, si trovavano delle panche. I clienti potevano dunque ricevere qualcosa da mangiare dal locale vicino mentre aspettavano. Altri passaggi collegavano la casa agli spazi di ricevimento. Da un corridoio stretto, attraverso piccole aperture, era possibile sorvegliare le sale affacciate sul giardino.\n\nPer gli interessati la scadenza era precisa. La locazione sarebbe iniziata alle prossime idi di agosto, il 13 del mese, e sarebbe terminata alla sesta ricorrenza della stessa data, contando anche quella iniziale. Il pittore aggiunse in lettere la durata, cinque anni consecutivi. Dell’anno di partenza il testo tace. Un passante che leggesse un avviso appena dipinto poteva orientarsi con la sola indicazione «le prossime idi». A noi manca quel riferimento e resta impossibile calcolare quanti anni dell’affitto fossero già trascorsi quando il Vesuvio eruttò.\n\nL’ultima traccia sicura di Giulia è dunque l’offerta di locazione. Mancano il prezzo concordato, i nomi di eventuali affittuari e le ricevute che permetterebbero di conoscere il rendimento dell’operazione. Il complesso conservato sotto i materiali dell’eruzione del 79 d.C. documenta fino a quella data la vita degli edifici. Per Giulia la cronologia è più breve e più incerta. Non sappiamo se nel 79 fosse ancora la proprietaria, se abitasse a Pompei o quale sia stata la sua sorte.",
+      "fonti": [
+        "avviso",
+        "scavi",
+        "parco",
+        "epigrafia",
+        "ciardiello",
+        "mostra"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "avviso",
+          "scavi",
+          "parco"
+        ],
+        [
+          "avviso",
+          "epigrafia",
+          "ciardiello"
+        ],
+        [
+          "scavi",
+          "parco",
+          "mostra"
+        ],
+        [
+          "avviso",
+          "mostra",
+          "scavi"
+        ],
+        [
+          "avviso",
+          "epigrafia",
+          "scavi"
+        ],
+        [
+          "avviso",
+          "epigrafia"
+        ],
+        [
+          "avviso",
+          "scavi",
+          "parco"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "A Pompei si poteva abitare sopra il luogo di lavoro. Gli annunci immobiliari permettono di osservare il mercato di questi spazi. Nella stessa città, sulla facciata dell’Insula Arriana Polliana, un altro avviso, CIL IV, 138, offriva botteghe con soppalchi, appartamenti e case. Indicava anche un uomo schiavo, Primo, come contatto per gli interessati. L’avviso dei beni di Giulia lascia aperta la questione di chi trattasse con i clienti.",
+      "fonti": [
+        "epigrafia",
+        "avviso",
+        "scavi"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il frammento di intonaco dipinto è conservato a Napoli, al Museo Archeologico Nazionale, con il numero 4713. La sigla CIL IV, 1136 è invece il suo riferimento nel Corpus Inscriptionum Latinarum. La fotografia consente di confrontare le lettere rimaste con quelle integrate dagli editori. Le sette iniziali della riga finale, S Q D L E N C, hanno ricevuto letture diverse, fra cui una clausola sul rinnovo e un invito a rivolgersi alla locatrice.",
+      "fonti": [
+        "avviso",
+        "epigrafia",
+        "ciardiello"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«In praedi(i)s Iuliae Sp(uri) f(iliae) Felicis locantur…» significa «Nelle proprietà di Giulia Felice, figlia di Spurio, si affittano…» (CIL IV, 1136, traduzione redazionale secondo la lettura convenzionale). Il nome di Giulia è al genitivo, il caso che qui esprime l’appartenenza. Mancano una firma e parole sicuramente sue. Il racconto in cui Giulia accoglie i visitatori sul sito del Parco è una ricostruzione moderna in prima persona.",
+      "fonti": [
+        "avviso",
+        "mostra",
+        "epigrafia"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "L’immagine di un’imprenditrice che trasformò la propria casa dopo il terremoto unisce dati di natura diversa. Le murature documentano fasi edilizie molto più antiche. La decorazione testimonia lavori successivi e l’iscrizione documenta la scelta di affittare. Per attribuire a Giulia ogni trasformazione bisognerebbe sapere da quando possedeva l’isolato e quali decisioni avesse affidato ad altri. Restano aperte entrambe le domande.",
+      "fonti": [
+        "scavi",
+        "parco",
+        "ciardiello"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Le fonti esaminate non identificano con sicurezza il volto di Giulia. La fotografia mostra il lungo bacino ornamentale del giardino, chiamato euripo. Gli archeologi hanno proposto che l’acqua proveniente dal settore dei bagni potesse alimentare i giochi d’acqua e poi irrigare il terreno coltivato sul retro. È un’ipotesi che collega tre funzioni della proprietà, il servizio ai clienti, lo svago e la coltivazione.",
+      "fonti": [
+        "foto",
+        "parco",
+        "scavi"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "L’avviso riemerse nel febbraio del 1756. Durante gli scavi borbonici si recuperarono pitture e si disegnarono piante, poi le strutture furono nuovamente sepolte. Soltanto nel 1827, secondo la ricostruzione di Anna Anguissola e Riccardo Olivito, Carlo Bonucci usò l’espressione «Magione di Giulia Felice» per il complesso. Da allora il nome scritto per trovare affittuari ha permesso di ricondurre a una persona precisa edifici, giardini e attività economiche.",
+      "fonti": [
+        "avviso",
+        "scavi",
+        "ciardiello"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Testimonianza indiretta della proprietà",
+    "titolo": "Il giardino dei Praedia di Giulia Felice",
+    "provenienza": "Parco Archeologico di Pompei, Regio II, insula 4, giardino ornamentale (ambiente 8). Complesso romano nella fase conservata dall’eruzione del 79 d.C., fotografato il 27 maggio 2019.",
+    "lettura": "Il bacino centrale e il portico appartengono al complesso identificato grazie all’avviso di affitto. Manca un ritratto attendibile della proprietaria. Le siepi mostrano l’assetto moderno del giardino.",
+    "alt": "Il canale ornamentale vuoto è attraversato da piccoli archi di mattoni. Due file di arbusti lo fiancheggiano e sulla destra corre il portico coperto.",
+    "file": "volto-giulia-felice.webp",
+    "miniatura": "miniatura-giulia-felice.webp",
+    "fonte": "parco",
+    "originale": "https://commons.wikimedia.org/wiki/File:House_of_Julia_Felix,_Pompeii_-_48000626917.jpg",
+    "credito": "Carole Raddato (Following Hadrian), House of Julia Felix, Pompeii, 2019. Flickr, via Wikimedia Commons.",
+    "credito_url": "https://www.flickr.com/photos/41523983@N08/48000626917/",
+    "licenza": "CC BY-SA 2.0",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "modifiche": "Ridimensionamento e conversione in WebP, ritaglio quadrato per la miniatura. Entrambe le versioni mantengono la licenza CC BY-SA 2.0.",
+    "verificata": "2026-12-09"
+  }
+}
