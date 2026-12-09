@@ -4,7 +4,32 @@
 
 [Lettura integrale](https://gbprof.it/Spazi/verga-equilibrio-fragile/) · [PDF](https://gbprof.it/Spazi/verga-equilibrio-fragile/verga-equilibrio-fragile.pdf) · [Prima stesura](https://gbprof.it/Spazi/verga-equilibrio-fragile/prima-stesura.html) · [Accesso dalle Lezioni](https://gbprof.it/#lezioni)
 
-La ricerca di gbprof, sviluppata nel dialogo con l’intelligenza artificiale, prende in esame un’ipotesi già formulata nella prima stesura. A quali condizioni lo sforzo di migliorare la propria sorte rende possibile una nuova appartenenza? L’edizione comprende undici capitoli, 33 sottosezioni, due abstract con parole chiave, 66 note e una bibliografia ragionata. Il testo argomentativo conta circa 17.030 parole, esclusi titoli, abstract, note e bibliografia. L’edizione PDF ha 46 pagine.
+La ricerca di gbprof, sviluppata nel dialogo con l’intelligenza artificiale, prende in esame un’ipotesi già formulata nella prima stesura. A quali condizioni lo sforzo di migliorare la propria sorte rende possibile una nuova appartenenza? L’edizione ampliata comprende tredici capitoli, 50 sottosezioni, due abstract con parole chiave, 84 note e una bibliografia ragionata. Il testo argomentativo conta circa 22.220 parole, esclusi titoli, abstract, note e bibliografia. L’edizione PDF ha 60 pagine.
+
+## Ampliamento del 9 dicembre 2026
+
+L’aggiornamento incorpora i risultati del nuovo confronto con gbprof senza sostituire le analisi ravvicinate già pubblicate. Aggiunge due capitoli, amplia tre nuclei di analisi e riformula le conclusioni e gli abstract. Le ipotesi sono state sottoposte a una verifica distinta dei documenti, delle vicende narrative e dei limiti dell’analogia organica. Questa revisione redazionale assistita da IA non equivale a una revisione scientifica tra pari.
+
+### Risultati incorporati
+
+- **Documenti e positivismo.** Il nuovo capitolo [Verga, Zola e il confronto con Spencer](https://gbprof.it/Spazi/verga-equilibrio-fragile/#verga-zola-spencer) parte dalla prefazione dei *Malavoglia*, dalla dedica a Farina e dalla lettera a Cameroni del 19 marzo 1881. La lettura del *Roman expérimental* è attestata dalla lettera, consultata nella trascrizione riprodotta da Maria Melania Vitale nel 2023, p. 56, nota 4. La data non prova da sola un’influenza sulla genesi del romanzo. La reciprocità individuo/società in Zola e il ruolo della forma in Capuana correggono una contrapposizione troppo semplice fra autori francesi e Verga.
+- **Spencer.** Il confronto riguarda *First Principles* nella seconda edizione del 1867, *The Principles of Sociology* nella stampa del 1898 e *The Data of Ethics* del 1879. Sono espliciti l’edizione consultata, il limite dell’analogia organica e l’assenza di una prova di lettura da parte di Verga. Il § 222 dei *Principles* distingue il bene dei membri dalle pretese dell’insieme; il § 96 dei *Data* consente di interrogare il sacrificio eccessivo. Il catalogo di Casa Verga documenta la presenza del *Carlo Darwin* di Lessona (1883) con dedica, non una lettura diretta di Darwin né un’origine spenceriana dei romanzi. La voce Lessona è stata controllata nella scansione ufficiale, p. 250.
+- **Due orizzonti del miglioramento.** Padron ’Ntoni tenta di accrescere le risorse della famiglia; il giovane mette in questione anche la misura di una vita desiderabile, pur includendo i parenti nel proprio progetto. Le categorie sono interpretative e non vengono attribuite a Verga come due leggi naturali.
+- **Alessi e Nunziata.** La nuova configurazione domestica integra responsabilità e risorse provenienti da famiglie danneggiate, mantenendo valori condivisi. Il diritto di parola di Nunziata è significativo, ma non basta a dimostrare la nascita di un’etica integralmente nuova. La consultazione di Mena da parte del nonno nel capitolo XII serve come controprova. La ricomposizione non restituisce tutte le persone né tutte le possibilità perdute.
+- **Mazzarò e Gesualdo.** La frugalità di Mazzarò convive con la subordinazione dei fini al possesso; non si inventa una precedente vita affettiva deliberatamente sacrificata. Gesualdo continua a cercare patrimonio, rango, discendenza e affetto. La lettura interiore del titolo composto *mastro-don* è segnalata come ipotesi critica: un tentativo fallito non dimostra l’impossibilità universale di conciliare appartenenze diverse.
+- **Mena, ’Ntoni e Pina.** Il nuovo capitolo [Rinuncia e resistenza](https://gbprof.it/Spazi/verga-equilibrio-fragile/#rinuncia-e-resistenza) distingue la previsione condivisa del discredito, il rimorso e la persistenza del desiderio. Il letto offerto a ’Ntoni impedisce di descrivere la partenza come un’espulsione della famiglia. Nella *Lupa*, autorità materna, proprietà e desiderio operano insieme; la responsabilità di Nanni non è cancellata dal linguaggio della tentazione. Il colpo, la morte e una successiva pacificazione non sono narrati. Si è consultato anche il contributo di Gianfranco Faillaci negli *Annali della Fondazione Verga*, n.s. 15 (2022), pp. 107–120, in particolare 113–118.
+
+### Criterio conclusivo
+
+Continuità del gruppo, efficacia delle norme e bene delle persone sono distinti. Una perdita individuale non dimostra da sola un beneficio collettivo; una decisione assunta dal personaggio può essere fortemente condizionata senza esprimere adesione morale al giudizio sociale. Il pessimismo è interpretato attraverso l’assenza di una garanzia di conciliazione, senza ricavarne l’immutabilità umana o la necessità naturale di ogni sacrificio.
+
+### Controlli dell’edizione ampliata
+
+- Conservati tutti gli identificativi della versione precedente, compresi quelli delle note; aggiornata la numerazione visibile e ricostruito l’indice in base ai tredici capitoli effettivi. Nessun identificativo duplicato o collegamento interno senza destinazione. Totale: 244 identificativi, 192 collegamenti interni, 84 richiami e 84 note.
+- Il confronto dei paragrafi, esclusa la rinumerazione dei richiami, conferma la conservazione del testo argomentativo precedente; sono riformulati soltanto due paragrafi conclusivi che richiedevano una qualificazione. I nuovi blocchi restano riconoscibili nelle sezioni aggiunte. La prima stesura e la copertina sono invariate.
+- Il PDF è ricavato dalla stessa HTML: 60 pagine, 573 collegamenti, 72 segnalibri. Controllate le destinazioni dei collegamenti interni, l’assenza di pagine vuote e la presenza dei nuovi passaggi e riferimenti. Verificata visivamente l’impaginazione di copertina, abstract, indice, capitoli, note e bibliografia.
+- Impronta SHA-256 del PDF ampliato: `3fb39b1ed3d94220581a1b6107acf6370abc67b7145d017e1ade7dabafd21981`.
+- La revisione riguarda soltanto `index.html`, `verga-equilibrio-fragile.pdf` e questo rapporto nella cartella del saggio. Utilizza la procedura di pubblicazione già presente nel repository; non modifica configurazione, home o infrastruttura. I riscontri in produzione riportati più avanti documentano la precedente edizione e sono mantenuti come cronologia.
 
 ## Criteri della verifica
 
@@ -39,7 +64,7 @@ L’[apparato delle note](https://gbprof.it/Spazi/verga-equilibrio-fragile/#note
 - **Letture parziali e indirette.** Per *Lo spazio dei Vinti* si sono utilizzati introduzione, scheda d’autore e recensione di Fontana. Il confronto con Russo passa per Lo Castro e quello con Debenedetti per Bertacchini e Granese. Per Luperini e Masiello si citano gli estratti disponibili. Il riferimento a Baldi è narratologico, quello a Getto storiografico. Per Forni si indica la scheda con abstract. Nessuna di queste indicazioni vale come attestazione di lettura integrale dei rispettivi volumi.
 - **Confronto teorico.** Darwin e Spencer sono distinti dagli usi ideologici della lotta per l’esistenza. Durkheim, Weber, Elias e Bourdieu permettono di formulare problemi di coercizione, ceto, autocontrollo, disposizioni e capitali. Per i testi teorici si sono indicati i luoghi pertinenti e, secondo disponibilità, capitoli, edizioni digitali o schede editoriali. Nessuna lettura diretta di questi autori da parte di Verga è dedotta dalla somiglianza dei concetti.
 
-## Edizione e controlli
+## Edizione e controlli della versione precedente
 
 - Recupero della prima pagina dal sito e dal repository, già identiche prima dell’intervento. Copia integrale in `prima-stesura.html`, senza inserimenti o riscritture. Impronta SHA-256 `23efe4d5f5e47060babe3fd85d73f9d95ad5d3835ab2614306198794fccc45b6`.
 - Riscontro di 37 segmenti fra caporali, compreso il richiamo nel titolo di una sottosezione, con le trascrizioni associate a 30 pagine di stampa. Controllo della presenza dei passi nella trascrizione per pagina, con uniformazione delle virgolette interne alla citazione della *Duchessa*. Il riscontro digitale non equivale a una collazione paleografica.
@@ -48,7 +73,7 @@ L’[apparato delle note](https://gbprof.it/Spazi/verga-equilibrio-fragile/#note
 - PDF con indice collegato, 54 segnalibri, rimandi reciproci alle note, intestazioni e paginazione. Verifica delle destinazioni e delle aree di testo su tutte le pagine. Controllo visivo di copertina, abstract, indice, testo, note e bibliografia.
 - L’accesso esistente nell’HTML principale indicava ancora la prima parte. La sorgente `lezioni.html`, dalla quale la procedura di pubblicazione rigenera la home, non conteneva la scheda. È stata aggiornata soltanto la voce del saggio nei due file. Nessun cambiamento a procedura di pubblicazione, altre schede o configurazione del server.
 
-## Riscontro in produzione
+## Riscontro in produzione della versione precedente
 
 Il 9 dicembre 2026, dopo la [pubblicazione del saggio](https://github.com/gb69prof/gbprof-home/commit/ac4e4bc297c8cd804e438d6db031eca2c71b0df3), sono stati richiesti via HTTPS la pagina canonica, il PDF, la copertina, l’archivio della prima stesura e il rapporto. Tutte le risposte hanno restituito HTTP 200 e il contenuto atteso, verificato byte per byte. Il PDF scaricato è stato nuovamente sottoposto ai controlli di paginazione, indice e note. La sua impronta SHA-256 è `6da43aa8458ccf5d89764f2ed65350a8c68b78db8988f6051199ea149cb8f323`.
 
