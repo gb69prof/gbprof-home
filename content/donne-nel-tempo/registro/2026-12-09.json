@@ -1,0 +1,81 @@
+{
+  "data": "2026-12-09",
+  "nuove": [
+    "giulia-felice",
+    "claudia-severa",
+    "vibia-perpetua",
+    "ipazia-di-alessandria",
+    "galla-placidia"
+  ],
+  "revisioni": [
+    "cornelia-madre-dei-gracchi"
+  ],
+  "attivita": [
+    "Revisione settimanale di Cornelia. Aggiunto il confronto tra Hallett e Dixon sui frammenti attribuiti alla madre dei Gracchi con rimando alla rassegna di Gilles, nota 177.",
+    "Giulia Felice — L’avviso di affitto dipinto su via dell’Abbondanza, CIL IV, 1136. Biografia in 7 paragrafi con rimandi puntuali.",
+    "Claudia Severa — L’invito dell’11 settembre e le altre lettere a Sulpicia Lepidina. Biografia in 6 paragrafi con rimandi puntuali.",
+    "Vibia Perpetua — La Passione di Perpetua e Felicita, in particolare i capitoli 3–10. Biografia in 8 paragrafi con rimandi puntuali.",
+    "Ipazia di Alessandria — Le lettere di Sinesio alla maestra e la nota di Teone sul terzo libro dell’Almagesto. Biografia in 8 paragrafi con rimandi puntuali.",
+    "Galla Placidia — La lettera di Galla Placidia a Teodosio II del 22 febbraio 450. Biografia in 9 paragrafi con rimandi puntuali."
+  ],
+  "errori": [
+    "La copia bolognese del capitolo di Čelkytė ha risposto 502. Sostituita con la pagina di Utrecht che offre il capitolo. Le schede dei monumenti ravennati hanno restituito 401 e sono state sostituite con le pagine del Comune e di Ravenna Turismo. I controlli automatici su Watts e Gilles hanno restituito 403. Per la revisione di Cornelia è stato letto il testo indicizzato della nota 177."
+  ],
+  "verifiche": [
+    "Riscontrati la versione di main, la ricevuta dell’8 dicembre e il conteggio pubblico iniziale di 20 schede. Verificata l’assenza di una PR o un lotto già avviato per il 9 dicembre.",
+    "Controllati i 38 paragrafi delle cinque biografie, i crediti e le dieci immagini WebP. Per Giulia Felice e Claudia Severa si mostrano il giardino dei praedia e la tavoletta 291 in assenza di un ritratto sicuro. L’iscrizione di Ravenna identifica Perpetua, la legenda sul tremisse identifica Galla Placidia.",
+    "Superati i controlli di rigenerazione e di ripresa e le prove di navigazione a 390, 768 e 1440 pixel e senza JavaScript."
+  ],
+  "da_fare": [
+    "Prossime figure fondative: Teodora di Bisanzio, Khadija bint Khuwaylid, Aisha bint Abi Bakr, Al-Khansa e Wu Zetian.",
+    "Prossima revisione entro il 16 dicembre. Verificare il numero individuale del frammento della Farnesina per Ipparchia.",
+    "Mantenere aperta la ricerca di ritratti personali documentati di Giulia Felice e Claudia Severa."
+  ],
+  "iconografie": [
+    {
+      "id": "giulia-felice",
+      "tipo": "Testimonianza indiretta della proprietà",
+      "opera": "Il giardino dei Praedia di Giulia Felice",
+      "provenienza": "Parco Archeologico di Pompei, Regio II, insula 4, giardino ornamentale (ambiente 8). Complesso romano nella fase conservata dall’eruzione del 79 d.C., fotografato il 27 maggio 2019.",
+      "originale": "https://commons.wikimedia.org/wiki/File:House_of_Julia_Felix,_Pompeii_-_48000626917.jpg",
+      "licenza": "CC BY-SA 2.0",
+      "diritti": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "claudia-severa",
+      "tipo": "Documento coevo con saluto autografo attribuito a Severa",
+      "opera": "L’invito di Claudia Severa a Sulpicia Lepidina",
+      "provenienza": "Vindolanda, scavo del 1985, inv. di scavo 85.057. Legno e inchiostro, circa 100 d.C. Londra, British Museum, inv. 1986,1001.64, Tab. Vindol. II 291.",
+      "originale": "https://commons.wikimedia.org/wiki/File%3AVindolanda_tablet_291.jpg",
+      "licenza": "CC BY-SA 3.0",
+      "diritti": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "vibia-perpetua",
+      "tipo": "Raffigurazione postuma",
+      "opera": "Perpetua nel mosaico della Cappella Arcivescovile di Ravenna",
+      "provenienza": "Maestranze ravennati, 494–519. Ravenna, Oratorio di Sant’Andrea, sottarco meridionale, medaglione fra Daria e Felicita. Catalogo PatER, scheda MOS 176863.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Ravenna_Cappella_Arcivescovile_169.jpg",
+      "licenza": "CC BY-SA 3.0, anche per i due ritagli",
+      "diritti": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "ipazia-di-alessandria",
+      "tipo": "Raffigurazione postuma · 1908",
+      "opera": "Ipazia nella galleria dei grandi maestri di Elbert Hubbard",
+      "provenienza": "Jules Maurice Gaspard, Hypatia, 1908. Tavola ripresa nella Memorial Edition di Little Journeys to the Homes of the Great, vol. X, New York, 1916. Project Gutenberg, eBook 18936, img0422.jpg.",
+      "originale": "https://www.gutenberg.org/files/18936/18936-h/images/img0422.jpg",
+      "licenza": "Pubblico dominio",
+      "diritti": "https://www.gutenberg.org/ebooks/18936"
+    },
+    {
+      "id": "galla-placidia",
+      "tipo": "Ritratto ufficiale coevo su moneta",
+      "opera": "Galla Placidia Augusta su un tremisse d’oro",
+      "provenienza": "Zecca di Ravenna, 422 d.C. Berlino, Münzkabinett der Staatlichen Museen, n. 18268669, acquisizione 1853/11597 da Hugo Garthe. RIC X, 1343.",
+      "originale": "https://ikmk.smb.museum/images/n72/72106/vs_org.jpg",
+      "licenza": "Pubblico dominio, Public Domain Mark 1.0",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ]
+}

@@ -12,7 +12,7 @@
   "sommario": "Prima che i Gracchi prendessero la parola davanti al popolo, avevano imparato ad ascoltare la madre. Cicerone riconduceva la loro eloquenza alle conversazioni di casa e poteva ancora leggere le lettere di Cornelia. Due frammenti attribuiti a Cornelia mettono in discussione il prezzo della vendetta politica.",
   "documento": "Una lettera a Gaio tramandata in due estratti e una base romana con il nome di Cornelia",
   "domanda": "Che differenza c’è tra sapere da Cicerone che circolavano lettere di Cornelia e riconoscere come suo un testo preciso?",
-  "revisione": "2026-12-08",
+  "revisione": "2026-12-09",
   "fonti": [
     {
       "id": "polibio",
@@ -83,6 +83,13 @@
       "riferimento": "The Metropolitan Museum of Art, Open Access at The Met. Condizioni CC0 per le immagini delle opere contrassegnate Public Domain.",
       "url": "https://www.metmuseum.org/hubs/open-access",
       "consultata": "2026-12-08"
+    },
+    {
+      "id": "gilles",
+      "tipo": "Studio",
+      "riferimento": "Gregory H. Gilles, Elite Female Networks in Late Republican Rome, tesi di dottorato, King’s College London, 2022, nota 177. Confronto fra Judith P. Hallett e Suzanne Dixon sull’autenticità dei frammenti.",
+      "url": "https://kclpure.kcl.ac.uk/portal/files/174693665/2022_Gilles_Gregory_1639997_ethesis.pdf#page=55",
+      "consultata": "2026-12-09"
     }
   ],
   "sezioni": [
@@ -164,12 +171,12 @@
     },
     {
       "titolo": "Problemi storiografici",
-      "testo": "La madre ambiziosa che avrebbe spronato i figli, la donna che chiede clemenza per Ottavio e la voce severa dei frammenti epistolari rispondono a situazioni diverse. Anche ammettendo l’autenticità della lettera, il dissenso su tempi, mezzi e vendetta lascerebbe aperta la sua posizione sulla distribuzione delle terre. Per darle un orientamento politico preciso occorrerebbero parole o azioni riconducibili alle singole proposte.",
+      "testo": "Che cosa cambia se prendiamo sul serio la richiesta di aspettare la morte della madre? Per Judith Hallett la lettera è un esempio di eloquenza politica femminile che offrì agli autori successivi un modello per mettere in scena altre madri romane. Suzanne Dixon considera anche due possibilità che ci obbligano a essere prudenti. Qualcuno potrebbe aver composto i brani a nome di Cornelia già al tempo dei Gracchi, oppure aver rielaborato profondamente parole che lei scrisse davvero. Nel primo caso impareremmo qualcosa su chi aveva interesse a far parlare così la madre di Gaio. Nel secondo resterebbe da capire quali espressioni siano sue. Anche se accettassimo il testo per intero, chiedere a un figlio di rinviare la candidatura ci direbbe ancora poco su quali terre Cornelia volesse distribuire e a chi.",
       "fonti": [
-        "tiberio",
-        "gaio",
         "lettera",
-        "oxford"
+        "cicerone",
+        "gaio",
+        "gilles"
       ]
     },
     {
