@@ -1,0 +1,256 @@
+{
+  "id": "teodora-di-bisanzio",
+  "varianti": [
+    "Θεοδώρα",
+    "Theodora",
+    "Teodora, moglie di Giustiniano I"
+  ],
+  "anno_ordinamento": 500,
+  "ambito": "Corte imperiale, governo delle province e comunità cristiane",
+  "cronologia": "Intorno al 500 – 28 giugno 548. Augusta dal 527.",
+  "luogo": "Costantinopoli, capitale dell’Impero romano d’Oriente",
+  "sommario": "Cresciuta fra gli spettacoli di Costantinopoli, Teodora divenne Augusta accanto a Giustiniano. I governatori giuravano fedeltà anche a lei. Il suo palazzo offrì rifugio a ecclesiastici perseguitati e i suoi inviati raggiunsero la Nubia.",
+  "documento": "La Novella 8 del 535 e le istruzioni per una missione in Nubia riferite da Giovanni di Efeso",
+  "domanda": "Nel primo capitolo della Novella 8 chi racconta di aver consultato Teodora? Nella formula alla fine della legge chi parla, e a quali persone deve giurare fedeltà?",
+  "revisione": "2026-12-10",
+  "fonti": [
+    {
+      "id": "cameron",
+      "tipo": "Studio",
+      "riferimento": "Averil Cameron, «Theodora», in The Coptic Encyclopedia, 1991, pp. 2234a–2235a. Claremont Digital Library.",
+      "url": "https://ccdl.claremont.edu/digital/collection/cce/id/1823/",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "aneddoti",
+      "tipo": "Letteraria",
+      "riferimento": "Procopio di Cesarea, Storia segreta (Anekdota), in particolare capp. 9–10, 17. Traduzione inglese di Richard Atwater, Internet Medieval Sourcebook, Fordham University.",
+      "url": "https://sourcebooks.fordham.edu/basis/procop-anec.asp",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "matrimonio",
+      "tipo": "Documentaria",
+      "riferimento": "Codex Iustinianus 5.4.23, costituzione di Giustino I sul matrimonio delle ex attrici. Edizione inglese annotata di Fred H. Blume, University of Wyoming.",
+      "url": "https://www.uwyo.edu/lawlib/blume-justinian/_files/docs/book-5pdf/book%205-4.pdf#page=6",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "guerre",
+      "tipo": "Letteraria",
+      "riferimento": "Procopio di Cesarea, Guerre I, 24, in particolare 32–38, e 25. La rivolta di Nika e la caduta di Giovanni di Cappadocia. Traduzione inglese di H. B. Dewing, Loeb Classical Library, 1914.",
+      "url": "https://www.gutenberg.org/files/16764/16764-h/16764-h.htm",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "novella",
+      "tipo": "Documentaria",
+      "riferimento": "Giustiniano, Novella 8, cap. 1 e giuramento finale, aprile 535. Traduzione inglese di S. P. Scott, repertorio del diritto romano dell’Université Grenoble Alpes.",
+      "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/N8_Scott.htm",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "edifici",
+      "tipo": "Letteraria",
+      "riferimento": "Procopio di Cesarea, Gli edifici I, 9, 1–10. Il monastero della Metanoia. Edizione Loeb, 1940, riprodotta in LacusCurtius.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Procopius/Buildings/1C%2A.html#9",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "giovanni",
+      "tipo": "Letteraria",
+      "riferimento": "Giovanni di Efeso, Storia ecclesiastica, parte III, libro IV, 6–8. Testo siriaco in traduzione inglese di R. Payne Smith, 1860. Christian Classics Ethereal Library.",
+      "url": "https://tertullian.org/fathers/ephesus_4_book4.htm",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "herrin",
+      "tipo": "Studio",
+      "riferimento": "Judith Herrin, «Theodora as an Emblem of Cosmopolitan Byzantium», in Cosmopolitan Byzantium, De Gruyter, 2026, pp. 107–122. In particolare le reti religiose, la titolatura e la corrispondenza.",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112253113-011/pdf?licenseType=open-access",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "lettere",
+      "tipo": "Studio",
+      "riferimento": "Julia Hillner, «Empresses, Queens, and Letters: Finding a “Female Voice” in Late Antiquity?», Gender & History 31, 2 (2019), pp. 353–382. Le lettere della corte ostrogota a Teodora.",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/130114/10/Hillner-2019-Gender_%26_History.pdf",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "treccani",
+      "tipo": "Studio",
+      "riferimento": "«Teodora», Enciclopedia dell’Arte Antica, Istituto della Enciclopedia Italiana. Datazione, sepoltura e testimonianze figurative.",
+      "url": "https://www.treccani.it/enciclopedia/teodora_%28Enciclopedia-dell%27-Arte-Antica%29/",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "mosaico",
+      "tipo": "Documentaria",
+      "riferimento": "Fondazione Federico Zeri, Università di Bologna, catalogo delle opere, scheda 106644, «Processione di Teodora e del seguito», maestranze ravennati, sec. VI.",
+      "url": "https://catalogo.fondazionezeri.unibo.it/scheda.v2.jsp?tipo_scheda=OA&id=106644",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "basilica",
+      "tipo": "Documentaria",
+      "riferimento": "Opera di Religione della Diocesi di Ravenna, «Basilica di San Vitale». Il presbiterio e i pannelli imperiali.",
+      "url": "https://www.ravennamosaici.it/basilica-di-san-vitale/",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Conor Manley, San Vitale Empress Theodora & Attendants, fotografia del 22 luglio 2019. Opera propria, Wikimedia Commons, CC BY-SA 4.0.",
+      "url": "https://commons.wikimedia.org/wiki/File:San_Vitale_Empress_Theodora_%26_Attendants.jpg",
+      "consultata": "2026-12-10"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Fu imperatrice romana d’Oriente dal 527 al 548. Nel giuramento imposto ai funzionari imperiali compare per nome insieme al marito Giustiniano I. La cronologia la distingue dall’omonima imperatrice del IX secolo associata alla restaurazione del culto delle immagini.",
+      "fonti": [
+        "novella",
+        "cameron"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Un giorno, nell’ippodromo di Costantinopoli, una vedova fece sedere a terra le tre figlie con ghirlande in mano. Era il gesto di chi chiedeva aiuto. Così Procopio racconta l’infanzia di Teodora, nata intorno al 500 in un luogo che le fonti lasciano incerto. Il padre Acacio si era occupato degli orsi per la fazione dei Verdi. Alla sua morte la famiglia aveva perso il lavoro. Nel racconto di Procopio furono gli Azzurri, rivali dei Verdi, ad accogliere la supplica. I nomi delle due fazioni indicavano squadre di corse, ma per chi preparava gli spettacoli dell’ippodromo un loro incarico poteva significare la possibilità di mantenere una famiglia.\n\nTeodora cominciò a lavorare sulla scena, seguendo la sorella maggiore Comito. Procopio, nella Storia segreta, accompagna la descrizione del suo mestiere con invettive sulla sua vita sessuale. A distanza di pochi anni dagli avvenimenti poteva raccogliere notizie sulla corte, ma scriveva per screditare chi la governava. Gli dobbiamo anche il racconto del viaggio di Teodora al seguito di Ecebolo, nominato governatore della Pentapoli, nell’attuale Libia. Dopo la rottura con lui, sarebbe passata per Alessandria prima di tornare a Costantinopoli. I particolari di questi spostamenti dipendono dalla sua testimonianza. Molto meglio documentati sono i rapporti che, una volta a palazzo, Teodora intrattenne con esponenti delle Chiese d’Egitto e di Siria.\n\nAl suo ritorno incontrò Giustiniano, nipote dell’imperatore Giustino I e uomo di rango senatorio. Il mestiere che Teodora aveva esercitato costituiva un ostacolo alle nozze. Una costituzione di Giustino permise alle donne che avevano lasciato la scena di ottenere dall’imperatore un provvedimento che apriva la strada al matrimonio anche con un uomo di alto rango. La legge si rivolge a una categoria di donne. È Procopio a collegarla alla vicenda personale della coppia. Teodora e Giustiniano si sposarono verso il 525. Nel 527, quando Giustino associò il nipote al trono, Teodora divenne Augusta. Ebbe una figlia da una relazione precedente. Dal matrimonio con Giustiniano non nacquero eredi.\n\nNel gennaio del 532 l’ippodromo tornò al centro della sua vita. Questa volta gli Azzurri e i Verdi si unirono contro il governo al grido di Nika, «Vinci!». La rivolta incendiò quartieri della capitale. Nel palazzo si discusse la fuga via mare, mentre nell’ippodromo veniva acclamato un altro imperatore, Ipazio. Nelle Guerre Procopio assegna a Teodora il discorso che cambiò il corso della deliberazione. Potevano fuggire, avrebbe detto, con navi e denaro a disposizione. Per lei era preferibile affrontare la morte da sovrana. La corte rimase. Le truppe di Belisario e Mundo entrarono nell’ippodromo, dove uccisero migliaia di persone. Il discorso appartiene alla ricostruzione dello storico. Della scelta di restare si possono invece seguire le conseguenze nella città devastata e nella sopravvivenza del governo.\n\nTre anni dopo, il ruolo di Teodora compare in un documento che doveva raggiungere i funzionari nelle province. Per diventare governatori, alcuni uomini pagavano intermediari e cercavano poi di recuperare il denaro spremendo i contribuenti. Nell’aprile del 535 Giustiniano emanò una legge contro queste pratiche. Scrisse di aver consultato la consorte. Al testo fece seguire un giuramento nel quale chi entrava in carica si impegnava a servire fedelmente entrambi. Anche le trattative con il regno ostrogoto d’Italia passarono per lei. La corrispondenza raccolta da Cassiodoro conserva lettere che il re Teodato e sua moglie Gudeliva indirizzarono a Teodora, contando sulla possibilità di raggiungere attraverso di lei l’imperatore.\n\nSul Bosforo la coppia imperiale destinò un antico palazzo a un monastero chiamato Metanoia, «Pentimento». Vi furono condotte donne che vivevano di prostituzione. Nella sua opera sugli edifici Procopio sottolinea le risorse destinate al loro mantenimento. Nella Storia segreta insiste sulla costrizione esercitata da Teodora, fino a raccontare la disperazione di alcune recluse. Le stesse mura potevano offrire cibo e riparo e al tempo stesso togliere la libertà di andarsene. Il confronto fa emergere una lacuna concreta. Conosciamo i giudizi dello scrittore e i progetti attribuiti ai sovrani, mentre nessuna delle donne ospitate prende la parola nei due resoconti.\n\nUn altro palazzo, quello di Ormisda a Costantinopoli, accolse monaci e chierici che rifiutavano la definizione del concilio di Calcedonia sulle due nature di Cristo. Teodora era vicina a questi cristiani, detti miafisiti, che insistevano sull’unità di Cristo incarnato. Offrì protezione anche a Teodosio, patriarca di Alessandria rimosso dalla sua sede. L’appoggio di una donna a corte significava per questi esuli un tetto, il sostentamento e la possibilità di mantenere contatti fra comunità lontane. Negli anni Quaranta un sacerdote di nome Giuliano le chiese aiuto per una missione fra i Nobadi, nella valle del Nilo a sud dell’Egitto. Secondo Giovanni di Efeso, Teodora gli procurò quanto serviva per partire e mandò istruzioni al governatore della Tebaide affinché gli fornisse guide e mezzi di trasporto prima dell’arrivo dei missionari sostenuti da Giustiniano. Giovanni racconta che il re e i maggiorenti locali accolsero Giuliano. Per conoscere quel primo incontro dipendiamo dal racconto di un ecclesiastico della sua stessa parte.\n\nFra i luoghi che conservano il nome di Teodora c’è una chiesa in cui non risulta che abbia mai messo piede. A Ravenna, dopo la conquista imperiale della città, le maestranze di San Vitale la raffigurarono mentre avanza con la corte e porta un calice. Sulla parete opposta Giustiniano regge il piatto per l’offerta eucaristica. Il mosaico risale agli ultimi anni della vita di Teodora. Morì il 28 giugno 548 a Costantinopoli e fu sepolta nella chiesa dei Santi Apostoli. Giustiniano le sopravvisse fino al 565. In Occidente il suo volto continuò a essere visibile nella basilica ravennate. Nelle comunità cristiane d’Oriente sopravvisse anche il ricordo dei rifugiati che aveva accolto e dei viaggi che aveva reso possibili.",
+      "fonti": [
+        "aneddoti",
+        "cameron",
+        "treccani",
+        "herrin",
+        "matrimonio",
+        "guerre",
+        "novella",
+        "lettere",
+        "edifici",
+        "giovanni",
+        "basilica",
+        "mosaico"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "aneddoti",
+          "cameron",
+          "treccani"
+        ],
+        [
+          "aneddoti",
+          "cameron",
+          "herrin"
+        ],
+        [
+          "matrimonio",
+          "aneddoti",
+          "cameron"
+        ],
+        [
+          "guerre",
+          "cameron"
+        ],
+        [
+          "novella",
+          "herrin",
+          "lettere"
+        ],
+        [
+          "edifici",
+          "aneddoti"
+        ],
+        [
+          "cameron",
+          "giovanni",
+          "herrin"
+        ],
+        [
+          "basilica",
+          "mosaico",
+          "treccani",
+          "cameron",
+          "giovanni"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "L’ippodromo di Costantinopoli confinava con il complesso del palazzo. Durante le corse la folla poteva rivolgere richieste al sovrano in tribuna. Nel 532 quella vicinanza si rivelò anche un pericolo per la dinastia. Nei rapporti con l’Egitto e la Siria contava invece un’altra circostanza. L’imperatore e l’imperatrice sostenevano interlocutori ecclesiastici diversi, che talvolta riuscivano a far giungere fino alla corte richieste raccolte a grande distanza dalla capitale.",
+      "fonti": [
+        "guerre",
+        "giovanni",
+        "herrin"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La Novella 8 documenta il posto che il governo assegnava pubblicamente a Teodora. Procopio scrisse da contemporaneo tre libri di genere diverso: una storia delle guerre, un’opera celebrativa sulle costruzioni imperiali e una violenta requisitoria contro i sovrani. Giovanni di Efeso conservò il punto di vista delle comunità siriache cui Teodora offrì appoggio. La corrispondenza ostrogota attesta infine che i sovrani d’Italia la riconoscevano come destinataria di richieste diplomatiche.",
+      "fonti": [
+        "novella",
+        "guerre",
+        "edifici",
+        "aneddoti",
+        "giovanni",
+        "lettere"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Voglio che il mio ambasciatore giunga da quel popolo prima di quello di Sua Maestà». Traduzione italiana dalla versione inglese di R. Payne Smith della lettera al governatore della Tebaide, così come la riferisce Giovanni di Efeso. Le istruzioni sono attribuite a Teodora, ma ci raggiungono entro un racconto scritto in siriaco, senza l’originale della cancelleria. Un caso diverso è il discorso di Nika. L’immagine della regalità come bel sudario ci è giunta nelle parole che Procopio scelse per rappresentare il consiglio imperiale. Chi pronuncia invece il giuramento della Novella 8 è il funzionario che si impegna a servirla.",
+      "fonti": [
+        "giovanni",
+        "guerre",
+        "novella",
+        "herrin"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Che cosa poteva decidere personalmente un’Augusta? Una legge che dice che fu consultata permette di attribuirle un ruolo in quella deliberazione. Per stabilire se ideò una particolare disposizione servirebbero informazioni ulteriori. Lo stesso criterio vale per i matrimoni, le nomine e le destituzioni che Procopio attribuisce ai suoi interventi. Un autore che vuole denunciare gli abusi di corte ha buoni motivi per trasformare relazioni di fiducia e consultazioni in una catena di ordini impartiti da una sola persona.",
+      "fonti": [
+        "novella",
+        "aneddoti",
+        "herrin"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nel pannello di San Vitale la figura con nimbo e corona porta il calice verso l’altare. Sull’orlo della veste compaiono i Magi che avanzano con i loro doni. La fontana, la cortina sollevata e i personaggi che affiancano l’imperatrice danno alla processione uno spazio e una direzione. L’identificazione di Teodora è accolta dai cataloghi. L’immagine permetteva alla coppia imperiale di essere presente simbolicamente nella liturgia di Ravenna.",
+      "fonti": [
+        "basilica",
+        "mosaico",
+        "foto",
+        "treccani"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "La memoria dell’imperatrice ebbe una geografia più ampia del suo ritratto ravennate. La tradizione miafisita ricordò la sovrana che aveva soccorso i suoi vescovi e favorito l’ordinazione di nuovi ministri. La Storia segreta offrì invece ai lettori un personaggio costruito intorno al contrasto fra la vita sulla scena e la dignità imperiale. Leggere le due tradizioni insieme spiega come la stessa donna abbia potuto essere ricordata come protettrice dei perseguitati e come protagonista di uno scandalo di corte.",
+      "fonti": [
+        "cameron",
+        "giovanni",
+        "aneddoti",
+        "herrin"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto ufficiale coevo in mosaico",
+    "titolo": "Teodora con il calice e il seguito imperiale",
+    "provenienza": "Ravenna, basilica di San Vitale, parete meridionale dell’abside. Maestranze ravennati, circa 547. Opera conservata in situ, scheda 106644 del catalogo Fondazione Federico Zeri, Università di Bologna.",
+    "lettura": "Teodora porta un calice d’oro ed è riconoscibile al centro per la corona da cui pendono fili di perle e per il nimbo. È un’immagine cerimoniale realizzata durante la sua vita.",
+    "alt": "Le figure del corteo avanzano davanti a un fondo d’oro. Al centro Teodora, in veste di porpora, regge un calice. A sinistra una tenda aperta e una fontana, a destra le dame del seguito.",
+    "file": "volto-teodora-di-bisanzio.webp",
+    "miniatura": "miniatura-teodora-di-bisanzio.webp",
+    "fonte": "basilica",
+    "originale": "https://commons.wikimedia.org/wiki/File:San_Vitale_Empress_Theodora_%26_Attendants.jpg",
+    "credito": "Conor Manley, 22 luglio 2019, Wikimedia Commons, Wiki Loves Monuments Italia.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:San_Vitale_Empress_Theodora_%26_Attendants.jpg",
+    "licenza": "CC BY-SA 4.0 per la fotografia e le versioni derivate",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifiche": "Fotografia d’insieme ridimensionata e convertita in WebP. Miniatura ritagliata sul volto coronato di Teodora.",
+    "verificata": "2026-12-10"
+  }
+}

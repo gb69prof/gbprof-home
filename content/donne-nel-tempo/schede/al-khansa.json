@@ -1,0 +1,214 @@
+{
+  "id": "al-khansa",
+  "varianti": [
+    "الخنساء",
+    "al-Khansāʾ",
+    "Tumāḍir bint ʿAmr",
+    "Tumāḍir bint ʿAmr al-Sulamiyya"
+  ],
+  "anno_ordinamento": 620,
+  "ambito": "Poesia araba, elegia e memoria familiare",
+  "cronologia": "Tra VI e VII secolo d.C., date di nascita e di morte incerte",
+  "luogo": "Penisola arabica, territorio dei Banū Sulaym",
+  "sommario": "Delle persone perdute, al-Khansāʾ conservò gesti precisi. Nelle elegie per i fratelli Muʿāwiya e Ṣakhr ricorda chi accoglieva un viandante o dava riparo a chi lo chiedeva. I versi passarono dalla recitazione alle raccolte dei filologi arabi.",
+  "documento": "L’elegia per Ṣakhr sul ricordo che ritorna all’alba e al tramonto",
+  "domanda": "Nel verso sull’alba e sul tramonto, chi compie l’azione di ricordare in ciascuna metà? Come cambia il senso quando la poeta volge lo sguardo agli altri che piangono?",
+  "revisione": "2026-12-10",
+  "fonti": [
+    {
+      "id": "canzoniere",
+      "tipo": "Letteraria",
+      "riferimento": "Al-Khansāʾ, Dīwān al-Khansāʾ, Maṭbaʿat al-Taqaddum, 1348/1930, p. 46, scansione 50. Testo arabo dell’elegia per Ṣakhr, esemplare Columbia University Libraries, Arabic Collections Online.",
+      "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco002919/columbia_aco002919_lo.pdf#page=50",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "nicholson",
+      "tipo": "Letteraria",
+      "riferimento": "Al-Khansāʾ, «When night draws on, remembering keeps me wakeful», traduzione inglese di Reynold A. Nicholson, Academy of American Poets.",
+      "url": "https://poets.org/poem/when-night-draws-remembering-keeps-me-wakeful",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "Marlé Hammond, «al-Khansāʾ», The Encyclopaedia of Islam, Three, Leiden, Brill, 2022/3. Profilo biografico e rimandi alle notizie in al-Iṣfahānī, Ibn Abī Ṭāhir Ṭayfūr, al-Ṭabarī e Ibn Aʿtham.",
+      "url": "https://isamveri.org/pdfdkm/08/DKM080532e.pdf",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "hammond",
+      "tipo": "Studio",
+      "riferimento": "Marlé Hammond, «Pagan or Muslim? “Structures of feeling” and religious ambiguity in al-Khansāʾ», Middle Eastern Literatures, DOI 10.1080/1475262X.2019.1697506. Confronto delle fonti medievali sul lutto e sulla conversione.",
+      "url": "https://doi.org/10.1080/1475262X.2019.1697506",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "versioni",
+      "tipo": "Studio",
+      "riferimento": "Jaakko Hämeen-Anttila, «Al-Khansā’s Poem in -ālahā and Its Qurʾānic Echoes: The Long and the Short of It», Journal of the Royal Asiatic Society 29/1, 2019, pp. 1–15. Testo dell’autore e confronto fra le versioni.",
+      "url": "https://www.research.ed.ac.uk/files/51218651/al_Khansa_article.pdf",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "codice",
+      "tipo": "Documentaria",
+      "riferimento": "Princeton University Library, Sharḥ Dīwān al-Khansāʾ bint ʿAmr, Islamic Manuscripts, Garrett no. 7H, copia araba del 1733, fondo al-Madani.",
+      "url": "https://digital-collections.princeton.edu/i/%D8%B4%D8%B1%D8%AD-%D8%AF%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AE%D9%86%D8%B3%D8%A7%D8%A1-%D8%A8%D9%86%D8%AA-%D8%B9%D9%85%D8%B1%D9%88/item/ffd25ea5-bc98-4717-9b46-ebff45c2710a/metadata",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "antologie",
+      "tipo": "Studio",
+      "riferimento": "Marlé Hammond, «Women in the Pre-Modern Arabic Islamic Tradition», sezione sulla poesia araba delle origini e sulla classificazione di Ibn Sallām al-Jumaḥī, SOAS University of London.",
+      "url": "https://eprints.soas.ac.uk/41950/1/Women%20in%20the%20Pre-Modern%20Arabic%20Islamic%20Tradition.pdf",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "gibran",
+      "tipo": "Documentaria",
+      "riferimento": "Kahlil Gibran Collective, archivio delle opere apparse in al-Funūn 2, n. 10, marzo 1917. La scheda identifica il disegno di al-Khansāʾ e rimanda al fascicolo digitalizzato dall’American University of Beirut.",
+      "url": "https://www.kahlilgibran.com/archives/written-works.html?filter%5Btag%5D%5B0%5D=al-khansa&own=0",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "fascicolo",
+      "tipo": "Documentaria",
+      "riferimento": "NC State University Libraries, Al Funoon Newspapers, 1913–1918, NS 0033, cartone 1, accession 2025.008. Fascicolo vol. 2, n. 10, New York, marzo 1917.",
+      "url": "https://www.lib.ncsu.edu/findingaids/ns0033",
+      "consultata": "2026-12-10"
+    },
+    {
+      "id": "riproduzione",
+      "tipo": "Documentaria",
+      "riferimento": "Kahlil Gibran, Al-Khansa, riproduzione del disegno pubblicato nel 1917. Wikimedia Commons, scheda della copia in pubblico dominio.",
+      "url": "https://commons.wikimedia.org/wiki/File:Al-Khansa.jpg",
+      "consultata": "2026-12-10"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Al-Khansāʾ (الخنساء), ossia Tumāḍir bint ʿAmr al-Sulamiyya, fu una poeta araba della tribù dei Banū Sulaym. I letterati la comprendono fra i mukhaḍramūn, autori la cui vita attraversò sia l’età precedente alla predicazione islamica sia la nascita della nuova comunità. Le sue date esatte rimangono aperte.",
+      "fonti": [
+        "vita",
+        "versioni"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Tumāḍir, figlia di ʿAmr, visse nella penisola arabica fra gli ultimi decenni del VI e il VII secolo. Apparteneva ai Banū Sulaym. Nei libri il nome che ha quasi cancellato il suo è al-Khansāʾ, un soprannome che richiama la forma del naso della gazzella. Restano sconosciuti il luogo preciso e l’anno della nascita. Conosciamo meglio i nomi di due uomini della sua famiglia, perché fu lei a conservarne la memoria. Si chiamavano Muʿāwiya e Ṣakhr. Le elegie per entrambi, e soprattutto per Ṣakhr, avrebbero circolato ben oltre la loro tribù.\n\nNei racconti sulla sua giovinezza, la scelta di uno sposo diventa un’occasione per misurare la prontezza con cui sapeva rispondere in versi. Nel Libro dei canti, compilato da Abū l-Faraj al-Iṣfahānī nel X secolo, compare un anziano poeta, Durayd, che ne chiede la mano. Lei rifiuta, e il racconto fa seguire al rifiuto uno scambio di versi pungenti. Ci separano dall’episodio circa tre secoli e non sappiamo quali parole siano state pronunciate. Le tradizioni familiari ricordano almeno due mariti, ʿAbd al-ʿUzzā e Mirdās. Ricordano anche una figlia, ʿAmra bint Mirdās, che compose versi a sua volta.\n\nLa morte dei fratelli negli scontri fra gruppi rivali diede materia alla parte più ampia della sua opera. Nella poesia araba del tempo il lamento funebre, detto rithāʾ, era uno degli spazi in cui una donna prendeva pubblicamente la parola. Restituire un nome a chi era morto comportava anche dire che cosa la comunità avesse perduto con lui. Al-Khansāʾ fa rivivere Ṣakhr sul campo di battaglia, ma anche di fronte a chi ha fame o gli chiede protezione. Per chi ascoltava, il coraggio di un guerriero si riconosceva pure nel trattamento che riservava a un ospite o a una persona in difficoltà.\n\nIn una delle elegie per Ṣakhr la sera arriva e la voce che parla non riesce a dormire. Il ricordo del fratello le si ripresenta al sorgere del sole e ritorna a ogni tramonto. Nella versione araba il movimento continua oltre il verso spesso citato da solo. La donna guarda intorno a sé e scorge altre persone che piangono dei fratelli. Si consola osservando chi condivide il suo lutto, pur continuando a giudicare unica la persona che ha perduto. È uno dei punti in cui si può avvicinare l’esperienza di al-Khansāʾ attraverso il suo lavoro di poeta, senza dover indovinare la data o il luogo di una singola recitazione.\n\nLa sua autorità letteraria lasciò traccia anche in un aneddoto che ha per protagonista al-Nābigha al-Dhubyānī, poeta celebre della generazione preislamica. Nel racconto lui la giudica la più grande fra le donne che fanno poesia. Lei gli fa osservare che può sostenere anche il confronto con gli uomini. La battuta è trasmessa da Ibn Abī Ṭāhir Ṭayfūr, autore del IX secolo. Fa capire in quali termini si discutesse, in seguito, la sua posizione fra i poeti. Una testimonianza di altro genere è la scelta del critico Ibn Sallām al-Jumaḥī, che nello stesso secolo le assegnò un posto di rilievo nel capitolo sugli autori di elegie.\n\nAl-Khansāʾ conobbe il passaggio dalla società araba preislamica alla nascita dell’Islam. La tradizione le attribuisce la conversione e anche un incontro con Maometto, di cui resta incerta la storicità. La nuova fede poneva una domanda concreta a chi aveva dedicato tanti versi ai morti. Come continuare a piangere chi era vissuto prima della predicazione del Profeta? In una testimonianza riferita da Ibn Qutayba, la poeta porta ancora un indumento funebre di pelo di capra. A chi le domanda perché lo indossi, risponde ricordando un debito di gratitudine verso Ṣakhr, che era stato generoso con lei e con suo marito. È una delle spiegazioni che i biografi diedero della sua fedeltà al fratello.\n\nPer gli ultimi anni, il racconto più famoso è anche uno dei meno verificabili. Nel Libro delle conquiste di Ibn Aʿtham, al-Khansāʾ vede partire quattro figli per la battaglia di al-Qādisiyya, nell’attuale Iraq, intorno al 636. Ricevuta la notizia che sono morti tutti, in questa versione non versa una lacrima. Lo storico scrive molto dopo i fatti, omette i nomi dei figli e narra quattro morti quasi con le stesse parole. Per Marlé Hammond questi tratti invitano a leggere l’episodio come un esempio di devozione costruito intorno alla sua fama di donna in lutto. Ignoriamo dove al-Khansāʾ abbia concluso la sua vita e in quale decennio del VII secolo sia morta.",
+      "fonti": [
+        "vita",
+        "versioni",
+        "hammond",
+        "canzoniere",
+        "nicholson",
+        "antologie"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "vita",
+          "versioni"
+        ],
+        [
+          "vita",
+          "hammond"
+        ],
+        [
+          "canzoniere",
+          "nicholson",
+          "antologie",
+          "vita"
+        ],
+        [
+          "canzoniere",
+          "nicholson"
+        ],
+        [
+          "vita",
+          "antologie"
+        ],
+        [
+          "hammond",
+          "versioni"
+        ],
+        [
+          "vita",
+          "hammond",
+          "versioni"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Il lamento conservava davanti ai vivi la reputazione del morto. Fra le qualità che una comunità poteva perdere insieme a un suo membro figuravano il coraggio, la capacità di proteggere e la generosità nei tempi difficili. Nei primi secoli islamici la poesia funebre continuò a essere trasmessa, mentre alcune pratiche rituali del lutto divennero oggetto di disapprovazione religiosa. Questa distinzione aiuta a capire perché i versi e i racconti sulla conversione abbiano avuto storie diverse.",
+      "fonti": [
+        "nicholson",
+        "hammond",
+        "antologie"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Fra i Banū Sulaym i versi circolavano ancora oralmente alla fine dell’VIII secolo. Nel IX più filologi ne allestirono raccolte, dette dīwān. Il codice Garrett 7H di Princeton, copiato nel 1733, tramanda un commento alle poesie per Ṣakhr e per Mirdās. Il volume a stampa del 1930 conservato alla Columbia University permette di vedere la disposizione del testo arabo. Queste date appartengono ai testimoni materiali, molti secoli posteriori alla poeta.",
+      "fonti": [
+        "versioni",
+        "codice",
+        "canzoniere"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Il sorgere del sole mi ricorda Ṣakhr, e io lo ricordo a ogni tramonto» (traduzione redazionale dall’arabo, Dīwān, edizione del 1930, p. 46). Nel primo emistichio è il sole ad agire su chi parla. Nel secondo è la donna stessa a farsi soggetto del ricordo. Queste parole fanno parte di un componimento tramandato sotto il suo nome. Il discorso che avrebbe rivolto ai quattro figli prima della battaglia ci giunge invece attraverso un narratore più tardo.",
+      "fonti": [
+        "canzoniere",
+        "nicholson",
+        "hammond"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il confronto fra versioni cambia talvolta perfino l’identità del defunto. Un’elegia con rima in -ālahā sopravvive in redazioni da 31 e da 38 versi. Alcuni trasmettitori la collegavano a Muʿāwiya, altri a Ṣakhr. Le antologie ne staccarono singoli passi. Jaakko Hämeen-Anttila ha mostrato che quei passi, letti da soli, possono far percepire richiami al Corano in modo diverso da quanto accade nella versione lunga.",
+      "fonti": [
+        "versioni",
+        "hammond"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il disegno in apertura uscì nel marzo 1917 nella rivista araba al-Funūn, pubblicata a New York. La testa è leggermente inclinata e i capelli sono raccolti dietro la nuca. Kahlil Gibran elaborò questa figura oltre dodici secoli dopo la poeta. L’identificazione dipende dalla pubblicazione e dal catalogo dell’opera di Gibran. L’aspetto fisico della donna storica ci resta sconosciuto.",
+      "fonti": [
+        "gibran",
+        "fascicolo",
+        "riproduzione"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Alcuni ascoltarono le sue elegie come canti. Il Libro dei canti riferisce che il musicista Ibn Surayj eseguiva il componimento in -ālahā. Altri ne studiarono la lingua, ne scelsero passi da antologia o ne imitarono la forma, come fece il poeta Abū l-ʿAtāhiya. È anche grazie a lettori e interpreti interessati a usi tanto diversi se oggi si possono mettere a confronto più versioni degli stessi versi.",
+      "fonti": [
+        "versioni",
+        "antologie",
+        "codice"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto postumo di immaginazione",
+    "titolo": "Al-Khansāʾ nel disegno di Kahlil Gibran",
+    "provenienza": "Rivista al-Funūn, New York, vol. 2, n. 10, marzo 1917. Esemplare censito dalle NC State University Libraries, fondo NS 0033, cartone 1, accessione 2025.008.",
+    "lettura": "Nel Novecento Gibran immaginò il volto della poeta del VII secolo. Il disegno documenta la sua fortuna nella cultura araba della diaspora. Non è sopravvissuto un ritratto sicuramente coevo.",
+    "alt": "Testa femminile disegnata in bianco e nero, in leggero tre quarti, con sopracciglia marcate e capelli raccolti. In basso a destra si vede la firma.",
+    "file": "volto-al-khansa.webp",
+    "miniatura": "miniatura-al-khansa.webp",
+    "fonte": "gibran",
+    "originale": "https://commons.wikimedia.org/wiki/File:Al-Khansa.jpg",
+    "credito": "Kahlil Gibran (1883–1931), al-Funūn, 1917. Riproduzione del disegno via Wikimedia Commons.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Al-Khansa.jpg",
+    "licenza": "Pubblico dominio",
+    "licenza_url": "https://commons.wikimedia.org/wiki/File:Al-Khansa.jpg#Licensing",
+    "modifiche": "Ridimensionamento e conversione in WebP. Ritaglio quadrato del volto per la miniatura.",
+    "verificata": "2026-12-10"
+  }
+}
