@@ -1,0 +1,80 @@
+{
+  "data": "2026-12-10",
+  "nuove": [
+    "teodora-di-bisanzio",
+    "khadija-bint-khuwaylid",
+    "aisha-bint-abi-bakr",
+    "al-khansa",
+    "wu-zetian"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Teodora di Bisanzio — La Novella 8 del 535 e le istruzioni per una missione in Nubia riferite da Giovanni di Efeso.",
+    "Khadija bint Khuwaylid — Il racconto della prima rivelazione e le parole attribuite a Khadija nel Ṣaḥīḥ di al-Bukhārī.",
+    "Aisha bint Abi Bakr — La testimonianza sulle ghirlande trasmessa da Amra bint Abd al-Rahman.",
+    "Al-Khansa — L’elegia per Ṣakhr sul ricordo che ritorna all’alba e al tramonto.",
+    "Wu Zetian — La prefazione imperiale del 699 e la supplica d’oro portata sul monte Song nel 700."
+  ],
+  "errori": [
+    "Nel controllo automatico le copie iniziali di Stowasser e Kecia Ali hanno restituito HTTP 403. Sostituite con il volume consultabile di Stowasser e con la scheda del libro di Ali alla Boston University.",
+    "Per Al-Khansa, i server degli studi di Hammond e Hämeen-Anttila hanno restituito HTTP 403 o 503 alle richieste automatiche. I testi o le schede accademiche risultano consultabili tramite indicizzazione. Per Teodora, il PDF di Herrin ha risposto 202 e la scheda Zeri 503. Il riferimento ufficiale al mosaico della basilica e la fotografia accreditata sono accessibili."
+  ],
+  "verifiche": [
+    "Verificati main, la ricevuta del 9 dicembre, la coda del nucleo fondativo e l’assenza di un lotto o di una PR precedenti per il 10 dicembre. Il sito riportava 25 biografie.",
+    "Riletti i 35 paragrafi biografici e verificata nelle cinque pagine la corrispondenza di ciascun richiamo con la relativa fonte. Decodificati i dieci WebP e controllate insieme le riproduzioni. Per la lamina di Wu confrontati il catalogo dello Henan Museum e lo studio epigrafico di David Sevillano-López.",
+    "Generazione e validazione locali, cinque test della ripresa, navigazione a 390, 768 e 1440 pixel e accesso al repertorio con JavaScript disattivato."
+  ],
+  "da_fare": [
+    "Prossime figure: Murasaki Shikibu, Anna Comnena, Trota di Salerno, Ildegarda di Bingen ed Eleonora d’Aquitania.",
+    "La revisione settimanale di Cornelia è stata registrata il 9 dicembre. Prossimo riesame entro il 16 dicembre.",
+    "Khadija: identificare il foglio preciso della scena nuziale nel volume II del Siyer-i Nebî, Hazine 1222. Per il riesame consultare anche Zeren Tanındı, Siyer-i Nebî, tavola 19, p. 142, citata nello studio dell’Università di Marmara.",
+    "Riesaminare la disponibilità dei collegamenti accademici segnalati. Restano aperti dai lotti precedenti il numero individuale del frammento per Ipparchia e la ricerca iconografica per Giulia Felice e Claudia Severa."
+  ],
+  "iconografie": [
+    {
+      "id": "teodora-di-bisanzio",
+      "tipo": "Ritratto ufficiale coevo in mosaico",
+      "opera": "Teodora con il calice e il seguito imperiale",
+      "provenienza": "Ravenna, basilica di San Vitale, parete meridionale dell’abside. Maestranze ravennati, circa 547. Opera conservata in situ, scheda 106644 del catalogo Fondazione Federico Zeri, Università di Bologna.",
+      "originale": "https://commons.wikimedia.org/wiki/File:San_Vitale_Empress_Theodora_%26_Attendants.jpg",
+      "licenza": "CC BY-SA 4.0 per la fotografia e le versioni derivate",
+      "diritti": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "khadija-bint-khuwaylid",
+      "tipo": "Raffigurazione postuma · miniatura ottomana",
+      "opera": "Le nozze di Khadija e Muhammad nel Siyer-i Nebî",
+      "provenienza": "Istanbul, 1595 circa. Siyer-i Nebî di Mustafa Darîr, vol. II, Biblioteca del Palazzo Topkapı, Hazine 1222. Miniatore non identificato. La fonte della riproduzione non indica il numero del foglio.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Siyer-i_nebi_Muhammad_marries_Khadija.jpg",
+      "licenza": "Pubblico dominio",
+      "diritti": "https://commons.wikimedia.org/wiki/File:Siyer-i_nebi_Muhammad_marries_Khadija.jpg#Licensing"
+    },
+    {
+      "id": "aisha-bint-abi-bakr",
+      "tipo": "Raffigurazione postuma",
+      "opera": "Aisha nella lettiga alla battaglia del Cammello",
+      "provenienza": "Shiraz, Iran, 1571–1572. Verso di un foglio della Rawdat al-safa di Mirkhwand. Inchiostro, oro e acquerello coprente su carta. Washington, Smithsonian National Museum of Asian Art, Arthur M. Sackler Collection, S1986.238.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Ali_and_Aisha_at_the_Battle_of_the_Camel.jpg",
+      "licenza": "CC0 1.0 Universal",
+      "diritti": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "al-khansa",
+      "tipo": "Ritratto postumo di immaginazione",
+      "opera": "Al-Khansāʾ nel disegno di Kahlil Gibran",
+      "provenienza": "Rivista al-Funūn, New York, vol. 2, n. 10, marzo 1917. Esemplare censito dalle NC State University Libraries, fondo NS 0033, cartone 1, accessione 2025.008.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Al-Khansa.jpg",
+      "licenza": "Pubblico dominio",
+      "diritti": "https://commons.wikimedia.org/wiki/File:Al-Khansa.jpg#Licensing"
+    },
+    {
+      "id": "wu-zetian",
+      "tipo": "Ritratto postumo di epoca Qing",
+      "opera": "Wu Zetian nell’album dei sovrani delle dinastie cinesi",
+      "provenienza": "Cina, 1735–1796. Inchiostro e colore su carta. Londra, British Library, album Li dai di wang xiang, segnatura Or 2231.",
+      "originale": "https://commons.wikimedia.org/wiki/File%3AA_Tang_Dynasty_Empress_Wu_Zetian.JPG",
+      "licenza": "Pubblico dominio (PD-Art, Public Domain Mark 1.0)",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ]
+}
