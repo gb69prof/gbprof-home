@@ -1,0 +1,58 @@
+{
+  "lotto": "2026-12-10",
+  "verificato_il": "2026-12-10T05:09:13+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "7421589561bb1d9a5dd15a8186ac51d945e7f3da730b8b8d7b87b36b4de75fb6",
+    "indice.json": "931e9660098525823c3fd11acd35aae97a39f2ab321faebd03e39ae65a122391",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-aisha-bint-abi-bakr.webp": "ded19f5cfcbb69a5c71d72e1a1993689d94106e6b12afa6004ece05bce18f365",
+    "miniatura-al-khansa.webp": "be5473ac151b4f3b25ae992b38f056e359299d874cbafcda7b4b7bd29cf93778",
+    "miniatura-khadija-bint-khuwaylid.webp": "bc29cdd6d31a5284fe08f78639d090f5cd4fcde8908677c7644b09626286bbf2",
+    "miniatura-teodora-di-bisanzio.webp": "86e948a651ad483cb52e4541aef5ab22d720d4b0fd38e0e749ba20d979c3c9f7",
+    "miniatura-wu-zetian.webp": "dd7a8d8b69746a844a8cbca3c57c84f097bae9577c3e5c5ff0916905118ff96d",
+    "percorsi.html": "0ae1212389bb7fc3a622d0ee96a28e62d3e584362174ec05c28d1d52c0e020a2",
+    "repertorio.html": "788475d9269a4d22e5314cc3bffd1af39e997a1d86dba26de06f6ebe70b78e17",
+    "schede/aisha-bint-abi-bakr/index.html": "3bbf1b85f2e5238a129860d1db00f31b1d84b870e0909d443c721fb750cba09c",
+    "schede/al-khansa/index.html": "5f389d3a9c0cb35859fe765d98ad2eb59f8ed49e1db81e91f563b51a9e6db0e4",
+    "schede/khadija-bint-khuwaylid/index.html": "cdec72dd0ec207772a4a18e5055765ef61bee0ec65fac8b94edbb43c03a1dc4f",
+    "schede/teodora-di-bisanzio/index.html": "dd69b2b46815a5bea417849bb2ea4c67463cf5b09871ba39801dd3a80e33fb3b",
+    "schede/wu-zetian/index.html": "b4a6d5ede7e0ceb186aaacd50d78c313145daccb166c0afa6e9e524805545984",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-aisha-bint-abi-bakr.webp": "a332efb2809ae7f764f0908c9b78bc9f2f4a62d10077a87e238b7d1d454a83a4",
+    "volto-al-khansa.webp": "85df91e20d64a374ae16f4ba6462726583d079ad00c2f46495f876f16f129b25",
+    "volto-khadija-bint-khuwaylid.webp": "e715dc6367bab8f001a67868b894d1fcf4ca7026b0950706f93c65aa861ae951",
+    "volto-teodora-di-bisanzio.webp": "49ec48fcbc2203f0c233f07ea9bbbd6df064e4a20b7a068271f2c961f71deccd",
+    "volto-wu-zetian.webp": "5edca149cbbbf6687929feca7a5979f0c03a50e16fc80c583f845255f14a4776"
+  },
+  "commit": "0dc9796fb9322f9fbbdfc56e81bc696dbda24c72",
+  "esito": "Deploy riuscito. Verificati gli URL canonici, i rinvii alle fonti e le risorse pubblicate.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/48469562173",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/48469683467",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/17",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/teodora-di-bisanzio/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/khadija-bint-khuwaylid/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/aisha-bint-abi-bakr/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/al-khansa/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/wu-zetian/",
+      "paragrafi_verificati": 6
+    }
+  ]
+}
