@@ -1,0 +1,65 @@
+{
+  "lotto": "2026-12-11",
+  "verificato_il": "2026-12-11T05:04:43+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "3bd00f91efec5598dc59a057d3d8cd3be874aba4dcfe21737c13b598c1f93b9c",
+    "indice.json": "0c6454da0d3477b5c5eb921ddac4bdaa2cddc01c71930542d867d2f6890cc756",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-anna-comnena.webp": "f2146bdf646682149956f63945ea6ff298f9d39979700f05c9b821e64f1fcd99",
+    "miniatura-claudia-severa.webp": "a98d6e611aebe26d165f3783b00cb32fdb2ee982a0c326c29d0cf2348615fdfc",
+    "miniatura-eleonora-d-aquitania.webp": "02e4c75b60bda835971568ae788c82234ac649a56b3703c8f462e70ff51abce2",
+    "miniatura-ildegarda-di-bingen.webp": "0da3f0852214f6ab574658e9a63d31a00d391a07e16d85dd43e19581229338a3",
+    "miniatura-murasaki-shikibu.webp": "78087787dcebf5480123ed8292764b503f0cd8d41e6f5753fc3c9544b47b17dd",
+    "miniatura-trota-di-salerno.webp": "172fe5abef715f452b01cd410308d47aa6fcdf9ce231400dad314c52960964c1",
+    "percorsi.html": "b58a2a2b427cd1c356d80f6d1fe02a5bee9c415fd25c7efeb188ddf051be25ed",
+    "repertorio.html": "bdf861a94e3435808bb7cd2d83fdbccd0973590c30fb4c8c022ec16936b48d30",
+    "schede/anna-comnena/index.html": "eb772ebffccdae031720fe8f512caf1618fbb55d135de08b3e578f15cbcde93c",
+    "schede/claudia-severa/index.html": "1d4ac5a76e7c37938ba988b28e01af4cec2b7d881b2f110ae398634f8ed18477",
+    "schede/eleonora-d-aquitania/index.html": "416c02cd744514619773dfd198445b8777a021553f7e3108c3d4f06be59e6da3",
+    "schede/ildegarda-di-bingen/index.html": "e7f9b4a2f98036fa4beae6c3025e7aadcc386eb2ea87faf4fb2ee01058a2cc13",
+    "schede/murasaki-shikibu/index.html": "fe3d30f450047b7426258179f510a95134edc1744da4c9490469c2915a4cdfd6",
+    "schede/trota-di-salerno/index.html": "d8545691f4aa5cc99d4b01cf143bcde6c9f18eb34c23fb400eeded373a546ae3",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-anna-comnena.webp": "6208864a7622fedfbaaa3b5751eba43dcc7306594578d18f81a428c19f32ba0c",
+    "volto-claudia-severa.webp": "b8366ebb1bff9892124cdd713201ee22cb94e50b2c8b334b2e5c20dfb8645e15",
+    "volto-eleonora-d-aquitania.webp": "3e76191d88f37b243413d8cf9611bb1ee2ed614fd2d95c2282b962326c4ab0b8",
+    "volto-ildegarda-di-bingen.webp": "e74576680c95882d1c86803c758f9b0a4b04095a818b09cf9d6482d176533f86",
+    "volto-murasaki-shikibu.webp": "bc0c14be7cbf4c1046c5d191f8b9b78f2847edf9d307b339815e8c5c9a71f4ad",
+    "volto-trota-di-salerno.webp": "6d35042ad91e6c9eb172194acff7b8295d3ca35d0689e51c8e8e55b59fff9633"
+  },
+  "commit": "19e9d8b693ab4e0cd22d03d19a8681ce517f8802",
+  "esito": "Deploy riuscito. Pagine, licenze, fonti per paragrafo e immagini confrontate con il commit pubblico.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/48710300952",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/48710421751",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/18",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/murasaki-shikibu/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/anna-comnena/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/trota-di-salerno/",
+      "paragrafi_verificati": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/ildegarda-di-bingen/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/eleonora-d-aquitania/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/claudia-severa/",
+      "paragrafi_verificati": 7
+    }
+  ]
+}
