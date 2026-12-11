@@ -11,14 +11,14 @@
   "sommario": "Di Claudia Severa conosciamo il giorno del compleanno e ignoriamo l’anno di nascita. Le lettere a Sulpicia Lepidina conservano un invito, una promessa di visita e, in fondo al testo di uno scriba, poche righe tracciate dalla sua mano.",
   "documento": "L’invito dell’11 settembre e le altre lettere a Sulpicia Lepidina",
   "domanda": "Nella tavoletta 291 dove cambia la grafia? Confronta il saluto finale con quello della tavoletta 635. Quali indizi aiutano a riconoscere la mano di Severa?",
-  "revisione": "2026-12-09",
+  "revisione": "2026-12-11",
   "fonti": [
     {
       "id": "invito",
       "tipo": "Documentaria",
       "riferimento": "Alan K. Bowman e J. David Thomas, Tabulae Vindolandenses II, 291, con aggiornamenti del vol. III. Invito di compleanno, righe 1–17. British Museum 1986,1001.64.",
       "url": "https://romaninscriptionsofbritain.org/inscriptions/TabVindol291",
-      "consultata": "2026-12-09"
+      "consultata": "2026-12-11"
     },
     {
       "id": "visita",
@@ -39,14 +39,14 @@
       "tipo": "Documentaria",
       "riferimento": "Bowman e Thomas, Tabulae Vindolandenses III, 635. Saluti di Elio e del bambino, congedo e indirizzo. British Museum 1995,0701.60.",
       "url": "https://romaninscriptionsofbritain.org/inscriptions/TabVindol635",
-      "consultata": "2026-12-09"
+      "consultata": "2026-12-11"
     },
     {
       "id": "brocco",
       "tipo": "Documentaria",
       "riferimento": "Bowman e Thomas, Tabulae Vindolandenses II, 244. Lettera di Elio Brocco a Flavio Ceriale. British Museum 1986,1001.92.",
       "url": "https://romaninscriptionsofbritain.org/inscriptions/TabVindol244",
-      "consultata": "2026-12-09"
+      "consultata": "2026-12-11"
     },
     {
       "id": "saturnali",
@@ -96,7 +96,7 @@
     },
     {
       "titolo": "Biografia",
-      "testo": "Per l’11 settembre Claudia Severa voleva avere accanto a sé un’amica. Era il giorno del suo compleanno e la presenza di Sulpicia Lepidina, le fece scrivere, le avrebbe reso più lieta la giornata. L’invito viaggiò su due sottili pagine di legno. Sul dorso si legge ancora il nome della destinataria accompagnato da quello del marito, Flavio Ceriale, che comandava la nona coorte dei Batavi a Vindolanda. È qui, nel nord della Britannia romana, che la lettera fu ritrovata nel 1985. Conosciamo così il luogo in cui arrivò. Resta da capire da dove Severa la mandò.\n\nL’archivio di Vindolanda ci fa incontrare Severa già adulta, intorno al 100 d.C. Era sposata con Elio Brocco, ufficiale in servizio nella stessa regione. Ai saluti di Elio aggiunge quelli del bambino che chiama filiolus, il figlioletto. Del bambino ignoriamo il nome e l’età. Eppure la sua presenza ricorre in un secondo messaggio. Su un frammento di legno lungo appena dieci centimetri, trovato nel 1993, si distinguono ancora Elio e il piccolo che salutano Lepidina. In questa seconda occasione è rimasto anche il pronome «te», che ha aiutato gli studiosi a ricostruire una lacuna dell’invito.\n\nSevera e Lepidina avevano già parlato di vedersi quando Severa prese l’impegno di consultare il marito per organizzare una visita. Lo racconta in una lettera più lunga, conservata in tre pezzi. Questa volta a mettersi in viaggio sarebbe stata lei. Ricorda all’amica la promessa, le dice di averne parlato a Brocco e comincia a riferire la risposta. Proprio qui il legno è danneggiato. Nelle righe successive Severa cerca il modo di raggiungerla, accenna a questioni importanti e le annuncia che da altre lettere saprà che cosa intende fare. Le due donne affidavano alla corrispondenza anche il compito di tenere aperto un appuntamento ancora incerto.\n\nFra le parole superstiti c’è un nome di luogo, Briga. Severa scrive che vi si sarebbe fermata. Per alcuni studiosi era la sede del reparto di Brocco e dunque il luogo in cui abitava la famiglia. Gli editori delle tavolette hanno fatto osservare che, se Lepidina già sapeva di poterla trovare a casa, sarebbe curioso che l’amica si premurasse di avvertirla. Briga poteva essere una tappa, un posto in cui alloggiare. Di Severa riusciamo a seguire il progetto di uno spostamento con maggiore sicurezza di quanta ne abbiamo per situare la sua casa.\n\nAnche Brocco organizzava incontri. In un messaggio destinato a Ceriale ricorda che i Saturnali, la festa di dicembre, erano trascorsi. Invita il collega a venire con Lepidina e, a quanto si ricava dalle parole intorno a una lacuna, propone di prolungare il soggiorno forse fin oltre il capodanno. Verso la fine aggiunge «La mia Severa vi saluta» (traduzione nostra). È la stessa formula conservata in un altro biglietto di Brocco. Si capisce così perché un’amica potesse dare per conosciuti il marito e il figlioletto quando scriveva all’altra. Le due case si scambiavano inviti e saluti attraverso più persone.\n\nL’invito di settembre, la visita progettata e il messaggio dopo i Saturnali appartengono allo stesso ristretto periodo di anni. Le date dei singoli scambi ci sfuggono e sarebbe arbitrario disporli in sequenza come se raccontassero un’unica stagione di incontri. Resta persino un congedo quasi privo della lettera che lo precedeva. È bastato il modo di scrivere «sorella carissima» per riconoscervi, insieme alle tracce sul retro, la stessa corrispondente. Qui si interrompe la storia che possiamo seguire. Ignoriamo se Lepidina riuscì a partecipare alla festa, dove Severa visse in seguito e quando morì.",
+      "testo": "Per l’11 settembre Claudia Severa voleva avere accanto a sé un’amica. Era il giorno del suo compleanno e la presenza di Sulpicia Lepidina, le fece scrivere, le avrebbe reso più lieta la giornata. L’invito viaggiò su due sottili pagine di legno. Sul dorso si legge ancora il nome della destinataria accompagnato da quello del marito, Flavio Ceriale, che comandava la nona coorte dei Batavi a Vindolanda. È qui, nel nord della Britannia romana, che la lettera fu ritrovata nel 1985. Conosciamo così il luogo in cui arrivò. Resta da capire da dove Severa la mandò.\n\nL’archivio di Vindolanda ci fa incontrare Severa già adulta, intorno al 100 d.C. Era sposata con Elio Brocco, ufficiale in servizio nella stessa regione. Ai saluti di Elio aggiunge quelli del bambino che chiama filiolus, il figlioletto. Del bambino ignoriamo il nome e l’età. Eppure la sua presenza ricorre in un secondo messaggio. Su un frammento di legno lungo appena dieci centimetri, trovato nel 1993, si distinguono ancora Elio e il piccolo che salutano Lepidina. In questa seconda occasione è rimasto anche il pronome «te», che ha aiutato gli studiosi a ricostruire una lacuna dell’invito.\n\nSevera e Lepidina avevano già parlato di vedersi quando Severa prese l’impegno di consultare il marito per organizzare una visita. Lo racconta in una lettera più lunga, conservata in tre pezzi. Questa volta a mettersi in viaggio sarebbe stata lei. Ricorda all’amica la promessa, le dice di averne parlato a Brocco e comincia a riferire la risposta. Proprio qui il legno è danneggiato. Nelle righe successive Severa cerca il modo di raggiungerla, accenna a questioni importanti e le annuncia che da altre lettere saprà che cosa intende fare. Le due donne affidavano alla corrispondenza anche il compito di tenere aperto un appuntamento ancora incerto.\n\nFra le parole superstiti c’è un nome di luogo, Briga. Severa scrive che vi si sarebbe fermata. Per alcuni studiosi era la sede del reparto di Brocco e dunque il luogo in cui abitava la famiglia. Gli editori delle tavolette hanno fatto osservare che, se Lepidina già sapeva di poterla trovare a casa, sarebbe curioso che l’amica si premurasse di avvertirla. Briga poteva essere una tappa, un posto in cui alloggiare. Di Severa riusciamo a seguire il progetto di uno spostamento con maggiore sicurezza di quanta ne abbiamo per situare la sua casa.\n\nAnche Brocco organizzava incontri. In un messaggio destinato a Ceriale ricorda che i Saturnali, la festa di dicembre, erano trascorsi. Invita il collega a venire con Lepidina e, a quanto si ricava dalle parole intorno a una lacuna, propone di prolungare il soggiorno forse fin oltre il capodanno. Verso la fine aggiunge «La mia Severa vi saluta» (traduzione nostra). È la stessa formula conservata in un altro biglietto di Brocco. Si capisce così perché un’amica potesse dare per conosciuti il marito e il figlioletto quando scriveva all’altra. Le due case si scambiavano inviti e saluti attraverso più persone.\n\nAnche chi impugnava la penna passava da un corrispondente all’altro. Gli editori hanno confrontato il biglietto in cui Brocco manda a Ceriale i saluti della moglie con l’invito al compleanno. Pur con qualche differenza nella forma delle lettere, riconoscono probabilmente la stessa mano nel biglietto del marito e nel corpo dell’invito della moglie. In un altro messaggio di Severa a Lepidina, il frammento 635, la scrittura iniziale cambia ancora. Solo alla fine ritorna il tratto che gli studiosi attribuiscono a Severa. Anche poche righe, accostate fra loro, lasciano intravedere come si preparava una lettera in casa sua. Potevano prendere la penna persone diverse, prima che lei aggiungesse il saluto per l’amica.\n\nL’invito di settembre, la visita progettata e il messaggio dopo i Saturnali appartengono allo stesso ristretto periodo di anni. Le date dei singoli scambi ci sfuggono e sarebbe arbitrario disporli in sequenza come se raccontassero un’unica stagione di incontri. Resta persino un congedo quasi privo della lettera che lo precedeva. È bastato il modo di scrivere «sorella carissima» per riconoscervi, insieme alle tracce sul retro, la stessa corrispondente. Qui si interrompe la storia che possiamo seguire. Ignoriamo se Lepidina riuscì a partecipare alla festa, dove Severa visse in seguito e quando morì.",
       "fonti": [
         "invito",
         "museo",
@@ -128,6 +128,11 @@
           "saturnali",
           "brocco",
           "invito"
+        ],
+        [
+          "brocco",
+          "invito",
+          "figlio"
         ],
         [
           "invito",

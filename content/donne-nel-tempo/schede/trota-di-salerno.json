@@ -1,0 +1,218 @@
+{
+  "id": "trota-di-salerno",
+  "varianti": [
+    "Trota",
+    "Trotula (attribuzione tradizionale)"
+  ],
+  "anno_ordinamento": 1150,
+  "ambito": "Medicina medievale e trasmissione del sapere",
+  "cronologia": "XII secolo. Le date di nascita e di morte sono ignote.",
+  "luogo": "Salerno, Italia meridionale",
+  "sommario": "I familiari di una giovane destinata a un intervento chiesero il parere di Trota. Il racconto della visita e una raccolta di cure conservata a Madrid permettono di ritrovare la medica dietro il nome medievale di «Trotula».",
+  "documento": "La Practica nel manoscritto BH MSS 119 di Madrid e il racconto della visita nel De curis mulierum, § 151",
+  "domanda": "Chi parla quando un manoscritto dice «secondo Trota»? Confronta quella formula con il caso della giovane paziente e individua ciò che ciascuna fonte permette di attribuire alla medica.",
+  "revisione": "2026-12-11",
+  "fonti": [
+    {
+      "id": "practica",
+      "tipo": "Documentaria",
+      "riferimento": "Universidad Complutense de Madrid, Biblioteca Histórica Marqués de Valdecilla, BH MSS 119, ff. 140r–144v. Testo che si apre con l’attribuzione «Secundum Trotam».",
+      "url": "https://patrimoniodigital.ucm.es/s/patrimonio/item/402066",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "catalogo-madrid",
+      "tipo": "Studio",
+      "riferimento": "Aurora Díez Baños, esposizione sul manoscritto BH MSS 119 e sulla Practica, Folio Complutense, Biblioteca Histórica UCM.",
+      "url": "https://webs.ucm.es/BUCM/blogs/Foliocomplutense/5546.php",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "trattati",
+      "tipo": "Letteraria",
+      "riferimento": "Monica H. Green (a cura di), The Trotula: A Medieval Compendium of Women’s Medicine, University of Pennsylvania Press, 2001. Edizione critica e traduzione dei tre trattati. De curis mulierum, § 151, per l’episodio della paziente.",
+      "url": "https://www.pennpress.org/9780812235890/the-trotula/",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "benton",
+      "tipo": "Studio",
+      "riferimento": "John F. Benton, «Trotula, Women’s Problems, and the Professionalization of Medicine in the Middle Ages», Bulletin of the History of Medicine, 59 (1985), pp. 30–53. Versione preliminare nell’archivio Caltech.",
+      "url": "https://authors.library.caltech.edu/records/kdjyr-fma93",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "green",
+      "tipo": "Studio",
+      "riferimento": "Monica H. Green, «The Gentle Hand of a Woman? Trota and Women’s Medicine at Salerno», in Making Women’s Medicine Masculine, Oxford University Press, 2008, cap. 1, spec. pp. 58–62. Discussione delle varianti e trascrizione del colophon a p. 62.",
+      "url": "https://academic.oup.com/book/47547/chapter-abstract/422534070",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "green-fortuna",
+      "tipo": "Studio",
+      "riferimento": "Monica H. Green, «In Search of an “Authentic” Women’s Medicine: The Strange Fates of Trota of Salerno and Hildegard of Bingen», Dynamis, 19 (1999), pp. 25–54.",
+      "url": "https://digibug.ugr.es/handle/10481/78554",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "dbi",
+      "tipo": "Studio",
+      "riferimento": "Arianna Bonnini, «Trotula», Dizionario Biografico degli Italiani, vol. 97, Istituto della Enciclopedia Italiana, 2019.",
+      "url": "https://www.treccani.it/enciclopedia/trotula_(Dizionario-Biografico)/",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "dominguez",
+      "tipo": "Studio",
+      "riferimento": "M. Consuelo Domínguez Sales, «Trota de Salerno: la quasimagister que rompió las barreras entre el conocimiento médico empírico y la medicina culta», La Torre del Virrey, 37 (2025), in particolare la discussione dell’episodio clinico e della parola magistra.",
+      "url": "https://revista.latorredelvirrey.es/LTV/article/view/1517",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "codice",
+      "tipo": "Documentaria",
+      "riferimento": "Wellcome Collection, Londra, MS.544, Miscellanea Medica XVIII, inizio XIV secolo. Foglio 33r (p. 65), apertura del Liber Trotile. Catalogo digitale IIIF, immagine 87, diritti indicati nel manifesto.",
+      "url": "https://iiif.wellcomecollection.org/presentation/b19745588",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "disegno",
+      "tipo": "Studio",
+      "riferimento": "Lorna Webb, «The Female Voice in Medieval Medicine», Institute of Archaeology, University College London, 2022. Identificazione della figura nella nota all’immagine, MS 544, p. 65.",
+      "url": "https://www.ucl.ac.uk/social-historical-sciences/news/2022/mar/international-womens-day-female-voice-medieval-medicine",
+      "consultata": "2026-12-11"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Trota fu una medica attiva a Salerno nel XII secolo. Trota è la forma del nome presente nella Practica. Trotula designa, secondo i contesti, il compendio in tre parti sulla medicina delle donne oppure la figura d’autrice che la tradizione associò all’insieme. Date precise e famiglia di origine restano sconosciute.",
+      "fonti": [
+        "practica",
+        "dbi"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Una giovane donna rischiava di essere operata. Chi l’aveva visitata aveva interpretato il gonfiore come il segno di una lesione dell’intestino. I familiari chiesero un altro parere e mandarono a chiamare Trota. La donna che arrivò prese con sé la paziente, la condusse nella propria casa, la esaminò e diede al disturbo un altro nome, ventositas matricis, che nella medicina del tempo indicava un accumulo d’aria nell’utero. Scelse bagni e applicazioni esterne. Secondo il racconto, la giovane guarì. Il De curis mulierum conserva questo episodio senza il nome della malata e senza una data. Non sappiamo quale patologia avesse. Sappiamo invece quale decisione interessasse a chi tramandò il caso: il giudizio di una donna era valso a far sospendere un intervento.\n\nQuella consulenza è la circostanza in cui vediamo Trota al lavoro più da vicino. Esercitava a Salerno nel XII secolo. I testi le attribuiscono un’esperienza già riconosciuta, ma la prendono in considerazione soltanto quando può servire a chi legge per imparare a curare. Tacciono sulla sua infanzia, sulle persone dalle quali apprese il mestiere e sulla sua ultima malattia. Neppure l’anno di nascita o di morte è ricostruibile. In città si copiavano opere mediche latine, si leggevano testi tradotti dall’arabo e si raccoglievano le pratiche delle donne del luogo. Conosciamo questo ambiente assai meglio del percorso che consentì a Trota di farvi ascoltare il proprio parere.\n\nPer capire di quali malati si occupasse bisogna aprire un altro libro. In fondo a un manoscritto oggi conservato a Madrid il copista introduce una serie di cure con le parole «Secundum Trotam», “secondo Trota”. Le prime righe riguardano le mestruazioni. Seguendo il testo si incontrano anche disturbi degli occhi, dei denti e della pelle, cure per i bambini e questioni che riguardano entrambi i sessi. Questa piccola raccolta, nota come Practica secundum Trotam, cambia il profilo della medica. Se fosse rimasto soltanto il caso della giovane paziente, avremmo potuto crederla dedita esclusivamente alla cura delle donne. I fogli di Madrid attestano che sotto il suo nome circolava un repertorio assai più ampio.\n\nAnche una raccolta salernitana, il De egritudinum curatione, colloca i rimedi attribuiti a Trota accanto a quelli di altri pratici della città. Da queste tracce emerge una seconda attività, più difficile da seguire della visita alla paziente: qualcuno raccolse e mise per iscritto ciò che Trota sapeva. Il De curis mulierum la nomina in terza persona. Nella sua forma più antica compaiono perfino parole inglesi accanto ai nomi di rimedi o disturbi. Comparando queste particolarità con le somiglianze fra i testi, Monica Green ipotizza che uno o più allievi abbiano trasmesso quanto avevano appreso da lei. Resta incerto chi impugnò la penna e quanto Trota abbia potuto rivedere della stesura.\n\nDa un certo punto in poi possiamo seguire i libri, mentre della vita di Trota perdiamo le tracce. Tra la fine del XII secolo e i secoli successivi, il De curis mulierum venne copiato insieme a un trattato sui disturbi femminili, il Liber de sinthomatibus mulierum, e a un testo sulla cura estetica del corpo, il De ornatu mulierum. Erano opere distinte, con fonti e modi di esporre diversi. Riunite nel medesimo volume, passarono di mano con il nome di Trotula. Per molti lettori delle copie successive quella parola designò l’autrice di tutte e tre. In un codice dell’inizio del Trecento, a Londra, troviamo una donna disegnata in apertura del testo: ormai l’autorevolezza di quel nome aveva anche un volto immaginato.\n\nLa stampa consolidò l’idea di un’opera unitaria. Nel 1544 Georg Kraut ne pubblicò un’edizione destinata a lunga fortuna. La disputa su chi potesse averla scritta finì per mettere in dubbio persino l’esistenza della donna di Salerno. Nel Novecento John Benton riprese la questione partendo dal manoscritto di Madrid, dove il nome è scritto per esteso. Monica Green confrontò poi le diverse redazioni dei trattati, ricostruendone l’originaria autonomia. Da questo lavoro si recupera una persona dai contorni diversi rispetto alla tradizionale «Trotula»: una medica salernitana alla quale altri chiedevano consiglio e della quale valeva la pena conservare le osservazioni, anche quando il documento non permette più di riconoscere la sua esatta formulazione.",
+      "fonti": [
+        "trattati",
+        "dominguez",
+        "green",
+        "dbi",
+        "practica",
+        "catalogo-madrid",
+        "codice",
+        "disegno",
+        "benton",
+        "green-fortuna"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "trattati",
+          "dominguez",
+          "green"
+        ],
+        [
+          "green",
+          "dbi"
+        ],
+        [
+          "practica",
+          "catalogo-madrid",
+          "dbi"
+        ],
+        [
+          "green",
+          "dbi",
+          "trattati"
+        ],
+        [
+          "trattati",
+          "dbi",
+          "codice",
+          "disegno"
+        ],
+        [
+          "benton",
+          "green-fortuna",
+          "catalogo-madrid",
+          "dbi"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nel Mezzogiorno normanno Salerno era un luogo d’incontro fra persone che curavano, insegnavano e traducevano. Già nell’XI secolo Costantino l’Africano aveva reso leggibili in latino opere provenienti dalla medicina di lingua araba. Nel XII secolo i trattati salernitani accolsero anche conoscenze attribuite alle mulieres Salernitanae, le donne della città. Un’attribuzione al gruppo e una a Trota hanno un diverso valore documentario. Le pratiche delle Salernitane ci aiutano a capire quali saperi potevano circolare intorno a lei, mentre solo i testi che la designano consentono di isolare il suo contributo.",
+      "fonti": [
+        "dbi",
+        "green",
+        "trattati"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Nel codice madrileno BH MSS 119 la sequenza di carte 140r–144v conserva l’attribuzione della Practica. Il De egritudinum curatione tramanda a sua volta estratti organizzati secondo le autorità mediche. Il caso narrato nel De curis mulierum (§ 151) aggiunge qualcosa che un elenco di rimedi non può dare: il momento in cui i familiari chiedono a Trota una decisione su una paziente. Leggendo insieme queste testimonianze, occorre considerare che le raccolte potrebbero derivare in parte da materiali comuni.",
+      "fonti": [
+        "practica",
+        "catalogo-madrid",
+        "trattati",
+        "dbi"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Nel finale di un antico testimone del De curis mulierum si legge «Probata hec omnia hic notata, teste Trota», “quanto è qui annotato è stato provato, chiamando Trota a testimone” (traduzione redazionale dal latino riportato da Monica Green). È chi ha trasmesso il testo a invocare Trota come garante. Anche l’espressione «Secundum Trotam» della Practica introduce in terza persona un sapere che le viene attribuito. Non possediamo un autografo o un resoconto letterale della visita. La scelta di dare alla paziente una diagnosi diversa è la traccia di un giudizio personale che conosciamo attraverso il racconto altrui.",
+      "fonti": [
+        "practica",
+        "green",
+        "trattati"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Chiamare Trota «professoressa» trasformerebbe una testimonianza sulla sua reputazione in una qualifica istituzionale. Le diverse redazioni della visita presentano la medica come un’esperta alla quale ci si rivolge quasi fosse una magistra. Nessun atto di nomina ne documenta una cattedra. Anche il cognome de Ruggiero e il matrimonio con un medico della famiglia Plateario, spesso ripetuti, mancano di riscontro sicuro. Sul piano testuale Benton e Green differiscono nell’interpretazione del rapporto fra l’autrice e la scrittura del De curis: il nesso con la sua pratica è più saldo dell’attribuzione a lei di ogni riga.",
+      "fonti": [
+        "benton",
+        "dbi",
+        "green",
+        "dominguez"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il disegno del manoscritto MS.544 compare nella colonna sinistra, sopra l’inizio del Liber Trotile. La figura alza un piccolo oggetto sferico. Il libro di medicina e la posizione della figura spiegano l’identificazione tradizionale con «Trotula». Risale all’inizio del XIV secolo, ben dopo la vita di Trota. Nessun elemento verifica che quei tratti somigliassero alla medica storica.",
+      "fonti": [
+        "codice",
+        "disegno"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Le copie e le traduzioni in volgare misero il compendio a disposizione di lettori lontani da Salerno. Quella diffusione ebbe un effetto singolare sulla memoria della medica: rese familiare il nome «Trotula», mentre rendeva sempre più difficile ricondurre una singola osservazione a Trota. La moderna edizione critica permette di leggere separatamente i tre testi e di riconoscere quanto sia cambiata, nel passaggio da una copia all’altra, la storia del loro rapporto con lei.",
+      "fonti": [
+        "trattati",
+        "green-fortuna",
+        "dbi"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione postuma",
+    "titolo": "La figura di «Trotula» in apertura del Liber Trotile",
+    "provenienza": "Londra, Wellcome Collection, Miscellanea Medica XVIII, MS.544, f. 33r (p. 65), inizio del XIV secolo. Disegno a penna e colore.",
+    "lettura": "La figura rappresenta la tradizionale autrice del compendio. Il disegno postumo testimonia come i lettori medievali immaginavano «Trotula». Le fattezze di Trota restano sconosciute.",
+    "alt": "Pagina manoscritta a due colonne. A sinistra, una donna in veste verde e rossa con copricapo bianco tiene sollevato un piccolo oggetto sferico.",
+    "file": "volto-trota-di-salerno.webp",
+    "miniatura": "miniatura-trota-di-salerno.webp",
+    "fonte": "codice",
+    "originale": "https://iiif.wellcomecollection.org/image/b19745588_ms_544_0087.JP2/full/2000,/0/default.jpg",
+    "credito": "Wellcome Collection, Londra. Book of learned medical treatises with some additional practical texts (Miscellanea Medica XVIII), MS.544. Riproduzione digitale Wellcome Collection.",
+    "credito_url": "https://iiif.wellcomecollection.org/presentation/b19745588",
+    "licenza": "Pubblico dominio (Public Domain Mark 1.0), come indicato dalla Wellcome Collection per la riproduzione digitale.",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Pagina integrale ridotta e convertita in WebP. Miniatura ritagliata sul busto della figura.",
+    "verificata": "2026-12-11"
+  }
+}

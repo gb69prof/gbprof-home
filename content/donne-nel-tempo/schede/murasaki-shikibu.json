@@ -1,0 +1,217 @@
+{
+  "id": "murasaki-shikibu",
+  "varianti": [
+    "紫式部",
+    "Dama Murasaki",
+    "Lady Murasaki"
+  ],
+  "anno_ordinamento": 973,
+  "ambito": "Narrativa, poesia waka e diari alla corte giapponese dell’epoca Heian",
+  "cronologia": "Nata probabilmente intorno al 973. Attiva fra la fine del X e l’inizio dell’XI secolo. L’anno di morte è incerto.",
+  "luogo": "Heian-kyō, l’odierna Kyoto, e la provincia di Echizen, sul versante del Mar del Giappone.",
+  "sommario": "Murasaki imparò il cinese ascoltando le lezioni del fratello e lo insegnò a un’imperatrice. Mentre alla corte di Kyoto si copiavano i fascicoli della Storia di Genji, il suo diario registrava chi li leggeva, chi li portava via e che cosa significava per una donna esserne l’autrice.",
+  "documento": "Il diario di Murasaki e i fascicoli del Genji nelle mani delle prime lettrici",
+  "domanda": "Rileggi i due episodi dei libri in mano all’imperatrice Shōshi e alla ragazza di Sarashina. Che cosa ci dicono, rispettivamente, sul lavoro necessario per ottenere una copia e sulla difficoltà di leggere una storia intera?",
+  "revisione": "2026-12-11",
+  "fonti": [
+    {
+      "id": "cambridge",
+      "tipo": "Studio",
+      "riferimento": "Richard Bowring, Murasaki Shikibu: The Tale of Genji, seconda edizione, Cambridge University Press, 2004, cap. 1, The Cultural Background, pp. 1–5.",
+      "url": "https://assets.cambridge.org/97805218/32083/excerpt/9780521832083_excerpt.pdf",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "diario",
+      "tipo": "Letteraria",
+      "riferimento": "Murasaki Shikibu, Murasaki Shikibu nikki, in Diaries of Court Ladies of Old Japan, trad. inglese di Annie Shepley Omori e Kochi Doi, 1920, parte II. Episodi della nascita del principe, dei libri per l’imperatrice e dei racconti sull’infanzia.",
+      "url": "https://www.gutenberg.org/cache/epub/47151/pg47151-images.html#II",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "diario-bowring",
+      "tipo": "Letteraria",
+      "riferimento": "Murasaki Shikibu, The Diary of Lady Murasaki, traduzione, introduzione e note di Richard Bowring, Penguin Classics, ISBN 9780140435764. Per le lezioni a Shōshi e, nell’introduzione, il passo dello Shōyūki di Fujiwara no Sanesuke.",
+      "url": "https://www.penguin.co.uk/books/34345/the-diary-of-lady-murasaki-by-lady-murasaki-translated-with-an-introduction-and-notes-by-richard-bowring/9780140435764",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "echizen",
+      "tipo": "Letteraria",
+      "riferimento": "Murasaki Shikibu, Murasaki Shikibu shū, poesie sulla neve di Echizen. Testi giapponesi nella pagina dedicata a Echizen dal portale congiunto delle città di Uji, Echizen e Ōtsu.",
+      "url": "https://murasakishikibu-kanko.jp/yukarinochi/echizen/",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "sanmi",
+      "tipo": "Documentaria",
+      "riferimento": "Tokyo National Museum, ColBase, opera B-3492. La scheda identifica la poetessa Daini no Sanmi come figlia dell’autrice del Genji.",
+      "url": "https://colbase.nich.go.jp/collection_items/tnm/B-3492?locale=en",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "met",
+      "tipo": "Studio",
+      "riferimento": "John T. Carpenter e Melissa McCormick con Monika Bincsik e Kyoko Kinoshita, The Tale of Genji: A Japanese Classic Illuminated, Metropolitan Museum of Art, 2019, pp. 16–17, 21, 88–89, 94–95 e sezione Genji at a Glance.",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Tale_of_Genji_A_Japanese_Classic_Illuminated.pdf",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "ultimi-anni",
+      "tipo": "Studio",
+      "riferimento": "Biblioteca dell’Università di Kanagawa, scheda di consultazione sugli ultimi anni di Murasaki, Reference Cooperative Database della National Diet Library, 2012, aggiornata nel 2014, n. 1000099983. Repertorio degli studi giapponesi e delle attestazioni del servizio a corte.",
+      "url": "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000099983",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "sarashina",
+      "tipo": "Letteraria",
+      "riferimento": "Figlia di Sugawara no Takasue, Sarashina nikki, in Diaries of Court Ladies of Old Japan, trad. inglese di Annie Shepley Omori e Kochi Doi, 1920, parte I. Il dono dei fascicoli del Genji.",
+      "url": "https://www.gutenberg.org/cache/epub/47151/pg47151-images.html#I",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "manoscritto",
+      "tipo": "Documentaria",
+      "riferimento": "National Institute for Japanese Language and Linguistics, Transcription of a Tale of Genji manuscript in Library of Congress, LC Control No. 2008427768. Introduzione di Itō Tetsuya, trascrizione integrale dei 54 volumi e collegamenti alle immagini.",
+      "url": "https://mmsrv.ninjal.ac.jp/LCgenji/en/",
+      "consultata": "2026-12-11"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "Smithsonian, National Museum of Asian Art, Freer Gallery of Art, Gakutei Harunobu, Murasaki Shikibu composing the Tale of Genji at Ishiyamadera, periodo Edo, XIX secolo, F1901.166. Scheda illustrata e diritti CC0.",
+      "url": "https://asia-archive.si.edu/object/F1901.166/",
+      "consultata": "2026-12-11"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Del suo nome personale non abbiamo certezza. Shikibu richiama un incarico del padre al ministero del Cerimoniale. Murasaki è anche il nome con cui conosciamo la giovane protagonista del quinto capitolo del Genji monogatari. Il diario attesta che il pubblico di corte giocava su questa sovrapposizione. La donna che scrive e la giovane allevata dal principe appartengono rispettivamente alla storia e al racconto.",
+      "fonti": [
+        "cambridge",
+        "diario",
+        "met"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Nel Giappone del X secolo, in casa del funzionario Fujiwara no Tametoki, un ragazzo studiava i classici cinesi. Accanto a lui sedeva la sorella, che ricordava i passi sui quali il fratello esitava. A raccontare la scena, molti anni dopo, fu lei stessa. Era nata probabilmente intorno al 973 in un ramo dei Fujiwara dove il prestigio letterario superava il peso politico. Fra i suoi antenati si contavano poeti, mentre gli uomini delle generazioni più recenti dovevano spesso lasciare la capitale per governare una provincia. Del padre Murasaki ricorda il rammarico che una figlia così portata per gli studi non fosse nata maschio. È il ricordo di una donna adulta che conosceva ormai il prezzo di far mostra della propria istruzione.\n\nLe sue poesie conservano una traccia del viaggio compiuto intorno al 996 con il padre, nominato governatore di Echizen, a nord della capitale. In un componimento legge sul calendario che è il giorno della prima neve. Alza lo sguardo verso il monte Hino, dove la neve già seppellisce i cedri, e si domanda come stia cadendo sui pini di Oshio, vicino alla città che ha lasciato. Tornata nella capitale Heian-kyō, l’odierna Kyoto, sposò intorno al 998 Fujiwara no Nobutaka, più anziano di lei. Nel 999 nacque una figlia, la futura poetessa Daini no Sanmi. Nel 1001 un’epidemia le portò via il marito.\n\nAgli anni della vedovanza gli studiosi fanno risalire l’inizio della Storia di Genji. Mancano una data certa per il primo capitolo e un racconto attendibile di come ne nacque l’idea. La sua reputazione letteraria contribuì probabilmente all’ingresso, nel 1005 o 1006, al servizio di Shōshi, moglie dell’imperatore Ichijō e figlia di Fujiwara no Michinaga. In quel seguito Murasaki trovò una lettrice con cui condividere anche ciò che normalmente teneva per sé. Quando Shōshi le chiese di leggere insieme le Nuove ballate del poeta cinese Bai Juyi, scelsero le ore in cui le altre dame erano assenti. La lingua appresa ascoltando il fratello era diventata materia di insegnamento fra due donne.\n\nNell’autunno del 1008, nella residenza chiamata Tsuchimikado, Shōshi diede alla luce il principe Atsuhira. Per Michinaga quel bambino era un nipote che un giorno poteva diventare imperatore. Per Murasaki il parto avvenne in uno spazio così affollato che, ripensandoci, contò più di quaranta persone in un solo passaggio. Ricorda chi cambiava le tende attorno al letto, i messaggeri mandati ai templi a chiedere la recitazione dei sūtra, il punto da cui le dame potevano assistere. Ai festeggiamenti del cinquantesimo giorno il cortigiano Fujiwara no Kintō chiese se fra loro ci fosse la «giovane Murasaki», come il personaggio del quinto capitolo della Storia di Genji. La battuta aveva senso perché qualcuno, a corte, aveva già letto la storia.\n\nPrima che l’imperatrice rientrasse a palazzo si prepararono nuovi libri. Il diario segue Murasaki mentre sistema le carte, organizza il lavoro di copia e riunisce i fascicoli. Michinaga contribuì con carta pregiata, pennelli e inchiostro. Poi entrò nella sua stanza e si impadronì di alcuni testi che lei aveva portato da casa. A lei dispiacque che altri potessero giudicarli da quelle copie poco curate. Le dame incaricate del lavoro ricevevano il materiale dalle mani dell’imperatrice. Nel racconto di Murasaki riaffiorano i loro piccoli gesti. Cercavano un angolo in cui mettersi a scrivere e, quando riconsegnavano il lavoro, ricevevano altro inchiostro.\n\nIl racconto che ci è giunto in cinquantaquattro capitoli cambia protagonisti con il passare delle generazioni. Comincia nella cerchia di un imperatore, la cui favorita ha un rango troppo basso per proteggere pienamente il figlio Genji. Continua dopo la scomparsa di Genji e si sposta, negli ultimi capitoli, verso Uji. Ukifune, contesa fra Kaoru e il principe Niou, finisce per entrare in una comunità di monache. Alla distanza di pochi anni dalla festa del 1008, una ragazza ricordata come figlia di Sugawara no Takasue ricevette da una zia oltre cinquanta fascicoli. Fino ad allora era riuscita a leggerne soltanto alcuni e faticava a seguire l’intreccio. Questa seconda memoria, scritta molti anni dopo, ci fa entrare nella casa di una lettrice verso il 1020.\n\nLe ultime tracce della vita di Murasaki sono più incerte di quelle dei suoi libri. Nel 1013 Fujiwara no Sanesuke registrò di aver ricevuto notizie sulla salute del principe attraverso una dama che identificava come figlia di Tametoki. Altri riferimenti a una dama che trasmetteva messaggi hanno fatto pensare che Murasaki fosse ancora al servizio di Shōshi nel 1019. Il problema è capire quando un incarico descritto senza un nome indichi la stessa persona. Murasaki manca nell’elenco delle dame che accompagnarono Shōshi in pellegrinaggio nel 1031. La sua data di morte rimane sconosciuta.",
+      "fonti": [
+        "diario",
+        "cambridge",
+        "met",
+        "echizen",
+        "sanmi",
+        "diario-bowring",
+        "manoscritto",
+        "sarashina",
+        "ultimi-anni"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "diario",
+          "cambridge",
+          "met"
+        ],
+        [
+          "echizen",
+          "cambridge",
+          "sanmi"
+        ],
+        [
+          "cambridge",
+          "diario-bowring",
+          "met"
+        ],
+        [
+          "diario",
+          "met"
+        ],
+        [
+          "diario",
+          "met"
+        ],
+        [
+          "manoscritto",
+          "met",
+          "sarashina"
+        ],
+        [
+          "diario-bowring",
+          "ultimi-anni",
+          "cambridge"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nella capitale dell’epoca Heian la posizione di un principe dipendeva anche dai parenti materni. Avere una figlia consorte imperiale e un nipote candidato al trono dava alla sua famiglia accesso alle decisioni di corte. Per questo al parto di Shōshi accorsero dignitari, religiosi e dame. Anche leggere aveva una dimensione collettiva. Murasaki riferisce che l’imperatore ascoltò il suo racconto letto ad alta voce. Le allusioni alla letteratura cinese passarono così dalle pagine composte in giapponese al giudizio pubblico sulla cultura dell’autrice.",
+      "fonti": [
+        "cambridge",
+        "diario",
+        "met"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Tre opere sono associate a Murasaki. Il Genji monogatari è un racconto di finzione. Il Murasaki Shikibu nikki accosta cerimonie databili, ritratti di dame e ricordi sui quali la scrittrice torna a distanza. Nel Murasaki Shikibu shū, la raccolta poetica, le brevi introduzioni a certi componimenti ne precisano l’occasione. Per la fase di Echizen, ad esempio, sono le parole che precedono la poesia a riferire che Murasaki aveva consultato il calendario. Un altro tipo di prova è il manoscritto della Library of Congress. Si possono confrontare tutti i fascicoli con la trascrizione giapponese, tenendo presente che la copia è di secoli posteriore.",
+      "fonti": [
+        "echizen",
+        "diario",
+        "manoscritto",
+        "cambridge"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Ascoltavo, seduta accanto a lui, e imparavo con sorprendente rapidità». Traduzione redazionale dalla versione inglese del diario di Annie Shepley Omori e Kochi Doi, nel passo sul fratello che studia il cinese. A distanza di anni Murasaki riferisce anche di aver finto, a corte, di non saper leggere i caratteri su un paravento. Una dama aveva fatto circolare un nomignolo, la «signora delle Cronache del Giappone», dopo aver sentito l’imperatore lodare la sua erudizione. Il ricordo di bambina ci arriva dalla sua voce adulta. Anche il complimento dell’imperatore e il motteggio della dama ci giungono attraverso la sua versione dei fatti.",
+      "fonti": [
+        "diario",
+        "diario-bowring"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il 1008 offre un punto fermo nella lettura del Genji. Il richiamo alla giovane Murasaki prova che almeno una parte del racconto era già riconoscibile. Non data l’ultima riga dei cinquantaquattro capitoli. Anche la testimonianza della lettrice di Sarashina ha due date da distinguere. Il dono della zia si colloca intorno al 1020, mentre la lettrice ne scrisse nel suo diario circa quarant’anni dopo. Accostare le due scene permette di seguire la circolazione dell’opera senza assegnare a Murasaki una data di consegna immaginaria.",
+      "fonti": [
+        "met",
+        "sarashina",
+        "diario"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Gakutei Harunobu colloca Murasaki in un padiglione aperto sul fiume, seduta davanti agli strumenti per scrivere. Il museo identifica l’autrice e richiama nel titolo il tempio di Ishiyama. Secondo una tradizione posteriore la luna vista dal tempio avrebbe ispirato il Genji. L’opera documenta come un pittore dell’Ottocento immaginò quella scena e quali elementi rendevano riconoscibile la scrittrice al suo pubblico. Non è un ritratto dal vivo.",
+      "fonti": [
+        "ritratto",
+        "met"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Un modo per misurare la durata del Genji è aprire il manoscritto oggi a Washington. I suoi cinquantaquattro volumi sono conservati in una cassa laccata. Le pagine nelle antiche forme di scrittura sillabica sono oggi consultabili accanto alla trascrizione del National Institute for Japanese Language and Linguistics. Intanto singoli episodi avevano già assunto una vita autonoma. Già nei rotoli illustrati del XII secolo alcune scene furono scelte per essere dipinte a colori. La scrittura dell’episodio e la sua immagine occupano parti successive dello stesso rotolo.",
+      "fonti": [
+        "manoscritto",
+        "met"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione postuma, periodo Edo",
+    "titolo": "Murasaki Shikibu compone la Storia di Genji al tempio di Ishiyama",
+    "provenienza": "Gakutei Harunobu, Giappone, XIX secolo. Rotolo da appendere, colore, inchiostro e oro su carta, 38,5 × 54,8 cm. Washington, Smithsonian, Freer Gallery of Art, inv. F1901.166, dono di Charles Lang Freer.",
+    "lettura": "La donna seduta al tavolino è identificata dal museo come Murasaki. Il pittore mette in scena, circa otto secoli dopo di lei, la tradizione che lega l’ispirazione del Genji al tempio di Ishiyama. I lineamenti e il luogo della composizione appartengono a questa memoria postuma.",
+    "alt": "Una donna in veste rossa siede a un tavolino in un padiglione sulla riva. Guarda il fiume, percorso da piccole imbarcazioni, sotto una luna pallida.",
+    "file": "volto-murasaki-shikibu.webp",
+    "miniatura": "miniatura-murasaki-shikibu.webp",
+    "fonte": "ritratto",
+    "originale": "https://ids.si.edu/ids/deliveryService?id=FS-5598_06",
+    "credito": "Gakutei Harunobu. Riproduzione del National Museum of Asian Art, Smithsonian Institution, Freer Gallery of Art. Gift of Charles Lang Freer, F1901.166.",
+    "licenza": "CC0 1.0 Universal",
+    "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifiche": "Dipinto riprodotto per intero, ridimensionato e convertito in WebP. Miniatura ritagliata sulla scrittrice e sul tavolino.",
+    "verificata": "2026-12-11"
+  }
+}

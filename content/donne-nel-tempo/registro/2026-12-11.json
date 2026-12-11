@@ -1,0 +1,83 @@
+{
+  "data": "2026-12-11",
+  "nuove": [
+    "murasaki-shikibu",
+    "anna-comnena",
+    "trota-di-salerno",
+    "ildegarda-di-bingen",
+    "eleonora-d-aquitania"
+  ],
+  "revisioni": [
+    "claudia-severa"
+  ],
+  "attivita": [
+    "Claudia Severa, riesame delle tavolette 244, 291 e 635. Ampliata la biografia con il confronto fra le grafie nelle lettere di Severa e di suo marito, distinguendo identificazione probabile e differenze accertate.",
+    "Murasaki Shikibu — Il diario di Murasaki e i fascicoli del Genji nelle mani delle prime lettrici.",
+    "Anna Comnena — L’Alessiade, in particolare il prologo sullo scrivere e il libro XIV sul confronto delle testimonianze.",
+    "Trota di Salerno — La Practica nel manoscritto BH MSS 119 di Madrid e il racconto della visita nel De curis mulierum, § 151.",
+    "Ildegarda di Bingen — La domanda di Ildegarda a Bernardo di Chiaravalle, 1146–1147.",
+    "Eleonora d’Aquitania — Le carte di La Rochelle, Montierneuf e Turpenay, e una lettera al figlio Giovanni."
+  ],
+  "errori": [
+    "Il primo controllo di struttura ha respinto categorie bibliografiche non previste nella scheda di Anna. Corrette le categorie, ricostruiti indici e pagine e ripetuti i controlli.",
+    "Verificati 66 riferimenti nuovi o riesaminati. Otto URL hanno restituito HTTP 403 al controllo automatico: per Trota le pagine di Pennsylvania e Oxford sulle edizioni e sugli studi di Green; per Anna le pubblicazioni di Simpson, Neville e Howard-Johnston, la tavola Gallica e le condizioni BnF; per Eleonora la biografia di Ohio State. Le citazioni permettono di ritrovare le opere. La riproduzione BnF è stata riscontrata anche nella copia su Commons."
+  ],
+  "verifiche": [
+    "Verificati main, la ricevuta del 10 dicembre, la coda del nucleo fondativo e l’assenza di un lotto o di una PR precedenti per l’11 dicembre. L’indice pubblico coincideva byte per byte con quello del repository e riportava 30 biografie.",
+    "Ripetuto il confronto fra le 24 risorse del lotto precedente e il sito pubblico, compreso l’ingresso dal pannello Lezioni.",
+    "36 paragrafi nelle cinque nuove biografie con rinvii specifici. La revisione di Claudia Severa confronta tre tavolette e viene contata separatamente.",
+    "Generazione e verifica del sito senza differenze. Superati cinque test di ripresa e la navigazione a 390, 768 e 1440 pixel, compresa la consultazione del repertorio senza JavaScript. Controllati sulle sei pagine didascalie, licenze, rimandi per paragrafo e decodifica delle immagini locali."
+  ],
+  "da_fare": [
+    "Prossime figure: Razia Sultana, Caterina da Siena, Christine de Pizan, Giovanna d’Arco e Isabella di Castiglia.",
+    "Dopo il riesame di Cornelia del 9 dicembre e di Claudia Severa dell’11, prossimo controllo entro il 18 dicembre. Restano da accertare il foglio delle nozze di Khadija e l’inventario individuale del frammento per Ipparchia. Restano aperte la ricerca iconografica per Giulia Felice e Claudia Severa e la verifica periodica dei collegamenti segnalati il 10 dicembre.",
+    "Trota: i manoscritti documentano il suo lavoro e la successiva personificazione della raccolta. Per il volto della medica e per gli estremi della sua vita mancano testimonianze coeve."
+  ],
+  "iconografie": [
+    {
+      "id": "murasaki-shikibu",
+      "tipo": "Raffigurazione postuma, periodo Edo",
+      "opera": "Murasaki Shikibu compone la Storia di Genji al tempio di Ishiyama",
+      "provenienza": "Gakutei Harunobu, Giappone, XIX secolo. Rotolo da appendere, colore, inchiostro e oro su carta, 38,5 × 54,8 cm. Washington, Smithsonian, Freer Gallery of Art, inv. F1901.166, dono di Charles Lang Freer.",
+      "originale": "https://ids.si.edu/ids/deliveryService?id=FS-5598_06",
+      "licenza": "CC0 1.0 Universal",
+      "diritti": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "anna-comnena",
+      "tipo": "Ritratto postumo di immaginazione, 1852",
+      "opera": "«Anne de Comnène» accanto a un libro aperto",
+      "provenienza": "Tavola firmata Raunheim in Les femmes illustres de l’Europe della contessa Drohojowska, 1852. Bibliothèque nationale de France, Gallica, ark:/12148/bpt6k432459f, vista 22.",
+      "originale": "https://gallica.bnf.fr/ark:/12148/bpt6k432459f/f22.item",
+      "licenza": "Opera in pubblico dominio. Riproduzione Gallica riutilizzabile gratuitamente per usi non commerciali con indicazione della fonte.",
+      "diritti": "https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica"
+    },
+    {
+      "id": "trota-di-salerno",
+      "tipo": "Raffigurazione postuma",
+      "opera": "La figura di «Trotula» in apertura del Liber Trotile",
+      "provenienza": "Londra, Wellcome Collection, Miscellanea Medica XVIII, MS.544, f. 33r (p. 65), inizio del XIV secolo. Disegno a penna e colore.",
+      "originale": "https://iiif.wellcomecollection.org/image/b19745588_ms_544_0087.JP2/full/2000,/0/default.jpg",
+      "licenza": "Pubblico dominio (Public Domain Mark 1.0), come indicato dalla Wellcome Collection per la riproduzione digitale.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "ildegarda-di-bingen",
+      "tipo": "Raffigurazione postuma",
+      "opera": "Ildegarda riceve una visione e scrive, tra Volmar e una religiosa",
+      "provenienza": "Biblioteca Statale di Lucca, ms. 1942, Liber divinorum operum, c. 1v. Miniatore anonimo del medio Reno, forse del Rupertsberg, prima metà del XIII secolo.",
+      "originale": "https://www.internetculturale.it/jmms/iccuviewer/iccu.jsp?id=oai%3Awww.internetculturale.sbn.it%2FTeca%3A20%3ANT0000%3ALU0022_ms.1942&mode=all&teca=MagTeca+-+ICCU",
+      "licenza": "Pubblico dominio, riproduzione fedele (PD-Art, Public Domain Mark 1.0)",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "eleonora-d-aquitania",
+      "tipo": "Effigie funeraria · primo quarto del XIII secolo",
+      "opera": "Eleonora con il libro aperto a Fontevraud",
+      "provenienza": "Scultore ignoto, pietra calcarea policroma. Chiesa abbaziale del Grand-Moûtier, abbazia reale di Fontevraud, Maine-et-Loire, Francia. Ministère de la Culture, base Palissy, scheda PM49000698.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Gisant_d%27Ali%C3%A9nor_d%27Aquitaine_%C3%A0_l%27abbaye_de_Fontevraud.jpg",
+      "licenza": "Creative Commons Attribuzione-Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0)",
+      "diritti": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ]
+}
