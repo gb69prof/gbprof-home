@@ -1,0 +1,259 @@
+{
+  "id": "caterina-da-siena",
+  "varianti": [
+    "Caterina di Iacopo di Benincasa",
+    "Caterina Benincasa",
+    "Catherine of Siena"
+  ],
+  "anno_ordinamento": 1347,
+  "ambito": "Scrittura in volgare, spiritualità domenicana e diplomazia",
+  "cronologia": "Siena, 1347 – Roma, 29 aprile 1380",
+  "luogo": "Siena, Pisa, Firenze, Avignone e Roma",
+  "sommario": "Una figlia di tintore si fece ascoltare da una compagnia di mercenari, dai governanti di Firenze e dalla corte di Avignone. Nelle lettere di Caterina si possono seguire tanto i consigli che arrivarono a destinazione quanto le richieste rimaste senza risposta.",
+  "documento": "La lettera T. 229 a Gregorio XI sul ritorno in Italia, 1376",
+  "domanda": "Nella lettera T. 229 quali azioni chiede Caterina al papa, entro quale mese e con quali segni visibili? Come cambia il suo tono quando passa dalla richiesta di partire alla domanda di benedizione?",
+  "revisione": "2026-12-12",
+  "fonti": [
+    {
+      "id": "dupre",
+      "tipo": "Studio",
+      "riferimento": "Eugenio Dupré Theseider, «Caterina da Siena, santa», Dizionario Biografico degli Italiani, vol. 22, 1979. Ricostruzione cronologica e confronto tra lettere, documenti diplomatici e biografi.",
+      "url": "https://www.treccani.it/enciclopedia/caterina-da-siena-santa_%28Dizionario-Biografico%29/",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "luongo",
+      "tipo": "Studio",
+      "riferimento": "F. Thomas Luongo, «Catherine of Siena», Oxford Bibliographies in Renaissance and Reformation, 2017, rivisto nel 2021. Ambiente sociale, opere e ricezione.",
+      "url": "https://doi.org/10.1093/obo/9780195399301-0367",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "scott",
+      "tipo": "Studio",
+      "riferimento": "Karen Scott, «St. Catherine of Siena, “Apostola”», Church History. Studio delle condizioni che consentirono a Caterina di esercitare la propria autorità spirituale in pubblico.",
+      "url": "https://www.cambridge.org/core/journals/church-history/article/abs/st-catherine-of-siena-apostola/217AD2D7EE8EA0BC83C75B26C54DB60F",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "tylus",
+      "tipo": "Studio",
+      "riferimento": "Jane Tylus, Reclaiming Catherine of Siena: Literacy, Literature, and the Signs of Others, University of Chicago Press, 2009. Uso del volgare e pratiche di lettura e scrittura.",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/R/bo5986172.html",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "dekas",
+      "tipo": "Documentaria",
+      "riferimento": "Istituto storico italiano per il medio evo, DEKaS, Database Epistolario Katerina da Siena. Censimento della tradizione manoscritta e storia delle raccolte.",
+      "url": "https://www.dekasisime.it/",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "toldo",
+      "tipo": "Letteraria",
+      "riferimento": "Caterina da Siena a Raimondo da Capua, giugno 1375, T. 273, D. XXXI, edizione con apparato e note del Centro Internazionale di Studi Cateriniani. Le note 1 e 23 identificano il condannato e rinviano agli atti senesi.",
+      "url": "https://centrostudicateriniani.it/wp-content/uploads/2026/03/273-MO-CISC-13.pdf",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "acuto",
+      "tipo": "Letteraria",
+      "riferimento": "Caterina da Siena a Giovanni Acuto, T. 140, D. XXX, 1375, Centro Internazionale di Studi Cateriniani. Testo e diverse redazioni della rubrica che presenta Raimondo come latore.",
+      "url": "https://centrostudicateriniani.it/wp-content/uploads/2026/05/140ED-V-CISC-07.pdf",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "gregorio",
+      "tipo": "Letteraria",
+      "riferimento": "Caterina da Siena a Gregorio XI, T. 229, D. LXVIIII, 1376. Testo in volgare con apparato, Centro Internazionale di Studi Cateriniani, pp. 1–2.",
+      "url": "https://centrostudicateriniani.it/wp-content/uploads/2026/08/229-MO-CISC-03.pdf",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "firenze",
+      "tipo": "Letteraria",
+      "riferimento": "Caterina da Siena ai signori di Firenze, T. 207, D. LXVIII, 1376. Testo e note del Centro Internazionale di Studi Cateriniani.",
+      "url": "https://centrostudicateriniani.it/wp-content/uploads/2024/10/DT_LXVIII-T._207-G._198.pdf",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "dialogo",
+      "tipo": "Letteraria",
+      "riferimento": "Caterina da Siena, Libro della divina dottrina, cap. XXI, «Come la via d’andare a cielo era rotta per la disobedienzia d’Adam». Testo dell’edizione di Matilde Fiorilli (Laterza, 1912) riproposto da Edizioni Messaggero Padova.",
+      "url": "https://edizionimessaggero.mediabiblos.it/pdf_incipit/edizioni_messaggero_padova/caterina-da-siena-1112.pdf#page=14",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "affresco",
+      "tipo": "Documentaria",
+      "riferimento": "Ministero della Cultura, Catalogo generale dei Beni Culturali, «Santa Caterina da Siena», Andrea Vanni, codice nazionale 0900355429, affresco, 1380–1381. Soprintendenza di Siena e Grosseto.",
+      "url": "https://dati.cultura.gov.it/lodview-arco/resource/HistoricOrArtisticProperty/0900355429.html",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "bianchi",
+      "tipo": "Studio",
+      "riferimento": "L. Bianchi, «Caterina da Siena, Santa», Enciclopedia dell’Arte Medievale, 1993. Prime immagini, affresco di Andrea Vanni, origine e trasferimento del 1667.",
+      "url": "https://www.treccani.it/enciclopedia/caterina-da-siena-santa_%28Enciclopedia-dell%27-Arte-Medievale%29/",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Sailko, «Andrea vanni, santa caterina da siena, 02.jpg», fotografia del 3 aprile 2017, Wikimedia Commons. Originale e termini di riutilizzo della fotografia.",
+      "url": "https://commons.wikimedia.org/wiki/File:Andrea_vanni,_santa_caterina_da_siena,_02.jpg",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "magistero",
+      "tipo": "Documentaria",
+      "riferimento": "Paolo VI, lettera apostolica Mirabilis in Ecclesia Deus, 4 ottobre 1970. Proclamazione di Caterina da Siena a Dottore della Chiesa.",
+      "url": "https://www.vatican.va/content/paul-vi/it/apost_letters/documents/hf_p-vi_apl_19701004_mirabilis-in-ecclesia.html",
+      "consultata": "2026-12-12"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Caterina di Iacopo di Benincasa fu una laica senese legata all’Ordine dei Predicatori. «Di Benincasa» indica la discendenza paterna. Parlò a nome di una vocazione religiosa senza avere un ufficio ecclesiastico. La sua attività di scrittrice in volgare comprende un epistolario di quasi quattrocento lettere, il Dialogo e preghiere raccolte da chi le stava accanto.",
+      "fonti": [
+        "dupre",
+        "luongo",
+        "dekas"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Nella Siena del Trecento il padre di Caterina, Iacopo di Benincasa, faceva il tintore vicino a Fontebranda. Lì crebbe la numerosa famiglia che aveva formato con Lapa di Puccio di Piagente. L’anno di nascita di Caterina, il 1347, si ricava dalle età riferite dai primi biografi e trova riscontro in un anonimo fiorentino che nel 1374 le attribuiva ventisette anni. Da ragazza, secondo il racconto raccolto dal suo confessore, si oppose a un matrimonio voluto dai parenti e ottenne di dedicare uno spazio della casa alla preghiera. Scelse una forma di vita che le consentiva di rimanere in città. Verso la metà degli anni Sessanta fu accolta tra le mantellate, donne laiche legate ai domenicani, conosciute per il mantello che portavano sull’abito. Molte erano vedove. Per una giovane che non intendeva sposarsi, entrare nel loro gruppo era una scelta inconsueta.\n\nSermoni, conversazioni con i frati e letture religiose costituirono la sua formazione. Attorno a lei si raccolsero persone che nelle lettere si chiamavano figli e la chiamavano madre. Erano uomini e donne, altri laici e religiosi. Neri di Landoccio Pagliaresi, Stefano Maconi e il notaio Cristofano di Gano Guidini furono anche suoi segretari. Caterina dettava nella parlata toscana, così che un ammonimento concepito per chi aveva davanti potesse raggiungere chi viveva altrove. La persona incaricata di portare il foglio poteva aggiungere spiegazioni a voce. Dopo il 1374 il domenicano Raimondo da Capua diventò un interlocutore centrale, confessore e compagno di viaggio. La lettera in cui lo chiama insieme padre e figlio rende bene la reciprocità del rapporto. Lui poteva ascoltare la sua confessione e lei esortarlo a cambiare condotta.\n\nFra i gesti di assistenza che le diedero notorietà, uno ha lasciato la traccia della sua stessa voce. Nel giugno 1375 scrisse a Raimondo di avere visitato un uomo condannato a morte a Siena. Dal confronto con gli atti cittadini lo si identifica con Niccolò di Toldo, originario di Perugia. Caterina racconta che egli le chiese di restargli accanto quando la sentenza sarebbe stata eseguita. Lo raggiunse prima del suono della campana, lo accompagnò alla messa e mantenne la promessa fino al patibolo. Al lettore moderno la fine della vita del prigioniero può sembrare l’intero argomento della lettera. Per Caterina era essenziale anche ciò che avveniva dopo, nella sua interpretazione cristiana della salvezza. Per conoscere il condannato disponiamo delle parole che lei gli attribuì, scrivendo a Raimondo, che presumeva sapesse già di chi si trattava.\n\nNello stesso anno si occupò di uomini armati che minacciavano le città italiane. Mentre soggiornava a Pisa, scrisse a Giovanni Acuto, il capitano inglese John Hawkwood, e ai comandanti della sua compagnia. Raimondo portò il messaggio e inviati fiorentini ne registrarono il passaggio verso l’accampamento. L’accostamento dei documenti consente di seguire un testo fuori dalla stanza della dettatura. Caterina sperava di convincere i mercenari a cessare i combattimenti fra cristiani e a partire per la Terra Santa. La sua idea di pace aveva un confine storico preciso. Mirava a fermare le guerre che colpivano le comunità italiane e, nello stesso tempo, chiedeva di portare le armi contro i musulmani. La crociata che auspicava non ebbe luogo.\n\nNel 1376 portò di persona le sue richieste alla corte di Gregorio XI ad Avignone. Firenze combatteva contro il papato e il pontefice aveva imposto alla città l’interdetto, che ne limitava la vita religiosa. Caterina aveva sollecitato i governanti fiorentini a cercare un accordo. Si era persuasa di poter preparare il terreno a un’ambasceria, ma le credenziali che chiedeva non le furono consegnate. Gli ambasciatori ufficiali giunti ad Avignone trattarono per proprio conto. Raimondo riferisce di avere fatto da interprete durante un incontro con il papa. Le lettere di Caterina mostrano con quali argomenti vi si presentava. Per recuperare un popolo ribelle, il pontefice doveva comportarsi come il pastore che riporta la pecora smarrita sulle proprie spalle. La prima missione di pace si chiuse mentre la guerra era ancora in corso.\n\nAl papa Caterina chiedeva anche di riportare a Roma la sede del suo governo. Una delle sue lettere avanza una scadenza precisa. Gregorio dovrebbe partire, se possibile, prima di settembre e comunque entro quel mese. Aggiungeva che avrebbe dovuto presentarsi con la croce in mano, senza una scorta che apparisse come una minaccia. Gregorio aveva già considerato il trasferimento. Lasciò Avignone nel settembre del 1376 ed entrò a Roma nel gennaio seguente. I testimoni vicini a Caterina attribuirono alla sua parola pesi diversi. Raimondo le assegnò una parte decisiva, mentre Stefano Maconi disse che aveva incoraggiato il pontefice in un proposito già preso. Sono attestati il viaggio, la lettera e la partenza di Gregorio. Resta impossibile isolare il peso di quel consiglio nella decisione di un sovrano.\n\nNel 1378 si trovava nuovamente a Firenze per favorire la riconciliazione. In giugno i disordini cittadini misero a rischio la sua vita e i compagni la indussero a cercare riparo. Apprese la conclusione della pace lontano dal centro delle trattative. Di ritorno a Siena dedicò gli ultimi mesi del soggiorno alla composizione del Libro della divina dottrina, oggi chiamato Dialogo. Dopo tante lettere rivolte a una persona precisa, costruì in volgare una conversazione tra un’anima che presenta a Dio le proprie domande e il Padre che le risponde. In uno dei passaggi centrali Cristo prende la forma di un ponte. La sua umanità e la sua divinità congiungono le rive che, nel racconto cristiano, il peccato aveva separato. Le immagini concrete con cui aveva parlato a un condannato e a un papa diventavano così strumenti per pensare la teologia.\n\nIntanto la morte di Gregorio XI aveva aperto una crisi. L’elezione romana di Urbano VI, seguita nel settembre 1378 da quella di Clemente VII a Fondi, divise la cristianità latina fra due obbedienze. Caterina riconobbe Urbano, si trasferì a Roma e impiegò gli ultimi mesi per convincere chi esitava. Scrisse a cardinali, governanti e alla regina Giovanna di Napoli. Le risposte dei suoi stessi compagni mostrano il limite pratico di questi appelli. Gli eremiti che sperava di riunire a Roma preferirono restare nei loro ritiri. Raimondo, in viaggio per sostenere la causa di Urbano in Francia, si fermò a Genova. Da Roma Caterina continuò a scrivere anche a Siena. Morì il 29 aprile 1380 e fu sepolta nella chiesa domenicana di Santa Maria sopra Minerva. Lo scisma a cui aveva tentato di porre rimedio le sopravvisse per decenni.",
+      "fonti": [
+        "dupre",
+        "luongo",
+        "tylus",
+        "dekas",
+        "toldo",
+        "acuto",
+        "gregorio",
+        "scott",
+        "firenze",
+        "dialogo",
+        "bianchi"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "dupre",
+          "luongo"
+        ],
+        [
+          "dupre",
+          "tylus",
+          "dekas",
+          "toldo"
+        ],
+        [
+          "toldo",
+          "dupre"
+        ],
+        [
+          "acuto",
+          "gregorio",
+          "dupre",
+          "scott"
+        ],
+        [
+          "firenze",
+          "gregorio",
+          "dupre",
+          "scott"
+        ],
+        [
+          "gregorio",
+          "dupre",
+          "scott"
+        ],
+        [
+          "dupre",
+          "luongo",
+          "dialogo",
+          "tylus"
+        ],
+        [
+          "dupre",
+          "luongo",
+          "bianchi"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nel Trecento i papi governavano da Avignone anche territori dell’Italia centrale. Per una città come Firenze, l’azione dei rappresentanti del papa nella penisola aveva conseguenze sulle alleanze, sull’approvvigionamento e sulla sicurezza. La guerra detta degli Otto Santi (1375–1378) deve il nome agli Otto a cui Firenze affidò la conduzione del conflitto. Un appello alla pace poteva dunque interessare interlocutori che attribuivano significati molto diversi all’obbedienza al papa.",
+      "fonti": [
+        "dupre",
+        "scott"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "I fogli dettati, le lettere effettivamente spedite e le raccolte allestite dai discepoli sono fasi diverse della trasmissione. Il progetto DEKaS permette di confrontare i manoscritti. Accanto alle lettere c’è la Legenda maior, composta da Raimondo dopo la morte di Caterina, anche a partire dagli appunti oggi perduti di Tommaso della Fonte. Quando narra l’infanzia, Raimondo dipende dai suoi informatori. Quando racconta di aver interpretato un colloquio, si presenta come testimone.",
+      "fonti": [
+        "dekas",
+        "dupre",
+        "bianchi"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "A Gregorio XI scrive «non veniate con sforzo di gente, ma con la croce in mano come agnello mansueto». Il testo è nel volgare di Caterina, lettera T. 229, trasmessa in più manoscritti. «Sforzo di gente» indica qui lo spiegamento di uomini armati. Dopo avere chiesto al pontefice di muoversi al più presto, una figlia spirituale prescrive al padre perfino il modo di viaggiare. Le parole attribuite invece a Gregorio nei ricordi di Raimondo hanno un’altra provenienza.",
+      "fonti": [
+        "gregorio",
+        "dekas",
+        "dupre"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Caterina viene spesso detta analfabeta sulla base dei racconti di apprendimenti miracolosi. La capacità di leggere, l’abilità manuale di scrivere e la composizione di un testo sotto dettatura sono competenze distinte. La ricostruzione della sua formazione resta discussa. Il lavoro di Jane Tylus invita a osservare le scelte linguistiche di Caterina e la funzione dei collaboratori che ne trasmisero la parola. Anche una lettera autentica va letta tenendo conto della mano che la fissò e della raccolta che la conservò.",
+      "fonti": [
+        "tylus",
+        "dekas",
+        "dupre"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Andrea Vanni fu un pittore senese vicino a Caterina, che gli indirizzò tre lettere. Il Catalogo generale dei Beni Culturali data l’affresco di San Domenico al 1380–1381. Il dipinto rientra dunque nella memoria figurativa sorta attorno alla sua morte. Caterina, in piedi, porge una mano a una devota che la bacia. L’identificazione della donna inginocchiata con Giovanna Piccolomini è ipotetica. Nel 1667 l’affresco fu staccato dalla parete e collocato nella cappella delle Volte.",
+      "fonti": [
+        "affresco",
+        "bianchi",
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "A partire dalla prima generazione dei discepoli, le lettere furono raccolte in ordinamenti diversi e il Dialogo circolò anche fuori d’Italia. Il lavoro di Tommaso Caffarini per raccogliere memorie e testimonianze diede forma al culto pubblico. Pio II canonizzò Caterina nel 1461. Nel 1970 Paolo VI la dichiarò Dottore della Chiesa, riconoscendo valore d’insegnamento agli scritti di una donna che si era rivolta in volgare ai pontefici del proprio tempo.",
+      "fonti": [
+        "luongo",
+        "dekas",
+        "bianchi",
+        "magistero"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto devozionale della cerchia contemporanea, probabilmente postumo",
+    "titolo": "Caterina da Siena e una devota, affresco di Andrea Vanni",
+    "provenienza": "Basilica di San Domenico, Siena, cappella delle Volte. Andrea Vanni, 1380–1381 secondo il catalogo ministeriale, codice nazionale 0900355429.",
+    "lettura": "Caterina è la figura in piedi, con velo bianco, mantello scuro e giglio. Vanni la conobbe, ma manca una prova che abbia dipinto questo affresco mentre posava. La devota in ginocchio le bacia la mano.",
+    "alt": "Caterina, in piedi con velo bianco e mantello nero, sostiene un giglio bianco e tende la mano a una donna più piccola inginocchiata alla sua sinistra, sulla destra dell’immagine.",
+    "file": "volto-caterina-da-siena.webp",
+    "miniatura": "miniatura-caterina-da-siena.webp",
+    "fonte": "affresco",
+    "originale": "https://dati.cultura.gov.it/lodview-arco/resource/HistoricOrArtisticProperty/0900355429.html",
+    "credito": "Andrea Vanni, basilica di San Domenico, Siena. Fotografia di Sailko, 3 aprile 2017, Wikimedia Commons.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Andrea_vanni,_santa_caterina_da_siena,_02.jpg",
+    "licenza": "Creative Commons Attribuzione 3.0 Unported (CC BY 3.0)",
+    "licenza_url": "https://creativecommons.org/licenses/by/3.0/",
+    "modifiche": "Fotografia completa ridimensionata e convertita in WebP. Per la miniatura, ritaglio quadrato del volto di Caterina.",
+    "verificata": "2026-12-12"
+  }
+}

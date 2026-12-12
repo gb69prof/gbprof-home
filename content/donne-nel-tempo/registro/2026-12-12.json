@@ -1,0 +1,78 @@
+{
+  "data": "2026-12-12",
+  "nuove": [
+    "razia-sultana",
+    "caterina-da-siena",
+    "christine-de-pizan",
+    "giovanna-d-arco",
+    "isabella-di-castiglia"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Razia Sultana — Il capitolo di Juzjani sulla sovrana e le sue monete di Delhi e Lakhnauti.",
+    "Caterina da Siena — La lettera T. 229 a Gregorio XI sul ritorno in Italia, 1376.",
+    "Christine de Pizan — La ballata della solitudine e il manoscritto presentato a Isabella di Baviera.",
+    "Giovanna d’Arco — La lettera agli abitanti di Riom del 9 novembre 1429 e gli interrogatori di Rouen del febbraio–maggio 1431.",
+    "Isabella di Castiglia — La Concordia di Segovia, i decreti del 1492, l’ordine sul lavoro degli abitanti di Hispaniola e il codicillo del 1504."
+  ],
+  "errori": [
+    "Il Chromium preinstallato era privo del binario. Ripetuta con Chromium temporaneo la navigazione prima e dopo l’aggiornamento.",
+    "Su 63 fonti bibliografiche, due indirizzi iniziali restituivano 404. Per Gabbay è stata recuperata la bibliografia dell’autrice con DOI corretto; per la firma di Giovanna, lo studio di Marc Le Person sul documento di Riom AA 33. Entrambe le pagine sostitutive sono accessibili.",
+    "Il controllo automatico ha rilevato HTTP 403 su sette collegamenti bibliografici (istituzioni, Luongo, ritiro di Christine, Taylor, biografia di Isabella, diaspora e codicillo) e HTTP 429 per tre documenti nel portale PARES. Mantenuti i riferimenti documentari e le segnature; ricontrollare l’accessibilità."
+  ],
+  "verifiche": [
+    "Indice pubblico confrontato con main. Confermate le 27 impronte della ricevuta dell’11 dicembre e la presenza dell’ingresso dal pannello Lezioni. Verificata l’assenza di un lotto o di una PR preesistente per la data.",
+    "Verificati i rinvii alle fonti dei 38 paragrafi biografici, le cinque didascalie e la decodifica di immagini e miniature. Verificati cinque test di ripresa e la navigazione a 390, 768 e 1440 pixel, anche senza JavaScript."
+  ],
+  "da_fare": [
+    "Prossime figure: Malintzin (La Malinche), Caterina de’ Medici, Teresa d’Avila, Elisabetta I d’Inghilterra, Nzinga Mbande.",
+    "Dopo il riesame di Cornelia del 9 dicembre e di Claudia Severa dell’11, prossimo controllo entro il 18 dicembre. Restano da accertare il foglio delle nozze di Khadija e l’inventario individuale del frammento per Ipparchia. Restano aperte la ricerca iconografica per Giulia Felice e Claudia Severa e la verifica periodica dei collegamenti segnalati il 10 dicembre."
+  ],
+  "iconografie": [
+    {
+      "id": "razia-sultana",
+      "tipo": "Raffigurazione postuma",
+      "opera": "Razia tiene udienza sotto un baldacchino",
+      "provenienza": "Gulam Ali Khan, Sultana Razia Begum. Delhi, XIX secolo, pigmenti e acquerello su carta. Salar Jung Museum, Hyderabad, inv. XXIII-237.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Miniature_painting_of_Razia_Sultana_holding_court_(%22durbar%22)_with_identifying_inscriptions,_by_Gulam_Ali_Khan,_circa_19th_century.jpg",
+      "licenza": "Pubblico dominio. Riproduzione fedele di opera bidimensionale, contrassegnata PD-Art e Public Domain Mark 1.0 su Wikimedia Commons.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "caterina-da-siena",
+      "tipo": "Ritratto devozionale della cerchia contemporanea, probabilmente postumo",
+      "opera": "Caterina da Siena e una devota, affresco di Andrea Vanni",
+      "provenienza": "Basilica di San Domenico, Siena, cappella delle Volte. Andrea Vanni, 1380–1381 secondo il catalogo ministeriale, codice nazionale 0900355429.",
+      "originale": "https://dati.cultura.gov.it/lodview-arco/resource/HistoricOrArtisticProperty/0900355429.html",
+      "licenza": "Creative Commons Attribuzione 3.0 Unported (CC BY 3.0)",
+      "diritti": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "christine-de-pizan",
+      "tipo": "Raffigurazione coeva di dedica",
+      "opera": "Christine presenta il Libro della regina a Isabella di Baviera",
+      "provenienza": "Parigi, circa 1410–1414. Miniatura su pergamena attribuita al Maestro della Cité des Dames. Londra, British Library, Harley MS 4431, f. 3r.",
+      "originale": "https://commons.wikimedia.org/wiki/File%3AChristine_de_Pisan_and_Queen_Isabeau.jpg",
+      "licenza": "Pubblico dominio (PD-Art, Public Domain Mark 1.0)",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "giovanna-d-arco",
+      "tipo": "Raffigurazione coeva immaginata, senza posa dal vivo",
+      "opera": "Giovanna secondo il cancelliere del Parlamento di Parigi",
+      "provenienza": "Clément de Fauquembergue, Parigi, 10 maggio 1429. Archives nationales, Parlement de Paris, registre du Conseil, X/1a/1481 [AE/II/447], f. 12r, margine sinistro.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png",
+      "licenza": "Riproduzione fedele in pubblico dominio, Public Domain Mark 1.0",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "isabella-di-castiglia",
+      "tipo": "Ritratto coevo · 1500–1504",
+      "opera": "Isabella di Castiglia ritratta da Juan de Flandes",
+      "provenienza": "Juan de Flandes, olio su tavola, 1500–1504. Dalla certosa di Miraflores presso Burgos. Patrimonio Nacional, Galería de las Colecciones Reales, Madrid, inv. 10072266.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Retrato_de_Isabel_la_Cat%C3%B3lica,_Juan_de_Flandes.jpg",
+      "licenza": "Creative Commons Attribuzione-Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0)",
+      "diritti": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ]
+}
