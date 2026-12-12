@@ -1,0 +1,231 @@
+{
+  "id": "giovanna-d-arco",
+  "varianti": [
+    "Jeanne d’Arc",
+    "Jehanne la Pucelle",
+    "Giovanna la Pulzella",
+    "Joan of Arc"
+  ],
+  "anno_ordinamento": 1412,
+  "ambito": "Guerra dei Cent’anni, autorità religiosa e giustizia ecclesiastica",
+  "cronologia": "Circa 1412 – 30 maggio 1431. Annullamento della condanna il 7 luglio 1456.",
+  "luogo": "Domrémy, Vaucouleurs, Chinon, Orléans, Reims, Compiègne e Rouen",
+  "sommario": "Da un villaggio sulla Mosa Giovanna raggiunse la corte di Carlo VII, partecipò alla liberazione di Orléans e accompagnò il re alla consacrazione a Reims. Le sue parole sopravvivono in lettere dettate e nelle risposte ai giudici che la condannarono a Rouen.",
+  "documento": "La lettera agli abitanti di Riom del 9 novembre 1429 e gli interrogatori di Rouen del febbraio–maggio 1431",
+  "domanda": "Confronta il saluto e la richiesta nella lettera a Riom con la domanda sulla grazia nell’interrogatorio del 24 febbraio. In ciascuna situazione chi sceglie l’argomento e a chi Giovanna deve rispondere?",
+  "revisione": "2026-12-12",
+  "fonti": [
+    {
+      "id": "processo",
+      "tipo": "Documentaria",
+      "riferimento": "Processo di condanna, Rouen, 1431. Testo latino ufficiale, trad. inglese e introduzione critica di Daniel Hobbins, The Trial of Joan of Arc, Harvard University Press, 2005. In particolare le sedute del 21, 22 e 24 febbraio e del 24, 28 e 30 maggio. Copia didattica, University of California, Santa Barbara.",
+      "url": "https://www.history.ucsb.edu/wp-content/uploads/Trial-of-Joan-of-Arc.pdf",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "taylor",
+      "tipo": "Studio",
+      "riferimento": "Larissa Taylor, «Joan of Arc», Oxford Bibliographies in Renaissance and Reformation, Oxford University Press, 2012, revisione bibliografica 2024.",
+      "url": "https://academic.oup.com/reference/62416/reference-article-abstract/555931326",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "mostra",
+      "tipo": "Studio",
+      "riferimento": "Archives nationales, 1429. Jeanne d’Arc, le premier portrait, guida alla mostra, Parigi, 2025. Contesto della guerra, itinerario biografico e interpretazione del disegno.",
+      "url": "https://s3.fr-par.scw.cloud/an-p0-bucket/an-public/files/D%C3%A9couvrir/Publications/livret/pdf/livret_JDARC_FR.pdf?VersionId=1743503179286599",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "riom",
+      "tipo": "Documentaria",
+      "riferimento": "Giovanna d’Arco, lettera da Moulins agli abitanti di Riom, 9 novembre 1429, Archives municipales de Riom, AA 33. Trascrizione collegata all’edizione di Jules Quicherat, Procès de condamnation et de réhabilitation, tomo V, Parigi, 1849, pp. 147–148.",
+      "url": "https://fr.wikisource.org/wiki/Lettre_de_Jeanne_d%E2%80%99Arc_aux_habitants_de_Riom",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "autografo",
+      "tipo": "Studio",
+      "riferimento": "Marc Le Person, «La relation épistolaire au Moyen Âge», Cahiers du Celec, lettera n. 5, Archives communales de Riom, AA 33. Analisi della richiesta e della firma Jehanne.",
+      "url": "https://publications-prairial.fr/celec/index.php?id=488&lang=en",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "lettere",
+      "tipo": "Studio",
+      "riferimento": "Pierre Duparc, «À propos des lettres de Jeanne d’Arc», Bulletin de la Société nationale des Antiquaires de France, 1989, pubblicato nel 1991, pp. 71–80. Esame delle sottoscrizioni e dei documenti.",
+      "url": "https://www.persee.fr/doc/bsnaf_0081-1181_1991_num_1989_1_9458",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "christine",
+      "tipo": "Letteraria",
+      "riferimento": "Christine de Pizan, Ditié de Jehanne d’Arc, 31 luglio 1429. Testo francese nell’edizione di Orléans, Henri Herluison, 1865. Il testo è trasmesso anche nel manoscritto Bern, Burgerbibliothek, 205, ff. 62r–68r.",
+      "url": "https://fr.wikisource.org/wiki/Jeanne_d%E2%80%99Arc_%28de_Pizan%29",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "nullita",
+      "tipo": "Documentaria",
+      "riferimento": "Processo di nullità, seduta di Rouen del 7 luglio 1456. Originale latino edito da Jules Quicherat, tomo III, pp. 351 sgg., e traduzione francese di Pierre Duparc, tomo IV, pp. 221 sgg.",
+      "url": "https://ste-jeannedarc.fr/rehabilitation/IX-dernier_jour_proces.html",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "orleans",
+      "tipo": "Studio",
+      "riferimento": "Ville d’Orléans, Centre Jeanne d’Arc, dossier storico e documentario per la scuola, «La canonisation», e cronologia della memoria cittadina.",
+      "url": "https://www.orleans.fr/fileadmin/orleans/MEDIA/document/culture/musees/offre_pedagogique/2022/mja/dossier/fiche_pedagogique_jeanne_d_arc_2020.pdf",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "disegno",
+      "tipo": "Documentaria",
+      "riferimento": "Clément de Fauquembergue, disegno marginale nel registro del Consiglio del Parlamento di Parigi, 10 maggio 1429. Archives nationales, X/1a/1481 [AE/II/447], f. 12r. Presentazione della mostra dedicata al foglio. ",
+      "url": "https://www.archives-nationales.culture.gouv.fr/evenements/1429-jeanne-darc-le-premier-portrait",
+      "consultata": "2026-12-12"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Riproduzione fotografica del disegno di Fauquembergue. Wikimedia Commons, Contemporaine afb jeanne d arc.png, 503 × 756 pixel. Riproduzione fedele contrassegnata Public Domain Mark 1.0.",
+      "url": "https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png",
+      "consultata": "2026-12-12"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Al processo Giovanna disse che nel suo paese la chiamavano Jeannette e che in Francia l’avevano chiamata Jeanne. Nelle lettere pubbliche si presentava come la Pucelle, la Pulzella. La parola richiamava la sua condizione di giovane vergine e identificava una persona che sosteneva di agire per mandato di Dio. Jacques d’Arc e Isabelle, i nomi con cui indicò i genitori, e il villaggio di Domrémy permettono di ricollegare il nome pubblico alla famiglia.",
+      "fonti": [
+        "processo",
+        "taylor",
+        "riom"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Quando a Rouen le domandarono quale mestiere avesse imparato, Giovanna rispose che sapeva cucire la tela e filare. Aggiunse che in questi lavori non temeva il confronto con nessuna donna della città. Aveva circa diciannove anni. Era nata verso il 1412 a Domrémy, un villaggio sulla Mosa, in una famiglia di contadini. Dalla madre Isabelle aveva imparato le preghiere. La guerra entrò nella vita familiare prima che Giovanna entrasse nella guerra. Ricordava di essersi rifugiata per una quindicina di giorni a Neufchâteau per timore dei borgognoni. Quando le chiesero della prima voce, la situò intorno ai tredici anni, d’estate, nel giardino di suo padre. Alle successive domande associò le voci a san Michele, santa Caterina e santa Margherita. È il ricordo di Giovanna adulta a farci entrare in quel giardino.\n\nNell’autunno del 1428 gli inglesi misero sotto assedio Orléans. Per chi sosteneva Carlo, figlio del defunto re di Francia, la caduta della città avrebbe aperto ai nemici un passaggio decisivo sulla Loira. Giovanna intanto aveva cercato a Vaucouleurs il capitano Robert de Baudricourt. Voleva che le procurasse un accompagnamento fino alla corte. Al primo rifiuto tornò alla carica e trovò persone disposte a partire con lei. Attraversò a cavallo un territorio diviso dalla guerra, indossando abiti maschili. A Chinon, nel marzo del 1429, poté parlare con Carlo. Su ciò che si dissero in privato circolarono versioni diverse. La decisione verificabile arrivò dopo altri interrogatori, questa volta condotti da ecclesiastici a Poitiers. La corte le consentì di unirsi alla spedizione destinata a soccorrere Orléans.\n\nIl 29 aprile entrò nella città assediata. Vi trovò una popolazione che aveva resistito per mesi, una guarnigione e capitani esperti, fra cui Jean, figlio naturale di Luigi d’Orléans. Giovanna portava uno stendardo e insisteva perché i francesi uscissero all’attacco. All’inizio i capitani presero anche decisioni senza consultarla. Il 4 maggio raggiunse gli uomini già impegnati davanti a una fortificazione inglese. Nei giorni successivi caddero altri capisaldi, comprese le Tourelles che sbarravano l’accesso al ponte. L’8 maggio gli inglesi tolsero l’assedio. Per quanti avevano esitato prima di darle ascolto, il successo offriva una ragione concreta per seguirla ancora. La velocità con cui cambiò la sua reputazione si può misurare. Appena due giorni dopo, a Parigi, un cancelliere informato della vittoria ne disegnava la protagonista sul margine del suo registro.\n\nLa tappa successiva che Giovanna indicava era Reims. Portarvi Carlo significava farlo consacrare nel luogo tradizionale dei re di Francia, in pieno territorio conteso. Al successo contro gli inglesi lungo la Loira seguì dunque una marcia durante la quale l’apertura delle porte di città come Troyes contò quanto una battaglia. Il 17 luglio 1429 Carlo ricevette l’unzione nella cattedrale. Giovanna era presente con il suo stendardo. Il 31 luglio Christine de Pizan terminò un poema che salutava le imprese di questa ragazza come un onore per le donne. Scriveva quando il successo era ancora recente e Parigi restava da conquistare. La città resistette all’assalto dell’8 settembre. Giovanna fu ferita e il re fece interrompere l’operazione. L’accordo fra la sua volontà di proseguire e le priorità della corte aveva ormai dei limiti visibili.\n\nUna lettera sopravvissuta nell’archivio della città di Riom permette di seguire la campagna dopo la battuta d’arresto a Parigi. È datata a Moulins il 9 novembre. Giovanna comunica che Saint-Pierre-le-Moûtier è stata presa, ma che si sono consumate le scorte e che i signori e lei stessa hanno poco per la spedizione successiva. Chiede alla città di contribuire al previsto assedio di La Charité-sur-Loire. La causa del re si traduce qui in una richiesta precisa, rivolta a persone da persuadere. Uno scrivente tracciò il testo. In calce, in caratteri diversi, compare «Jehanne», la più antica delle tre firme di Giovanna conservate. Questa volta l’impresa non riuscì. La lettera rimase a Riom, dalla parte di chi l’aveva ricevuta.\n\nIl 23 maggio 1430, durante una sortita da Compiègne, Giovanna fu catturata da uomini al servizio di Giovanni di Lussemburgo, alleato del duca di Borgogna. Passò di prigione in prigione e infine venne consegnata agli inglesi dietro pagamento. La condussero a Rouen, capitale del loro dominio in Normandia. A giudicarla in materia di fede fu un tribunale ecclesiastico presieduto dal vescovo di Beauvais, Pierre Cauchon. La custodia rimase nelle mani degli inglesi. Mettere in dubbio l’origine divina della missione di Giovanna toccava anche la legittimità che Carlo aveva ottenuto a Reims. Nelle udienze, tuttavia, la questione prese la forma di domande sulle sue parole, sul suo abito e su chi potesse giudicare le rivelazioni che diceva di aver ricevuto.\n\nIl 24 maggio 1431, nel cimitero dell’abbazia di Saint-Ouen, sotto la minaccia della morte, Giovanna accettò un’abiura. Il tribunale le commutò la pena nella detenzione perpetua. Pochi giorni dopo i giudici tornarono in carcere e la trovarono di nuovo in abiti maschili. Il 28 maggio disse che, detenuta fra uomini, li riteneva più adatti e che le promesse di liberarla dalle catene e di farle assistere alla messa erano rimaste inadempiute. Confermò anche di credere che le voci venissero da Dio. I giudici considerarono queste risposte una ricaduta nell’eresia dopo l’abiura, circostanza che le tolse la possibilità di un’ulteriore ritrattazione. Il 30 maggio la consegnarono al potere secolare. Quel giorno Giovanna morì sul rogo nella piazza del Vieux-Marché a Rouen. Le carte che dovevano giustificare la condanna conservano anche le obiezioni che aveva opposto ai giudici.",
+      "fonti": [
+        "processo",
+        "taylor",
+        "mostra",
+        "christine",
+        "riom",
+        "autografo",
+        "lettere",
+        "nullita"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "processo",
+          "taylor"
+        ],
+        [
+          "processo",
+          "taylor",
+          "mostra"
+        ],
+        [
+          "processo",
+          "mostra",
+          "taylor"
+        ],
+        [
+          "processo",
+          "mostra",
+          "taylor",
+          "christine"
+        ],
+        [
+          "riom",
+          "autografo",
+          "lettere",
+          "taylor"
+        ],
+        [
+          "processo",
+          "taylor",
+          "mostra"
+        ],
+        [
+          "processo",
+          "nullita"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Il trattato di Troyes del 1420 aveva designato come erede del re francese Carlo VI il sovrano inglese Enrico V e la sua discendenza, escludendo il figlio di Carlo VI. Nel 1422 morirono entrambi i re. I sostenitori della doppia monarchia riconobbero il piccolo Enrico VI, mentre un’altra parte del regno obbediva a Carlo VII. Parigi era dalla parte anglo-borgognona. Il conflitto attraversava perciò città e famiglie francofone e aiuta a capire perché a Orléans una stessa donna potesse essere accolta come liberatrice e a Parigi destare paura.",
+      "fonti": [
+        "taylor",
+        "mostra"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Le fonti spostano il punto d’osservazione. A luglio 1429 il Ditié di Christine de Pizan interpreta il successo di Giovanna mentre gli esiti della guerra sono aperti. A novembre la lettera a Riom conserva una sua iniziativa attraverso le carte dei destinatari. Nel 1431 i notai di Rouen selezionano domande e risposte per un processo in materia di fede. Infine le inchieste che porteranno all’annullamento raccolgono, a distanza di circa un quarto di secolo, ricordi di abitanti di Domrémy, compagni d’armi e persone che assistettero al giudizio. Chiedere quando e per chi ciascuno parlava permette di distinguere un ricordo tardivo da una notizia contemporanea.",
+      "fonti": [
+        "christine",
+        "riom",
+        "processo",
+        "nullita"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Il 24 febbraio 1431 le domandarono se sapesse di essere nella grazia di Dio. «Se non ci sono, che Dio mi ci metta. Se ci sono, che Dio mi ci mantenga» (resa italiana dalla versione del verbale tradotta da Daniel Hobbins). Espressa come preghiera, la risposta le consentiva di evitare tanto una confessione di colpa quanto la pretesa di conoscere il giudizio divino. Parlò in francese. I notai prendevano appunti, li confrontavano la sera e preparavano la minuta da cui si ricavò il testo ufficiale latino. La lettera di Riom conserva una voce diversa. Il saluto «Chers et bons amis» è della lettera dettata e la firma «Jehanne» è attribuita alla sua mano. Lì era Giovanna a scegliere la richiesta da rivolgere ai suoi interlocutori.",
+      "fonti": [
+        "processo",
+        "riom",
+        "autografo",
+        "lettere"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "La precisione di alcune risposte non trasforma il verbale in una trascrizione parola per parola. In certi passi i notai hanno unito in una sola risposta più interventi. Nella fase finale del giudizio resta discussa perfino la corrispondenza fra l’abiura inserita negli atti e il testo che Giovanna udì e accettò a Saint-Ouen. Per le voci si può stabilire quando e in quali circostanze le descrisse, quali nomi diede loro e quale autorità attribuì loro nelle proprie decisioni. Le fonti documentano la sua interpretazione di quell’esperienza e i modi in cui altri la contestarono.",
+      "fonti": [
+        "processo",
+        "taylor",
+        "nullita"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il più antico disegno noto che rappresenti Giovanna è grande circa sei centimetri. Appare nel registro del Parlamento di Parigi accanto alla notizia sulla liberazione di Orléans. Il cancelliere Clément de Fauquembergue lavorava nella Parigi anglo-borgognona e non aveva visto Giovanna. La veste lunga e l’acconciatura traducono nella sua lingua figurativa la notizia sorprendente di una giovane che portava uno stendardo. Il volto che vediamo testimonia la circolazione della sua fama nel maggio del 1429.",
+      "fonti": [
+        "disegno",
+        "mostra",
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Dopo la riconquista francese di Rouen furono raccolte nuove testimonianze. Su richiesta della madre Isabelle e dei fratelli, giudici delegati da papa Callisto III riesaminarono il procedimento. Il 7 luglio 1456 dichiararono nulli il processo, l’abiura e la condanna. Orléans aveva intanto custodito la memoria della liberazione del maggio 1429 nelle sue celebrazioni cittadine. La proclamazione di Giovanna a santa appartiene a una vicenda molto più tarda, conclusa il 16 maggio 1920, sotto Benedetto XV.",
+      "fonti": [
+        "nullita",
+        "processo",
+        "taylor",
+        "orleans"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione coeva immaginata, senza posa dal vivo",
+    "titolo": "Giovanna secondo il cancelliere del Parlamento di Parigi",
+    "provenienza": "Clément de Fauquembergue, Parigi, 10 maggio 1429. Archives nationales, Parlement de Paris, registre du Conseil, X/1a/1481 [AE/II/447], f. 12r, margine sinistro.",
+    "lettura": "Il cancelliere disegnò Giovanna quando arrivò la notizia della liberazione di Orléans. Non l’aveva incontrata. Il profilo esprime come immaginava la Pulzella.",
+    "alt": "Disegno a penna nel margine di un registro. Una giovane di profilo, con una lunga veste e capelli che scendono dietro il collo, tiene uno stendardo. All’altra mano si vede l’elsa di una spada.",
+    "file": "volto-giovanna-d-arco.webp",
+    "miniatura": "miniatura-giovanna-d-arco.webp",
+    "fonte": "disegno",
+    "originale": "https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png",
+    "credito": "Clément de Fauquembergue. Archives nationales de France, X/1a/1481 [AE/II/447], f. 12r. Riproduzione via Wikimedia Commons, fotografo non indicato.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Contemporaine_afb_jeanne_d_arc.png",
+    "licenza": "Riproduzione fedele in pubblico dominio, Public Domain Mark 1.0",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Dettaglio del foglio riprodotto integralmente dal file pubblico e convertito in WebP. Miniatura ritagliata sul volto e sul busto.",
+    "verificata": "2026-12-12"
+  }
+}
