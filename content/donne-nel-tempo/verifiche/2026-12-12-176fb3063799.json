@@ -1,0 +1,58 @@
+{
+  "lotto": "2026-12-12",
+  "verificato_il": "2026-12-12T05:09:16+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "dd857ea56495ff00a3d3c9926739a993f6fab5d5c3163e35d29334c633342d86",
+    "indice.json": "c64b42474fd8e8a36da33cf2f19a6680007861c58d99669635ba76c207685c9d",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-caterina-da-siena.webp": "8175a9bc28acd6701a3953c9cbafa3f4aa2ce6f804d0c8d80710a153d50bd0a0",
+    "miniatura-christine-de-pizan.webp": "a95b3cb263ab10cd842714263faf4693422f4876c8388e3ac07bb45a4355ce69",
+    "miniatura-giovanna-d-arco.webp": "13eff5b95790b62860a8a6cbb9480cf0c61239839e728253b286c92a9be62ebb",
+    "miniatura-isabella-di-castiglia.webp": "a8e2ad0867b9153579d47a481466ef14998b489026e1b09321788be7e2ceb64b",
+    "miniatura-razia-sultana.webp": "3ec6be8df766c009c29e2a1d9da6e45a329af6c4c7adce57658e7d32255d8506",
+    "percorsi.html": "a4332be5c62c99ba1e7e550fb098258e4a72cfef69977ebe11a2b8773d888721",
+    "repertorio.html": "749d72a1f16ec3f702bb9bdcc1905723d80d584d1a4bc074ef7c3d52deef1b7f",
+    "schede/caterina-da-siena/index.html": "19bb4ebd10069d0220f75ed5e501b2e5918004186d5eaec0911e6ef07fcdb580",
+    "schede/christine-de-pizan/index.html": "9e01656d815a3e2ab72641e169d89ffd2741ae6c3e5d269a9837fd6b5cfff116",
+    "schede/giovanna-d-arco/index.html": "ce05b42be6f936eccb3081d25059d6deab292de4b843054b460f687e0e8e7e7e",
+    "schede/isabella-di-castiglia/index.html": "e555b1cfbaa4d6624c81590bf73aa34f9d5d44bc744a3148d10bb6169f2d25f5",
+    "schede/razia-sultana/index.html": "091880d49118fcfb45d5d42f64ea040d47717e76fc5ffe9b14ea2941852c8d33",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-caterina-da-siena.webp": "737d056e047cb67149a1c8e40cc08a7f84cc67d57c5ed699fbc73ce7670e0680",
+    "volto-christine-de-pizan.webp": "99175c0ed582bcc1724e89fbe02499fd9c7faa8a9dcf7eabb6101064778b730f",
+    "volto-giovanna-d-arco.webp": "03dad346521603270506e6e8ccc5f6d28aa498f8e9b04d5dc44fac47c4284ef1",
+    "volto-isabella-di-castiglia.webp": "daae9b6d865d3c05b572822e2707fe5646d96f4b2d0a890a1bc736256de0794c",
+    "volto-razia-sultana.webp": "78c943971e50f76bd1d1d71c1f697d244b52c37d2d230e3bffcb2bab7e9fd80c"
+  },
+  "commit": "176fb3063799a895a4d4d759343e0cdfa004bafb",
+  "esito": "Deploy riuscito. Verificati gli URL delle cinque schede, i rimandi alle fonti, le licenze e le immagini.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/48928980999",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/48929047980",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/19",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/razia-sultana/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/caterina-da-siena/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/christine-de-pizan/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/giovanna-d-arco/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/isabella-di-castiglia/",
+      "paragrafi_verificati": 9
+    }
+  ]
+}
