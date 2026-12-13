@@ -1,0 +1,60 @@
+{
+  "lotto": "2026-12-13",
+  "verificato_il": "2026-12-13T05:13:42+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "e13e0b79ba13307505eb4235e1ddc0aaf4c781c18f2617797d3c512d3d4a8de0",
+    "indice.json": "eba2b32d4efc1b4587e6964849b76de19788b0ad276e0c22f2ee2265c7f965d0",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-caterina-de-medici.webp": "475d07925a520a6bba8035cf2050b8d13449eb1362203426a2cfd0af6464cc4b",
+    "miniatura-elisabetta-i-d-inghilterra.webp": "755415f71ce1a940a2467713674dbb5c2e818c94e253904d2a9fa77f492723e7",
+    "miniatura-malintzin-la-malinche.webp": "88514d7dcb5c187aff2a17cf1f18d6b9852ff33109813746438c710c999888ce",
+    "miniatura-nzinga-mbande.webp": "c813f43d858053128ef943454ec8d53a6f008090937338fd7a09f12eba83ebae",
+    "miniatura-teresa-d-avila.webp": "c1ac985b4ea09bb4cf05ff819f2067339255d0c7049730c8ebdd5a2836526c73",
+    "percorsi.html": "c8c3eb8dcffbc9e7873acb1ff98bd60f095f7b7850b2868ba1349caad72ce835",
+    "repertorio.html": "2a333cf1893abf09e971938a875da1ada46c0d1f4442d2768550ff5a15538579",
+    "schede/caterina-de-medici/index.html": "f7747aca66538ebbf43347318a0ad4fe6a39eee53bd66b38c7b4ba7467d68b02",
+    "schede/elisabetta-i-d-inghilterra/index.html": "d47399593dc70517856769534bb9bf5e5592934306f2aa40d6a0b307f91d1ff5",
+    "schede/malintzin-la-malinche/index.html": "75ea6f02eb5ea61db98ac018fa1bbe439b7b1fba91f01e491fa2d2cae5edf31b",
+    "schede/nzinga-mbande/index.html": "c9a9f083d5ec1e366862cdd16fa4c022b71e162f8fae1a2a0d8a0ae1e6ad89fa",
+    "schede/teresa-d-avila/index.html": "bb67ac4d910cb7955cc993dd9e10e5b8dc7cb9999a162990ed20ac21071fc51d",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-caterina-de-medici.webp": "89d3501d4909e346512f4f13694cae56ceba19ba95dffcab5e88df4e52ca102c",
+    "volto-elisabetta-i-d-inghilterra.webp": "f2c81006277f4afdb22c9fef78866033a6153d37b8232aa76926820f44b67eab",
+    "volto-malintzin-la-malinche.webp": "0f5391de703a2eac3fb7a30fa1a97f5b14af5626764898e82136ceded0db704e",
+    "volto-nzinga-mbande.webp": "e5116c519bccdcbfa14ee86d83406d03d525a7b369f8ecbba50e0e145def3c7d",
+    "volto-teresa-d-avila.webp": "e03deafdf4161378e2c72d974a051f43d29efed5220bac5953e9795a27905a0f"
+  },
+  "commit": "0d43412df48cf577b32fec82e696f9a68dcda61c",
+  "commit_collaudato": "894a8f454e9865b5056ecdddaa26abdc9806b897",
+  "data_roma": "2026-12-13",
+  "esito": "Deploy riuscito. Verificati le cinque pagine con i rimandi alle fonti e le immagini pubblicate.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/49065377495",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/49065445941",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/20",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/malintzin-la-malinche/",
+      "paragrafi_verificati": 9
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/caterina-de-medici/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/teresa-d-avila/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/elisabetta-i-d-inghilterra/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/nzinga-mbande/",
+      "paragrafi_verificati": 7
+    }
+  ]
+}
