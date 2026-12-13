@@ -1,0 +1,245 @@
+{
+  "id": "malintzin-la-malinche",
+  "varianti": [
+    "Doña Marina",
+    "Marina",
+    "Malinche",
+    "La Malinche"
+  ],
+  "anno_ordinamento": 1519,
+  "ambito": "Traduzione, diplomazia indigena, conquista del Messico e testimonianze nahua",
+  "cronologia": "Primi anni del XVI secolo – probabilmente entro il gennaio 1529. Data di morte incerta.",
+  "luogo": "Regione di Coatzacoalcos e Tabasco, Tlaxcala, Cholula, Tenochtitlan e itinerario verso l’attuale Honduras",
+  "sommario": "Consegnata agli spagnoli in condizione di schiavitù nel 1519, Malintzin conosceva il nahuatl e una lingua maya. Ambasciatori, comandanti e sovrani si parlarono attraverso di lei. Le memorie nahua la ricordano anche mentre chiedeva viveri e oro ai vinti. Le sue scelte hanno lasciato tracce nei documenti, i suoi pensieri molto meno.",
+  "documento": "Il Frammento del Texas, le lettere di Cortés, le due colonne del Codice fiorentino e le deposizioni per i suoi discendenti",
+  "domanda": "Nel capitolo 18 del libro XII del Codice fiorentino, chi decide di chiamare i nobili e chi pronuncia la richiesta di viveri? Confronta la colonna nahuatl con quella castigliana e indica che cosa cambia per chi attribuisce la responsabilità dell’ordine.",
+  "revisione": "2026-12-13",
+  "fonti": [
+    {
+      "id": "alcantara",
+      "tipo": "Studio",
+      "riferimento": "Berenice Alcántara, «Marina – Malina – Malintzin – Malinche», Noticonquista, Instituto de Investigaciones Históricas, UNAM, 2019. Analisi dei nomi, della schiavitù e delle tradizioni sulle origini.",
+      "url": "https://www.noticonquista.unam.mx/sites/default/files/2019-04/alcantara_-_malinche_-_final.pdf",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "diaz",
+      "tipo": "Letteraria",
+      "riferimento": "Bernal Díaz del Castillo, Historia verdadera de la conquista de la Nueva España, cap. XXXVII. Passo castigliano sul racconto delle origini e sul lavoro dei due interpreti, University of Pennsylvania.",
+      "url": "https://ccat.sas.upenn.edu/romance/spanish/219/05conquista/malinche.html",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "lingue",
+      "tipo": "Studio",
+      "riferimento": "Ciencia UNAM, «La caída de Tenochtitlan. Malintzin, Cortés y los traductores», con interventi di Clementina Battcock e Eduardo Matos Moctezuma, 2021.",
+      "url": "https://ciencia.unam.mx/leer/1147/especial-mexico-500-la-caida-de-tenochtitlan-malintzin-cortes-y-los-traductores-",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "cortes",
+      "tipo": "Documentaria",
+      "riferimento": "Hernán Cortés, seconda e quinta Cartas de relación a Carlo V (1520 e 1526). Estratti in castigliano e analisi in «Doña Marina: las fuentes literarias de la construcción bernaldiana de la intérprete de Cortés», Biblioteca Virtual Miguel de Cervantes.",
+      "url": "https://www.cervantesvirtual.com/obra-visor/doa-marina-las-fuentes-literarias-de-la-construccin-bernaldiana-de-la-intrprete-de-corts-0/html/87db9565-9855-4129-b417-132fc8d62b57_23.html",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "cholula",
+      "tipo": "Letteraria",
+      "riferimento": "Autori nahua e Bernardino de Sahagún, Codice fiorentino, libro XII, cap. 11, ff. 16r–17r. Accoglienza a Tlaxcala e massacro di Cholula. Trascrizioni e traduzioni di James Lockhart, Early Nahuatl Library, University of Oregon.",
+      "url": "https://enl.wired-humanities.org/FCBk12Ch11",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "incontro",
+      "tipo": "Letteraria",
+      "riferimento": "Autori nahua e Bernardino de Sahagún, Codice fiorentino, libro XII, f. 26r. Scambio tra Motecuhzoma, Cortés e Malintzin. Biblioteca Medicea Laurenziana, Mediceo Palatino 220. Digital Florentine Codex, Getty Research Institute.",
+      "url": "https://florentinecodex.getty.edu/en/book/12/folio/26r",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "terrazza",
+      "tipo": "Letteraria",
+      "riferimento": "Autori nahua e Bernardino de Sahagún, Codice fiorentino, libro XII, cap. 18, ff. 28v–29r. Testo nahuatl, redazione castigliana e traduzioni inglesi di James Lockhart, Early Nahuatl Library.",
+      "url": "https://enl.wired-humanities.org/fcbk12ch18",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "oro",
+      "tipo": "Letteraria",
+      "riferimento": "Autori nahua e Bernardino de Sahagún, Codice fiorentino, libro XII, cap. 41, ff. 84v–86v. Colloquio sull’oro dopo l’assedio di Tenochtitlan, Early Nahuatl Library, trascrizioni e traduzioni di James Lockhart.",
+      "url": "https://enl.wired-humanities.org/fcbk12ch41",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "meriti",
+      "tipo": "Studio",
+      "riferimento": "Javier Molina Villeta, «Los méritos de doña Marina, la “más principal conquistadora”. Recuperación y revisión de fuentes», Anuario de Estudios Americanos, 2024. Studio e trascrizione di testimonianze, fra cui Archivo General de Indias, Patronato, 56, n. 3, r. 4, México, 16 maggio 1542.",
+      "url": "https://estudiosamericanos.revistas.csic.es/index.php/estudiosamericanos/article/download/1019/1022",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "benson",
+      "tipo": "Documentaria",
+      "riferimento": "Artista tlaxcalteco non identificato, Lienzo de Tlaxcala (Texas Fragment), circa 1530–1550. Nettie Lee Benson Latin American Collection, University of Texas at Austin, raccolta ex Stendahl, ID utblac:3c754fd0-b27f-4af7-9cfd-df703e8d1cf6. Catalogo e diritti dell’immagine.",
+      "url": "https://collections.lib.utexas.edu/asset/39823",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "frammento",
+      "tipo": "Studio",
+      "riferimento": "Luis Reyes García, lettura delle scene e delle glosse del Frammento del Texas (1993), riproposta da Reconstrucción histórica digital del Lienzo de Tlaxcala, UNAM. Riproduzione del foglio 2 recto della Benson Collection.",
+      "url": "https://lienzodetlaxcala.unam.mx/fragmento-de-texas/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "denver",
+      "tipo": "Studio",
+      "riferimento": "Denver Art Museum, Traitor, Survivor, Icon: The Legacy of La Malinche, catalogo della mostra. Riletture delle artiste messicane e chicane e usi pubblici della figura di Malintzin.",
+      "url": "https://www.denverartmuseum.org/en/pub/traitor-survivor-icon-legacy-la-malinche",
+      "consultata": "2026-12-13"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Marina è il nome cristiano ricevuto nel 1519. Nel nahuatl parlato dai contemporanei si trova la forma onorifica Malintzin. Alcuni spagnoli trascrissero Malinche, appellativo che in certe circostanze gli interlocutori indigeni estesero a Cortés, l’uomo a fianco del quale lei parlava. «Malinalli» e «Tenepal», talvolta presentati come nomi di nascita, vengono da ricostruzioni posteriori. I documenti del XVI secolo accertano l’identità dell’interprete anche dove divergono sul suo villaggio d’origine.",
+      "fonti": [
+        "alcantara",
+        "meriti"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Nel marzo 1519, dopo la sconfitta subita a Centla, sulla costa dell’attuale Tabasco, il signore di Potonchán offrì agli uomini di Hernán Cortés viveri e un gruppo di donne tenute in schiavitù. Gli spagnoli le fecero battezzare e le assegnarono ai membri della spedizione. Una ricevette il nome di Marina e fu affidata ad Alonso Hernández Portocarrero. È la prima circostanza della sua vita che si possa ricostruire con relativa sicurezza. Vi entrò come una giovane sulla cui destinazione altri decidevano. Di lì a poche settimane, quando gli spagnoli ebbero davanti uomini dei quali non comprendevano la lingua, proprio da lei dipese la possibilità di porre una domanda e capire la risposta.\n\nMarina proveniva con ogni probabilità dalla regione di Coatzacoalcos, nel sud dell’attuale Veracruz. Gli insediamenti della zona partecipavano a reti commerciali che attraversavano territori di lingue differenti. Le fonti propongono villaggi diversi per la sua nascita. Il soldato Bernal Díaz del Castillo, scrivendo molti anni dopo la spedizione, nominò Painala e raccontò che i genitori di Marina erano signori locali. Alla morte del padre, secondo lui, la madre l’avrebbe fatta portar via per riservare l’eredità a un figlio delle seconde nozze. Altre tradizioni indicano Oluta. Nessun atto conservato verifica la scena familiare descritta da Bernal. Sappiamo quali conoscenze linguistiche Marina portò con sé nel 1519. Rimangono sconosciuti il suo nome di nascita, l’anno esatto e le circostanze in cui perse la libertà.\n\nQuando gli inviati di Motecuhzoma, il sovrano dei mexica, si avvicinarono agli stranieri, Cortés aveva già un interprete. Jerónimo de Aguilar era uno spagnolo che dopo un naufragio aveva vissuto per anni fra i maya. Poteva comunicare con Marina in una lingua maya, ma non capiva il nahuatl degli emissari. Si formò allora una catena. L’inviato parlava a Marina in nahuatl, lei riferiva ad Aguilar, Aguilar parlava a Cortés in castigliano. La risposta ripercorreva il cammino inverso. Occorreva riconoscere titoli, distinguere una promessa da una minaccia e capire chi fosse autorizzato a impegnare un’intera città. Marina apprese il castigliano e poté in seguito lavorare senza quel passaggio intermedio. Nel racconto dei colloqui il suo nome prende la forma nahuatl Malintzin, con il suffisso di rispetto -tzin.\n\nSull’altopiano gli interlocutori cambiarono. A Tlaxcala i dirigenti locali, dopo aver combattuto i nuovi arrivati, scelsero di allearsi con loro contro i mexica. Un disegno tlaxcalteco di qualche decennio dopo colloca Marina nella casa di Xicoténcatl, in piedi accanto a Cortés seduto. I signori e i soldati occupano i lati della scena. In basso l’artista ha disposto tacchini, ceste di tortillas, uova e mais, identificati anche dalle glosse. Si può così vedere che cosa richiedesse concretamente l’alleanza a chi ospitava un esercito. Gli approvvigionamenti presupponevano comunicazione, accordi e lavoro. Il pittore scelse di dare a Marina un posto fra i partecipanti riconoscibili all’incontro e ne riportò il nome.\n\nA Cholula, nell’autunno del 1519, la traduzione entrò nel racconto di una strage. Nella seconda lettera a Carlo V Cortés scrisse che una donna del luogo aveva offerto riparo alla sua interprete avvertendola di un attacco imminente. Secondo la sua versione, Marina trasmise l’informazione e il capitano prevenne l’agguato. Per gli autori nahua del libro XII del Codice fiorentino la sequenza fu diversa. Essi ricordano l’ostilità di Tlaxcala verso Cholula, l’adunata degli abitanti e l’uccisione di uomini intrappolati, senza possibilità di difendersi. Qui il movente della spedizione punitiva è attribuito alle rivalità fra città. Che la strage avvenne è attestato da entrambe le tradizioni. Che esistesse il complotto denunciato da Cortés e quali parole si siano davvero scambiate le due donne rimangono questioni aperte.\n\nNel novembre 1519 la spedizione entrò a Tenochtitlan, la capitale costruita sul lago. Il Codice fiorentino raffigura l’incontro con Motecuhzoma e ricorda Malintzin mentre comunica al sovrano la risposta di Cortés. Più avanti la colloca in un luogo ben preciso, sul parapetto di una terrazza dopo che gli spagnoli avevano raccolto l’oro nel palazzo. Da lassù chiama i nobili mexica e chiede che siano portati cibo e acqua. Il racconto segue anche chi riceve la richiesta. Gli abitanti esitano ad avvicinarsi e i portatori lasciano i viveri in fretta, impauriti. Da questa prospettiva si capisce quale autorità avesse assunto una donna che era stata ceduta come schiava alcuni mesi prima. Agli occhi di chi stava di sotto, era la sua voce a rendere presente una forza armata nella città.\n\nLa caduta di Tenochtitlan nell’agosto 1521 lasciò altri segni del suo lavoro. Nel capitolo 41 del Codice fiorentino i capi delle città vinte rispondono a Cortés, che vuole recuperare l’oro perduto durante la ritirata spagnola dell’anno precedente. Marina riferisce la richiesta, ascolta la risposta dei diversi signori e formula ancora la domanda del capitano, insoddisfatto di quanto gli è stato consegnato. In un passaggio dà perfino la misura degli oggetti richiesti con un cerchio delle mani. Il cronista in lingua nahuatl le attribuisce questo gesto. La scena ci fa seguire la direzione in cui viaggiano ordini e risposte e il margine sempre più stretto di chi deve rispondere. Attribuirle personalmente la pretesa di ottenere l’oro richiederebbe una prova diversa.\n\nDa Cortés Marina ebbe un figlio, Martín. I documenti che li riguardano conservano la parentela e le decisioni prese dal padre. Restano mute le fonti sul modo in cui lei visse quel rapporto. Nel 1524 partì con la spedizione diretta alle Hibueras, nell’attuale Honduras, e durante il viaggio sposò lo spagnolo Juan Jaramillo. Ebbero una figlia, María. Nella quinta lettera del 1526 Cortés nominò Marina raccontando un incontro con il signore Canek. Questi voleva sapere se avesse davanti lo stesso capitano del quale aveva udito parlare da genti del Tabasco. Cortés invitò il suo interlocutore a interrogare Marina, che poteva testimoniare su entrambi i luoghi e tempi dell’incontro. In questa occasione la sua autorità dipendeva anche dalla memoria di ciò che aveva visto.\n\nMartín partì per la Spagna con il padre nel 1528. Per la fine della vita di sua madre restano due deposizioni difficili da conciliare. Il 29 gennaio 1529 in Messico Juan de Burgos parlò di lei come di una donna già morta. A Toledo, nel luglio seguente, alcuni testimoni convocati per documentare le origini di Martín dissero al presente che Marina era sposata con Jaramillo. La distanza fra i luoghi può spiegare il ritardo della notizia. Manca una data di morte accertata. Nel 1542 la figlia María e il marito Luis de Quesada fecero invece raccogliere testimonianze sui servizi di Marina per ottenere un riconoscimento dalla Corona. Chiesero di ricordare i consigli, i negoziati, gli approvvigionamenti e i pericoli corsi. La loro rivendicazione di eredi ha conservato particolari che le più lacunose lettere di Cortés lasciavano fuori.",
+      "fonti": [
+        "alcantara",
+        "diaz",
+        "lingue",
+        "benson",
+        "frammento",
+        "cholula",
+        "cortes",
+        "meriti",
+        "incontro",
+        "terrazza",
+        "oro"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "alcantara",
+          "diaz",
+          "lingue"
+        ],
+        [
+          "alcantara",
+          "diaz"
+        ],
+        [
+          "lingue",
+          "diaz",
+          "alcantara"
+        ],
+        [
+          "benson",
+          "frammento",
+          "cholula"
+        ],
+        [
+          "cortes",
+          "cholula",
+          "meriti"
+        ],
+        [
+          "incontro",
+          "terrazza"
+        ],
+        [
+          "oro"
+        ],
+        [
+          "cortes",
+          "meriti",
+          "diaz"
+        ],
+        [
+          "meriti"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nella Mesoamerica del 1519 si poteva parlare nahuatl senza essere sudditi del signore di Tenochtitlan. Ognuna delle città con le quali gli spagnoli entrarono in contatto aveva propri governanti e interessi. Tlaxcala conservava la propria autonomia ed era rivale dei mexica e di Cholula. Per seguire gli avvenimenti è utile chiedersi, a ogni spostamento della spedizione, chi dovesse fornire viveri o combattenti, da chi volesse difendersi e quale autorità riconoscesse. Sono distinzioni che Malintzin doveva saper cogliere per rendere comprensibili le richieste dei partecipanti.",
+      "fonti": [
+        "lingue",
+        "cholula",
+        "frammento"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Le lettere di Cortés giunsero al sovrano di cui il capitano cercava l’approvazione. Bernal Díaz, veterano della conquista, scrisse a distanza di decenni e volle restituire visibilità ai compagni. Le scene del Frammento del Texas tramandano il contributo tlaxcalteco all’alleanza. Il libro XII del Codice fiorentino, elaborato da studiosi e artisti nahua con il francescano Bernardino de Sahagún e portato alla sua forma finale negli anni Settanta del Cinquecento, conserva una prospettiva diversa sulle sofferenze dei mexica. Anche una petizione ha il suo pubblico. Nel fascicolo del 1542 le domande dei discendenti sollecitavano i testimoni a ricordare ciò che potesse meritare una ricompensa regia.",
+      "fonti": [
+        "cortes",
+        "diaz",
+        "benson",
+        "terrazza",
+        "meriti"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Mexica xioalhuian», ossia «Mexica, venite qui». Sono le parole che il testo nahuatl del libro XII, capitolo 18, mette in bocca a Malintzin sulla terrazza. La resa italiana è redazionale, dalla trascrizione nahuatl e dalla traduzione inglese di James Lockhart. Il racconto le attribuisce l’iniziativa di chiamare i nobili. Nella colonna castigliana del medesimo manoscritto è esplicito che Cortés ha impartito l’ordine e Marina lo trasmette. Si può dunque studiare come la sua voce fu ricordata in due lingue. Non è sopravvissuto un testo in prima persona scritto o dettato da lei che permetta di ricostruire le sue intenzioni in quella scena.",
+      "fonti": [
+        "terrazza",
+        "alcantara",
+        "meriti"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Un’interprete poteva ottenere informazioni decisive e dare consigli, e insieme agire entro rapporti segnati dalla schiavitù e dalla forza militare. Per distinguere questi piani bisogna confrontare episodi e narratori. Il possibile avvertimento a Cholula compare in un resoconto che giustifica l’azione di Cortés e in deposizioni posteriori che celebrano i servizi di Marina. Il silenzio del racconto nahua sull’avvertimento merita attenzione. Non basta, da solo, a ricostruire una conversazione privata. Anche l’origine nobile e le parole di perdono che Bernal attribuisce a Marina per la madre appartengono alla costruzione narrativa del veterano.",
+      "fonti": [
+        "cortes",
+        "cholula",
+        "meriti",
+        "diaz",
+        "alcantara"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il Frammento del Texas comprende due fogli di carta indigena dipinti su entrambe le facce, con figure, segni e glosse. Nel foglio 2 recto, scelto qui, Marina indossa una veste rossa ed è in piedi alla sinistra di chi guarda, dentro l’edificio dove siede Cortés. Di fronte a lei è seduto Xicoténcatl. La lettura di Luis Reyes García identifica l’edificio come la casa di Xicoténcatl di Tizatlan e, nella parte inferiore, i viveri donati. La biblioteca data il manufatto al periodo 1530–1550. È una delle più antiche raffigurazioni identificate di Malintzin. Il profilo e il gesto consentono di riconoscere la sua parte nella scena. La somiglianza dei tratti con il volto reale resta ignota.",
+      "fonti": [
+        "benson",
+        "frammento"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nel Cinquecento i discendenti chiesero alla Corona di riconoscere Malintzin fra quanti avevano contribuito alla conquista. Nei secoli seguenti il suo nome fu invece associato al tradimento e alla nascita di una nazione dalla mescolanza di popolazioni indigene ed europee. Il termine spagnolo «malinchismo» designa ancora il privilegio accordato a ciò che viene dall’estero. Artiste messicane e chicane hanno lavorato sulla sua immagine per interrogare il prezzo imposto alle donne che attraversano lingue e appartenenze. Il catalogo del Denver Art Museum riunisce queste riletture e permette di confrontarle con le figure dipinte dai tlaxcaltechi.",
+      "fonti": [
+        "meriti",
+        "lingue",
+        "denver"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Immagine postuma identificata · 1530–1550 circa",
+    "titolo": "Malintzin nella casa di Xicoténcatl a Tlaxcala",
+    "provenienza": "Artista tlaxcalteco non identificato, disegno su carta di corteccia, Frammento del Texas, foglio 2 recto. Ex collezione Stendahl, Nettie Lee Benson Latin American Collection, University of Texas at Austin. ID utblac:3c754fd0-b27f-4af7-9cfd-df703e8d1cf6.",
+    "lettura": "Marina, identificata da una glossa, è in piedi a sinistra di Cortés seduto. Xicoténcatl siede di fronte. Il foglio ricorda l’alleanza e le provviste offerte ai nuovi arrivati. L’opera è posteriore agli eventi del 1519 e ne restituisce una memoria tlaxcalteca. L’aspetto fisico della donna resta ignoto.",
+    "alt": "Foglio dipinto con un edificio, signori, soldati, cavalli e vivande. Nella stanza in alto Malintzin, in veste rossa, è in piedi a sinistra di Cortés e indica chi le sta di fronte.",
+    "file": "volto-malintzin-la-malinche.webp",
+    "miniatura": "miniatura-malintzin-la-malinche.webp",
+    "fonte": "benson",
+    "originale": "https://lienzodetlaxcala.unam.mx/app/uploads/2021/05/exstendahl_lienzo_tlaxcala_a-1.jpg",
+    "credito": "Riproduzione digitale della Benson Latin American Collection, LLILAS Benson Latin American Studies and Collections, The University of Texas at Austin. Immagine resa disponibile dal progetto UNAM sul Lienzo de Tlaxcala.",
+    "credito_url": "https://lienzodetlaxcala.unam.mx/fragmento-de-texas/",
+    "licenza": "Pubblico dominio, Public Domain Mark 1.0 indicato dal catalogo della University of Texas at Austin",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Ritaglio del foglio 2 recto dal bifoglio digitalizzato, rotazione per la lettura, ridimensionamento e conversione in WebP. La miniatura isola il volto e il gesto di Malintzin.",
+    "verificata": "2026-12-13"
+  }
+}

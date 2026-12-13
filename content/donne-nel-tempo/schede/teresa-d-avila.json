@@ -1,0 +1,274 @@
+{
+  "id": "teresa-d-avila",
+  "varianti": [
+    "Teresa de Jesús",
+    "Teresa de Cepeda y Ahumada",
+    "Teresa Sánchez de Cepeda y Ahumada",
+    "Teresa d’Ávila"
+  ],
+  "anno_ordinamento": 1515,
+  "ambito": "Scrittura in castigliano, mistica e riforma carmelitana",
+  "cronologia": "28 marzo 1515 – 4 ottobre 1582",
+  "luogo": "Provincia di Ávila, Castiglia, Andalusia e Alba de Tormes",
+  "sommario": "Tra la prima casa di Ávila e l’ultima di Burgos passarono vent’anni. Teresa raccontò quanta fatica costasse procurarsi un edificio, ottenere un permesso e sostenere le persone che ci avrebbero abitato. Per spiegare la preghiera alle sue lettrici scelse oggetti altrettanto concreti, dal pozzo del giardiniere alle stanze di un castello.",
+  "documento": "La lettera a María de San José, priora di Siviglia, scritta a Toledo il 5 ottobre 1576",
+  "domanda": "Al punto 7 della lettera, quale spesa ha la precedenza per Teresa? In che modo il confronto fra i pozzi di Siviglia e quelli di Toledo la aiuta a motivare la decisione?",
+  "revisione": "2026-12-13",
+  "fonti": [
+    {
+      "id": "vita",
+      "tipo": "Letteraria",
+      "riferimento": "Teresa de Jesús, Libro de la vida, capp. I–XI e XXXII–XXXVI. Testo spagnolo integrale, biblioteca del monastero di Santa Clara de Estella.",
+      "url": "https://www.santaclaradeestella.es/BIBLIOTECA/MISTICOS/Libro_de_la_vida.htm",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "autografo",
+      "tipo": "Documentaria",
+      "riferimento": "Real Biblioteca del Monasterio de San Lorenzo de El Escorial, Vitrinas 26, La vida de la Santa Madre Teresa de Jesús. Scheda dell’autografo della seconda redazione e accesso alla digitalizzazione.",
+      "url": "https://rbme.patrimonionacional.es/s/rbme-expo/page/cod05",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "cammino",
+      "tipo": "Letteraria",
+      "riferimento": "Teresa de Jesús, Camino de perfección, stesura autografa, Real Biblioteca del Monasterio de San Lorenzo de El Escorial, Vitrinas 29.",
+      "url": "https://rbme.patrimonionacional.es/s/rbme/item/13384",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "fondazioni",
+      "tipo": "Letteraria",
+      "riferimento": "Teresa de Jesús, Libro de las Fundaciones de las Hermanas Carmelitas Descalzas, capp. III, XIII–XIV, XXXI. Autografo, Real Biblioteca del Monasterio de San Lorenzo de El Escorial, Vitrinas 27.",
+      "url": "https://rbme.patrimonionacional.es/s/rbme/item/13380",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "medina",
+      "tipo": "Letteraria",
+      "riferimento": "Teresa de Jesús, Libro de las Fundaciones, trascrizione, Biblioteca Virtual Miguel de Cervantes. Cap. III sulla casa di Medina del Campo, cap. XXXI su Burgos.",
+      "url": "https://www.cervantesvirtual.com/obra-visor/libro-de-las-fundaciones--0/html/?indice=1",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "lettera",
+      "tipo": "Letteraria",
+      "riferimento": "Teresa de Jesús a María de San José, Toledo, 5 ottobre 1576, lettera n. 129 nell’edizione digitale del Grupo Editorial Fonte, in particolare nn. 7–12. Trascrizione spagnola e facsimile.",
+      "url": "https://teresavila.com/carta/129/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "date",
+      "tipo": "Studio",
+      "riferimento": "Biblioteca Virtual Miguel de Cervantes, «Cronología de Santa Teresa de Jesús». Biografia e scrittura nel contesto letterario e politico spagnolo.",
+      "url": "https://www.cervantesvirtual.com/portales/santa_teresa_de_jesus/autora_cronologia/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "luoghi",
+      "tipo": "Documentaria",
+      "riferimento": "Ministerio de Cultura de España, Portal de Archivos Españoles (PARES), autorità «Teresa de Jesús (1515–1582, santa)», identificativo 67610. Indica Gotarrendura per la nascita.",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/67610",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "alba",
+      "tipo": "Documentaria",
+      "riferimento": "Ayuntamiento de Alba de Tormes, «Biografía», Centenarios Santa Teresa. Cronologia dei voti, delle fondazioni e delle vicende dell’ordine. Indica Ávila per la nascita.",
+      "url": "https://albadetormes.com/areas-municipales/cultura/centenarios-santa-teresa-2022/presentacion/biografia/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "slade",
+      "tipo": "Studio",
+      "riferimento": "Carole Slade, St. Teresa of Avila: Author of a Heroic Life, University of California Press, 1995, cronologia, introduzione e capitoli sulle strategie autobiografiche e sulle fondazioni.",
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/st-teresa-of-avila-author-of-a-heroic-life.html",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "howe",
+      "tipo": "Studio",
+      "riferimento": "Elizabeth T. Howe, «Teresa of Avila», Oxford Bibliographies in Renaissance and Reformation, Oxford University Press, 2016. Inquadramento sociale, opere e fortuna.",
+      "url": "https://doi.org/10.1093/obo/9780195399301-0235",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "opere",
+      "tipo": "Studio",
+      "riferimento": "Universidad Carlos III de Madrid, «Teresa de Jesús. Obra». Storia della circolazione del Libro de la vida, ritiro del manoscritto da parte dell’Inquisizione e edizione di Salamanca.",
+      "url": "https://www.uc3m.es/igualdad/media/igualdad/doc/archivo/doc_teresa-de-jesus/teresa-de-jesuus.-obra.pdf",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "castello",
+      "tipo": "Studio",
+      "riferimento": "Grupo de Investigación LETRA, Universidad de León, «Teresa Sánchez de Cepeda y Ahumada». Opere e tradizione manoscritta delle Moradas.",
+      "url": "https://letra.unileon.es/?autorz=teresa-sanchez-de-cepeda-y-ahumada",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "museo",
+      "tipo": "Documentaria",
+      "riferimento": "Junta de Andalucía, Decreto 326/2010, 6 luglio, Convento de San José del Carmen, Siviglia, allegato, beni mobili n. 49 (Retrato de Santa Teresa de Jesús, 83 × 79 cm) e n. 598 (autografo del Castillo interior).",
+      "url": "https://www.juntadeandalucia.es/boja/2010/146/44",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Jl FilpoC, «Retrato de Santa Teresa de Jesús, fray Juan de la Miseria», 31 agosto 2022. Fotografia e condizioni di riutilizzo, Wikimedia Commons.",
+      "url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Santa_Teresa_de_Jes%C3%BAs,_fray_Juan_de_la_Miseria.jpg",
+      "consultata": "2026-12-13"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Carmelitana castigliana, scelse il nome religioso Teresa de Jesús e con esso firmò le sue lettere. Fu fondatrice, superiora e scrittrice in castigliano. Ávila accomuna il monastero dove professò i voti, l’Encarnación, e quello di San José, dove mise alla prova la sua idea di una diversa vita comune.",
+      "fonti": [
+        "lettera",
+        "date",
+        "howe"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Le prime letture di Teresa si dividevano fra i libri devoti del padre e i romanzi cavallereschi che leggeva con la madre. Ormai adulta ricordava la cautela con cui madre e figlia li aprivano nel tempo libero, perché Alonso disapprovava quella lettura. Nata il 28 marzo 1515, Teresa crebbe ad Ávila con i fratelli, in una famiglia castigliana il cui ramo paterno discendeva da ebrei convertiti. Le fonti moderne indicano per la nascita tanto la città quanto Gotarrendura, dove la famiglia aveva una proprietà. La morte della madre, Beatriz de Ahumada, nel 1528, interruppe presto quella consuetudine di letture. Nel 1531 il padre affidò Teresa alle agostiniane di Santa María de Gracia perché vi fosse educata. Una malattia la costrinse a lasciare la casa già l’anno seguente.\n\nTeresa decise di entrare al monastero carmelitano dell’Encarnación di Ávila e nel novembre 1535 uscì di casa senza l’assenso del padre. Alonso finì per fornirle la dote. Nel 1537 professò i voti. Gli anni successivi portarono una malattia così grave che nel 1539 i familiari la credettero vicina alla morte. Tornata cosciente, ebbe bisogno di aiuto per muoversi per un lungo periodo. Di questa esperienza rimase nel suo racconto anche una lettura. Uno zio le aveva dato il Tercer abecedario espiritual del francescano Francisco de Osuna. Dal libro apprese una maniera di raccogliere l’attenzione dentro di sé e provò a praticarla mentre le condizioni del corpo limitavano persino la possibilità di seguire le consuete occupazioni delle monache.\n\nAll’Encarnación trascorse più di vent’anni. Il parlatorio la teneva in contatto con amici e parenti e nelle sue pagine tornano i dubbi che quei rapporti le suscitavano. Intorno al 1554 individuò un passaggio decisivo nella sosta davanti all’immagine di un Cristo coperto di ferite e nella lettura delle Confessioni di Agostino. Per spiegare che cosa cambiasse nella preghiera ricorse al lavoro di chi deve innaffiare un giardino. Portare l’acqua dal pozzo costa fatica. Una ruota la solleva con meno sforzo, un corso d’acqua alimenta il terreno, la pioggia lo irriga senza intervento del giardiniere. Con la stessa lingua quotidiana raccontò visioni e parole che interpretava come provenienti da Dio. I confessori le chiesero di metterle per iscritto per poterle esaminare. La prima stesura della Vita, del 1562, andò perduta. Dell’ulteriore redazione resta il manoscritto di sua mano.\n\nLa proposta di aprire una piccola casa nacque da conversazioni fra donne all’Encarnación, intorno al 1560. Teresa voleva una comunità con tempo per la preghiera, pochi beni e minori differenze di condizione tra le sorelle. Per passare dal progetto a un edificio servirono amiche in grado di sostenerlo, fra cui Guiomar de Ulloa, l’appoggio del vescovo e autorizzazioni ecclesiastiche. Il 24 agosto 1562 ad Ávila fu celebrata la prima messa nel monastero di San José. Il comune contestò l’insediamento. Una casa priva di rendite avrebbe dovuto vivere delle elemosine cittadine. Mentre i suoi sostenitori affrontavano la controversia, Teresa dovette tornare all’Encarnación e per mesi rimase lontana dal convento che aveva contribuito a fondare. Per le donne di San José scrisse poi il Cammino di perfezione, dove la qualità della preghiera dipende anche da come le sorelle si trattano durante il giorno.\n\nNel 1567 il generale carmelitano Giovanni Battista Rossi le concesse di estendere l’esperimento. Il racconto della seconda fondazione, a Medina del Campo, restituisce la misura materiale di quel permesso. Teresa e le compagne arrivarono di notte, trovarono muri in parte crollati e un portico pieno di terra. Bisognava preparare entro il mattino un ambiente per celebrare la messa e sistemare le religiose in uno spazio adeguato alla clausura. Seguirono nuove case in Castiglia e, nel 1568 a Duruelo, una piccola comunità maschile alla quale partecipò Giovanni della Croce. Le donne e gli uomini che seguivano la riforma furono chiamati scalzi. Una fondazione dopo l’altra, Teresa imparò quanto una casa potesse dipendere dal credito e dagli appoggi locali, oltre che dall’accordo fra chi l’avrebbe abitata. Dal 1573 riprese questi episodi nel Libro delle fondazioni, destinato anche a chi avrebbe incontrato difficoltà simili.\n\nA Siviglia, dove giunse nel 1575, si fermò per circa un anno per consolidare la nuova comunità. Poco prima che lasciasse la città, fra Juan de la Miseria ne dipinse il ritratto. I rapporti con María de San José, che rimase a dirigere il convento, proseguirono per lettera. Nell’ottobre 1576 Teresa scriveva da Toledo. Voleva sapere come stessero i malati e chi aiutasse le religiose, trasmetteva notizie degli altri conventi e tornava su una trattativa fallita per l’acqua. A Siviglia, osservava, le monache avevano buoni pozzi. A Toledo avrebbero pagato volentieri per averne anche uno soltanto. Il denaro doveva servire innanzitutto a saldare il debito della casa. La chiusa del foglio conteneva perfino un’istruzione su come far viaggiare la somma per il trasporto delle lettere senza metterne a rischio la consegna.\n\nIntanto intervennero sia il governo dell’ordine, preoccupato dall’espansione degli scalzi, sia l’Inquisizione, che nel 1575 trattenne il manoscritto della Vita. Per un periodo Teresa dovette interrompere i viaggi di fondazione. Fu allora, tra Toledo e Ávila, che nel 1577 scrisse il Castello interiore. Si rivolgeva alle sorelle e proponeva di immaginare l’anima come un castello trasparente, articolato in dimore, con Dio al centro. Il libro accompagna chi entra da una conoscenza iniziale di sé fino all’unione con Dio. Mentre altri giudicavano il racconto della sua esperienza, Teresa costruiva un testo che offriva alle lettrici gli strumenti per interpretare la propria. L’autografo oggi si conserva nel convento di Siviglia, uno di quelli che la sua corrispondenza aveva aiutato a tenere insieme.\n\nPoté rimettersi in viaggio nel 1579. L’ultima fondazione fu Burgos, nel 1582, dopo le case di Palencia e Soria. Nelle pagine che chiudono il Libro delle fondazioni ricostruì i permessi richiesti uno per uno. Il consiglio cittadino aveva dato il proprio assenso, ma l’arcivescovo esigeva ancora garanzie per l’insediamento. Le sorelle dovettero attendere e adattarsi a un alloggio provvisorio. Teresa compì sessantasette anni durante il soggiorno a Burgos e continuava a seguire di persona il lavoro che aveva cominciato ad Ávila vent’anni prima. Durante il viaggio di ritorno si fermò nella comunità di Alba de Tormes. Vi morì il 4 ottobre 1582. Alle sue monache restarono case con storie diverse, istruzioni per governarle e lettere in cui una collega lontana poteva ancora riconoscere domande indirizzate proprio a lei.",
+      "fonti": [
+        "vita",
+        "date",
+        "luoghi",
+        "alba",
+        "slade",
+        "autografo",
+        "cammino",
+        "fondazioni",
+        "medina",
+        "lettera",
+        "museo",
+        "opere",
+        "castello",
+        "howe"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "vita",
+          "date",
+          "luoghi",
+          "alba",
+          "slade"
+        ],
+        [
+          "vita",
+          "date",
+          "slade"
+        ],
+        [
+          "vita",
+          "autografo",
+          "slade"
+        ],
+        [
+          "vita",
+          "cammino",
+          "slade",
+          "alba"
+        ],
+        [
+          "fondazioni",
+          "medina",
+          "date",
+          "slade"
+        ],
+        [
+          "lettera",
+          "museo",
+          "date"
+        ],
+        [
+          "opere",
+          "castello",
+          "museo",
+          "howe",
+          "slade"
+        ],
+        [
+          "fondazioni",
+          "medina",
+          "date",
+          "slade",
+          "alba"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nella Spagna di Carlo V e Filippo II riformare una casa religiosa significava ottenere l’accordo di autorità con competenze distinte. L’ordine regolava la vita dei propri membri, il vescovo vigilava sulle fondazioni di sua giurisdizione e la città valutava i costi dell’accoglienza. Anche la lettura dei libri religiosi in volgare era sorvegliata. Il linguaggio della preghiera personale nasceva dentro questi rapporti con superiori, confessori e lettori autorizzati.",
+      "fonti": [
+        "slade",
+        "howe",
+        "fondazioni"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "All’Escorial si conservano quattro opere autografe di Teresa, fra cui la Vita e il Libro delle fondazioni. La biblioteca identifica la Vita superstite come la seconda redazione, composta su richiesta del confessore. Si può confrontare la sua pagina con una fonte che aveva tutt’altra destinazione, la lettera spedita da Toledo alla priora di Siviglia. Le domande, la firma e le indicazioni sul trasporto appartennero alla gestione corrente di un rapporto fra due donne.",
+      "fonti": [
+        "autografo",
+        "fondazioni",
+        "lettera"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Pasen ahora, que buenos pozos tienen» scrive a María de San José, lettera del 5 ottobre 1576, n. 7. «Per ora arrangiatevi così, che avete dei buoni pozzi» (traduzione redazionale dal castigliano). La frase viene dopo il desiderio di riuscire a pagare la casa e prima del confronto con la penuria d’acqua di Toledo. Nella stessa lettera Teresa chiede alla destinataria di badare alla propria salute. Il commento che introduce l’edizione moderna e identifica chi trattò per la fornitura d’acqua è dell’editore.",
+      "fonti": [
+        "lettera"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il titolo autobiografico della Vita invita a cercarvi una cronaca personale. Teresa però scriveva a lettori che avrebbero giudicato se le sue esperienze fossero compatibili con la fede. Carole Slade ha mostrato come il modo in cui distribuisce iniziative e responsabilità cambi quando torna sulle fondazioni per raccontarle alle comunità nate dal suo lavoro. La scelta del destinatario conta per ricostruire tanto gli eventi quanto l’immagine che desiderava lasciarne.",
+      "fonti": [
+        "autografo",
+        "slade",
+        "fondazioni"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il catalogo andaluso distingue il dipinto dal vivo, n. 49, da una copia sull’altare e da un secondo ritratto del medesimo frate, quello della nipote Teresita de Cepeda. Nel ritratto qui riprodotto Teresa adulta porta il velo nero, tiene le mani accostate e appare accanto a una colomba. L’iscrizione indica il 1576 e l’età di sessantun anni. La posa di preghiera e i simboli religiosi concorrono alla costruzione dell’immagine pubblica della fondatrice.",
+      "fonti": [
+        "museo",
+        "foto",
+        "slade"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nel 1588 fra Luis de León pubblicò a Salamanca una raccolta delle opere di Teresa. Testi nati per confessori e piccole comunità cominciarono così a raggiungere lettori in altre lingue e confessioni. Canonizzata nel 1622, nel 1970 fu la prima donna proclamata Dottore della Chiesa cattolica. Le raccolte di lettere permettono ancora oggi una lettura diversa da quella dei trattati, attenta alla fatica del viaggio, al denaro e al lavoro condiviso delle altre religiose.",
+      "fonti": [
+        "howe",
+        "date",
+        "lettera"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto coevo eseguito dal vivo",
+    "titolo": "Teresa a sessantun anni, dipinta da fra Juan de la Miseria",
+    "provenienza": "Siviglia, Convento de San José del Carmen (Las Teresas), sacrestia. Fra Juan de la Miseria, 1576. Olio su tela, 83 × 79 cm. Bene mobile n. 49, allegato al decreto andaluso 326/2010.",
+    "lettura": "Teresa posò a Siviglia l’anno successivo alla fondazione del convento. Il velo nero e il mantello chiaro la identificano come carmelitana. La colomba e il cartiglio inseriscono il ritratto in una lettura religiosa della sua attività.",
+    "alt": "Teresa a mezzo busto con mantello chiaro, velo nero e mani giunte, davanti a un fondo scuro. Una colomba bianca e un nastro con scritta latina compaiono nella parte superiore.",
+    "file": "volto-teresa-d-avila.webp",
+    "miniatura": "miniatura-teresa-d-avila.webp",
+    "fonte": "museo",
+    "originale": "https://www.juntadeandalucia.es/boja/2010/146/44",
+    "credito": "Fra Juan de la Miseria, Siviglia, giugno 1576. Fotografia di Jl FilpoC, 31 agosto 2022, Wikimedia Commons.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Santa_Teresa_de_Jes%C3%BAs,_fray_Juan_de_la_Miseria.jpg",
+    "licenza": "Creative Commons Attribuzione – Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0), anche per i derivati",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifiche": "Ridimensionamento della fotografia completa e conversione in WebP. Miniatura quadrata ritagliata sul volto, con la stessa licenza.",
+    "verificata": "2026-12-13"
+  }
+}
