@@ -1,0 +1,83 @@
+{
+  "data": "2026-12-13",
+  "nuove": [
+    "malintzin-la-malinche",
+    "caterina-de-medici",
+    "teresa-d-avila",
+    "elisabetta-i-d-inghilterra",
+    "nzinga-mbande"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Malintzin (La Malinche) — Il Frammento del Texas, le lettere di Cortés, le due colonne del Codice fiorentino e le deposizioni per i suoi discendenti.",
+    "Caterina de’ Medici — Una minuta a Blaise de Monluc e il registro del Parlamento di Parigi.",
+    "Teresa d’Avila — La lettera a María de San José, priora di Siviglia, scritta a Toledo il 5 ottobre 1576.",
+    "Elisabetta I d’Inghilterra — La lettera autografa a Maria I del 17 marzo 1554 e il discorso ai Comuni sui monopoli del 30 novembre 1601.",
+    "Nzinga Mbande — Lettera di Nzinga al governatore di Angola, Matamba, 13 dicembre 1655, conservata in copia certificata nel 1657."
+  ],
+  "errori": [
+    "Accesso diretto alle fonti esterne: HTTP Error 503: Service Unavailable. Riferimenti: malintzin-la-malinche/alcantara, malintzin-la-malinche/meriti, teresa-d-avila/opere, elisabetta-i-d-inghilterra/stuart, nzinga-mbande/carte.",
+    "Accesso diretto alle fonti esterne: HTTP Error 403: Forbidden. Riferimenti: malintzin-la-malinche/cortes, caterina-de-medici/attentato, caterina-de-medici/modello, teresa-d-avila/medina, teresa-d-avila/howe, elisabetta-i-d-inghilterra/collinson, elisabetta-i-d-inghilterra/corte, elisabetta-i-d-inghilterra/marea, elisabetta-i-d-inghilterra/uniformita, elisabetta-i-d-inghilterra/religione, elisabetta-i-d-inghilterra/armada, elisabetta-i-d-inghilterra/tilbury, elisabetta-i-d-inghilterra/discorso, elisabetta-i-d-inghilterra/irlanda, elisabetta-i-d-inghilterra/golden, elisabetta-i-d-inghilterra/hawkins, nzinga-mbande/pantoja, nzinga-mbande/fonseca.",
+    "Accesso diretto alle fonti esterne: HTTP Error 429: Too Many Requests. Riferimenti: caterina-de-medici/giardino, teresa-d-avila/luoghi, nzinga-mbande/met.",
+    "Accesso diretto alle fonti esterne: The read operation timed out. Riferimenti: caterina-de-medici/ritratto."
+  ],
+  "verifiche": [
+    "Confrontati repertorio, rami, PR e ricevuta precedente. Verificate le 24 risorse del lotto del 12 dicembre e la corrispondenza dell’indice pubblico con main. Nessuna pubblicazione già avviata per il 13 dicembre.",
+    "Controllati i rinvii puntuali dei 40 paragrafi biografici, le cinque didascalie con credito e licenza e la decodifica delle cinque immagini e delle cinque miniature. Eseguiti i test di ripresa e di navigazione a 390, 768 e 1440 pixel, compreso l’accesso senza JavaScript.",
+    "Controllati gli indirizzi delle 66 fonti bibliografiche del lotto. Le risposte diverse da HTTP 200 sono specificate nel registro degli errori.",
+    "Controllo bibliografico supplementare: confermati la scheda P2127 del Musée Carnavalet, i due documenti di Elisabetta presso The National Archives (SP 11/4/2 e SP 12/282), la Vita di Teresa nel testo di Villalba e la descrizione di Add MS 48027 alla British Library. I limiti segnalati sopra riguardano il controllo automatico degli URL esterni."
+  ],
+  "da_fare": [
+    "Prossime figure: Artemisia Gentileschi, Sor Juana Inés de la Cruz, Glikl di Hameln, Maria Sibylla Merian, Émilie du Châtelet.",
+    "Riesame settimanale: ultima revisione, Claudia Severa, 11 dicembre. Prossimo riesame entro il 18 dicembre. Restano aperte le verifiche iconografiche e bibliografiche registrate nei lotti precedenti.",
+    "In Malintzin resta aperta la data di morte. Per Caterina de’ Medici conservare la distinzione tra l’attentato a Coligny, la decisione contro i capi e le uccisioni successive. Per Nzinga il racconto dell’udienza e la stampa del 1687 non dimostrano la fisionomia della sovrana.",
+    "Ripetere il controllo dei riferimenti bibliografici esterni qui segnalati. La copia del mandato per Maria Stuart (British Library, Add MS 48027) e il testo di Enrique Villalba su Teresa sono stati rintracciati anche nel catalogo e nella pubblicazione universitaria indicizzati."
+  ],
+  "iconografie": [
+    {
+      "id": "malintzin-la-malinche",
+      "tipo": "Immagine postuma identificata · 1530–1550 circa",
+      "opera": "Malintzin nella casa di Xicoténcatl a Tlaxcala",
+      "provenienza": "Artista tlaxcalteco non identificato, disegno su carta di corteccia, Frammento del Texas, foglio 2 recto. Ex collezione Stendahl, Nettie Lee Benson Latin American Collection, University of Texas at Austin. ID utblac:3c754fd0-b27f-4af7-9cfd-df703e8d1cf6.",
+      "originale": "https://lienzodetlaxcala.unam.mx/app/uploads/2021/05/exstendahl_lienzo_tlaxcala_a-1.jpg",
+      "licenza": "Pubblico dominio, Public Domain Mark 1.0 indicato dal catalogo della University of Texas at Austin",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "caterina-de-medici",
+      "tipo": "Ritratto coevo di bottega",
+      "opera": "Caterina de’ Medici nel lutto di regina vedova",
+      "provenienza": "Bottega di François Clouet, circa 1565, olio su tavola. Parigi, Musée Carnavalet – Histoire de Paris, inventario P2127, entrato in collezione nel 1978.",
+      "originale": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_diaporama_zoom/public/atoms/images/CAR/lpdp_86028-11.jpg?itok=0UVCGDs3",
+      "licenza": "CC0 1.0, Paris Musées (prima riproduzione)",
+      "diritti": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "teresa-d-avila",
+      "tipo": "Ritratto coevo eseguito dal vivo",
+      "opera": "Teresa a sessantun anni, dipinta da fra Juan de la Miseria",
+      "provenienza": "Siviglia, Convento de San José del Carmen (Las Teresas), sacrestia. Fra Juan de la Miseria, 1576. Olio su tela, 83 × 79 cm. Bene mobile n. 49, allegato al decreto andaluso 326/2010.",
+      "originale": "https://www.juntadeandalucia.es/boja/2010/146/44",
+      "licenza": "Creative Commons Attribuzione – Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0), anche per i derivati",
+      "diritti": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "elisabetta-i-d-inghilterra",
+      "tipo": "Ritratto coevo a stampa, 1592",
+      "opera": "Elisabetta I con lo scettro e il globo",
+      "provenienza": "Crispijn van de Passe I, incisione, 1592. Washington, National Gallery of Art, Rosenwald Collection, inv. 1951.11.4 (Hollstein 711, stato III). Dono di Lessing J. Rosenwald, 1951.",
+      "originale": "https://api.nga.gov/iiif/3e4ad0d1-de65-42dd-9e53-085b304673bf/full/full/0/default.jpg",
+      "licenza": "Creative Commons Zero (CC0 1.0), National Gallery of Art Open Access",
+      "diritti": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "nzinga-mbande",
+      "tipo": "Raffigurazione postuma",
+      "opera": "Nzinga in udienza dal governatore portoghese a Luanda",
+      "provenienza": "Paolo da Lorena, incisione nell’Istorica descrizione de’ tre’ regni Congo, Matamba, et Angola di Giovanni Antonio Cavazzi, Bologna, Giacomo Monti, 1687, p. 605. Esemplare di confronto al Getty Research Institute, Los Angeles, 2017-B206, tavola 42 nel catalogo di Cécile Fromont.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Queen_Nzinga_1657.png",
+      "licenza": "Pubblico dominio, Public Domain Mark 1.0 sulla scheda della riproduzione digitale.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ]
+}

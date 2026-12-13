@@ -1,0 +1,271 @@
+{
+  "id": "elisabetta-i-d-inghilterra",
+  "varianti": [
+    "Elizabeth I",
+    "Elizabeth Tudor",
+    "Elisabetta Tudor",
+    "Gloriana"
+  ],
+  "anno_ordinamento": 1533,
+  "ambito": "Monarchia Tudor, conflitti religiosi e politica europea",
+  "cronologia": "7 settembre 1533 – 24 marzo 1603. Regina dal 17 novembre 1558.",
+  "luogo": "Greenwich, Hatfield, Londra, Tilbury e Richmond. Regni d’Inghilterra e d’Irlanda.",
+  "sommario": "A vent’anni Elisabetta Tudor scrisse alla sorella regina prima di essere trasferita nella Torre di Londra per difendere il proprio diritto a essere ascoltata. Quattro anni dopo salì al trono. Le sue decisioni sul culto, sul matrimonio e sulla guerra cambiarono la vita dei sudditi inglesi e irlandesi.",
+  "documento": "La lettera autografa a Maria I del 17 marzo 1554 e il discorso ai Comuni sui monopoli del 30 novembre 1601",
+  "domanda": "A chi si rivolge Elisabetta nella lettera del 1554 e a chi nel discorso del 1601? Confronta la richiesta di essere ascoltata con la risposta alle lagnanze dei deputati. Quali parole segnalano il cambiamento del suo ruolo?",
+  "revisione": "2026-12-13",
+  "fonti": [
+    {
+      "id": "collinson",
+      "tipo": "Studio",
+      "riferimento": "Patrick Collinson, «Elizabeth I (1533–1603), queen of England and Ireland», Oxford Dictionary of National Biography, 2004.",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580293485",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "corte",
+      "tipo": "Studio",
+      "riferimento": "Historic Royal Palaces, «Elizabeth I, the last Tudor», Hampton Court Palace, profilo biografico con documenti e oggetti di corte.",
+      "url": "https://www.hrp.org.uk/hampton-court-palace/history-and-stories/elizabeth-i/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "libro",
+      "tipo": "Documentaria",
+      "riferimento": "Bodleian Libraries, University of Oxford, MS. Cherry 36. Traduzione autografa di Elisabetta da Margherita di Navarra e dedica a Caterina Parr, 31 dicembre 1544. Catalogo e facsimile IIIF.",
+      "url": "https://iiif.biblissima.fr/collections/manifest/7546e3171d4d8b604fa111feb3d70f7390437d19",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "marea",
+      "tipo": "Documentaria",
+      "riferimento": "The National Archives (Kew), Elizabeth I’s monarchy, part one. Fonti 2 e 10: lettera a Maria I, 17 marzo 1554, SP 11/4/2, ff. 3–3v, e discorso a una delegazione parlamentare, 5 novembre 1566, SP 12/41/5, f. 8, con trascrizioni.",
+      "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/elizabeth-i-monarchy-part-one/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "uniformita",
+      "tipo": "Documentaria",
+      "riferimento": "UK Parliament, Act of Uniformity 1559. Originale dell’atto, Parliamentary Archives, e presentazione della liturgia prescritta.",
+      "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/collections/common-prayer/act-of-uniformity-1559/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "testolegge",
+      "tipo": "Documentaria",
+      "riferimento": "Act of Uniformity (1559), 1 Elizabeth I, c. 2, testo inglese nell’edizione elettronica Hanover Historical Texts Project, Hanover College.",
+      "url": "https://history.hanover.edu/texts/ENGref/er80.html",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "religione",
+      "tipo": "Studio",
+      "riferimento": "Michael Questier, «The Elizabethan Settlement, the Issue of the Royal Succession, and the Emergence of Religious Dissent, c.1558–1571», in Dynastic Politics and the British Reformations, 1558–1630, Oxford University Press, 2019, pp. 11–88.",
+      "url": "https://academic.oup.com/book/11069/chapter-abstract/159447790",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "stuart",
+      "tipo": "Documentaria",
+      "riferimento": "British Library, Add MS 48027, ff. 645r–646r. Copia del mandato di esecuzione di Maria Stuart, con annotazioni di Robert Beale, e documenti correlati di febbraio 1587.",
+      "url": "https://searcharchives.bl.uk/catalog/040-001951037",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "armada",
+      "tipo": "Studio",
+      "riferimento": "Historic Royal Palaces, «The Elizabethan era: a golden age?», su diplomazia, Armada, società e costi della guerra.",
+      "url": "https://www.hrp.org.uk/hampton-court-palace/history-and-stories/the-elizabethan-era-a-golden-age/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "tilbury",
+      "tipo": "Studio",
+      "riferimento": "Susan Frye, «The Myth of Elizabeth at Tilbury», The Sixteenth Century Journal 23, 1, 1992, pp. 95–114, tradizione testuale e iconografica del discorso.",
+      "url": "https://www.journals.uchicago.edu/doi/10.2307/2542066",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "discorso",
+      "tipo": "Studio",
+      "riferimento": "Janet M. Green, «“I My Self”: Queen Elizabeth I’s Oration at Tilbury Camp», The Sixteenth Century Journal 28, 2, 1997, pp. 421–445. Confronto tra le testimonianze.",
+      "url": "https://www.journals.uchicago.edu/doi/10.2307/2543451",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "irlanda",
+      "tipo": "Studio",
+      "riferimento": "David Heffernan, «Political discourse and the Nine Years’ War in late Elizabethan Ireland, c.1593–1603», Historical Research 94, 264, 2021, pp. 282–302.",
+      "url": "https://academic.oup.com/histres/article/94/264/282/6224670",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "golden",
+      "tipo": "Documentaria",
+      "riferimento": "Elisabetta I, Golden Speech, Whitehall, 30 novembre 1601. The National Archives, SP 12/282, ff. 137r–141v, testo pubblicato, riproduzione e trascrizione.",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/elizabeth-monarchy/the-golden-speech/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "hawkins",
+      "tipo": "Studio",
+      "riferimento": "Dean Snow, «Ingram in the 1560s», in The Extraordinary Journey of David Ingram, Oxford University Press, 2023, pp. 24–39. Sul coinvolgimento della corona nelle spedizioni schiaviste di John Hawkins.",
+      "url": "https://academic.oup.com/book/59047/chapter-abstract/496267636",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "National Gallery of Art, Washington, Crispijn van de Passe I, Elizabeth, Queen of England, 1592. Rosenwald Collection, inv. 1951.11.4, Hollstein 711, stato III, scheda e riproduzione ufficiale in pubblico dominio.",
+      "url": "https://www.nga.gov/artworks/40286-elizabeth-queen-england",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "diritti",
+      "tipo": "Documentaria",
+      "riferimento": "National Gallery of Art, Washington, Terms and Notices, «Open Access Policy for Images of Works of Art». Condizioni di riuso dei file delle opere ammesse al programma.",
+      "url": "https://www.nga.gov/terms-and-notices",
+      "consultata": "2026-12-13"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Elisabetta Tudor era figlia di Enrico VIII e della sua seconda moglie, Anna Bolena. Governò l’Inghilterra e l’Irlanda per oltre quarantaquattro anni. La sorellastra Maria Tudor, che regnò prima di lei, e la parente Maria Stuart, regina di Scozia, ebbero ruoli diversi nella sua vita. La prima la fece rinchiudere nella Torre di Londra. Per la morte della seconda fu Elisabetta a firmare il mandato di esecuzione.",
+      "fonti": [
+        "collinson",
+        "corte",
+        "stuart"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Alla fine del 1544 una bambina di undici anni offrì alla matrigna Caterina Parr un regalo di Capodanno. Aveva tradotto dal francese in inglese una meditazione religiosa di Margherita di Navarra, l’aveva trascritta e vi aveva premesso una dedica. Il piccolo libro esiste ancora a Oxford. Chi firmava quel dono era nata a Greenwich il 7 settembre 1533 come principessa e aveva già perduto quel titolo. Quando suo padre Enrico VIII fece giustiziare sua madre Anna Bolena nel 1536, Elisabetta aveva due anni. Fu dichiarata illegittima. Nel 1544 la legge la riammise nella linea di successione, dopo il fratellastro Edoardo e la sorellastra Maria. Il quaderno dedicato a Caterina permette di vederla in quegli anni come allieva e traduttrice, intenta a mantenere anche con il lavoro delle proprie mani un rapporto dentro una famiglia pericolosa.\n\nAlla morte di Enrico, nel 1547, la corona passò a Edoardo VI. Sei anni più tardi il tentativo di insediare Jane Grey durò pochi giorni e la corona passò a Maria Tudor. Maria restaurò il cattolicesimo e progettò di sposare Filippo di Spagna. La rivolta di Thomas Wyatt, nel 1554, fece di Elisabetta, cresciuta nella fede riformata, una possibile alternativa alla sorella. Poco prima di essere portata in barca alla Torre di Londra, il 17 marzo, scrisse di suo pugno a Maria. Chiedeva di poter rispondere alle accuse e tracciò linee oblique nello spazio rimasto vuoto, per impedire eventuali aggiunte. Non fu possibile provare la sua complicità. Uscì dalla Torre e rimase sorvegliata. La rivolta e la detenzione avevano mostrato quanto potesse essere pericolosa la sua posizione di erede.\n\nMaria morì il 17 novembre 1558. A venticinque anni Elisabetta radunò intorno a sé consiglieri fra i quali William Cecil, suo principale segretario. Una delle prime questioni fu che cosa un fedele avrebbe trovato entrando nella sua chiesa parrocchiale alla fine di un altro cambio di regno. Nel 1559 il Parlamento riconobbe la sovrana come governatrice suprema della Chiesa d’Inghilterra e prescrisse l’uso di un Libro della preghiera comune in inglese. Per la mancata partecipazione al culto domenicale senza una ragione ammessa era prevista una multa di dodici pence. Il nuovo ordinamento conservava alcune formule familiari a chi aveva conosciuto la vecchia liturgia. Dalla parrocchia si vede quindi anche il limite di tale accomodamento. La legge esigeva che sudditi con convinzioni differenti partecipassero allo stesso rito.\n\nI primi parlamenti le chiesero di sposarsi e assicurare la successione. Il pericolo divenne concreto nel 1562, quando si ammalò gravemente di vaiolo. Nel 1566, di fronte a una delegazione delle due Camere, difese il diritto di decidere in materia e cercò di impedire che la questione restasse aperta al dibattito parlamentare. Elisabetta ebbe uno stretto legame con Robert Dudley e discusse a lungo un possibile matrimonio con il duca francese d’Angiò. Le trattative furono abbastanza concrete da dividere i consiglieri. Un marito inglese avrebbe favorito una famiglia sulle altre, un principe straniero avrebbe portato a corte gli interessi della propria dinastia. Nessun matrimonio fu concluso. Solo guardando indietro quella scelta sembra inscritta nel soprannome di «regina vergine» che finì per identificarla.\n\nNel 1568 Maria Stuart, costretta ad abdicare in Scozia, cercò protezione in Inghilterra. Era cattolica e discendeva anch’essa da Enrico VII. Per una parte dei cattolici che consideravano invalido il matrimonio di Anna Bolena, Maria vantava un titolo al trono inglese migliore di quello di Elisabetta. Rimase per quasi diciannove anni sotto custodia. Una lettera intercettata nel corso della congiura di Anthony Babington portò al suo processo nel 1586. Dopo la condanna Elisabetta esitò a far giustiziare una regina consacrata. Infine firmò il mandato. L’incaricato che lo portò a Fotheringhay, Robert Beale, annotò su una copia dove appariva la firma regia. L’8 febbraio 1587 Maria fu decapitata. Per capire la responsabilità di Elisabetta quel piccolo dettaglio materiale conta più di qualsiasi ipotesi sul suo rimorso.\n\nDal 1585 l’intervento inglese in aiuto delle province ribelli dei Paesi Bassi aveva aggravato lo scontro con Filippo II di Spagna. Nell’estate del 1588 la sua Armada attraversò la Manica con il compito di rendere possibile il trasporto di un esercito d’invasione. L’operazione fallì. Mentre sulla costa inglese si temeva ancora uno sbarco, Elisabetta raggiunse le truppe a Tilbury, sull’estuario del Tamigi. La visita le permise di comparire in persona davanti a uomini convocati per difendere il regno. Le frasi più celebri che le vengono attribuite, sul corpo di donna e sul cuore di re, ci sono giunte in una versione fissata decenni dopo. La memoria pubblica fece di Tilbury la scena di una vittoria definitiva. La guerra con la Spagna gravò invece sulle finanze della corona e sui sudditi fino alla morte di Elisabetta e oltre.\n\nNegli ultimi anni il governo dovette sostenere anche la guerra contro la coalizione guidata in Irlanda da Hugh O’Neill. Le carte studiate dallo storico David Heffernan mostrano quali proposte arrivavano ai ministri. Fra queste vi erano i piani per presidiare il territorio, distruggere le risorse agricole e affamare gli avversari per costringerli alla resa. Le comunità che vivevano di quei raccolti pagarono il prezzo della conquista. Nel 1599 Elisabetta affidò la campagna al conte di Essex. Il suo insuccesso lo privò del favore della regina e, dopo un tentativo di rivolta a Londra, fu giustiziato nel 1601. Nello stesso anno i deputati denunciarono gli abusi dei monopoli concessi dalla corona. Ricevendoli a Whitehall il 30 novembre, Elisabetta rispose alla protesta e rivendicò il legame che la univa ai sudditi. Erano parole pronunciate in un momento in cui ottenere collaborazione era diventato più difficile.\n\nLa regina morì nel palazzo di Richmond il 24 marzo 1603, a sessantanove anni, senza figli. Le succedette Giacomo VI di Scozia, figlio di quella Maria Stuart che era morta sul patibolo sedici anni prima. Per decenni Elisabetta aveva difeso la propria facoltà di lasciare aperta la questione dell’erede. Alla fine fu la discendenza della rivale a garantire il passaggio della corona. Giacomo divenne Giacomo I in Inghilterra. I due paesi ebbero da allora lo stesso monarca, pur conservando le proprie leggi e i propri parlamenti.",
+      "fonti": [
+        "collinson",
+        "corte",
+        "libro",
+        "marea",
+        "religione",
+        "uniformita",
+        "testolegge",
+        "stuart",
+        "armada",
+        "tilbury",
+        "discorso",
+        "irlanda",
+        "golden"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "collinson",
+          "corte",
+          "libro"
+        ],
+        [
+          "corte",
+          "marea",
+          "religione"
+        ],
+        [
+          "corte",
+          "religione",
+          "uniformita",
+          "testolegge"
+        ],
+        [
+          "corte",
+          "marea",
+          "religione"
+        ],
+        [
+          "corte",
+          "religione",
+          "stuart"
+        ],
+        [
+          "armada",
+          "tilbury",
+          "discorso"
+        ],
+        [
+          "irlanda",
+          "corte",
+          "golden"
+        ],
+        [
+          "corte",
+          "religione"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Il mare portò all’Inghilterra commerci e profitti a cui la corona contribuì con le navi. Negli anni Sessanta del Cinquecento Elisabetta fornì a John Hawkins la Jesus of Lübeck, impiegata in spedizioni che trasportavano africani ridotti in schiavitù verso le colonie spagnole nei Caraibi. I viaggi collegano ambienti che le celebrazioni di corte mostravano di rado insieme. La stessa nave era una risorsa militare della regina, un investimento per chi organizzava il viaggio e un luogo di prigionia per le persone che venivano imbarcate con la forza.",
+      "fonti": [
+        "hawkins",
+        "armada"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il manoscritto di Oxford conserva in un unico oggetto le parole tradotte da Margherita di Navarra e la dedica scritta da Elisabetta. Negli atti di uniformità parla invece il potere legislativo della regina insieme al Parlamento. Un terzo documento obbliga a un’ulteriore distinzione. Nei fogli della British Library sul mandato contro Maria Stuart si legge «Elizabeth R» di mano di Robert Beale. Beale copiava e descriveva la firma apposta dalla regina sull’originale.",
+      "fonti": [
+        "libro",
+        "uniformita",
+        "stuart"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Nella lettera autografa del 17 marzo 1554 Elisabetta domanda «that I be not condemned without answer and due profe», ossia «che io non sia condannata senza poter rispondere e senza adeguata prova» (traduzione redazionale). Nel foglio parla da suddita e chiama a testimone la parola data da sua sorella, che è già regina. Il discorso del 1601 sui monopoli offre un confronto. Qui Elisabetta accetta i ringraziamenti di una delegazione dei Comuni per essersi occupata delle lagnanze e presenta l’affetto dei sudditi come il bene più prezioso del sovrano. La versione conservata fu pubblicata a stampa. Si può studiarla come esposizione autorizzata della sua politica, con una storia materiale diversa da quella della lettera privata.",
+      "fonti": [
+        "marea",
+        "golden"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il discorso di Tilbury aiuta a capire perché stabilire che un evento è accaduto e ricostruirne le parole siano due operazioni distinte. La versione più nota compare in una lettera di Leonel Sharp degli anni Venti del Seicento, in un nuovo momento di tensione con la Spagna. Susan Frye ha sottolineato quanto questa distanza e le esigenze politiche successive abbiano contribuito alla scena che conosciamo. Janet Green ha confrontato le testimonianze e gli usi retorici di Elisabetta, argomentando a favore dell’attendibilità sostanziale del discorso. La visita della regina è attestata. L’esatta formulazione delle sue parole resta discussa.",
+      "fonti": [
+        "tilbury",
+        "discorso",
+        "armada"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nel 1592 l’incisore olandese Crispijn van de Passe rappresentò Elisabetta con lo scettro, il globo e un grande collare a pieghe. Il suo nome figura nell’iscrizione in basso. In alto il motto latino «Posui Deum adiutorem meum» presenta Dio come suo aiuto. Un foglio inciso poteva essere stampato in più esemplari. Questa copia, conservata a Washington, documenta la diffusione del ritratto regio anche grazie al lavoro di artisti dei Paesi Bassi. Il catalogo identifica la sovrana, senza indicare una seduta dal vivo con l’incisore.",
+      "fonti": [
+        "ritratto",
+        "diritti"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Chiamare «età elisabettiana» gli anni del suo regno mette in risalto la durata della monarchia e la fortuna del teatro e delle lettere. Cambiando punto d’osservazione, cambiano i conti del periodo. Le perdite dei raccolti e il costo delle guerre pesarono sulle famiglie, mentre le discussioni dei funzionari in Irlanda mostrano quanto la violenza della conquista fosse parte del governo Tudor. Anche l’immagine di una nazione concorde davanti all’Armada ha una data e degli autori. Il modo in cui la scena di Tilbury fu raccontata nel secolo successivo è già storia della memoria di Elisabetta.",
+      "fonti": [
+        "armada",
+        "irlanda",
+        "tilbury"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto coevo a stampa, 1592",
+    "titolo": "Elisabetta I con lo scettro e il globo",
+    "provenienza": "Crispijn van de Passe I, incisione, 1592. Washington, National Gallery of Art, Rosenwald Collection, inv. 1951.11.4 (Hollstein 711, stato III). Dono di Lessing J. Rosenwald, 1951.",
+    "lettura": "Il nome iscritto sotto la figura identifica la regina. Corona, gioielli, scettro e globo ne rendono visibile la dignità sovrana. La stampa fu realizzata durante il suo regno.",
+    "alt": "Incisione in bianco e nero. Elisabetta guarda a sinistra, con un ampio collare a pieghe, la corona fra i capelli, lo scettro in una mano e il globo nell’altra. Un’iscrizione latina corre sotto il ritratto.",
+    "file": "volto-elisabetta-i-d-inghilterra.webp",
+    "miniatura": "miniatura-elisabetta-i-d-inghilterra.webp",
+    "fonte": "ritratto",
+    "originale": "https://api.nga.gov/iiif/3e4ad0d1-de65-42dd-9e53-085b304673bf/full/full/0/default.jpg",
+    "credito": "Crispijn van de Passe I, Rosenwald Collection, National Gallery of Art, Washington. Riproduzione digitale della National Gallery of Art.",
+    "credito_url": "https://www.nga.gov/artworks/40286-elizabeth-queen-england",
+    "licenza": "Creative Commons Zero (CC0 1.0), National Gallery of Art Open Access",
+    "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifiche": "Foglio completo ridimensionato e convertito in WebP. Miniatura ritagliata sul volto e sulla gorgiera.",
+    "verificata": "2026-12-13"
+  }
+}

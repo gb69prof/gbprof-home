@@ -1,0 +1,225 @@
+{
+  "id": "caterina-de-medici",
+  "varianti": [
+    "Catherine de Médicis"
+  ],
+  "anno_ordinamento": 1519,
+  "ambito": "Monarchia francese, diplomazia, guerre di religione e committenza artistica",
+  "cronologia": "Firenze, 13 aprile 1519 – Blois, 5 gennaio 1589.",
+  "luogo": "Firenze e Roma; Marsiglia, Parigi, la valle della Loira e le province francesi.",
+  "sommario": "Da bambina fu tenuta in ostaggio a Firenze. Divenuta regina madre di Francia, portò il giovane Carlo IX nelle province, trattò con capi cattolici e protestanti e partecipò alle decisioni della corona nei giorni della strage di San Bartolomeo. Le lettere consentono di seguirla al lavoro, fra negoziati, ordini militari e governi cittadini che potevano disobbedire.",
+  "documento": "Una minuta a Blaise de Monluc e il registro del Parlamento di Parigi",
+  "domanda": "Quali due incarichi politici emergono dalla lettera a Monluc? Se avessimo soltanto il registro del Parlamento di Parigi, quali domande sul 24 agosto 1572 rimarrebbero senza risposta?",
+  "revisione": "2026-12-13",
+  "fonti": [
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "Stephan Skalweit, Caterina de’ Medici, regina di Francia, Dizionario Biografico degli Italiani, vol. 22, 1979. Per le vicende familiari, la successione, i viaggi e le negoziazioni. Sui mandanti del primo attentato a Coligny si confronti la ricerca successiva di Arlette Jouanna.",
+      "url": "https://www.treccani.it/enciclopedia/caterina-de-medici-regina-di-francia_%28Dizionario-Biografico%29/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "poissy",
+      "tipo": "Studio",
+      "riferimento": "Musée protestant, Le Colloque de Poissy (1561). Le ragioni della convocazione, i partecipanti, l’eucaristia e le disposizioni del gennaio successivo.",
+      "url": "https://museeprotestant.org/notice/le-colloque-de-poissy-1561/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "wassy",
+      "tipo": "Studio",
+      "riferimento": "Musée protestant, Le massacre de Wassy (1562). Luogo del culto, intervento delle truppe di Guisa e apertura della prima guerra di religione.",
+      "url": "https://museeprotestant.org/notice/le-massacre-de-wassy-1562/",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "minuta",
+      "tipo": "Documentaria",
+      "riferimento": "Catherine de Médicis, A Monsieur de Monluc, Saint-Simon, giugno 1562, in Lettres de Catherine de Médicis, a cura di Hector de La Ferrière, I, Parigi, 1880, p. 339. Inizio della minuta, Bibliothèque nationale, fonds français 15876, f. 169. Il curatore propone il 23 giugno.",
+      "url": "https://fr.wikisource.org/wiki/Page%3AM%C3%A9dicis_-_Lettres%2C_tome_01%2C_1533-1563%2C_1880.djvu/527",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "lettera",
+      "tipo": "Documentaria",
+      "riferimento": "Catherine de Médicis, A Monsieur de Monluc, in Lettres, I, ed. La Ferrière, 1880, p. 340, prima colonna in alto. Conclusione della stessa lettera. La citazione italiana è tradotta dal testo a stampa confrontato con il facsimile.",
+      "url": "https://fr.wikisource.org/wiki/Page%3AM%C3%A9dicis_-_Lettres%2C_tome_01%2C_1533-1563%2C_1880.djvu/528",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "attentato",
+      "tipo": "Studio",
+      "riferimento": "Arlette Jouanna, The Assault on Peace, in The Saint Bartholomew’s Day Massacre: The Mysteries of a Crime of State, trad. Joseph Bergin, Manchester University Press, 2015, pp. 73–94. Discussione delle ipotesi sull’attentato fallito del 22 agosto.",
+      "url": "https://academic.oup.com/manchester-scholarship-online/book/19149/chapter-abstract/177606356",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "violenza",
+      "tipo": "Studio",
+      "riferimento": "Sciences Po, Violence de masse et Résistance, Les massacres au temps des guerres de Religion, 2010. Bilancio delle ricerche sulla decisione regia, sugli attori cittadini e sulla diffusione delle stragi.",
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/fr/document/les-massacres-au-temps-des-guerres-de-religion.html",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "archivi",
+      "tipo": "Documentaria",
+      "riferimento": "Archives nationales, La Saint-Barthélemy : une nuit de violence racontée par les archives. Registro delle udienze del Parlamento di Parigi, X 1a 5039, f. 219v, e nota sulla morte del magistrato Pierre Taverny e del suo scrivano.",
+      "url": "https://www.archives-nationales.culture.gouv.fr/archives-la-loupe/la-saint-barthelemy-une-nuit-de-violence-racontee-par-les-archives",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "nerac",
+      "tipo": "Studio",
+      "riferimento": "Philippe Lauzun, Itinéraire raisonné de Marguerite de Valois en Gascogne d’après ses livres de comptes (1578–1586), 1902, capitolo per l’anno 1579. Ricostruzione delle conferenze di Nérac attraverso conti e carteggi.",
+      "url": "https://fr.wikisource.org/wiki/Itin%C3%A9raire_raisonn%C3%A9_de_Marguerite_de_Valois_en_Gascogne/Ann%C3%A9e_1579",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "giardino",
+      "tipo": "Documentaria",
+      "riferimento": "Musée du Louvre, Du jardin royal au jardin public. La fondazione delle Tuileries da parte di Caterina e le successive trasformazioni del giardino.",
+      "url": "https://www.louvre.fr/decouvrir/le-palais/du-jardin-royal-au-jardin-public",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "Paris Musées, Musée Carnavalet – Histoire de Paris, Portrait de Catherine de Médicis (1519-1589), reine de France, atelier de François Clouet, vers 1565, olio su tavola, inventario P2127. Identificazione, datazione e diritti della prima ripresa fotografica.",
+      "url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-catherine-de-medicis-1519-1589-reine-de-france",
+      "consultata": "2026-12-13"
+    },
+    {
+      "id": "modello",
+      "tipo": "Studio",
+      "riferimento": "The Morgan Library & Museum, François Clouet, Catherine de’ Medici. La scheda del disegno descrive il modello di ritratto della regina vedova e la sua circolazione in dipinti e disegni.",
+      "url": "https://www.themorgan.org/drawings/item/109646",
+      "consultata": "2026-12-13"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Fiorentina per nascita, parente dei pontefici medicei Leone X e Clemente VII, fu regina consorte di Enrico II e madre di tre re di Francia. La reggenza durante la minore età di Carlo IX le diede autorità formale. Quando i figli governarono da adulti, il peso della loro madre dipese anche dall’accesso al consiglio, dal carteggio e dagli incarichi che le affidarono.",
+      "fonti": [
+        "vita"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Caterina nacque a Firenze il 13 aprile 1519, nel palazzo mediceo di via Larga. Suo padre Lorenzo, duca di Urbino, e sua madre Madeleine de La Tour d’Auvergne morirono a poche settimane dalla sua nascita. Per i parenti che se ne presero cura, la bambina era anche un’erede da proteggere. Nel 1527, quando Firenze rovesciò il governo dei Medici, aveva otto anni. La nuova repubblica la trattenne come ostaggio. Passò da Santa Lucia alle Murate, poi di nuovo a Santa Lucia, mentre le autorità fiorentine temevano che i sostenitori della sua famiglia la portassero via. Dopo la capitolazione della città, papa Clemente VII, suo tutore, la richiamò a Roma.\n\nIl 28 ottobre 1533, a Marsiglia, Clemente celebrò il matrimonio della quattordicenne con Enrico d’Orléans, secondogenito di Francesco I di Francia. Il papa e il re avevano negoziato di persona un’alleanza che riguardava gli equilibri di potere in Italia. Fu la morte del fratello maggiore di Enrico, nel 1536, a porre la coppia in linea diretta per il trono. Il primo figlio, Francesco, nacque a Fontainebleau nel gennaio 1544, più di dieci anni dopo le nozze. Caterina ebbe in tutto dieci figli. Nel 1547 divenne regina di Francia e, durante alcune campagne militari di Enrico II, il marito le affidò il governo in sua assenza.\n\nUna ferita ricevuta durante un torneo costò la vita a Enrico II nel luglio 1559. Salì al trono il quindicenne Francesco II. Gli zii di sua moglie Maria Stuart, appartenenti alla famiglia dei Guisa, ebbero allora grande influenza sul governo. Francesco morì nel dicembre 1560. Il trono passava ora a Carlo IX, che aveva dieci anni. Caterina ottenne che Antonio di Borbone, re di Navarra e principe del sangue, rinunciasse alle proprie pretese sulla reggenza. Poteva governare in nome del figlio. Agli Stati generali riuniti a Orléans trovò però l’opposizione alle richieste finanziarie della corona e deputati divisi sulle misure da prendere verso i protestanti francesi, detti ugonotti.\n\nCon il cancelliere Michel de L’Hospital, Caterina tentò di riaprire il confronto tra cattolici e riformati. Al colloquio di Poissy del 1561, davanti alla corte, il teologo riformato Teodoro di Beza espose le ragioni dei suoi correligionari. Sul significato dell’eucaristia le posizioni restarono inconciliabili. La corona cercò allora una soluzione a una questione più concreta: dove potevano pregare i sudditi riformati? L’editto del gennaio 1562 autorizzò il loro culto, a determinate condizioni, fuori delle città. Il primo marzo, a Wassy, gli uomini del duca di Guisa uccisero decine di protestanti riuniti in un granaio. Era l’inizio della prima guerra di religione. A giugno Caterina trattava ancora per la pace mentre inviava denaro e disposizioni militari a un comandante della corona.\n\nDopo la pace di Amboise del 1563, Caterina accompagnò Carlo IX, ormai dichiarato maggiorenne, in un viaggio attraverso il regno che durò dal 1564 al 1566. Portare la corte nelle province significava consentire ai sudditi di vedere il sovrano e ai governanti di misurare sul posto le resistenze alla pacificazione. A Bayonne, nel 1565, Caterina incontrò la figlia Elisabetta, ormai regina di Spagna. La guerra, tuttavia, riprese. Dopo la pace di Saint-Germain del 1570 Caterina sostenne un altro matrimonio che avrebbe dovuto avvicinare le parti. Il 18 agosto 1572 a Parigi sua figlia Margherita di Valois sposò Enrico di Navarra, principe protestante. Per le nozze numerosi nobili ugonotti si trovavano nella capitale, a maggioranza cattolica.\n\nQuattro giorni dopo le nozze, un colpo d’arma da fuoco ferì l’ammiraglio Gaspard de Coligny, fra i maggiori capi ugonotti. L’identità del mandante resta incerta. Coligny sopravvisse a quell’attacco. Fu ucciso nella sua casa all’alba del 24 agosto, dopo che Carlo IX e il suo consiglio avevano deciso di eliminare alcuni capi protestanti. Caterina partecipò alle decisioni della corte. Le testimonianze divergono su chi propose le uccisioni e sulle parole pronunciate in consiglio. A Parigi, cattolici armati presero di mira anche persone estranee al seguito dei principi. Per giorni migliaia di protestanti furono uccisi nella capitale. In altre città del regno seguirono stragi fino all’autunno. La responsabilità della corona nell’uccisione dei capi e le iniziative locali che estesero la violenza ai vicini di casa appartengono entrambe alla storia di San Bartolomeo.\n\nQuando Carlo IX morì nel 1574, Caterina tenne di nuovo la reggenza in attesa di Enrico III, che doveva tornare dalla Polonia, dove era stato eletto re. Anche dopo il suo arrivo continuò a negoziare in prima persona. Nel 1578 percorse il sud della Francia con la figlia Margherita. A Nérac, nel febbraio 1579, discusse con il genero Enrico di Navarra e con i delegati riformati un punto da cui dipendeva la vita delle loro comunità: quali città fortificate avrebbero potuto tenere a garanzia degli accordi? Le concessioni sulle piazzeforti mostrano quanto fosse difficile ottenere il disarmo finché le parti temevano per la propria sicurezza.\n\nNel 1584 la morte del figlio più giovane, Francesco d’Angiò, rese probabile la successione di Enrico di Navarra al trono francese. Enrico III era senza figli. La Lega cattolica si mobilitò contro la prospettiva di un re protestante. Con il trattato di Nemours del 1585, sottoscritto anche da Caterina, la corona accettò di revocare le concessioni sul culto riformato. Nel maggio 1588 il re dovette lasciare Parigi davanti alle barricate dei sostenitori dei Guisa. Caterina rimase in città a trattare. A dicembre, invece, fu Enrico III a ordinare a Blois l’uccisione del duca di Guisa e di suo fratello, il cardinale. Caterina morì nello stesso castello il 5 gennaio 1589, prima dell’assassinio di Enrico III e dell’avvento di suo genero, Enrico IV.",
+      "fonti": [
+        "vita",
+        "poissy",
+        "wassy",
+        "minuta",
+        "lettera",
+        "archivi",
+        "attentato",
+        "violenza",
+        "nerac"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "vita"
+        ],
+        [
+          "vita"
+        ],
+        [
+          "vita"
+        ],
+        [
+          "poissy",
+          "wassy",
+          "minuta",
+          "lettera"
+        ],
+        [
+          "vita",
+          "archivi"
+        ],
+        [
+          "attentato",
+          "violenza",
+          "archivi"
+        ],
+        [
+          "vita",
+          "nerac"
+        ],
+        [
+          "vita"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "In una città francese del Cinquecento, autorizzare un culto poteva voler dire decidere da quale porta passassero centinaia di fedeli e se fosse lecito riunirsi in una casa dentro le mura. A Wassy la collocazione del granaio era uno dei punti in discussione. A Nérac, dopo anni di guerra, persino l’esecuzione di una pace richiese di stabilire chi presidiasse le piazzeforti. Per capire il governo di Caterina occorre seguire questi accordi fino ai luoghi in cui le comunità avrebbero dovuto rispettarli.",
+      "fonti": [
+        "poissy",
+        "wassy",
+        "nerac"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Un registro del Parlamento di Parigi conserva sullo stesso foglio la menzione delle nozze del 18 agosto e quella della seduta solenne tenuta da Carlo IX il 26. Manca un racconto della strage. In un diverso registro, una nota segnala invece che il 24 agosto furono uccisi il magistrato Pierre Taverny e il suo scrivano. Gli scriventi operavano per uffici diversi. Una formalità istituzionale e la scomparsa di due persone lasciarono tracce che oggi si possono accostare.",
+      "fonti": [
+        "archivi"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Sono venuta fin qui per cercare ogni mezzo, per tentare di riportare la pace e la quiete in questo regno» (traduzione redazionale dal francese). Le parole si leggono nella minuta di una lettera a Blaise de Monluc, da Saint-Simon, che l’editore data al 23 giugno 1562. Poco prima Caterina gli aveva ordinato di radunare uomini a piedi e a cavallo e di scegliere quali piazzeforti riconquistare. Il destinatario riceveva nello stesso messaggio istruzioni di guerra e notizie sulle trattative. È la voce politica della mittente, trasmessa da una minuta pubblicata nell’Ottocento. I resoconti delle riunioni segrete del 1572, invece, attribuiscono alla regina discorsi dei quali manca una trascrizione concorde.",
+      "fonti": [
+        "minuta",
+        "lettera",
+        "attentato",
+        "violenza"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Chi volle ferire o uccidere Coligny il 22 agosto? L’ipotesi che Caterina avesse predisposto l’attentato è esposta come un fatto nella biografia di Stephan Skalweit del 1979. Arlette Jouanna, riesaminando gli interessi dei possibili mandanti, considera ancora aperta la questione. Cambiano le prove quando si passa alla decisione successiva di uccidere i capi ugonotti, riconducibile alla corona. Attribuire alla stessa persona anche ogni omicidio dei giorni seguenti cancellerebbe le scelte degli esecutori e la diversa storia delle città.",
+      "fonti": [
+        "vita",
+        "attentato",
+        "violenza",
+        "archivi"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il Musée Carnavalet identifica la donna in abito da lutto come Caterina de’ Medici e attribuisce la tavola alla bottega di François Clouet, intorno al 1565. Il velo scuro, il colletto bianco e il volto di tre quarti componevano un’immagine riconoscibile della regina vedova. Il confronto con il disegno della Morgan Library aiuta a capire come un modello di corte potesse essere ripreso in versioni diverse. Per questa tavola non è documentata una seduta dal vivo.",
+      "fonti": [
+        "ritratto",
+        "modello"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nel 1564 Caterina fece costruire a Parigi il palazzo delle Tuileries con il suo giardino, su terreni occupati un tempo da fabbriche di tegole. Chi attraversa oggi il giardino fra il Louvre e place de la Concorde incontra un luogo voluto da lei, che altri hanno ridisegnato, in particolare André Le Nôtre nel Seicento. Un’altra eredità si legge negli opuscoli polemici come il Discours merveilleux, che fece di Caterina il bersaglio delle accuse contro il governo. Il giardino e il libello rispondono a domande differenti: il primo conserva la traccia di una sua decisione, il secondo documenta il modo in cui gli avversari volevano che fosse ricordata.",
+      "fonti": [
+        "giardino",
+        "vita"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto coevo di bottega",
+    "titolo": "Caterina de’ Medici nel lutto di regina vedova",
+    "provenienza": "Bottega di François Clouet, circa 1565, olio su tavola. Parigi, Musée Carnavalet – Histoire de Paris, inventario P2127, entrato in collezione nel 1978.",
+    "lettura": "L’identificazione della regina è esplicita nel catalogo. La bottega la raffigurò nel costume vedovile adottato dopo la morte di Enrico II nel 1559. La datazione è approssimativa e non è noto quale collaboratore abbia dipinto questa versione.",
+    "alt": "Il viso di Caterina è rivolto di tre quarti verso sinistra. Un velo nero trasparente scende sulla fronte e il colletto bianco spicca sulla veste scura.",
+    "file": "volto-caterina-de-medici.webp",
+    "miniatura": "miniatura-caterina-de-medici.webp",
+    "fonte": "ritratto",
+    "originale": "https://www.parismuseescollections.paris.fr/sites/default/files/styles/pm_diaporama_zoom/public/atoms/images/CAR/lpdp_86028-11.jpg?itok=0UVCGDs3",
+    "credito": "CC0 Paris Musées / Musée Carnavalet – Histoire de Paris, P2127. Prima fotografia del catalogo, LPDP_86028-11.",
+    "licenza": "CC0 1.0, Paris Musées (prima riproduzione)",
+    "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modifiche": "Riproduzione integrale convertita in WebP. Per la miniatura, dettaglio quadrato centrato sul volto.",
+    "verificata": "2026-12-13"
+  }
+}
