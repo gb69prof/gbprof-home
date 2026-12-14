@@ -1,0 +1,66 @@
+{
+  "lotto": "2026-12-14",
+  "verificato_il": "2026-12-14T05:05:03+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "056890bbb4b1b5dc665c07b8ce2d5dfced88a115779a8cbd06808d29fc1319e8",
+    "indice.json": "18e0469917d9a0f1041ba19c05aa4830fa98661781f96c8f2753189e73635196",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-artemisia-gentileschi.webp": "563fa0bbdccd6481c603209ee9182059cf574207303379d65c1bba3255cacfa5",
+    "miniatura-emilie-du-chatelet.webp": "fb8136ab93a82624c56a2f6aad6bb906652da95dbe1e1d87941d2b6d607a3920",
+    "miniatura-glikl-di-hameln.webp": "25c5c0979b62b29c8878557039e35e2c7e7b27cdd352c8f50d00277bff688f5e",
+    "miniatura-ipparchia-di-maronea.webp": "78f7d0580aa5b17fe6aed0c583d98ab9398782be963b50815306cbf98ecc8acf",
+    "miniatura-maria-sibylla-merian.webp": "83d74de46f7ff54584a764bc5b89626499b08c0e5844c56ac39ca68e18d9f960",
+    "miniatura-sor-juana-ines-de-la-cruz.webp": "d22184ffee7abd32881d0b0b03ca12a1ff67f77c80ed9176fb10032a81cebcf9",
+    "percorsi.html": "9787cb4a5abc56b3185226ec983842f81e0cfad0ba043aed017f1efeff093be1",
+    "repertorio.html": "113138abecdd0e876ccfba40d3339178602613926d7f80dd41b5fef4bde27dd9",
+    "schede/artemisia-gentileschi/index.html": "d00ac80848b180cc4df40122276b3d0fff00de4f9716bf3afe5757e303737d0f",
+    "schede/emilie-du-chatelet/index.html": "191bd067ac1a3ece18cd8df0e24faef319910ebc4f33d311dc8fe682aec50b3c",
+    "schede/glikl-di-hameln/index.html": "c812b5efbf0669e7ba2aaae92ebeeb8293aa08879af80d65c9a827314c08ced0",
+    "schede/ipparchia-di-maronea/index.html": "99e8e1c42ec9b0b2e4d9cb7d17671a6446768d28bb359eabc33746c9addf4533",
+    "schede/maria-sibylla-merian/index.html": "1a6a597915d1bd6484aa71d678d19e878b647a73f7717b7c6810c1de54a631f5",
+    "schede/sor-juana-ines-de-la-cruz/index.html": "801eac5eb971c5201a63590a1cace88b9aa8d80c140a24563865ba7c885b96bf",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-artemisia-gentileschi.webp": "7af4b9500d5e454a732045d3eb27dfe34c30a434f0d9758403edd468768c83e9",
+    "volto-emilie-du-chatelet.webp": "ca1d6bc16207e45e0b311b971895da09ce0dfd4d391a6215413e7ce60bbab642",
+    "volto-glikl-di-hameln.webp": "334d2c8a04ed276636d7d63028d011bffd9758c3ccdc77a6d46b4dc0dcdac9bf",
+    "volto-ipparchia-di-maronea.webp": "e871445b6eb6468cc58ff2aedc5cd44f719a4964df5d7f6bdf775966cc8418fa",
+    "volto-maria-sibylla-merian.webp": "b4727065daa59f83ddf8728e5281edfc075472e343779a2f6b40fee533753728",
+    "volto-sor-juana-ines-de-la-cruz.webp": "4420f1384325de469f7b03ab53af08b9b37e5204b213bab1dd400e872883e955"
+  },
+  "commit": "e5a5a32a071fdee6e8b004195ff85b836f8f8559",
+  "commit_collaudato": "1c4013184baeeefe817a633c2274733a9a2b08b2",
+  "esito": "Deploy riuscito, verificate cinque nuove schede e una revisione, con pagine, miniature e immagini.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/49209564848",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/49209663357",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/21",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/artemisia-gentileschi/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/sor-juana-ines-de-la-cruz/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/glikl-di-hameln/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/maria-sibylla-merian/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/emilie-du-chatelet/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/ipparchia-di-maronea/",
+      "paragrafi_verificati": 7
+    }
+  ]
+}
