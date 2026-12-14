@@ -1,0 +1,84 @@
+{
+  "data": "2026-12-14",
+  "nuove": [
+    "artemisia-gentileschi",
+    "sor-juana-ines-de-la-cruz",
+    "glikl-di-hameln",
+    "maria-sibylla-merian",
+    "emilie-du-chatelet"
+  ],
+  "revisioni": [
+    "ipparchia-di-maronea"
+  ],
+  "attivita": [
+    "Artemisia Gentileschi — Le due Susanne del 1610 e del 1652, gli atti del processo Tassi e le lettere napoletane ad Antonio Ruffo.",
+    "Sor Juana Inés de la Cruz — La Respuesta a Sor Filotea del 1º marzo 1691, il passo sulle «filosofías de cocina».",
+    "Glikl di Hameln — Le Zikhronot, memorie in sette libri, nella copia familiare conservata a Francoforte (Ms. hebr. oct. 2).",
+    "Maria Sibylla Merian — Il gelso del libro sui bruchi e la tavola XLV della Metamorphosis.",
+    "Émilie du Châtelet — La prefazione delle Institutions de physique del 1740 e il commento ai Principia nell’edizione postuma del 1759.",
+    "Revisione di Ipparchia di Maronea: la scena del banchetto è stata confrontata con le Baccanti di Euripide, vv. 1233–1241. Spiegata la trasformazione della battuta di Agave nella domanda di Teodoro. Rimane aperta la ricerca dell’inventario individuale del frammento della Farnesina."
+  ],
+  "errori": [
+    "Risposta del controllo HTTP automatico: HTTP Error 403: Forbidden. Riferimenti: artemisia-gentileschi/cohen, artemisia-gentileschi/musacchio, sor-juana-ines-de-la-cruz/battesimo, sor-juana-ines-de-la-cruz/inundacion, maria-sibylla-merian/commento.",
+    "Risposta del controllo HTTP automatico: risposta vuota. Riferimenti: artemisia-gentileschi/gasparotto.",
+    "Risposta del controllo HTTP automatico: HTTP Error 503: Service Unavailable. Riferimenti: sor-juana-ines-de-la-cruz/carteggio, glikl-di-hameln/ritratto.",
+    "Risposta del controllo HTTP automatico: The read operation timed out. Riferimenti: sor-juana-ines-de-la-cruz/atti."
+  ],
+  "verifiche": [
+    "Confrontati repertorio, rami, PR e ricevuta precedente. Verificate le 24 risorse del lotto del 13 dicembre e la corrispondenza dell’indice pubblico con main. Nessuna pubblicazione già avviata per il 14 dicembre.",
+    "Controllati i richiami dei 36 paragrafi delle cinque nuove biografie, i sette paragrafi di Ipparchia, le didascalie, le licenze e la decodifica delle immagini e miniature. Eseguiti i test di ripresa e di navigazione a 390, 768 e 1440 pixel, compreso l’accesso senza JavaScript.",
+    "Controllati gli indirizzi delle 64 fonti bibliografiche delle cinque nuove schede."
+  ],
+  "da_fare": [
+    "Prossime figure: Caterina II di Russia, Micaela Bastidas, Olympe de Gouges, Mary Wollstonecraft, Wang Zhenyi.",
+    "Riesaminata Ipparchia di Maronea il 14 dicembre. Prossimo riesame entro il 21 dicembre. Restano aperte le verifiche iconografiche e bibliografiche registrate nei lotti precedenti.",
+    "Ricontrollare nel riesame periodico l’accessibilità degli indirizzi esterni riportati tra gli errori."
+  ],
+  "iconografie": [
+    {
+      "id": "artemisia-gentileschi",
+      "tipo": "Ritratto coevo da un autoritratto · circa 1627–1628",
+      "opera": "Artemisia Gentileschi nell’incisione di Jérôme David",
+      "provenienza": "Jérôme David, da Artemisia Gentileschi, incisione su carta, 141 × 81 mm. Amsterdam, Rijksmuseum, Rijksprentenkabinet, inv. RP-P-OB-63.787. Datazione specialistica 1627–1628 circa; il catalogo registra l’intervallo 1615–1670.",
+      "originale": "https://iiif.micr.io/HDDsn/full/max/0/default.webp",
+      "licenza": "Pubblico dominio, Public Domain Mark 1.0, come indicato dal Rijksmuseum",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "sor-juana-ines-de-la-cruz",
+      "tipo": "Raffigurazione editoriale coeva, posa dal vivo non attestata",
+      "opera": "Sor Juana sul frontespizio inciso del Segundo volumen",
+      "provenienza": "Siviglia, Tomás López de Haro, 1692. Disegno di Lucas de Valdés inciso da Gregorio Fosman y Medina. Rare Book Division, The New York Public Library, segnatura *KB 1692 (Juana Inés de la Cruz), immagine 58255585.",
+      "originale": "https://digitalcollections.nypl.org/items/d5b508d0-f7a1-0138-012b-0242ac110003",
+      "licenza": "Pubblico dominio. Digitalizzazione NYPL contrassegnata «Free to use without restriction».",
+      "diritti": "https://old-digitalcollections.nypl.org/items/d5b508d0-f7a1-0138-012b-0242ac110003"
+    },
+    {
+      "id": "glikl-di-hameln",
+      "tipo": "Documento visivo indiretto",
+      "opera": "Una pagina delle memorie di Glikl nella copia di famiglia",
+      "provenienza": "Zikhronot, Baiersdorf, XVIII secolo, foglio 2r. Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. hebr. oct. 2, già collezione Abraham Merzbacher. Riproduzione digitale della biblioteca, 2011.",
+      "originale": "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/1557454/full/1400,/0/default.jpg",
+      "licenza": "Pubblico dominio, Public Domain Mark 1.0, indicato dalla biblioteca nel record METS del manoscritto.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "maria-sibylla-merian",
+      "tipo": "Ritratto coevo, autore di attribuzione incerta",
+      "opera": "Maria Sibylla Merian a trentadue anni",
+      "provenienza": "1679, olio su tela, attribuito con riserva a Jacob Marrel. Kunstmuseum Basel, inv. 436. Dono di Louise Bachofen-Burckhardt.",
+      "originale": "https://exhibits.library.dartmouth.edu/s/merian/item/4779",
+      "licenza": "Pubblico dominio, come dichiarato dalla Dartmouth Library per questa riproduzione",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "emilie-du-chatelet",
+      "tipo": "Ritratto coevo a stampa, 1742",
+      "opera": "La marchesa du Châtelet in una stampa di Lipsia",
+      "provenienza": "Johann Martin Bernigeroth, Lipsia, 1742. Incisione su carta, impronta della lastra 155 × 95 mm. Amsterdam, Rijksmuseum, RP-P-1910-6503, acquistata nel 1905.",
+      "originale": "https://iiif.micr.io/NOIie/full/1200,/0/default.jpg",
+      "licenza": "Pubblico dominio, Public Domain Mark 1.0 del Rijksmuseum",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ]
+}

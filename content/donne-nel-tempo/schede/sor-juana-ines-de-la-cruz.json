@@ -1,0 +1,256 @@
+{
+  "id": "sor-juana-ines-de-la-cruz",
+  "varianti": [
+    "Juana Ramírez de Asuaje",
+    "Juana Inés de Asbaje",
+    "Juana Inés de la Cruz"
+  ],
+  "anno_ordinamento": 1648,
+  "ambito": "Poesia, teatro, teologia e cultura scritta della Nuova Spagna",
+  "cronologia": "1648, anno di nascita più probabile – 17 aprile 1695",
+  "luogo": "San Miguel Nepantla, Panoaya e Città del Messico, vicereame della Nuova Spagna",
+  "sommario": "Da bambina chiese di poter frequentare l’università. Dal convento di San Jerónimo scrisse per le feste di Città del Messico, per il teatro e per lettrici e lettori al di là dell’Atlantico. Quando un vescovo le suggerì che cosa studiare, rispose spiegando che persino in cucina c’erano domande alle quali Aristotele non aveva pensato.",
+  "documento": "La Respuesta a Sor Filotea del 1º marzo 1691, il passo sulle «filosofías de cocina»",
+  "domanda": "Quali due modi di preparare l’uovo mette a confronto Sor Juana? Come usa quell’osservazione per cambiare il significato dell’espressione «filosofías de cocina» davanti al suo interlocutore?",
+  "revisione": "2026-12-14",
+  "fonti": [
+    {
+      "id": "battesimo",
+      "tipo": "Documentaria",
+      "riferimento": "Parrocchia di Chimalhuacán Chalco, Libro de bautismos 3, c. 16v, 2 dicembre 1648. Facsimile, trascrizione e confronto con gli atti delle sorelle in Guillermo Schmidhuber de la Mora, «La Fe de bautismo de “Inés hija de la iglesia” de Sor Juana», Biblioteca Virtual Miguel de Cervantes.",
+      "url": "https://www.cervantesvirtual.com/obra-visor/la-fe-de-bautismo-de-ines-hija-de-la-iglesia-de-sor-juana-774883/html/7661e678-bc4d-467d-ab62-6756ac7edbb0_2.html",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "cronologia",
+      "tipo": "Studio",
+      "riferimento": "Guillermo Schmidhuber e Olga Martha Peña Doria, «Cronograma de Juana Inés de Asuaje / Sor Juana Inés de la Cruz», eHumanista 49, pp. 324 sgg. Cronologia basata su atti familiari, conventuali e letterari.",
+      "url": "https://ehumanista.ucsb.edu/sites/default/files/sitefiles/ehumanista/volume49/ehum49.sch.pdf",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "risposta",
+      "tipo": "Letteraria",
+      "riferimento": "Sor Juana Inés de la Cruz, Respuesta a Sor Filotea, 1º marzo 1691. Trascrizione spagnola dei passi sulla formazione, la vita conventuale e le osservazioni in cucina, University of Pennsylvania.",
+      "url": "https://ccat.sas.upenn.edu/romance/spanish/219/07colonial/sorjuanarespuesta.html",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "carteggio",
+      "tipo": "Letteraria",
+      "riferimento": "Sor Juana Inés de la Cruz e Manuel Fernández de Santa Cruz, documenti del confronto e Respuesta, in Sor Juana ante la muerte, appendici documentarie, Instituto de Investigaciones Históricas, UNAM.",
+      "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/775/775_06b_anexos1_9.pdf",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "calleja",
+      "tipo": "Letteraria",
+      "riferimento": "Diego Calleja, «Aprobación», in Fama y obras pósthumas, Madrid, 1700. Trascrizione del testo dell’esemplare della Biblioteca Nacional de España, R/23486, Universidad de Córdoba, progetto SILEM.",
+      "url": "https://www.uco.es/ucopress/silem/buscador/visualizar-titulo.php?filtro=BIO0373.PAR0389.1700.SOR.JUANA",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "letteratura",
+      "tipo": "Studio",
+      "riferimento": "Fundación para las Letras Mexicanas, Enciclopedia de la Literatura en México, «Sor Juana Inés de la Cruz». Formazione, opere teatrali e poetiche, dediche e controversie.",
+      "url": "https://www.elem.mx/autor/datos/1161Cruz",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "atti",
+      "tipo": "Documentaria",
+      "riferimento": "Documenti notarili su Juana Ramírez de Asuaje, fra cui il testamento da novizia e la vendita a Josefa, 6 giugno 1684. Resoconto degli atti in Biblioteca Jurídica Virtual, UNAM.",
+      "url": "https://revistas-colaboracion.juridicas.unam.mx/index.php/derecho-notarial/article/download/6431/5750#page=18",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "inundacion",
+      "tipo": "Letteraria",
+      "riferimento": "Sor Juana Inés de la Cruz, Inundación castálida, Madrid, Juan García Infanzón, 1689. Esemplare della Biblioteca Histórica de la Universidad Complutense, Biblioteca Virtual Miguel de Cervantes.",
+      "url": "https://www.cervantesvirtual.com/obra/inundacion-castalida/",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "stampa",
+      "tipo": "Documentaria",
+      "riferimento": "Sor Juana Inés de la Cruz, Segundo volumen de las obras, Siviglia, Tomás López de Haro, 1692. Esemplare della Rare Book Division, The New York Public Library, segnatura *KB 1692, frontespizio e p. 1, image ID 58255585. Scheda, autori dell’incisione e condizioni della riproduzione.",
+      "url": "https://digitalcollections.nypl.org/items/d5b508d0-f7a1-0138-012b-0242ac110003",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "tavola",
+      "tipo": "Documentaria",
+      "riferimento": "Rare Book Division, The New York Public Library, image ID 58255585. Riproduzione digitale a colori del frontespizio inciso e della pagina affrontata del Segundo volumen (1692).",
+      "url": "https://iiif.nypl.org/iiif/3/58255585/full/!2000,2000/0/default.jpg",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "sogno",
+      "tipo": "Studio",
+      "riferimento": "Women, Culture, and Politics in Latin America, University of California Press. Analisi del Primero sueño, dei modi della conoscenza e dell’indicazione di genere nel verso finale.",
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/women-culture-and-politics-in-latin-america.html",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "lombeyda",
+      "tipo": "Documentaria",
+      "riferimento": "Testamento di José de Lombeyda, Città del Messico, 15 luglio 1695, clausola 20. Riproduzione e discussione in Alejandro Soriano Vallès, «José de Lombeyda, vendedor de los libros de Sor Juana», Instituto de Investigaciones Estéticas, UNAM.",
+      "url": "https://www.revistaimagenes.esteticas.unam.mx/jose-de-Lombeyda",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "biblioteca",
+      "tipo": "Studio",
+      "riferimento": "Yadira Munguía, «A la conquista del mundo por una biblioteca, la biblioteca como generadora del mundo», in La biblioteca en un libro, pp. 121–125. Limiti documentari nella ricostruzione della vendita della biblioteca.",
+      "url": "https://simehbucket.s3.amazonaws.com/miscfiles/2024-978-607-581-353-0_xvsshpam.pdf#page=123",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "postume",
+      "tipo": "Documentaria",
+      "riferimento": "Fama y obras póstumas, edizione di Juan Ignacio de Castorena y Ursúa, Madrid, Manuel Ruiz de Murga, 1700. Catalogazione del volume, Instituto de Investigaciones Bibliográficas, UNAM.",
+      "url": "https://sibila.iib.unam.mx/index.php/Detail/Object/Show/object_id/1958",
+      "consultata": "2026-12-14"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Juana Ramírez de Asuaje è una forma del nome attestata nei documenti prima della professione. Nei libri usciti durante la sua vita compare il nome religioso Sor Juana Inés de la Cruz. Fu poeta, drammaturga e autrice di prosa teologica nella Nuova Spagna del Seicento. Redasse anche registri conventuali.",
+      "fonti": [
+        "cronologia",
+        "stampa",
+        "inundacion"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Da bambina Juana Inés domandò a sua madre di mandarla a Città del Messico vestita da ragazzo. Aveva sentito parlare di scuole e di un’università dove si insegnavano le scienze. La madre non acconsentì e Juana cercò i libri nella casa del nonno. L’episodio ci arriva dalla Respuesta, scritta quando era già una religiosa conosciuta sulle due sponde dell’Atlantico. I registri aiutano a situarlo. Juana nacque a San Miguel Nepantla, nel vicereame della Nuova Spagna, e trascorse parte dell’infanzia nella proprietà materna di Panoaya. Il 2 dicembre 1648 nella parrocchia di Chimalhuacán fu battezzata una bambina indicata soltanto come Inés. I nomi dei padrini, imparentati con la madre Isabel Ramírez, e gli atti battesimali delle sorelle sostengono l’identificazione con la futura scrittrice. Il 1651, tramandato dal primo biografo Diego Calleja, è oggi meno plausibile.\n\nDalla campagna passò in città, presso parenti. Negli anni Sessanta fu ammessa alla corte vicereale dei marchesi di Mancera, sotto la protezione di Leonor Carreto. Calleja narra che il viceré convocò degli studiosi per sottoporle domande di discipline diverse. Conosciamo il racconto dell’ammirazione suscitata dalla ragazza, senza disporre di un verbale delle domande e delle risposte. Nel 1667 entrò fra le carmelitane scalze e dopo pochi mesi ne uscì, per ragioni che i biografi collegano alla salute. Nel febbraio del 1669 professò i voti nel convento geronimita di Santa Paula, detto San Jerónimo, a Città del Messico. Spiegò più tardi che il matrimonio le ripugnava e che, pur prevedendo quanto gli obblighi della vita comune avrebbero interrotto la lettura, il convento le sembrava la condizione in cui avrebbe potuto custodirla meglio.\n\nLa sua cella divenne un luogo dove leggere, scrivere e conservare strumenti. I registri del monastero fanno conoscere un’altra occupazione della stessa mano. Juana teneva conti e trascriveva atti relativi alla professione delle nuove religiose e alla vita della casa. Anche la disponibilità di tempo aveva una storia sociale. Nel 1684 Sor Juana vendette alla sorella Josefa per duecentocinquanta pesos Juana de San José, una donna ridotta in schiavitù che sua madre le aveva ceduto anni prima. L’atto notarile permette di nominare quella donna accanto alla religiosa di cui conosciamo così tanti scritti. Conserva il prezzo e la volontà di chi vendeva. Non conserva le parole di Juana de San José né il suo giudizio sul passaggio da una casa all’altra.\n\nScriveva per occasioni in cui una città intera poteva ascoltarne i versi. I villancicos erano componimenti da cantare nelle grandi feste liturgiche. Per l’arrivo del nuovo viceré Tomás Antonio de la Cerda, nel 1680, il capitolo della cattedrale le affidò il programma di un arco trionfale. Nel Neptuno alegórico accostò il nuovo governante a Nettuno e spiegò come leggere immagini e iscrizioni dell’apparato. L’incontro con la viceregina María Luisa Manrique de Lara, contessa di Paredes, aprì un’amicizia importante anche per la circolazione dei testi. Sor Juana le indirizzò poesie di affetto e di lode. Quando María Luisa tornò in Spagna, nel 1688, portò con sé dei manoscritti e contribuì a farli stampare. L’anno seguente usciva a Madrid Inundación castálida. Chi aveva composto versi per una voce o una festa particolare poteva ora essere letta da chi non era mai stato in Messico.\n\nLe commissioni le permettevano di cambiare genere e pubblico. Los empeños de una casa, rappresentata nel 1683, è una commedia di desideri incrociati, incontri mancati e travestimenti. El divino Narciso è invece un dramma destinato a esprimere il significato cristiano dell’eucaristia attraverso un personaggio del mito antico. Nel Primero sueño seguì una domanda sua. Fin dove può arrivare una mente che cerchi di comprendere il mondo mentre il corpo riposa? Il lungo poema accompagna il tentativo di cogliere le cose tutte insieme e poi di conoscerle gradualmente, una per una. L’alba sorprende la ricerca ancora incompiuta. Soltanto nelle ultime parole la voce che si ridesta si dà una forma femminile. Il poema, insieme alle opere teatrali e alla critica di un sermone, apparve nel secondo volume delle sue opere, stampato a Siviglia nel 1692.\n\nProprio quel sermone l’aveva portata al centro di una controversia. Si trattava di un testo del gesuita portoghese António Vieira sul più grande segno dell’amore dato da Cristo agli uomini. Juana ne passò in rassegna ragioni e richiami ai Padri della Chiesa, rivendicando la possibilità di dissentire da un predicatore illustre. Nel 1690 il vescovo di Puebla Manuel Fernández de Santa Cruz fece stampare il testo col titolo Carta atenagórica e vi premise una lettera firmata «Sor Filotea». Sotto quel nome femminile lodava la sua intelligenza e la invitava a indirizzare più decisamente l’erudizione verso le cose sacre. Il primo marzo 1691 Juana datò la propria risposta. Vi raccontava come avesse imparato a leggere seguendo una sorella, ma anche come, in cucina, continuasse a confrontare gli effetti del calore e delle sostanze sulle uova. A chi la invitava a scegliere meglio gli studi mostrava da quali esperienze nascesse una domanda.\n\nGli ultimi anni si collocano fra crisi alimentari, tensioni cittadine e un rinnovato impegno penitenziale. Nel 1694 Sor Juana lasciò atti di devozione e di riaffermazione dei voti. A questi gesti è stata legata la storia della rinuncia alla sua biblioteca. Esiste una prova indipendente della cessione di libri. Nel testamento del 15 luglio 1695 il sacerdote José de Lombeyda diede conto di volumi ricevuti per essere venduti e del denaro destinato, tramite l’arcivescovo, ai poveri. La clausola non elenca tutti i titoli che Juana aveva posseduto e non riferisce che cosa pensasse del distacco. Prima che il testamento fosse redatto un’epidemia aveva colpito San Jerónimo. Secondo i primi racconti Juana assistette le consorelle malate, si ammalò a sua volta e morì a Città del Messico il 17 aprile 1695.",
+      "fonti": [
+        "risposta",
+        "battesimo",
+        "cronologia",
+        "calleja",
+        "letteratura",
+        "atti",
+        "inundacion",
+        "sogno",
+        "stampa",
+        "carteggio",
+        "lombeyda",
+        "biblioteca"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "risposta",
+          "battesimo",
+          "cronologia",
+          "calleja"
+        ],
+        [
+          "risposta",
+          "cronologia",
+          "calleja",
+          "letteratura"
+        ],
+        [
+          "cronologia",
+          "atti",
+          "letteratura"
+        ],
+        [
+          "cronologia",
+          "letteratura",
+          "inundacion"
+        ],
+        [
+          "letteratura",
+          "sogno",
+          "stampa"
+        ],
+        [
+          "carteggio",
+          "risposta",
+          "letteratura"
+        ],
+        [
+          "cronologia",
+          "lombeyda",
+          "biblioteca",
+          "calleja"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Il vicereame della Nuova Spagna apparteneva alla monarchia spagnola. La cattedrale e il palazzo vicereale commissionavano spettacoli, archi e testi per cerimonie pubbliche. In un convento cittadino arrivavano richieste provenienti da entrambi gli ambienti. Per far arrivare una raccolta a Madrid o a Siviglia servivano persone che trasportassero i manoscritti, cercassero uno stampatore e ne curassero la presentazione a un nuovo pubblico.",
+      "fonti": [
+        "letteratura",
+        "inundacion",
+        "cronologia"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La Respuesta è una testimonianza dell’autrice sul proprio percorso e, insieme, una lettera costruita per persuadere il destinatario. Gli atti di battesimo, di professione e di vendita permettono controlli di natura diversa. Il gesuita Diego Calleja offrì un racconto della sua vita nell’approvazione al libro postumo del 1700. Era in corrispondenza con Sor Juana e ricevette informazioni da chi l’aveva conosciuta. Per l’infanzia riferisce episodi appresi da altri.",
+      "fonti": [
+        "risposta",
+        "cronologia",
+        "battesimo",
+        "calleja",
+        "postume"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Si Aristóteles hubiera guisado, mucho más hubiera escrito». «Se Aristotele avesse cucinato, avrebbe scritto molto di più» (traduzione redazionale dallo spagnolo della Respuesta). Poco prima Sor Juana descrive come lo stesso uovo si comporti diversamente nel grasso e nello sciroppo. La battuta cambia l’oggetto della domanda. Una volta riconosciuto che in cucina si osservano fenomeni degni d’indagine, si può chiedere quali conoscenze siano sfuggite al filosofo. La lettera è datata 1691 e fu stampata nel volume postumo del 1700.",
+      "fonti": [
+        "risposta",
+        "carteggio",
+        "postume"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Le interpretazioni dell’ultima fase oscillano fra letture che insistono sulle pressioni del clero e altre che sottolineano la devozione e le scelte della religiosa. Il testamento di Lombeyda riguarda una transazione e i suoi destinatari. Come ha osservato Yadira Munguía, mancano l’elenco dei titoli ceduti e una testimonianza personale che ne chiarisca tutte le ragioni. La quantità di libri rimasta nella cella e le motivazioni della cessione richiedono quindi prove distinte.",
+      "fonti": [
+        "lombeyda",
+        "biblioteca"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "L’incisione precede il testo nel Segundo volumen del 1692, pubblicato quando Sor Juana viveva ancora a Città del Messico. L’iscrizione che circonda il busto ne indica l’identità. Sopra l’ovale una figura suona una lunga tromba, sotto compare un elogio latino. Il foglio presenta una scrittrice già celebre ai lettori spagnoli. Mancano prove che Lucas de Valdés o Gregorio Fosman y Medina l’abbiano ritratta dal vivo.",
+      "fonti": [
+        "stampa",
+        "tavola"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nel 1700 Juan Ignacio de Castorena y Ursúa pubblicò a Madrid Fama y obras póstumas. La disposizione del volume accostava alla scrittura della religiosa gli elogi degli ammiratori e la biografia di Calleja. In quell’occasione i lettori della Respuesta poterono sentire la sua versione della controversia a distanza di nove anni dalla lettera. Oggi il confronto con le carte notarili e conventuali permette di leggere anche quanto quell’immagine celebrativa lasciava ai margini.",
+      "fonti": [
+        "postume",
+        "calleja",
+        "cronologia"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione editoriale coeva, posa dal vivo non attestata",
+    "titolo": "Sor Juana sul frontespizio inciso del Segundo volumen",
+    "provenienza": "Siviglia, Tomás López de Haro, 1692. Disegno di Lucas de Valdés inciso da Gregorio Fosman y Medina. Rare Book Division, The New York Public Library, segnatura *KB 1692 (Juana Inés de la Cruz), immagine 58255585.",
+    "lettura": "L’iscrizione identifica Sor Juana, raffigurata in abito geronimita al centro dell’ovale. La stampa fu realizzata in Spagna durante la vita dell’autrice. La presenza delle figure allegoriche spiega come si volle presentarne la fama al pubblico del libro.",
+    "alt": "Nell’ovale centrale appare Sor Juana, di fronte, con il velo scuro e un medaglione sul petto. Figure allegoriche e iscrizioni incorniciano il ritratto inciso.",
+    "file": "volto-sor-juana-ines-de-la-cruz.webp",
+    "miniatura": "miniatura-sor-juana-ines-de-la-cruz.webp",
+    "fonte": "stampa",
+    "originale": "https://digitalcollections.nypl.org/items/d5b508d0-f7a1-0138-012b-0242ac110003",
+    "credito": "Lucas de Valdés, disegno, Gregorio Fosman y Medina, incisione, 1692. From The New York Public Library, Rare Book Division, Digital Collections, image ID 58255585.",
+    "credito_url": "https://digitalcollections.nypl.org/items/d5b508d0-f7a1-0138-012b-0242ac110003",
+    "licenza": "Pubblico dominio. Digitalizzazione NYPL contrassegnata «Free to use without restriction».",
+    "licenza_url": "https://old-digitalcollections.nypl.org/items/d5b508d0-f7a1-0138-012b-0242ac110003",
+    "modifiche": "Ritaglio della pagina incisa dalla scansione del libro aperto, ridimensionamento e conversione in WebP. Miniatura quadrata ritagliata sul busto nell’ovale.",
+    "verificata": "2026-12-14"
+  }
+}

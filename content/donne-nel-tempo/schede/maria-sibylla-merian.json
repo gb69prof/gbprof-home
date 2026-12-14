@@ -1,0 +1,240 @@
+{
+  "id": "maria-sibylla-merian",
+  "varianti": [
+    "Maria Sibylla Graff",
+    "Maria Sibylla Gräffinn"
+  ],
+  "anno_ordinamento": 1647,
+  "ambito": "Storia naturale, illustrazione, editoria e saperi coloniali",
+  "cronologia": "Francoforte sul Meno, 2 aprile 1647 – Amsterdam, 13 gennaio 1717.",
+  "luogo": "Francoforte sul Meno, Norimberga, Frisia, Amsterdam e Suriname.",
+  "sommario": "Merian allevava bruchi per scoprire quale insetto ne sarebbe uscito e di quali foglie avesse bisogno per vivere. Portò questo modo di osservare da una bottega di Norimberga alle piantagioni del Suriname. Nelle sue tavole restano le tracce del lavoro delle figlie e delle conoscenze di donne e uomini le cui identità sono andate perdute.",
+  "documento": "Il gelso del libro sui bruchi e la tavola XLV della Metamorphosis",
+  "domanda": "Nella tavola XLV, che cosa Merian può datare al giorno esatto? Da chi provengono invece le informazioni sulla vita in schiavitù e quali parole ci permettono di riconoscerlo?",
+  "revisione": "2026-12-14",
+  "fonti": [
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "Lucas Wüthrich, Maria Sibylla Merian, Dizionario storico della Svizzera, 30 ottobre 2008, trad. Roberto Zaugg. Date, famiglia, lezioni a Norimberga e successione delle opere.",
+      "url": "https://hls-dhs-dss.ch/it/articles/019097/2008-10-30/",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "londra",
+      "tipo": "Studio",
+      "riferimento": "Kerry Lotzof, Maria Sibylla Merian: Metamorphosis unmasked by art and science, Natural History Museum, Londra. Bottega, famiglia, viaggi e circolazione degli acquerelli. Identifica il ritratto di Basilea e segnala l’incertezza dell’attribuzione.",
+      "url": "https://www.nhm.ac.uk/discover/maria-sibylla-merian-metamorphosis-art-and-science.html",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "bruchi",
+      "tipo": "Documentaria",
+      "riferimento": "Maria Sibylla Gräffinn, Der Raupen wunderbare Verwandelung, und sonderbare Blumen-nahrung, primo libro, Norimberga, 1679. Esemplare digitalizzato, Universitätsbibliothek Johann Christian Senckenberg, Francoforte.",
+      "url": "https://sammlungen.ub.uni-frankfurt.de/varia/content/titleinfo/4655656",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "commento",
+      "tipo": "Studio",
+      "riferimento": "Kay Etheridge, The Flowering of Ecology, Brill, Parte II, Maria Sibylla Merian’s Caterpillar Book, prefazione dell’autrice e commento alle pp. 141–147, tavola I e commento successivo. Traduzione inglese dei testi di Merian di Michael Ritterson.",
+      "url": "https://brill.com/display/book/9789004284807/BP000017.pdf#page=13",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "prefazione",
+      "tipo": "Documentaria",
+      "riferimento": "Maria Sibylla Merian, Aan den Leezer, in Metamorphosis insectorum Surinamensium, Amsterdam, 1705, pp. III–IV. Prefazione in neerlandese nell’edizione digitale della Digitale Bibliotheek voor de Nederlandse Letteren.",
+      "url": "https://www.dbnl.org/tekst/meri002meta01_01/meri002meta01_01_0001.php",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "fiore",
+      "tipo": "Documentaria",
+      "riferimento": "Maria Sibylla Merian, De XLV. afbeelding, in Metamorphosis insectorum Surinamensium, Amsterdam, 1705, tavola XLV e testo a p. 45. Trascrizione del neerlandese e riproduzione, DBNL.",
+      "url": "https://www.dbnl.org/tekst/meri002meta01_01/meri002meta01_01_0046.php",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "utrecht",
+      "tipo": "Documentaria",
+      "riferimento": "Loes Kuiper-Brussen, Metamorphosis by Merian, Utrecht University Library, Special Collections, MAG: AB 352 (Rariora). Prima edizione, incisioni, controprove, collaboratori e identificazioni problematiche. Con collegamento all’esemplare integrale.",
+      "url": "https://www.uu.nl/en/special-collections/the-treasury/early-and-rare-prints/metamorphosis-by-merian",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "mercato",
+      "tipo": "Studio",
+      "riferimento": "Hans Mulder, Nieuw licht op de publicaties van Maria Sibylla Merian, De Boekenwereld, 31, 2015. Annunci sui giornali del 1703 e 1712, corrispondenza, testimonianza di Dorothea e cronologia delle edizioni.",
+      "url": "https://www.dbnl.org/tekst/_boe022201501_01/_boe022201501_01_0043.php",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "colonia",
+      "tipo": "Studio",
+      "riferimento": "Centraal Museum Utrecht, Out of the Shadow of Maria Sibylla Merian. Si confrontino le sezioni sul passo del fiore di pavone, sulla donna indigena nella lista di bordo e sull’interpretazione dell’artista Patricia Kaersenhout.",
+      "url": "https://www.centraalmuseum.nl/en/articles/out-of-the-shadow-of-maria-sibylla-merian",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "amsterdam",
+      "tipo": "Studio",
+      "riferimento": "Rijksmuseum, Amsterdam, Maria Sibylla Merian’s insects of Suriname. Reti di conoscenza in Frisia, Amsterdam e Suriname, edizione in latino e neerlandese e lavoro delle persone ridotte in schiavitù.",
+      "url": "https://www.rijksmuseum.nl/en/story/maria-sibylla-merian-en",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "Dartmouth Library, Visionaria Botanica, Bildnis der Maria Sibylla Merian, scheda 01/102, con collegamento alla raccolta del Kunstmuseum Basel (inv. 436). Riproduzione digitale dichiarata di pubblico dominio. Nei metadati IPTC del file originale il credito fotografico è Kunstmuseum Basel, Martin P. Bühler.",
+      "url": "https://exhibits.library.dartmouth.edu/s/merian/item/4779",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "inventario",
+      "tipo": "Documentaria",
+      "riferimento": "Katalog der Oeffentlichen Kunstsammlung in Basel, p. 98, n. 436. Trascrizione dell’iscrizione sul verso del dipinto, età e data. Provenienza dal dono Bachofen-Burckhardt.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Katalog_der_Oeffentlichen_Kunstsammlung_in_Basel_%28IA_katalogderoeffen00offe%29.pdf#page=114",
+      "consultata": "2026-12-14"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Naturalista, pittrice, incisora ed editrice, crebbe in una famiglia di professionisti del libro. Nell’edizione tedesca del 1679 si presenta come Maria Sibylla Gräffinn, forma del cognome coniugale Graff. La dedica dell’opera sul Suriname del 1705 reca il nome Maria Sibylla Merian. Il lavoro è distinto da quello delle figlie Johanna Helena e Dorothea Maria Graff, anch’esse artiste.",
+      "fonti": [
+        "vita",
+        "bruchi",
+        "prefazione",
+        "utrecht"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Sulla prima tavola del suo libro sui bruchi, Maria Sibylla Merian dipinse un baco da seta su una foglia di gelso bianco. Il corpo aveva cominciato a ingiallire. Il testo spiegava che presto l’animale avrebbe mosso la testa da una parte all’altra e filato il bozzolo. Merian conosceva quel momento fin da ragazza. Nata a Francoforte sul Meno il 2 aprile 1647, aveva tre anni quando perse il padre Matthäus, incisore ed editore. La madre Johanna Sibylla Heim sposò il pittore di nature morte Jacob Marrel. Nella sua bottega la bambina imparò a preparare i colori e a dipingere fiori. Avrebbe raccontato che furono proprio i bachi da seta allevati a Francoforte a darle l’idea di raccogliere altri bruchi e di aspettare che si trasformassero.\n\nNel 1665 sposò Johann Andreas Graff, pittore e incisore che aveva studiato presso Marrel. Dopo la nascita della figlia Johanna Helena si stabilirono a Norimberga. Dal 1670 Maria Sibylla insegnò pittura a giovani donne della città. I disegni di fiori potevano passare dal suo tavolo di lavoro al telaio di una ricamatrice e servire di nuovo da modello per un acquerello. Da questa pratica nacquero le tre parti del Blumenbuch, uscite nel 1675, 1677 e 1680. Intanto, per sapere a che cosa corrispondesse la farfalla adulta che dipingeva, doveva tenere in vita il bruco. Era un problema pratico: bastava portargli le foglie sbagliate perché l’osservazione di settimane andasse perduta.\n\nNel 1679 pubblicò in tedesco il primo libro sulle trasformazioni dei bruchi. Il frontespizio la presenta con il cognome del marito, come figlia di Matthäus Merian, e precisa che aveva studiato gli animali, disegnato dal vivo, inciso il rame e curato l’edizione. Nella prefazione ringrazia Graff per l’aiuto. La novità si capisce girando le pagine. Intorno alla pianta che forniva il nutrimento sono disposte forme che nessuno avrebbe potuto vedere tutte insieme nello stesso individuo: larva, crisalide, insetto alato. Merian si prendeva anche il disturbo di disegnare gli esiti imprevisti. Da certe larve o crisalidi emergevano piccole mosche o vespe. Registrò queste «false trasformazioni», tornando col tempo su un fenomeno che oggi comprendiamo attraverso il parassitismo. Una seconda serie di cinquanta tavole seguì nel 1683.\n\nNel 1685 si separò dal marito e raggiunse con la madre e le due figlie, Johanna Helena e Dorothea Maria, una comunità protestante in Frisia. I labadisti, seguaci del predicatore Jean de Labadie, vivevano al castello di Waltha presso Wieuwerd. In Frisia Merian continuò a cercare insetti e vide esemplari arrivati dal Suriname. Nel 1691 si trasferì con le figlie ad Amsterdam. Le tre lavoravano per clienti che acquistavano disegni, preparazioni naturalistiche e colori. Merian ebbe accesso a raccolte come quella dell’anatomista Frederik Ruysch. Davanti agli esemplari provenienti dalle colonie tornava la stessa domanda: quale bruco aveva prodotto ciascuna di quelle farfalle? Il collezionista poteva mostrare l’animale adulto anche quando ignorava tutto della sua vita precedente.\n\nNel giugno 1699, a cinquantadue anni, si imbarcò con Dorothea Maria per il Suriname, allora colonia olandese sulla costa settentrionale del Sudamerica. Da Paramaribo raggiunsero anche le piantagioni lungo il fiume. Conoscere un luogo di raccolta, riconoscere la pianta giusta e sapere come si chiamasse richiedeva le competenze degli abitanti. Persone indigene e persone ridotte in schiavitù raccolsero esemplari e trasmisero conoscenze che confluirono nel libro. Merian fissò per iscritto anche eventi databili con precisione. Per i bruchi illustrati sul fiore di pavone annotò che il 22 gennaio 1700 erano diventati crisalidi brune e che il 16 febbraio erano uscite le falene. Sulla medesima pagina riferì ciò che alcune donne le avevano raccontato della violenza della schiavitù. I loro nomi non compaiono.\n\nIl clima e la malattia accorciarono il soggiorno. Merian data al giugno 1701 la partenza e al 23 settembre l’arrivo nei Paesi Bassi. Una lista di passeggeri del ritorno registra, insieme a lei e alla figlia, una donna indigena senza nome. Del suo destino successivo si è persa la traccia. Ad Amsterdam Merian lavorò su pergamena alle composizioni da tradurre in incisioni. Nell’autunno 1703 un annuncio a stampa invitava gli interessati a casa sua per vedere gli acquerelli, le stampe e gli esemplari. Era già in vendita circa un terzo dell’opera. Per chi entrava nella bottega, incontrare l’autrice e confrontare il disegno con gli insetti conservati faceva dunque parte dell’acquisto.\n\nLa Metamorphosis insectorum Surinamensium completa apparve ad Amsterdam nel 1705. Si poteva acquistare col testo in neerlandese o in latino. Delle sessanta tavole Merian ne incise tre, affidando le altre a specialisti. Il botanico Caspar Commelin contribuì all’identificazione delle piante. Le figlie collaborarono alla coloritura nella bottega, mentre altri esemplari circolarono in bianco e nero o furono colorati altrove. Merian rimase in contatto con collezionisti stranieri, fra i quali il farmacista londinese James Petiver. Avanzava anche il lavoro per una nuova edizione sui bruchi europei. Quando un attacco apoplettico le impedì di portarlo a termine, Dorothea Maria si occupò della terza parte. La pubblicò dopo la morte della madre, avvenuta ad Amsterdam il 13 gennaio 1717.",
+      "fonti": [
+        "bruchi",
+        "commento",
+        "vita",
+        "londra",
+        "prefazione",
+        "amsterdam",
+        "utrecht",
+        "fiore",
+        "colonia",
+        "mercato"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "bruchi",
+          "commento",
+          "vita",
+          "londra",
+          "prefazione"
+        ],
+        [
+          "vita",
+          "londra",
+          "commento"
+        ],
+        [
+          "bruchi",
+          "commento",
+          "vita"
+        ],
+        [
+          "londra",
+          "prefazione",
+          "amsterdam"
+        ],
+        [
+          "utrecht",
+          "fiore",
+          "amsterdam",
+          "colonia"
+        ],
+        [
+          "prefazione",
+          "colonia",
+          "mercato"
+        ],
+        [
+          "utrecht",
+          "amsterdam",
+          "mercato",
+          "vita"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Chi viveva ad Amsterdam poteva comprare oggetti naturali giunti dall’Asia o dalle Americhe. Molto più difficile era sapere dove fosse vissuto un esemplare, di che cosa si fosse nutrito e chi avesse saputo trovarlo. In Suriname gli spostamenti di Merian e la raccolta di materiali dipesero anche dalle piantagioni. La ricostruzione del Centraal Museum di Utrecht richiama l’attenzione sulle persone che Merian mandava a raccogliere per lei e sulla donna indigena imbarcata per Amsterdam. La storia di come una specie entrò in una collezione europea comprende il lavoro imposto alle persone che la conoscevano.",
+      "fonti": [
+        "prefazione",
+        "utrecht",
+        "colonia"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il libro stampato nel 1705 e l’annuncio pubblicato ad Haarlem il 15 novembre 1703 documentano due momenti della stessa impresa. La data sul frontespizio indica l’uscita dell’opera completa. L’avviso testimonia invece che una parte delle tavole era già sul mercato e indica perfino l’indirizzo di Amsterdam dove si potevano confrontare con gli originali. Lo storico del libro Hans Mulder ha rintracciato l’annuncio cercando negli archivi dei giornali. Anche due copie della stessa edizione possono differire per il colore: alcune passarono dal laboratorio di Merian, altre furono decorate dopo la vendita.",
+      "fonti": [
+        "mercato",
+        "utrecht"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Mi sono occupata dello studio degli insetti fin dalla mia giovinezza. Cominciai dai bachi da seta nella mia città natale, Francoforte sul Meno». Traduzione redazionale dall’apertura della prefazione neerlandese del 1705. Merian racconta qui il proprio percorso a distanza di decenni. Nella tavola XLV cambia la provenienza delle parole. Dopo aver riferito ciò che donne africane in schiavitù le dissero sui maltrattamenti e sulla speranza di rinascere libere nella loro terra, scrive «come esse stesse mi hanno spiegato a viva voce». Anche questa è una traduzione redazionale dal neerlandese. Possiamo leggere il resoconto di Merian e riconoscere il debito verso le sue interlocutrici. Il libro non conserva le loro esatte parole nella lingua in cui parlarono.",
+      "fonti": [
+        "prefazione",
+        "fiore",
+        "colonia"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "La metamorfosi dei bachi da seta era ben conosciuta dagli allevatori. Il contributo di Merian si misura meglio seguendo le molte specie per le quali collegò la sequenza delle trasformazioni a una pianta e a un comportamento. La sua precisione varia. L’esame della Metamorphosis compiuto a Utrecht ha evidenziato casi in cui l’adulto illustrato e il bruco associato appartengono a specie differenti. Le spiegazioni proposte per quegli scambi restano ipotesi. La prefazione del 1705 distingue d’altra parte le osservazioni personali dalle informazioni ricevute dagli abitanti del Suriname. Sono indicazioni che permettono di verificare una tavola per volta.",
+      "fonti": [
+        "commento",
+        "utrecht",
+        "prefazione"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il ritratto conservato a Basilea reca sul verso il nome di Maria Sibylla Merian, l’indicazione dei trentadue anni e l’anno 1679. Lo registra il catalogo storico della collezione. Il dipinto la presenta a mezzo busto con perle e colletto bianco. L’ipotesi che ne sia autore Jacob Marrel è accolta con riserva dal Natural History Museum di Londra e nei metadati fotografici del museo proprietario. La riproduzione proviene dalla mostra digitale Visionaria Botanica della Dartmouth Library.",
+      "fonti": [
+        "inventario",
+        "ritratto",
+        "londra"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Il collezionista Hans Sloane acquistò acquerelli di Merian, mentre altre opere entrarono nelle collezioni russe di Pietro il Grande. Più tardi Linneo citò numerose sue illustrazioni nel descrivere specie animali e vegetali. La circolazione delle immagini continua a porre domande sulla loro paternità. Nella serie Of Palimpsests and Erasure l’artista Patricia Kaersenhout è tornata alle pagine di Merian per ricordare le donne che collaborarono alla costruzione di quel sapere e delle quali manca il nome. Le figure realizzate da Kaersenhout sono un intervento contemporaneo sulla memoria coloniale.",
+      "fonti": [
+        "londra",
+        "mercato",
+        "colonia"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto coevo, autore di attribuzione incerta",
+    "titolo": "Maria Sibylla Merian a trentadue anni",
+    "provenienza": "1679, olio su tela, attribuito con riserva a Jacob Marrel. Kunstmuseum Basel, inv. 436. Dono di Louise Bachofen-Burckhardt.",
+    "lettura": "Sul verso del dipinto un’iscrizione riporta nome, età e anno. Il 1679 è anche l’anno del primo volume sui bruchi. Nella composizione il colletto bianco e le perle risaltano sul vestito scuro.",
+    "alt": "Maria Sibylla Merian a mezzo busto, capelli scuri e ricci, orecchini e collana di perle, colletto bianco con un pendente sull’abito nero.",
+    "file": "volto-maria-sibylla-merian.webp",
+    "miniatura": "miniatura-maria-sibylla-merian.webp",
+    "fonte": "ritratto",
+    "originale": "https://exhibits.library.dartmouth.edu/s/merian/item/4779",
+    "credito": "Kunstmuseum Basel, inv. 436, dono di Louise Bachofen-Burckhardt. Fotografia di Martin P. Bühler, Kunstmuseum Basel. Riproduzione dalla Dartmouth Library.",
+    "credito_url": "https://exhibits.library.dartmouth.edu/files/original/dbad9a4a043fddde5b472a147843c64a62e80a46.jpg",
+    "licenza": "Pubblico dominio, come dichiarato dalla Dartmouth Library per questa riproduzione",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Immagine integrale ridimensionata e convertita in WebP. Per la miniatura, ritaglio quadrato attorno al volto.",
+    "verificata": "2026-12-14"
+  }
+}
