@@ -1,0 +1,241 @@
+{
+  "id": "emilie-du-chatelet",
+  "varianti": [
+    "Gabrielle Émilie Le Tonnelier de Breteuil",
+    "Marquise du Châtelet",
+    "Marquise Du Chastellet"
+  ],
+  "anno_ordinamento": 1706,
+  "ambito": "Fisica, matematica e filosofia naturale nell’Europa dei Lumi",
+  "cronologia": "17 dicembre 1706 – 10 settembre 1749",
+  "luogo": "Parigi, Cirey-sur-Blaise, Bruxelles e Lunéville",
+  "sommario": "Émilie du Châtelet entrò nel dibattito europeo sul moto dei corpi con un libro di fisica indirizzato al figlio. Tradusse dal latino i Principia di Newton e vi aggiunse un commento matematico. Negli ultimi giorni di vita si assicurò che quel lavoro arrivasse alla Biblioteca del re.",
+  "documento": "La prefazione delle Institutions de physique del 1740 e il commento ai Principia nell’edizione postuma del 1759",
+  "domanda": "Nel paragrafo VII della prefazione, perché Émilie richiama al figlio l’origine nazionale di Newton e di Cartesio? Confrontalo con il paragrafo X. Come dovrebbe comportarsi un lettore quando due autori celebri si contraddicono?",
+  "revisione": "2026-12-14",
+  "fonti": [
+    {
+      "id": "cronologia",
+      "tipo": "Studio",
+      "riferimento": "Archives Émilie Du Châtelet, «Chronologie». Repertorio con rinvii alle lettere, ai documenti familiari, al diario di Nicolas Durival e alla ricevuta dei manoscritti del 10 settembre 1749.",
+      "url": "https://c18.net/edc/aedc_pages.php?nom=chronologie",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "mactutor",
+      "tipo": "Studio",
+      "riferimento": "J. J. O’Connor ed E. F. Robertson, «Gabrielle Émilie Le Tonnelier de Breteuil Marquise du Châtelet», MacTutor History of Mathematics Archive, University of St Andrews.",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Chatelet/",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "bnf",
+      "tipo": "Studio",
+      "riferimento": "Bibliothèque nationale de France, dossier della mostra Madame Du Châtelet, la femme des Lumières, 2006. Il laboratorio di Cirey, la Dissertation sur le feu e i manoscritti della traduzione di Newton.",
+      "url": "https://multimedia-ext.bnf.fr/pdf/Chatelet.pdf",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "filosofia",
+      "tipo": "Studio",
+      "riferimento": "Karen Detlefsen, «Émilie du Châtelet», Stanford Encyclopedia of Philosophy. Premesse metafisiche della fisica, revisioni delle Institutions e funzione delle ipotesi.",
+      "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "fuoco",
+      "tipo": "Documentaria",
+      "riferimento": "Émilie du Châtelet, Dissertation sur la nature et la propagation du feu, Parigi, Prault fils, 1744. Testo digitale e facsimile dell’edizione.",
+      "url": "https://fr.wikisource.org/wiki/Dissertation_sur_la_nature_et_la_propagation_du_feu",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "prefazione",
+      "tipo": "Documentaria",
+      "riferimento": "Émilie du Châtelet, Institutions de physique, Avant-propos, §§ I, VII e X, versione L della prima stampa, Parigi, 1740. Edizione critica dei manoscritti parigini, Università di Paderborn.",
+      "url": "https://dcpm.historyofwomenphilosophers.org/documents/view/avant_propos/version/l",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "manoscritto",
+      "tipo": "Studio",
+      "riferimento": "Center for the History of Women Philosophers and Scientists, Paderborn University, edizione storico-critica delle Institutions, manoscritto BnF, Français 12265, e stampe del 1740 e del 1742.",
+      "url": "https://historyofwomenphilosophers.org/projects/emilie-du-chatelet-paris-manuscript/",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "mairan",
+      "tipo": "Documentaria",
+      "riferimento": "Émilie du Châtelet, Réponse de Madame du Châtelet à la lettre que M. de Mairan lui a écrite le 18 février 1741 sur la question des forces vives, Bruxelles, 1741. Facsimile e trascrizione.",
+      "url": "https://fr.wikisource.org/wiki/R%C3%A9ponse_%C3%A0_la_lettre_de_Mairan_sur_la_question_des_forces_vives",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "commento",
+      "tipo": "Documentaria",
+      "riferimento": "Émilie du Châtelet, Commentaire des Principes mathématiques de la philosophie naturelle, in Isaac Newton, Principes mathématiques, tomo II, Parigi, 1759. Testo digitalizzato dall’Université du Québec à Chicoutimi.",
+      "url": "https://classiques.uqam.ca/classiques/newton_isaac/principes_math_philo_naturelle/principes_tome_II/newton-chatelet_01.pdf",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "newton",
+      "tipo": "Documentaria",
+      "riferimento": "Archives Émilie Du Châtelet, «Œuvres». Segnature BnF, Français 12266 e 12267, facsimili della traduzione e delle edizioni postume dei Principes mathématiques.",
+      "url": "https://c18.net/edc/aedc_pages.php?nom=oeuvres",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "felicita",
+      "tipo": "Letteraria",
+      "riferimento": "Émilie du Châtelet, Discours sur le bonheur, pubblicato postumo nel 1779. Testo francese e nota sulla prima edizione, Bibliotheca Augustana.",
+      "url": "https://www.tha.de/~harsch/gallica/Chronologie/18siecle/Chatelet/cha_bonh.html",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "Rijksmuseum, Amsterdam, Johann Martin Bernigeroth, Portret van Émilie du Châtelet, Lipsia, 1742, RP-P-1910-6503, HAB A 5217. Identificazione, diritti della riproduzione e uso editoriale della stampa.",
+      "url": "https://www.rijksmuseum.nl/en/collection/object/Portret-van-Emilie-du-Chatelet--ac5d7fa1ebc84914ca5f9314267e7e42",
+      "consultata": "2026-12-14"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Gabrielle Émilie Le Tonnelier de Breteuil, marchesa du Châtelet dopo il matrimonio, scrisse di fisica, matematica e felicità. Nel suo secolo si chiamava «filosofia naturale» la ricerca sui corpi e sul moto che oggi studiamo soprattutto in fisica. Per du Châtelet ne faceva parte anche una domanda sul metodo. Quali ragioni ci autorizzano a preferire una spiegazione a un’altra?",
+      "fonti": [
+        "cronologia",
+        "filosofia",
+        "prefazione",
+        "felicita"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "A Parigi, nei primi anni del Settecento, Gabrielle Émilie poté ricevere in casa un’istruzione che poche ragazze della sua generazione avevano a disposizione. Nata il 17 dicembre 1706, era figlia di Louis-Nicolas Le Tonnelier de Breteuil, funzionario della corte francese, e di Gabrielle-Anne de Froulay. Studiò le lingue, frequentò la società di corte e nel 1725 sposò Florent-Claude du Châtelet, ufficiale dell’esercito. Ebbero tre figli. Il matrimonio le diede il nome con cui avrebbe firmato le sue opere. La sua formazione matematica più intensa cominciò quando era già adulta e madre. Per seguire il calcolo e la nuova meccanica cercò a Parigi chi potesse discuterne con lei, fra cui Pierre-Louis Moreau de Maupertuis e il giovane matematico Alexis-Claude Clairaut. Con Clairaut il rapporto di studio sarebbe durato fino agli ultimi mesi della sua vita.\n\nNel 1733 cominciò il sodalizio amoroso e intellettuale con Voltaire. L’anno seguente, quando le Lettres philosophiques dello scrittore furono condannate in Francia, il castello della famiglia du Châtelet a Cirey, vicino al confine lorenese, gli offrì un rifugio. Cirey divenne anche un luogo adatto a un modo nuovo di organizzare le giornate. Vi si raccolsero libri e strumenti, si fecero esperienze, si scrissero lettere a studiosi lontani. I libri che mancavano potevano arrivare dalla Biblioteca del re tramite l’abate Claude Sallier. Nel gennaio del 1737 Émilie ne parlava già ai suoi corrispondenti. Il medesimo bibliotecario sarebbe diventato il destinatario di una delle sue ultime richieste. Grazie a rapporti personali tenuti vivi per anni, un castello fuori Parigi poteva funzionare come luogo di ricerca.\n\nUn concorso dell’Académie royale des sciences mise alla prova la collaborazione con Voltaire. Il quesito riguardava la natura e la propagazione del fuoco. A Cirey si esaminarono, fra l’altro, i cambiamenti che il riscaldamento produceva nei metalli. Émilie seguì le esperienze, dissentì dalle conclusioni di Voltaire e presentò separatamente una memoria al concorso del 1738. Voltaire apprese soltanto in seguito che anche lei aveva concorso. Nessuno dei due vinse il premio. L’Accademia fece però stampare anche i loro lavori. Nella redazione pubblicata in volume nel 1744 si può seguire uno dei ragionamenti di Émilie. Se il moto bastasse di per sé a spiegare il calore, come rendere conto della luce che ci giunge dalla Luna senza scaldarci in modo percepibile? Il caso le serviva per mettere in dubbio un’equivalenza che pareva ovvia.\n\nIl libro che le diede un pubblico più ampio nacque anche da un problema familiare. Voleva introdurre il figlio Louis-Marie-Florent allo studio della natura prima che gli impegni del suo rango gliene togliessero il tempo. Gli indirizzò le Institutions de physique, pubblicate a Parigi nel 1740. Chi apriva il volume trovava un’autrice capace di elogiare la geometria di Cartesio, servirsi delle leggi di Newton e discutere con Leibniz le ragioni per cui un fenomeno accade proprio in un modo determinato. Durante la preparazione aveva studiato con Samuel König, conoscitore del pensiero di Leibniz e di Christian Wolff. Una controversia sull’entità del contributo di König rese importante stabilire quando avesse elaborato quelle idee. Un primo giudizio sul manoscritto, anteriore alle lezioni di König, vi segnalava già la presenza di Leibniz. Il confronto fra le bozze mostra quanto Émilie modificò di propria iniziativa anche dopo la prima stesura.\n\nNel 1741 il dibattito si spostò sulla misura della «forza viva». Che cosa succede alla capacità di un corpo di produrre un effetto quando la sua velocità raddoppia? A parità di massa, moltiplicare la massa per la velocità dà il doppio. Moltiplicarla per il quadrato della velocità dà il quadruplo. Du Châtelet difendeva la seconda misura per gli effetti che stava studiando. Jean-Jacques Dortous de Mairan, segretario dell’Accademia di Parigi, le scrisse per contestarla. La marchesa fece stampare a Bruxelles la propria risposta. Riprese gli esempi dell’avversario passo per passo, ricalcolò gli effetti degli urti e discusse il tempo necessario a produrli. Un lettore poteva così esaminare obiezione e replica. Per Émilie, che non aveva una cattedra e non apparteneva a quell’Accademia, la stampa apriva un luogo nel quale esporre calcoli a un controllo pubblico.\n\nIntorno al 1745 affrontò i Principia di Isaac Newton. L’originale latino legava ogni dimostrazione a figure, costruzioni geometriche e proposizioni precedenti. Trasporre una sola pagina in francese poteva dunque richiedere di ricostruire il percorso seguito da Newton prima di scegliere un termine. Du Châtelet lavorò sulla terza edizione latina, quella del 1726. Alla traduzione affiancò un commento proprio, nel quale illustrò il sistema del mondo e sviluppò in forma analitica alcuni ragionamenti. Tra le questioni scelte c’erano la forma della Terra e il flusso e riflusso del mare. Clairaut discuteva con lei i passaggi matematici e verificava il lavoro. Nel marzo del 1746, scrivendo a un collega, spiegò che aveva per le mani la traduzione da rivedere. Il primo aprile dello stesso anno l’Istituto di Bologna elesse Émilie tra i propri membri.\n\nAlla corte di Stanislao Leszczyński, a Lunéville, Émilie si legò al poeta Jean-François de Saint-Lambert. Nel 1749 attendeva una figlia e temeva per la propria vita. Continuò a correggere Newton e predispose un gesto da cui dipende ancora la nostra possibilità di seguire il lavoro. Chiese a Sallier di far registrare i manoscritti nella Biblioteca del re. Il 4 settembre nacque la bambina, Stanislas-Adélaïde. Sei giorni dopo Émilie morì, a quarantadue anni. Proprio il 10 settembre Sallier e il collega Melot firmarono una ricevuta per tre pacchi di carte contenenti il commento. Furono Clairaut e gli editori a curare i passi successivi della pubblicazione. Dopo una prima uscita parziale nel 1756, nel 1759 comparvero i due volumi completi. Chi li apre può leggere fianco a fianco ciò che Newton aveva dimostrato e ciò che du Châtelet riteneva ancora necessario spiegare.",
+      "fonti": [
+        "cronologia",
+        "mactutor",
+        "bnf",
+        "fuoco",
+        "prefazione",
+        "filosofia",
+        "manoscritto",
+        "mairan",
+        "newton",
+        "commento"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "cronologia",
+          "mactutor",
+          "bnf"
+        ],
+        [
+          "mactutor",
+          "bnf",
+          "cronologia"
+        ],
+        [
+          "bnf",
+          "fuoco",
+          "mactutor"
+        ],
+        [
+          "prefazione",
+          "filosofia",
+          "manoscritto",
+          "mactutor"
+        ],
+        [
+          "mairan",
+          "prefazione",
+          "filosofia",
+          "cronologia"
+        ],
+        [
+          "newton",
+          "commento",
+          "bnf",
+          "cronologia"
+        ],
+        [
+          "cronologia",
+          "bnf",
+          "newton",
+          "commento"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Fra Parigi, Berlino, Bologna e le città dei Paesi Bassi, una parte della ricerca passava attraverso carteggi, concorsi, librai e accademie. L’accesso era diseguale. Il patrimonio e le relazioni di una famiglia nobile rendevano possibili lezioni private, acquisti di strumenti e lunghi soggiorni di studio. Una donna che usava questi mezzi doveva comunque trovare interlocutori disposti a leggerne il lavoro. Una controversia stampata o una traduzione diffusa fuori dalla Francia potevano contare quanto la presenza in una sala accademica. Il ritratto di du Châtelet apparso a Lipsia nel 1742 dà una misura concreta della distanza raggiunta dal suo nome.",
+      "fonti": [
+        "bnf",
+        "cronologia",
+        "ritratto"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il manoscritto francese 12265 della Bibliothèque nationale de France conserva diverse fasi delle Institutions. Si può seguire una stessa pagina attraverso cancellature, aggiunte e riscritture prima di leggerla nella versione stampata. I manoscritti 12266 e 12267 appartengono invece al lavoro su Newton. Le lettere di Clairaut attestano la sua attività di revisore, mentre il testo del commento permette di vedere che cosa la marchesa volle spiegare ai lettori. Ciascuna di queste tracce risponde a una domanda diversa sulla collaborazione.",
+      "fonti": [
+        "manoscritto",
+        "newton",
+        "commento",
+        "cronologia"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Il faut toujours examiner par soi-même», «bisogna sempre esaminare di persona» (traduzione redazionale). È la conclusione di un ragionamento che Émilie rivolge al figlio nel paragrafo X della prefazione alle Institutions, qui letto nella prima stampa del 1740. Gli ha appena mostrato due grandi studiosi che divergono. Gli chiede di esaminare le ragioni di entrambi, anche quando uno dei due porta un nome celebre. Nel Discours sur le bonheur prende invece la parola per chiedersi quali strade conducano alla felicità. A una donna esclusa dalle carriere pubbliche, osserva, lo studio offre una fonte durevole di piacere e la possibilità di lasciare un nome. Anche questo è un testo suo, edito dopo la sua morte.",
+      "fonti": [
+        "prefazione",
+        "felicita"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Per lungo tempo si è raccontato il lavoro a Cirey soprattutto attraverso Voltaire. Confrontare le loro risposte al concorso sul fuoco rende visibile un dissenso che l’immagine della coppia tende a cancellare. Anche nell’episodio delle forze vive occorre leggere l’argomento nel suo linguaggio storico. La grandezza proporzionale a massa per velocità al quadrato discussa da du Châtelet ha un rapporto con la moderna energia cinetica. Gli interlocutori del 1741 stavano però decidendo quali effetti confrontare e che cosa chiamare «forza». Traducevano in numeri problemi diversi da quelli di un manuale odierno.",
+      "fonti": [
+        "fuoco",
+        "bnf",
+        "mairan",
+        "filosofia"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il Rijksmuseum identifica il soggetto attraverso l’incisione e la sua didascalia. Johann Martin Bernigeroth collocò la marchesa in una cornice ovale sopra un basamento che ne porta il nome. Una stampa della stessa immagine fu utilizzata nel 1742 in un periodico di Lipsia dedicato alle scienze. Il ritratto documenta dunque anche la sua notorietà fuori dalla Francia, pochi anni dopo la prima edizione delle Institutions. Il catalogo non indica una seduta dal vivo con l’incisore.",
+      "fonti": [
+        "ritratto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nell’edizione del 1759 il lettore francese riceveva insieme la geometria di Newton e una guida alle sue applicazioni che teneva conto dei progressi compiuti negli anni successivi alla prima edizione latina. Oggi il confronto tra le varie stesure delle Institutions consente di seguire un altro lascito. Si vede un’autrice cambiare la struttura di un capitolo, ragionare su un’obiezione e scegliere come insegnare a leggere una prova. L’edizione critica di Paderborn affianca queste redazioni rendendo osservabili le decisioni che il libro a stampa nasconde.",
+      "fonti": [
+        "commento",
+        "newton",
+        "manoscritto"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto coevo a stampa, 1742",
+    "titolo": "La marchesa du Châtelet in una stampa di Lipsia",
+    "provenienza": "Johann Martin Bernigeroth, Lipsia, 1742. Incisione su carta, impronta della lastra 155 × 95 mm. Amsterdam, Rijksmuseum, RP-P-1910-6503, acquistata nel 1905.",
+    "lettura": "La didascalia identifica la marchesa. L’incisione circolava mentre era in vita e il suo lavoro di fisica veniva discusso in Europa.",
+    "alt": "Incisione in bianco e nero. Una donna a mezzo busto, con un nastro scuro al collo, si affaccia da una cornice ovale. In basso, sul basamento, compare il suo titolo di marchesa du Châtelet.",
+    "file": "volto-emilie-du-chatelet.webp",
+    "miniatura": "miniatura-emilie-du-chatelet.webp",
+    "fonte": "ritratto",
+    "originale": "https://iiif.micr.io/NOIie/full/1200,/0/default.jpg",
+    "credito": "Johann Martin Bernigeroth. Rijksmuseum, Amsterdam, RP-P-1910-6503. Riproduzione digitale del museo.",
+    "credito_url": "https://www.rijksmuseum.nl/en/collection/object/Portret-van-Emilie-du-Chatelet--ac5d7fa1ebc84914ca5f9314267e7e42",
+    "licenza": "Pubblico dominio, Public Domain Mark 1.0 del Rijksmuseum",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Foglio completo ridimensionato e convertito in WebP. Miniatura ritagliata sul volto e sulle spalle.",
+    "verificata": "2026-12-14"
+  }
+}

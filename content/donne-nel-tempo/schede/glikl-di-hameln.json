@@ -1,0 +1,221 @@
+{
+  "id": "glikl-di-hameln",
+  "varianti": [
+    "Glikl bas Judah Leib",
+    "Glikl bas Leyb",
+    "Glückel von Hameln",
+    "Glikl Hamel"
+  ],
+  "anno_ordinamento": 1691,
+  "ambito": "Commercio, vita ebraica e scrittura autobiografica",
+  "cronologia": "Nata intorno al 1645. Cominciò a scrivere nel 1691 e morì a Metz nel 1724.",
+  "luogo": "Amburgo, Altona, Hameln e Metz",
+  "sommario": "Glikl negoziava contratti, commerciava in perle e allevò una famiglia di quattordici figli. Dopo la morte del primo marito cominciò a raccontare ai figli, in yiddish, come si fossero costruiti il patrimonio e i legami da cui dipendevano le loro vite.",
+  "documento": "Le Zikhronot, memorie in sette libri, nella copia familiare conservata a Francoforte (Ms. hebr. oct. 2)",
+  "domanda": "Nell’episodio della società con Judah Berlin, chi ascolta la proposta, chi valuta le spese e chi mette per iscritto il patto? Che cosa puoi sostenere sul lavoro di Glikl usando soltanto quel passo?",
+  "revisione": "2026-12-14",
+  "fonti": [
+    {
+      "id": "manoscritto",
+      "tipo": "Documentaria",
+      "riferimento": "Glikl, Zikhronot (Memorie), Baiersdorf, XVIII secolo. Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. hebr. oct. 2, 188 carte, già collezione Abraham Merzbacher. Il catalogo registra Moše Hamel e Ḥajjim Hamel come copisti. Digitalizzazione 2011, URN urn:nbn:de:hebis:30:2-598.",
+      "url": "https://sammlungen.ub.uni-frankfurt.de/mshebr/content/titleinfo/1759801",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "riproduzione",
+      "tipo": "Documentaria",
+      "riferimento": "Universitätsbibliothek Frankfurt am Main, Ms. hebr. oct. 2, record METS 1759801. La scheda tecnica identifica la carta 2r e riporta per l’utilizzo delle riproduzioni il Public Domain Mark 1.0.",
+      "url": "https://sammlungen.ub.uni-frankfurt.de/oai?verb=GetRecord&metadataPrefix=mets&identifier=1759801",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "memorie",
+      "tipo": "Letteraria",
+      "riferimento": "Glikl, Glikl: Memoirs 1691–1719, edizione annotata di Chava Turniansky, traduzione inglese di Sara Friedman, Brandeis University Press, 2019. Per l’appello ai figli si veda anche il passo riportato dall’editore.",
+      "url": "https://press.uchicago.edu/ucp/books/book/distributed/G/bo46771205.html",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "contratto",
+      "tipo": "Letteraria",
+      "riferimento": "Glikl, memorie, passi sul patto commerciale con Judah Berlin e sulle seconde nozze, traduzione inglese di Marvin Lowenthal. Riprodotti dal Roy Rosenzweig Center for History and New Media, George Mason University, Women in World History.",
+      "url": "https://chnm.gmu.edu/wwh/p/90.html",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "barili",
+      "tipo": "Letteraria",
+      "riferimento": "Glikl, Die Memoiren der Glückel von Hameln, traduzione dallo yiddish di Bertha Pappenheim, Vienna, 1910, p. 76. Il passo sulle provviste per il viaggio in Terra Santa, con trascrizione e facsimile.",
+      "url": "https://de.wikisource.org/wiki/Seite:Glueckel_076.jpg",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "libro-settimo",
+      "tipo": "Letteraria",
+      "riferimento": "Glikl, Die Memoiren der Glückel von Hameln, settimo libro, traduzione di Bertha Pappenheim, Vienna, 1910. La testimonianza sulla Mosella chiude il volume.",
+      "url": "https://de.wikisource.org/wiki/Die_Memoiren_der_Gl%C3%BCckel_von_Hameln/Siebentes_Buch",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "biografia",
+      "tipo": "Studio",
+      "riferimento": "«Glückel von Hameln», Deutsche Biographie, NDB-online. Cronologia domestica e professionale, genealogia e fortuna editoriale.",
+      "url": "https://www.deutsche-biographie.de/118539876.html",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "commercio",
+      "tipo": "Studio",
+      "riferimento": "Yiddish Book Center, Glikl: Memoirs, 1691–1719. Reading Resources, sezioni «Glikl, Outside the Book» e «Glikl’s Readings and Writings». Condizione giuridica delle comunità, commerci, mobilità e scrittura.",
+      "url": "https://www.yiddishbookcenter.org/language-literature-culture/great-jewish-book-club/glikl-memoirs-1691-1719-reading-resources",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "turniansky",
+      "tipo": "Studio",
+      "riferimento": "Glikl bas Leyb e Chava Turniansky, «The Warning Song and the Medlars: Two Stories», Jewish Review of Books, inverno 2020. Introduzione su nomi, trasmissione familiare, manoscritti superstiti e registro commemorativo di Metz.",
+      "url": "https://jewishreviewofbooks.com/wp-content/uploads/2019/12/JRB-ISSUE-40_Winter-2020_REVISED.pdf#page=36",
+      "consultata": "2026-12-14"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "Rita Bake, Das Gedächtnis der Stadt, vol. 2, Wer steckt dahinter? Biographien von A bis Z, Landeszentrale für politische Bildung Hamburg, voce su Glikl. Identificazione di Bertha Pappenheim in costume nella riproduzione del dipinto di Leopold Pilichowski.",
+      "url": "https://www.hamburg.de/resource/blob/148818/5a8d9bab181c374715d8a8ae0c18a3fd/gedachtnis-der-stadt-bd2-ff-data.pdf#page=174",
+      "consultata": "2026-12-14"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Glikl bas Judah Leib, cioè Glikl figlia di Judah Leib, fu una mercante ebrea ashkenazita e un’autrice in lingua yiddish. L’appellativo «di Hameln», divenuto consueto nelle edizioni moderne, viene dalla famiglia del primo marito. Visse soprattutto ad Amburgo e a Metz.",
+      "fonti": [
+        "turniansky",
+        "biografia",
+        "memorie"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Una delle prime notizie che Glikl ha lasciato sulla propria vita riguarda una casa che la sua famiglia dovette abbandonare. Era nata ad Amburgo intorno al 1645, figlia del mercante Judah Leib e di Beila. Nel 1648 un provvedimento contro gli ebrei ashkenaziti costrinse la famiglia a trasferirsi nella vicina Altona. Fra i due centri correva un confine politico: Altona, sottoposta alla corona danese, permetteva un insediamento che ad Amburgo era precario. Glikl era troppo piccola per ricordare da sola ogni circostanza. Quando ricostruì la propria infanzia mise per iscritto anche ciò che aveva appreso dai familiari. La sua stessa data di nascita resta approssimativa.\n\nIntorno ai dodici anni fu promessa a Chaim, figlio di un mercante di Hameln. Si sposarono verso il 1659. Per la prima parte della vita coniugale vissero nella casa dei genitori di lui, poi in quella dei genitori di lei ad Amburgo. Soltanto in seguito, nella Neustadt, ebbero una casa propria. Hameln, la città con cui è passata alla storia, fu dunque una breve tappa della sua vita. Glikl ebbe quattordici figli. I matrimoni dei figli e delle figlie portarono parenti in città lontane, fra cui Berlino e Copenaghen. Una notizia di famiglia, una lettera di credito e un’offerta di merci potevano ormai arrivare dalla medesima persona.\n\nNegli anni Sessanta una spedizione da Hameln mostrò che cosa potesse viaggiare lungo questi legami. Si era diffusa in Europa la notizia che Shabbetai Zevi, a Smirne, era il Messia atteso. Il suocero di Glikl fece recapitare ad Amburgo due barili pieni di biancheria e provviste per un viaggio in Terra Santa. I recipienti rimasero in casa di lei. Il viaggio tardava, la carne rischiava di guastarsi e arrivò una lettera che chiedeva di togliere il cibo per salvare la biancheria. Nello scriverne molti anni dopo, Glikl ricordò le provviste una per una. Alla delusione che quelle provviste inutilizzate rendevano visibile fece seguire una riflessione sulla fede e sui doveri verso il prossimo.\n\nGlikl e Chaim commerciavano in pietre preziose, perle e metalli, negoziavano prestiti e operavano attraverso le fiere. Le memorie conservano un affare abbastanza preciso da permetterci di distinguere il lavoro dei due coniugi. A Lipsia Chaim si ammalò. Un mercante che lo aveva assistito, Judah Berlin, gli propose di entrare in società. Chaim volle discuterne a casa. A Glikl piaceva l’idea di ridurre i viaggi del marito, che temeva invece di non riuscire a coprire le spese. Fu lei ad ascoltare la proposta del socio e a mettere per iscritto, una sera, una bozza di accordo per un anno. Quando raccontò l’episodio ai figli, riportò il confronto di opinioni che aveva preceduto quel foglio. Il dialogo è ricostruito a distanza, mentre la stesura del patto è un’azione che attribuisce a se stessa.\n\nNel 1689 Chaim cadde per strada ad Amburgo e morì poco dopo. Otto figli erano ancora da sistemare e i crediti dell’impresa di famiglia andavano seguiti. Durante la vedovanza Glikl comprò e vendette perle, si recò alle fiere e si occupò anche della produzione di calze. Continuò a combinare matrimoni in grado di offrire ai figli una casa e un’attività. Nel 1691 cominciò un altro lavoro durante le notti in cui il lutto la teneva sveglia. Scriveva ai figli in yiddish, la lingua della sua famiglia, usando l’alfabeto ebraico. Per spiegare da dove venivano intrecciò vite dei nonni, affari, racconti esemplari e preghiere. La morte di Chaim è il motivo da cui nasce la scrittura e il soggetto sul quale tornerà all’inizio del quinto libro.\n\nDopo circa dieci anni di vedovanza decise di risposarsi. Nel 1699 sposò il banchiere Hirsh, detto anche Cerf Lévy, e si trasferì a Metz. Nelle memorie spiega perché la sua decisione le fosse sembrata prudente. Continuare gli affari da sola comportava il rischio di perdere il patrimonio, danneggiare i creditori e diventare un peso per i figli. Il patrimonio del nuovo marito sembrava offrire sicurezza a lei e ai figli. A Metz l’impresa di Lévy fallì nel 1702. Glikl si trovò a dipendere dai figli, proprio ciò che aveva sperato di evitare. Nel ripercorrere la scelta, l’autrice lascia al lettore sia le informazioni sulle quali aveva contato al momento di partire sia ciò che seppe soltanto dopo.\n\nLévy morì nel 1712. Glikl trascorse gli ultimi anni a Metz, dove abitavano due delle sue figlie. Nel settimo e ultimo libro seguiva ancora ciò che si raccontava in città. Nella primavera del 1719 registrò il racconto di una donna che, mentre lavava delle stoviglie sulla Mosella, aveva visto il cielo illuminarsi nella notte. La testimone era un’altra persona. Glikl concludeva augurandosi che quell’apparizione annunciasse qualcosa di buono. Qui termina il testo conservato. A documentarne la morte, nel 1724, è anche la memoria della comunità di Metz: il suo registro commemorativo ricordò, accanto alla pietà e alla generosità, la competenza di Glikl nel commercio delle gemme.",
+      "fonti": [
+        "biografia",
+        "commercio",
+        "memorie",
+        "turniansky",
+        "barili",
+        "contratto",
+        "libro-settimo"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "biografia",
+          "commercio",
+          "memorie"
+        ],
+        [
+          "biografia",
+          "commercio",
+          "turniansky"
+        ],
+        [
+          "barili",
+          "biografia"
+        ],
+        [
+          "contratto",
+          "memorie",
+          "commercio"
+        ],
+        [
+          "memorie",
+          "commercio",
+          "biografia"
+        ],
+        [
+          "contratto",
+          "biografia",
+          "commercio"
+        ],
+        [
+          "libro-settimo",
+          "turniansky",
+          "biografia"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nell’Amburgo del Seicento le norme di residenza potevano essere diverse perfino fra famiglie della stessa religione. Gli ebrei sefarditi di origine portoghese avevano negoziato con la città condizioni che non si estendevano automaticamente agli ashkenaziti provenienti dall’Europa centro-settentrionale. Chi attraversava il breve tratto fino ad Altona incontrava un’altra giurisdizione. Le fiere, il credito a distanza e le parentele offrivano continuità commerciale a famiglie il cui diritto di abitare in una città poteva cambiare.",
+      "fonti": [
+        "commercio",
+        "biografia"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "L’autografo delle memorie è perduto. Una copia quasi completa è conservata alla Universitätsbibliothek di Francoforte, segnatura Ms. hebr. oct. 2. Il figlio Moshe ebbe un ruolo nella trasmissione del testo. Nel registro commemorativo della comunità di Metz Glikl compare invece nella voce di altri, come accade a chi viene ricordato dopo la morte. L’accostamento permette di vedere quali qualità professionali le vennero riconosciute anche fuori dalla famiglia.",
+      "fonti": [
+        "manoscritto",
+        "turniansky",
+        "biografia"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Glikl si rivolge ai figli perché possano rispondere, un giorno, alle domande dei loro figli e nipoti. Scrive «perché possiate sapere da che gente venite» (traduzione redazionale dall’inglese di Sara Friedman, nell’edizione annotata da Chava Turniansky). Il suo «io» indica spesso un gesto controllabile nel racconto, come la bozza di contratto stesa di notte. Quando fa parlare Chaim o riferisce ciò che vide la donna sulla Mosella, rimane Glikl a scegliere e a trasmettere le parole degli altri. Per leggerla oggi passiamo attraverso la copia familiare e le scelte linguistiche degli editori e dei traduttori.",
+      "fonti": [
+        "memorie",
+        "manoscritto",
+        "contratto",
+        "libro-settimo"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Glikl cominciò a scrivere circa trent’anni dopo il primo matrimonio e organizzò la materia in sette libri. La distanza cambia il valore dei singoli passi. Un colloquio riportato parola per parola illumina il modo in cui lo ricordava. Il nome di un socio o la destinazione di un viaggio consentono invece confronti con altri documenti. Anche le storie ascoltate e le riflessioni religiose hanno una funzione precisa: mostrano con quali esempi Glikl cercava di insegnare ai figli a giudicare un comportamento.",
+      "fonti": [
+        "memorie",
+        "contratto",
+        "commercio"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Non è noto un ritratto dal vero di Glikl. La figura in costume associata al suo nome è Bertha Pappenheim, sua parente e traduttrice novecentesca, ritratta da Leopold Pilichowski. Qui compare il foglio 2r delle Zikhronot. La scrittura visibile appartiene alla trasmissione settecentesca delle memorie. Attribuire la grafia alla stessa Glikl farebbe perdere proprio ciò che quella pagina documenta, il lavoro familiare di conservazione.",
+      "fonti": [
+        "manoscritto",
+        "riproduzione",
+        "ritratto",
+        "turniansky"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Per più generazioni le memorie rimasero fra i discendenti. Nel 1896 David Kaufmann le pubblicò in yiddish a Francoforte. Bertha Pappenheim ne diede nel 1910 una traduzione tedesca e Alfred Feilchenfeld ne pubblicò un’altra nel 1913. Nel 2006 Chava Turniansky affiancò il testo yiddish a una traduzione ebraica commentata, alla base dell’edizione inglese di Sara Friedman del 2019. Il libro che una madre destinava a lettori dei quali conosceva il nome è così entrato nella storia economica e letteraria degli ebrei europei.",
+      "fonti": [
+        "biografia",
+        "memorie",
+        "turniansky"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Documento visivo indiretto",
+    "titolo": "Una pagina delle memorie di Glikl nella copia di famiglia",
+    "provenienza": "Zikhronot, Baiersdorf, XVIII secolo, foglio 2r. Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. hebr. oct. 2, già collezione Abraham Merzbacher. Riproduzione digitale della biblioteca, 2011.",
+    "lettura": "Manca un ritratto coevo attendibile. Questa pagina in scrittura ebraica documenta la trasmissione familiare del racconto in yiddish. La copia settecentesca è distinta dall’autografo perduto.",
+    "alt": "Foglio ingiallito con un piccolo numero in alto e una fascia trasparente sul margine sinistro. Righe di scrittura corsiva ebraica in inchiostro bruno occupano il centro della pagina.",
+    "file": "volto-glikl-di-hameln.webp",
+    "miniatura": "miniatura-glikl-di-hameln.webp",
+    "fonte": "manoscritto",
+    "originale": "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/1557454/full/1400,/0/default.jpg",
+    "credito": "Universitätsbibliothek Johann Christian Senckenberg, Frankfurt am Main, Ms. hebr. oct. 2, f. 2r. Digitalizzazione della biblioteca, 2011. URN urn:nbn:de:hebis:30:2-598.",
+    "credito_url": "https://sammlungen.ub.uni-frankfurt.de/mshebr/content/titleinfo/1759801",
+    "licenza": "Pubblico dominio, Public Domain Mark 1.0, indicato dalla biblioteca nel record METS del manoscritto.",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Pagina integrale ridotta e convertita in WebP. Miniatura ritagliata sulla parte superiore del testo.",
+    "verificata": "2026-12-14"
+  }
+}
