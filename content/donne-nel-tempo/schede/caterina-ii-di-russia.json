@@ -1,0 +1,244 @@
+{
+  "id": "caterina-ii-di-russia",
+  "varianti": [
+    "Sophie Friederike Auguste von Anhalt-Zerbst",
+    "Ekaterina Alekseevna",
+    "Caterina la Grande"
+  ],
+  "anno_ordinamento": 1729,
+  "ambito": "Governo imperiale, legislazione, istruzione e politica europea",
+  "cronologia": "2 maggio 1729 – 17 novembre 1796 (calendario gregoriano). Imperatrice dal 1762.",
+  "luogo": "Stettino (oggi Szczecin, Polonia), Mosca e San Pietroburgo",
+  "sommario": "Arrivò in Russia a quattordici anni per sposare l’erede dei Romanov. Divenuta imperatrice con il sostegno della Guardia, Caterina convocò i sudditi per riscrivere le leggi. Il suo regno si legge anche nelle suppliche dei contadini, nelle scuole aperte alle ragazze e nella sorte degli Stati che le sue truppe occuparono.",
+  "documento": "Il Nakaz del 1767, istruzione ai deputati chiamati a preparare un codice, §§ 3, 6 e 9, nella traduzione inglese del 1768.",
+  "domanda": "Nel § 3 del Nakaz quale protezione si aspetta il singolo dalla legge? Nel § 9 quale argomento usa Caterina per concentrare il potere in una persona? Cerca i termini che le consentono di sostenere entrambe le posizioni.",
+  "revisione": "2026-12-15",
+  "fonti": [
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "«Catherine II the Great (1729–1796)», Women in World History: A Biographical Encyclopedia. Famiglia, corte di Elisabetta, colpo di Stato e cronologia del regno.",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/catherine-ii-great-1729-1796",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "memorie",
+      "tipo": "Letteraria",
+      "riferimento": "Caterina II, Memoirs of the Empress Catherine II, traduzione inglese dal francese, New York, D. Appleton and Company, 1859, con prefazione di Aleksandr Herzen. Nelle sezioni del 1744 e 1754 racconta lo studio della lingua e la nascita di Paolo. Edizione digitale Project Gutenberg.",
+      "url": "https://www.gutenberg.org/files/46407/46407-h/46407-h.htm",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "autografi",
+      "tipo": "Studio",
+      "riferimento": "National Humanities Center, The Memoirs of Catherine the Great, edizione inglese di Mark Cruse e Hilde Hoogenboom con riscontro sui manoscritti autografi francesi.",
+      "url": "https://nationalhumanitiescenter.org/fellows-books/the-memoirs-of-catherine-the-great/",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "nakaz",
+      "tipo": "Documentaria",
+      "riferimento": "Caterina II, The Grand Instruction to the Commissioners Appointed to Frame a New Code of Laws for the Russian Empire, Londra, 1768. Estratti numerati dell’istruzione del 1767, University of North Carolina at Greensboro.",
+      "url": "https://home.uncg.edu/~jwjones/russia/377readings/cathinstruct.html",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "decreto",
+      "tipo": "Documentaria",
+      "riferimento": "Decreto sui servi, 1767, estratto in traduzione inglese nella raccolta di documenti sul regno di Caterina II, Internet Modern History Sourcebook, Fordham University.",
+      "url": "https://sourcebooks.fordham.edu/Mod/18catherine.asp",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "suppliche",
+      "tipo": "Studio",
+      "riferimento": "Alison K. Smith, «“To Each Their Grievance Is Bitter and Unbearable”: Petitions, Autocracy, and the Rule of Law in Eighteenth-Century Russia», Law and History Review, pubblicato online nel 2025. Ricostruisce i canali di ricorso e il contesto del decreto del 1767.",
+      "url": "https://www.cambridge.org/core/journals/law-and-history-review/article/to-each-their-grievance-is-bitter-and-unbearable-petitions-autocracy-and-the-rule-of-law-in-eighteenthcentury-russia/F901328663EAA07EB5C2A5103899BA9F",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "province",
+      "tipo": "Studio",
+      "riferimento": "Andrew Kahn, «How did Catherine the Great’s reign shape Imperial Russian history?», The British Academy, 2020. Commissione legislativa, cultura e governo locale.",
+      "url": "https://www.thebritishacademy.ac.uk/blog/how-did-catherine-the-great-reign-shape-imperial-russian-history/",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "scuola",
+      "tipo": "Studio",
+      "riferimento": "Rosalind P. Blakesley, «Ladies-in-Waiting in Waiting: Picturing Adolescence in Dmitry Levitsky’s Smolny Portraits, 1772–76», Art History 37/1, 2014, pp. 10–37. L’istituto e la rappresentazione delle educande.",
+      "url": "https://academic.oup.com/arthistory/article-abstract/37/1/10/7278174",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "commissione",
+      "tipo": "Studio",
+      "riferimento": "«Legislative Commission of 1767–1768», Encyclopedia of Russian History. Composizione della commissione, mandati dei deputati e lavori.",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/legislative-commission-1767-1768",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "crimea",
+      "tipo": "Studio",
+      "riferimento": "Internet Encyclopedia of Ukraine, Canadian Institute of Ukrainian Studies, voce «Crimea», sezioni sul khanato e sulla conquista russa.",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pagesC%5CR%5CCrimea",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "polonia",
+      "tipo": "Studio",
+      "riferimento": "Richard Butterwick, The Constitution of 3 May 1791: Testament of the Polish-Lithuanian Commonwealth, Varsavia, Polish History Museum, 2021. In particolare il capitolo introduttivo e le sezioni sulla guerra del 1792 e sulle spartizioni.",
+      "url": "https://polishhistory.pl/wp-content/uploads/2021/Konstytucja_en_www.pdf",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "National Gallery of Victoria, Masterpieces from the Hermitage: The Legacy of Catherine the Great, scheda espositiva «Alexander Roslin, Portrait of Catherine II», 1776–77. San Pietroburgo, Museo Statale Ermitage, ГЭ-1316. Identifica la seduta dal vero e gli attributi.",
+      "url": "https://www.ngv.vic.gov.au/wp-content/uploads/2015/07/Hermitage_Labels.pdf#page=5",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "riproduzione",
+      "tipo": "Documentaria",
+      "riferimento": "Web Gallery of Art, riproduzione del dipinto di Roslin conservato a San Pietroburgo, distribuita su Wikimedia Commons con dichiarazione PD-Art e Public Domain Mark.",
+      "url": "https://commons.wikimedia.org/wiki/File:Catherine_II_by_A.Roslin_(1776-7,_Hermitage).jpg",
+      "consultata": "2026-12-15"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Nacque con il nome di Sophie Friederike Auguste, principessa di Anhalt-Zerbst. Ricevette il nome di Ekaterina Alekseevna entrando nella Chiesa ortodossa. Fu la seconda sovrana russa di nome Caterina. La prima era stata la moglie di Pietro il Grande. Qui le date di nascita, di morte e del colpo di Stato seguono il calendario gregoriano, avanti di undici giorni rispetto a quello giuliano allora usato in Russia.",
+      "fonti": [
+        "vita",
+        "memorie"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "A Mosca, nel 1744, una ragazza di quattordici anni si metteva a sedere sul letto, quando gli altri dormivano, per imparare a memoria le lezioni di russo. È Caterina stessa a raccontare la scena molti anni dopo. Era nata a Stettino, nella Pomerania allora prussiana, il 2 maggio 1729. Suo padre, Cristiano Augusto di Anhalt-Zerbst, era un principe tedesco al servizio della Prussia. Sua madre, Giovanna Elisabetta di Holstein-Gottorp, la accompagnò in Russia, dove l’imperatrice Elisabetta cercava una moglie per suo nipote Pietro. Negli appartamenti di corte la giovane Sophie aveva tre maestri, uno per la lingua, uno per la fede ortodossa e uno per la danza. Doveva saper parlare, pregare e muoversi in pubblico davanti a persone dal cui giudizio dipendeva il matrimonio.\n\nPassò dal luteranesimo all’ortodossia nel 1744 e sposò Pietro nel 1745. Per quasi un decennio la corte attese un erede. Quando nacque Paolo, nel 1754, Elisabetta prese il bambino sotto la propria custodia. Nella rievocazione della madre, alle illuminazioni e ai fuochi d’artificio seguiti al battesimo si affianca il ricordo dei giorni che lei trascorse a letto, separata dal figlio. Le due scene restituiscono significati diversi della stessa nascita. Per la dinastia era garantita la successione. Per la giovane granduchessa la maternità aveva assicurato la posizione a corte senza darle la libertà di decidere come allevare il bambino. Negli anni dell’attesa Caterina lesse in francese, coltivò amicizie e imparò a riconoscere chi poteva agire per suo conto.\n\nAlla morte di Elisabetta il marito salì al trono con il nome di Pietro III. Pochi mesi più tardi la sua pace con la Prussia, fino ad allora nemica in guerra, e i suoi progetti militari in favore dell’Holstein gli avevano alienato una parte degli ufficiali. I fratelli Orlov potevano contare su uomini della Guardia a San Pietroburgo. Il 9 luglio 1762 Caterina lasciò Peterhof, raggiunse i reggimenti e ne ricevette il giuramento. Pietro abdicò e morì poco dopo, sotto custodia a Ropša. Le circostanze della morte e la parte avuta dai singoli restano discusse. Caterina assunse la corona in proprio. Paolo, che aveva sette anni, avrebbe dovuto attendere la morte della madre per regnare.\n\nUna delle prime decisioni riguardò chi avrebbe ricevuto un’istruzione a spese dello Stato. Nel 1764 Caterina fondò a San Pietroburgo una scuola residenziale per ragazze di famiglia nobile. Le prime allieve entrarono in agosto negli edifici di Smol’nyj, originariamente destinati a un convento. La corona investiva così nell’educazione delle figlie di un gruppo ristretto sul quale contava per trasformare le abitudini della società di corte. Un gruppo di educande ci è ancora visibile nei ritratti che Dmitrij Levickij dipinse negli anni Settanta. Vestite per una recita o ritratte mentre danzano, mostrano quali capacità fosse opportuno esibire in pubblico. Sulla disciplina quotidiana o sui desideri di ciascuna quelle tele possono dire assai meno.\n\nPer dare all’impero un nuovo codice, Caterina invitò città, nobili, contadini dipendenti dallo Stato e altre comunità a scegliere deputati. Nel 1767 questi si riunirono a Mosca, portando istruzioni e richieste dei propri elettori. Mancavano rappresentanti eletti direttamente dai servi dei proprietari privati. L’imperatrice aveva preparato per i lavori il Nakaz, un’istruzione in cui riprendeva argomenti di Montesquieu e di Cesare Beccaria. Vi discuteva la proporzione fra delitto e pena, e affidava la protezione del singolo a leggi comprensibili. Nello stesso scritto faceva delle distanze dell’impero un argomento a favore della sovranità assoluta. L’assemblea incontrò interessi difficili da conciliare. Nel 1768, durante la guerra contro gli ottomani, ne furono sospesi i lavori plenari. Il codice progettato non vide la luce.\n\nNel 1773 il cosacco Emel’jan Pugačëv si presentò come Pietro III scampato alla morte. Migliaia di persone tra gli Urali e il Volga si unirono alla rivolta. Quel nome proponeva ai contadini e ai cosacchi un’altra autorità cui giurare fedeltà e metteva in questione il fondamento stesso del regno di Caterina. Le truppe imperiali repressero il movimento e Pugačëv fu giustiziato a Mosca nel gennaio 1775. Nello stesso anno lo statuto delle province moltiplicò le sedi di governo locale, riorganizzò i tribunali e affidò alle amministrazioni compiti riguardanti ospedali, scuole e orfanotrofi. Le carte concesse nel 1785 riconobbero diritti ai ceti urbani e consolidarono i privilegi della nobiltà. Per un servo che intendeva denunciare il proprio signore restavano invece decisivi il tribunale a cui rivolgersi e il rischio di una punizione per una supplica giudicata irregolare.\n\nMentre l’impero combatteva all’interno, l’esercito di Caterina operava anche sul Mar Nero. La pace di Küçük Kaynarca del 1774, conclusa con l’Impero ottomano, riconobbe formalmente l’indipendenza del khanato di Crimea dagli ottomani. Fu un passaggio importante verso il controllo russo della penisola. Nel 1783 Caterina ne proclamò l’annessione. Per la corte di San Pietroburgo era la possibilità di disporre di porti e di esercitare un potere diretto sul Mar Nero. A Bachčisaraj, sede dei khan tatari, lo stesso atto mise fine a una dinastia e a uno Stato che risalivano al Quattrocento. Le due date indicano quanto poco durò l’indipendenza promessa dal trattato.\n\nSul confine occidentale Caterina partecipò alla prima spartizione della Confederazione polacco-lituana nel 1772. Quasi vent’anni dopo il parlamento di Varsavia approvò la Costituzione del 3 maggio 1791, un tentativo di rendere più efficace il governo del paese. Nel maggio 1792 l’esercito russo varcò il confine in appoggio agli avversari della riforma. Seguirono una seconda spartizione nel 1793, un’insurrezione sconfitta nel 1794 e, nel 1795, la terza spartizione che cancellò la Confederazione dalla carta politica. Caterina morì il 17 novembre 1796 e le succedette Paolo. Per ricostruire ciò che lasciò dopo trentaquattro anni di regno occorrono anche gli archivi di Varsavia e della Crimea. Vi si legge la perdita di istituzioni e di sovranità che i resoconti imperiali potevano registrare come acquisti territoriali.",
+      "fonti": [
+        "vita",
+        "memorie",
+        "autografi",
+        "province",
+        "scuola",
+        "nakaz",
+        "commissione",
+        "suppliche",
+        "crimea",
+        "polonia"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "vita",
+          "memorie",
+          "autografi"
+        ],
+        [
+          "vita",
+          "memorie"
+        ],
+        [
+          "vita",
+          "province"
+        ],
+        [
+          "scuola",
+          "province"
+        ],
+        [
+          "nakaz",
+          "commissione",
+          "province"
+        ],
+        [
+          "vita",
+          "province",
+          "suppliche"
+        ],
+        [
+          "crimea",
+          "vita"
+        ],
+        [
+          "polonia",
+          "vita"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nell’impero russo la condizione giuridica determinava a chi si versavano tributi, da quali tribunali si dipendeva e se si poteva concorrere a scegliere un deputato. I contadini delle terre statali e i servi di proprietari privati avevano obblighi e canali di rappresentanza diversi. Un nobile poteva chiedere garanzie contro l’arbitrio della corona ed esercitare a sua volta un forte potere sui contadini della tenuta. Per questo, quando i deputati del 1767 domandavano «diritti», occorre chiedere per chi li chiedessero.",
+      "fonti": [
+        "commissione",
+        "province",
+        "suppliche"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Nello stesso 1767 in cui circolava il Nakaz, un decreto minacciò la frusta e i lavori forzati per i servi che presentassero suppliche illecite, in particolare rivolgendosi di persona all’imperatrice. L’estratto tradotto da Fordham permette di leggere la minaccia. Alison K. Smith l’ha ricollocata nella successione dei decreti sulle petizioni. Rimanevano vie di ricorso attraverso le autorità competenti, mentre era severamente punito chi scavalcava i passaggi prescritti. Per un suddito, insomma, contava sia il torto subito sia l’ufficio al quale riusciva a farlo conoscere.",
+      "fonti": [
+        "decreto",
+        "suppliche"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Nel § 6 del Nakaz si legge, nella traduzione inglese stampata a Londra nel 1768, «Russia is an European State», ossia «La Russia è uno Stato europeo» (traduzione italiana della scheda). Nel § 9 la stessa versione reca «The Sovereign is absolute», «Il sovrano è assoluto». Caterina sta istruendo dei deputati e indica loro entro quali confini si può pensare la riforma. Nelle Memorie, scritte in francese e rielaborate dall’autrice, parla invece la donna che sceglie come raccontare la propria giovinezza. La scena delle lezioni notturne è un suo ricordo esplicito. Le motivazioni che attribuisce ai familiari restano la sua interpretazione. La traduzione inglese ottocentesca e l’edizione moderna verificata sugli autografi permettono di seguire due passaggi diversi della trasmissione del testo.",
+      "fonti": [
+        "nakaz",
+        "memorie",
+        "autografi"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "L’espressione «dispotismo illuminato» raccoglie nello stesso concetto l’autorità personale e il linguaggio della riforma. Le fonti permettono una domanda più precisa. Accanto alla promessa di proteggere ogni individuo, quali strumenti furono messi a sua disposizione? Le riforme locali introdussero servizi e tribunali, mentre le norme sulle suppliche stabilivano chi poteva essere ascoltato e a quale prezzo. Per valutare la politica estera cambia anche il punto d’osservazione. Il testo di una costituzione discussa a Varsavia e il trattato che riconobbe il khanato soggetto politico permettono di restituire un ruolo a chi subì la conquista.",
+      "fonti": [
+        "province",
+        "suppliche",
+        "polonia",
+        "crimea"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nel 1776 Caterina invitò a San Pietroburgo il pittore svedese Alexander Roslin e posò per lui. La scheda della mostra dell’Ermitage a Melbourne identifica l’abito di foggia slava, lo scettro col diamante Orlov e il busto che compare in ombra sulla sinistra. È Pietro il Grande, fondatore della città. Con il gesto della mano Caterina orienta chi guarda verso il predecessore del quale rivendicava l’opera. È un ritratto personale dal vero e, insieme, un’affermazione della legittimità dinastica che la corte intendeva comunicare.",
+      "fonti": [
+        "ritratto",
+        "riproduzione"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Le istituzioni provinciali e le carte cetuali sopravvissero a Caterina, così come il sistema servile, abolito nell’impero soltanto nel 1861. Anche le memorie ebbero una storia successiva propria. Il testo francese arrivò alla stampa nell’Ottocento e da allora contribuì a fissare il racconto della giovane straniera capace di conquistarsi un regno. Leggerlo accanto alle richieste dei sudditi e agli archivi degli Stati confinanti consente di distinguere l’eredità che Caterina affidò alle sue pagine da quella che lasciò a chi visse sotto il suo governo.",
+      "fonti": [
+        "province",
+        "memorie",
+        "autografi",
+        "polonia",
+        "suppliche"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto ufficiale coevo, dipinto dal vero nel 1776–1777",
+    "titolo": "Caterina II indica il busto di Pietro il Grande",
+    "provenienza": "Alexander Roslin, olio su tela, San Pietroburgo, 1776–1777. Museo Statale Ermitage, San Pietroburgo, inventario ГЭ-1316. Ritratto dipinto su invito dell’imperatrice.",
+    "lettura": "Caterina posò per Roslin con l’abito di corte e lo scettro. Il pittore raffigurò sulla sinistra il busto di Pietro il Grande, verso cui la sovrana tende la mano.",
+    "alt": "Ritratto a figura intera. Caterina porta una corona e un mantello di ermellino ricamato in oro. Tende lo scettro verso un busto in ombra, sopra un tavolo su cui poggia la grande corona.",
+    "file": "volto-caterina-ii-di-russia.webp",
+    "miniatura": "miniatura-caterina-ii-di-russia.webp",
+    "fonte": "ritratto",
+    "originale": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Catherine_II_by_A.Roslin_%281776-7%2C_Hermitage%29.jpg",
+    "credito": "Alexander Roslin, Museo Statale Ermitage, ГЭ-1316. Riproduzione Web Gallery of Art, tramite Wikimedia Commons. Fotografo non indicato.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Catherine_II_by_A.Roslin_(1776-7,_Hermitage).jpg",
+    "licenza": "Pubblico dominio, riproduzione fedele contrassegnata PD-Art e Public Domain Mark 1.0 su Wikimedia Commons.",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Dipinto intero convertito in WebP. Per la miniatura, ritaglio quadrato sul volto e sulle spalle.",
+    "verificata": "2026-12-15"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "data": "2026-12-15",
+  "nuove": [
+    "caterina-ii-di-russia",
+    "micaela-bastidas",
+    "olympe-de-gouges",
+    "mary-wollstonecraft",
+    "wang-zhenyi"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Caterina II di Russia — Il Nakaz del 1767, istruzione ai deputati chiamati a preparare un codice, §§ 3, 6 e 9, nella traduzione inglese del 1768.",
+    "Micaela Bastidas — Il registro dei matrimoni di Surimana, la lettera del 6 dicembre 1780 e gli atti della causa contro Micaela Bastidas",
+    "Olympe de Gouges — Les Droits de la femme, settembre 1791, articoli XIII e XIV",
+    "Mary Wollstonecraft — A Vindication of the Rights of Woman (1792), in particolare i capitoli IV e XII, e le lettere del viaggio in Scandinavia (1796).",
+    "Wang Zhenyi — La prefazione della raccolta del Padiglione Defeng e il racconto della lampada"
+  ],
+  "errori": [
+    "caterina-ii-di-russia province HTTP Error 403: Forbidden",
+    "caterina-ii-di-russia scuola HTTP Error 403: Forbidden",
+    "micaela-bastidas pares HTTP Error 403: Forbidden",
+    "micaela-bastidas guardia HTTP Error 503: Service Unavailable",
+    "micaela-bastidas walker HTTP Error 403: Forbidden",
+    "micaela-bastidas lettera HTTP Error 503: Service Unavailable",
+    "micaela-bastidas corriere HTTP Error 404: Not Found",
+    "micaela-bastidas atti HTTP Error 404: Not Found",
+    "micaela-bastidas memoria HTTP Error 503: Service Unavailable",
+    "olympe-de-gouges schiavitu HTTP Error 403: Forbidden",
+    "olympe-de-gouges prefazione HTTP Error 403: Forbidden",
+    "mary-wollstonecraft fotografia HTTP Error 403: Forbidden",
+    "mary-wollstonecraft dipinto HTTP Error 403: Forbidden",
+    "mary-wollstonecraft incisione HTTP Error 403: Forbidden",
+    "wang-zhenyi raccolta HTTP Error 403: Forbidden",
+    "Il Chromium di sistema mancava del binario. Test di navigazione ripetuto con Chromium temporaneo."
+  ],
+  "verifiche": [
+    "Controllate le 27 risorse del 14 dicembre, la ricevuta corrispondente e l’accesso dalla sezione Lezioni. Indice di produzione identico a main. Nessuna PR o pubblicazione giornaliera preesistente.",
+    "Verificati i rinvii alle fonti dei 38 paragrafi biografici, le didascalie e le immagini. Collaudo di ripresa e di navigazione a tre larghezze, anche senza JavaScript. Esaminati gli URL esterni di 68 fonti.",
+    "Ricontrollati i nove riferimenti esterni segnalati il 14 dicembre. Il riferimento al ritratto di Bertha Pappenheim nella scheda di Glikl risponde di nuovo HTTP 200.",
+    "I due 404 di corriere e atti nella scheda di Micaela Bastidas sono stati risolti. Aggiornati i collegamenti alla stessa edizione integrale del Congresso peruviano sul dominio www3, verificata con risposta HTTP 200 e intestazione PDF."
+  ],
+  "da_fare": [
+    "Prossime figure: Sojourner Truth, Ada Lovelace, Florence Nightingale, Harriet Tubman, Lakshmibai.",
+    "Ultima revisione settimanale: Ipparchia, 14 dicembre. Prossima verifica entro il 21 dicembre. Riprendere le verifiche aperte nei registri precedenti.",
+    "Ripetere nel riesame il controllo degli URL esterni segnalati dal client HTTP.",
+    "Lotto del 14 dicembre: restano da ricontrollare gli otto URL seguenti: artemisia-gentileschi/cohen, artemisia-gentileschi/musacchio, sor-juana-ines-de-la-cruz/battesimo, sor-juana-ines-de-la-cruz/inundacion, maria-sibylla-merian/commento, artemisia-gentileschi/gasparotto, sor-juana-ines-de-la-cruz/carteggio, sor-juana-ines-de-la-cruz/atti."
+  ],
+  "iconografie": [
+    {
+      "id": "caterina-ii-di-russia",
+      "tipo": "Ritratto ufficiale coevo, dipinto dal vero nel 1776–1777",
+      "opera": "Caterina II indica il busto di Pietro il Grande",
+      "provenienza": "Alexander Roslin, olio su tela, San Pietroburgo, 1776–1777. Museo Statale Ermitage, San Pietroburgo, inventario ГЭ-1316. Ritratto dipinto su invito dell’imperatrice.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Catherine_II_by_A.Roslin_%281776-7%2C_Hermitage%29.jpg",
+      "licenza": "Pubblico dominio, riproduzione fedele contrassegnata PD-Art e Public Domain Mark 1.0 su Wikimedia Commons.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "micaela-bastidas",
+      "tipo": "Monumento commemorativo postumo · seconda metà del Novecento",
+      "opera": "Micaela Bastidas nella piazza a lei dedicata ad Abancay",
+      "provenienza": "Plaza Micaela Bastidas, Abancay, regione di Apurímac, Perù. Statua pubblica in acciaio e calcestruzzo, finitura in marmolina, alta circa 4 metri. Inventario Nacional de Recursos Turísticos, scheda 8641. Autore e anno esatto di esecuzione non indicati nella scheda.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Escultura_de_Micaela_Bastidas_01.jpg",
+      "licenza": "Fotografia in Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)",
+      "diritti": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "olympe-de-gouges",
+      "tipo": "Ritratto storico del XVIII secolo, esecuzione in vita non accertata",
+      "opera": "Olympe de Gouges, seduta con un libro",
+      "provenienza": "Scuola francese, autore anonimo, XVIII secolo. Acquerello e grafite, 28 × 21,3 cm. Musée du Louvre, Département des Arts graphiques, Collection Edmond de Rothschild, inv. 3807 DR/ Recto. Provenienza Soulavie e Rothschild, dono del 1935.",
+      "originale": "https://collections.louvre.fr/ark:/53355/cl020537882",
+      "licenza": "Pubblico dominio, opera del XVIII secolo e riproduzione fedele bidimensionale (PD-Art, Wikimedia Commons).",
+      "diritti": "https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges_-_portrait.jpg#Licensing"
+    },
+    {
+      "id": "mary-wollstonecraft",
+      "tipo": "Riproduzione postuma di un ritratto coevo",
+      "opera": "Mary Wollstonecraft dal ritratto di John Opie",
+      "provenienza": "Studio Rockwood, New York, 1850–1870. Carte de visite fotografica da un’incisione di James Heath dal dipinto di John Opie (circa 1797, Londra, National Portrait Gallery, NPG 1237). Washington, Library of Congress, Prints and Photographs Division, LCCN 2004680088, negativo LC-USZ62-64309.",
+      "originale": "https://tile.loc.gov/storage-services/master/pnp/cph/3b10000/3b11000/3b11900/3b11901u.tif",
+      "licenza": "Pubblico dominio. La Library of Congress indica «No known restrictions on publication». Public Domain Mark 1.0 accompagna la riproduzione fotografica della stessa carta su Wikimedia Commons.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "wang-zhenyi",
+      "tipo": "Documento visivo indiretto: edizione postuma",
+      "opera": "Una pagina della prefazione di Wang Zhenyi",
+      "provenienza": "Harvard-Yenching Library, 9110/8174.4(30-31), Jinling congshu, vol. 30, fasc. I, immagine 5. Edizione Jiang Guobang, 1916, da un testo datato 1797. Facsimile DRS 2574793.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Harvard_drs_2574793_%E5%BE%B7%E9%A2%A8%E4%BA%AD%E5%88%9D%E9%9B%86_Fasc._1_%28v.30%29.pdf?page=5",
+      "licenza": "Pubblico dominio, riproduzione di un’opera del 1916 secondo la politica della Harvard Library",
+      "diritti": "https://library.harvard.edu/about/policies/policy-access-digital-reproductions-works-public-domain"
+    }
+  ]
+}
