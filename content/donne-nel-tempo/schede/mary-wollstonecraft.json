@@ -1,0 +1,235 @@
+{
+  "id": "mary-wollstonecraft",
+  "varianti": [
+    "Mary Wollstonecraft Godwin",
+    "Mary Imlay"
+  ],
+  "anno_ordinamento": 1792,
+  "ambito": "Filosofia politica, istruzione e letteratura",
+  "cronologia": "Nata a Londra il 27 aprile 1759. Pubblicò la Rivendicazione dei diritti della donna nel 1792 e morì a Londra il 10 settembre 1797.",
+  "luogo": "Londra, Irlanda, Parigi, Le Havre e Scandinavia",
+  "sommario": "Prima di chiedere scuole pubbliche comuni a bambine e bambini, Mary Wollstonecraft aveva tenuto una scuola e lavorato come governante. Visse della propria penna, seguì la Rivoluzione dalla Francia e raccontò un viaggio d’affari nel Nord Europa compiuto con la figlia piccola.",
+  "documento": "A Vindication of the Rights of Woman (1792), in particolare i capitoli IV e XII, e le lettere del viaggio in Scandinavia (1796).",
+  "domanda": "Nel capitolo XII della Rivendicazione, chi dovrebbe sedere negli stessi banchi fra i cinque e i nove anni? Che cosa cambia per quegli stessi alunni dopo i nove anni e che cosa rivela il cambiamento sui limiti della proposta?",
+  "revisione": "2026-12-15",
+  "fonti": [
+    {
+      "id": "tomaselli",
+      "tipo": "Studio",
+      "riferimento": "Sylvana Tomaselli, «Mary Wollstonecraft», Stanford Encyclopedia of Philosophy, edizione archiviata dell’estate 2024. Biografia, scritti pedagogici e politici, bibliografia primaria e critica.",
+      "url": "https://plato.stanford.edu/archives/sum2024/entries/wollstonecraft/",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "cronologia",
+      "tipo": "Studio",
+      "riferimento": "University of Notre Dame, Hesburgh Libraries, Biographical Timeline for Mary Wollstonecraft (1759–1797), a cura di Eileen M. Hunt e Madeline Cronin. Date, spostamenti, persone e pubblicazioni.",
+      "url": "https://libguides.library.nd.edu/wollstonecraft/biographicaltimeline",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "educazione",
+      "tipo": "Letteraria",
+      "riferimento": "Mary Wollstonecraft, Thoughts on the Education of Daughters, Londra, 1787, «Unfortunate Situation of Females, Fashionably Educated, and Left Without a Fortune», pp. 69–78. Ristampa Cambridge University Press.",
+      "url": "https://doi.org/10.1017/CBO9781107326101.011",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "rivendicazione",
+      "tipo": "Letteraria",
+      "riferimento": "Mary Wollstonecraft, A Vindication of the Rights of Woman, 1792. Trascrizione digitale Renascence Editions, University of Oregon. Dedica a Talleyrand e capitoli IV, V e XII.",
+      "url": "https://pages.uoregon.edu/rbear/wollstonecraft2.html",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "viaggio",
+      "tipo": "Letteraria",
+      "riferimento": "Mary Wollstonecraft, Letters Written During a Short Residence in Sweden, Norway, and Denmark, 1796. Edizione digitale Project Gutenberg, in particolare le lettere I e VI e le osservazioni sul commercio.",
+      "url": "https://www.gutenberg.org/files/3529/3529-h/3529-h.htm",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "godwin",
+      "tipo": "Documentaria",
+      "riferimento": "William Godwin, Memoirs of the Author of A Vindication of the Rights of Woman, 1798. Biografia postuma scritta dal marito, edizione digitale Project Gutenberg.",
+      "url": "https://www.gutenberg.org/files/67847/67847-h/67847-h.htm",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "postumi",
+      "tipo": "Letteraria",
+      "riferimento": "Mary Wollstonecraft, Posthumous Works of the Author of A Vindication of the Rights of Woman, a cura di William Godwin, vol. I, 1798. The Wrongs of Woman, or Maria e avvertenza editoriale.",
+      "url": "https://www.gutenberg.org/files/23233/23233-h/23233-h.htm",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "dialoghi",
+      "tipo": "Studio",
+      "riferimento": "Nancy E. Johnson, «Wollstonecraft and Godwin: dialogues», in Pamela Clemit (a cura di), The Cambridge Companion to British Literature of the French Revolution in the 1790s, 2011, pp. 101–116.",
+      "url": "https://doi.org/10.1017/CCOL9780521516075.007",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "fotografia",
+      "tipo": "Documentaria",
+      "riferimento": "Library of Congress, Prints and Photographs Division, [Mary Wollstonecraft, half-length portrait, facing left], carte de visite dello studio Rockwood, New York, 1850–1870. LCCN 2004680088, negativo LC-USZ62-64309. Catalogo, attribuzioni e indicazione sui diritti.",
+      "url": "https://www.loc.gov/pictures/collection/cph/item/2004680088/",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "dipinto",
+      "tipo": "Documentaria",
+      "riferimento": "National Portrait Gallery, Londra, John Opie, Mary Wollstonecraft, olio su tela, circa 1797, inv. NPG 1237. Identificazione del ritratto dal vivo dal quale deriva l’incisione.",
+      "url": "https://www.npg.org.uk/collections/search/portraitExtended/mw02603/Mary-Wollstonecraft",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "incisione",
+      "tipo": "Documentaria",
+      "riferimento": "National Portrait Gallery, Londra, James Heath da John Opie, Mary Wollstonecraft, incisione a punti, circa 1797, inv. NPG D14469.",
+      "url": "https://www.npg.org.uk/collections/search/portrait/mw68049/Mary-Wollstonecraft",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "diritti",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Mary Wollstonecraft, half-length portrait, facing left LCCN2004680088.jpg. Identificazione della stessa fotografia della Library of Congress, storia della riproduzione e Public Domain Mark 1.0.",
+      "url": "https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft,_half-length_portrait,_facing_left_LCCN2004680088.jpg",
+      "consultata": "2026-12-15"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Scrittrice inglese, traduttrice, critica letteraria e filosofa politica. Discusse l’educazione di ragazze e ragazzi come una questione di cittadinanza. Visse in Gran Bretagna e in Francia e pubblicò in inglese trattati, narrativa, storia e lettere di viaggio. Mary Shelley, autrice di Frankenstein, era sua figlia.",
+      "fonti": [
+        "tomaselli",
+        "cronologia"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Il nonno paterno di Mary Wollstonecraft, maestro tessitore, aveva lasciato abbastanza denaro perché il figlio potesse tentare la vita del proprietario terriero. I tentativi del padre andarono male. Mary, nata a Spitalfields, a Londra, il 27 aprile 1759, seconda di sette figli, trascorse l’infanzia fra successivi traslochi. Il fratello maggiore Ned aveva ricevuto una parte dell’eredità direttamente dal nonno e poté studiare per diventare avvocato. Mary ebbe un’istruzione discontinua. Un ecclesiastico in pensione e sua moglie incoraggiarono le sue letture. Da ragazza si legò a Fanny Blood, che con il proprio lavoro contribuiva a mantenere la famiglia. Ned poteva contare su un patrimonio e su una professione. Per le due amiche trovare un lavoro compatibile con le convenzioni del tempo sarebbe diventato un problema concreto.\n\nNel 1778 Mary trovò un impiego a Bath come dama di compagnia. Tornò per assistere la madre, morta nel 1782. Due anni dopo aiutò la sorella Eliza, da poco madre, a lasciare il marito e visse nascosta con lei. La bambina rimase indietro e morì nell’agosto del 1784. Le circostanze precise della rottura restano in parte oscure. Mary, Eliza e Fanny intanto progettarono una scuola per ragazze, alla quale si unì l’altra sorella Everina. A Newington Green, vicino a Londra, Mary ascoltava il predicatore Richard Price, appartenente a una comunità protestante indipendente dalla Chiesa anglicana. Nel novembre 1785 si recò a Lisbona per raggiungere Fanny, in attesa del primo figlio. L’amica e il neonato morirono poco dopo il parto. Al ritorno Mary trovò la scuola in difficoltà.\n\nLa chiusura della scuola la riportò alla domanda di come sostentarsi. Entrò in Irlanda al servizio dei Kingsborough come governante. Il suo primo libro, Thoughts on the Education of Daughters, uscì nel 1787 presso l’editore londinese Joseph Johnson. Un capitolo è dedicato alla sorte di una giovane allevata secondo la moda e rimasta senza patrimonio. La governante istruita, per esempio, poteva trovarsi isolata fra i domestici e la famiglia che la impiegava. A Londra Johnson le procurò libri da tradurre e recensioni per l’Analytical Review. Nel 1788 pubblicò sia il romanzo Mary, A Fiction sia i racconti per bambini Original Stories from Real Life. Scrivere per lettori così diversi e rispettare le scadenze editoriali diventò il suo mestiere.\n\nNel 1790 Edmund Burke attaccò in un libro la Rivoluzione francese e il sermone nel quale Richard Price l’aveva salutata con favore. Wollstonecraft rispose con A Vindication of the Rights of Men. Contestava che l’antichità di un privilegio bastasse a renderlo giusto. La prima edizione uscì anonima, la successiva recava il suo nome. Nel 1792 pubblicò A Vindication of the Rights of Woman. Chi insegna a una ragazza a piacere, a obbedire e a cercare sostegno in un uomo, osservava, non può poi prendere la dipendenza così prodotta come prova dei suoi limiti naturali. Alla discussione francese sull’istruzione nazionale rispose con una proposta concreta. Fra i cinque e i nove anni bambine e bambini, ricchi e poveri, avrebbero dovuto frequentare gratuitamente le stesse scuole diurne. Per gli anni seguenti prevedeva percorsi differenziati anche in base al futuro mestiere.\n\nNel dicembre 1792 si trasferì in Francia. A Parigi conobbe Gilbert Imlay, mercante e scrittore statunitense. La guerra fra Francia e Gran Bretagna rese pericolosa la condizione dei residenti britannici. Mary si fece passare per la moglie di Imlay per beneficiare della protezione accordata agli americani. Non si sposarono. A Le Havre, nel maggio 1794, nacque la loro figlia, chiamata Fanny in ricordo dell’amica morta a Lisbona. Quello stesso anno uscì a Londra il primo volume della sua ricostruzione delle origini della Rivoluzione francese. Intitolandola An Historical and Moral View, Wollstonecraft segnalava una doppia ambizione. Voleva raccontare la successione degli eventi e spiegare in che modo il lungo esercizio del potere arbitrario avesse formato anche le persone che ora gli si ribellavano. Il seguito previsto non uscì.\n\nTornata a Londra nel 1795, attraversò la crisi della relazione con Imlay. Nel corso dell’anno tentò due volte il suicidio. Fra i due episodi intraprese, per conto di lui, un viaggio d’affari attraverso Svezia, Norvegia e Danimarca. Partì con Fanny ancora piccolissima e con una domestica. Nel libro ricavato dal viaggio, pubblicato nel 1796, il lettore passa dal prezzo delle merci e dal lavoro dei marinai alle difficoltà di una madre in viaggio. Nella sesta lettera Wollstonecraft si domanda quale adulto potrà diventare sua figlia in una società che restringe le possibilità delle donne. Il futuro di una bambina di cui aveva appena descritto i movimenti e le necessità dava alla domanda del trattato sui diritti una posta in gioco immediata.\n\nNel 1796 riprese a frequentare a Londra il filosofo e romanziere William Godwin. Erano entrambi autori abituati a discutere pubblicamente le istituzioni della loro società, matrimonio compreso. Si sposarono il 29 marzo 1797. Il 30 agosto nacque la seconda figlia di Wollstonecraft, Mary, che in seguito si sarebbe chiamata Mary Shelley e avrebbe scritto Frankenstein. La madre morì il 10 settembre, a trentotto anni, a causa di un’infezione seguita al parto. Lasciò un romanzo incompiuto, The Wrongs of Woman, or Maria. Nel 1798 Godwin lo pubblicò fra le opere postume, lasciando al lettore frammenti e possibili sviluppi. In quelle pagine la dipendenza giuridica ed economica delle donne prende la forma della storia di una madre separata dalla figlia e rinchiusa per volontà del marito.",
+      "fonti": [
+        "tomaselli",
+        "cronologia",
+        "godwin",
+        "educazione",
+        "rivendicazione",
+        "viaggio",
+        "dialoghi",
+        "postumi"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "tomaselli",
+          "cronologia",
+          "godwin"
+        ],
+        [
+          "tomaselli",
+          "cronologia",
+          "godwin"
+        ],
+        [
+          "educazione",
+          "tomaselli",
+          "cronologia"
+        ],
+        [
+          "tomaselli",
+          "rivendicazione",
+          "cronologia"
+        ],
+        [
+          "cronologia",
+          "tomaselli"
+        ],
+        [
+          "viaggio",
+          "cronologia",
+          "tomaselli"
+        ],
+        [
+          "cronologia",
+          "dialoghi",
+          "postumi",
+          "godwin"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "In Gran Bretagna la Rivoluzione francese aprì una disputa su chi avesse il diritto di cambiare il governo. Il dissenso religioso di Richard Price, i privilegi difesi da Burke e la discussione parigina sulle scuole arrivavano al pubblico attraverso sermoni, opuscoli, traduzioni e recensioni. Wollstonecraft conosceva quei canali per mestiere. Nella dedica a Talleyrand del trattato del 1792 poteva perciò rivolgere una domanda a un legislatore francese davanti a un pubblico britannico. Come avrebbe potuto un’istruzione esclusivamente domestica preparare le donne ai doveri che la comunità politica pretendeva da loro?",
+      "fonti": [
+        "tomaselli",
+        "rivendicazione",
+        "dialoghi"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Nelle Memoirs del 1798 Godwin ricostruì l’infanzia di Mary, il rapporto con Fanny Blood, la storia con Imlay e la sua ultima malattia. Era presente negli ultimi giorni, mentre per gli anni precedenti dipendeva dai racconti e dalle carte che aveva potuto raccogliere. Curò anche gli scritti inediti. La prefazione a Maria registra il suo intervento nel presentare un romanzo che l’autrice aveva lasciato in frammenti. Sono due responsabilità diverse, testimoniare ciò che aveva veduto e decidere come altri avrebbero letto le carte della moglie.",
+      "fonti": [
+        "godwin",
+        "postumi",
+        "dialoghi"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Non desidero che abbiano potere sugli uomini, ma su se stesse» (traduzione redazionale dall’inglese, A Vindication of the Rights of Woman, capitolo IV). Wollstonecraft sta rispondendo a Rousseau, secondo il quale un’educazione simile a quella degli uomini farebbe perdere alle donne l’influenza che esercitano su di loro. Il trattato permette di leggere direttamente la sua replica. Anche le lettere scandinave sono parole pubblicate da lei. Il «tu» a cui si rivolge appartiene però a un libro preparato per la stampa. Le frasi che Godwin le attribuisce dopo la morte hanno una provenienza diversa e vanno lette attraverso il suo racconto.",
+      "fonti": [
+        "rivendicazione",
+        "viaggio",
+        "godwin"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Definire Wollstonecraft una precorritrice del femminismo lascia aperta la domanda di quali uguaglianze sostenesse davvero. Nel capitolo XII della Rivendicazione immagina una prima scuola condivisa da tutti, poi distingue fra alunni destinati ai mestieri e alunni che, per capacità o fortuna, continueranno gli studi. Per alcune ragazze dei primi prevede una preparazione specifica ai lavori tessili. La distinzione sociale sopravvive dunque proprio nella proposta con cui attacca le conseguenze di un’istruzione differenziata per sesso. Il testo permette di riconoscere insieme la portata e i confini della sua rivendicazione.",
+      "fonti": [
+        "rivendicazione",
+        "tomaselli"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "John Opie ritrasse Wollstonecraft dal vivo intorno al 1797. James Heath tradusse il dipinto in un’incisione a punti. La carta fotografica qui riprodotta, più tarda di oltre mezzo secolo, attesta un ulteriore passaggio, dalla stampa alla fotografia di piccolo formato. Il copricapo e il drappeggio chiaro discendono dal modello di Opie. La cornice e il supporto appartengono alla storia della riproduzione.",
+      "fonti": [
+        "fotografia",
+        "dipinto",
+        "incisione",
+        "diritti"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Pubblicando nel 1798 le memorie della moglie, Godwin rese noti anche la maternità al di fuori del matrimonio e i tentativi di suicidio. Diversi lettori e polemisti usarono proprio quelle notizie per screditare i suoi scritti. La fortuna delle opere fu così legata, per molto tempo, a un racconto della vita che Wollstonecraft non aveva potuto discutere. Oggi accostare il trattato del 1792 alle lettere di viaggio e al romanzo incompiuto permette di seguirla in tre lavori distinti, a progettare una scuola pubblica, a osservare una società straniera e a immaginare che cosa potesse fare una donna privata della libertà.",
+      "fonti": [
+        "godwin",
+        "tomaselli",
+        "postumi",
+        "viaggio",
+        "rivendicazione"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Riproduzione postuma di un ritratto coevo",
+    "titolo": "Mary Wollstonecraft dal ritratto di John Opie",
+    "provenienza": "Studio Rockwood, New York, 1850–1870. Carte de visite fotografica da un’incisione di James Heath dal dipinto di John Opie (circa 1797, Londra, National Portrait Gallery, NPG 1237). Washington, Library of Congress, Prints and Photographs Division, LCCN 2004680088, negativo LC-USZ62-64309.",
+    "lettura": "Il volto deriva da un ritratto eseguito da Opie durante la vita di Wollstonecraft. La fotografia ottocentesca riproduce l’incisione di Heath e documenta la diffusione postuma della sua immagine.",
+    "alt": "Carta fotografica in bianco e nero con una cornice dagli angoli tagliati. Wollstonecraft è raffigurata a mezzo busto, con il capo rivolto verso sinistra, i capelli raccolti sotto una cuffia e uno scialle chiaro incrociato sul petto.",
+    "file": "volto-mary-wollstonecraft.webp",
+    "miniatura": "miniatura-mary-wollstonecraft.webp",
+    "fonte": "fotografia",
+    "originale": "https://tile.loc.gov/storage-services/master/pnp/cph/3b10000/3b11000/3b11900/3b11901u.tif",
+    "credito": "Rockwood Photographer, da James Heath e John Opie. Library of Congress, Prints and Photographs Division, Washington, D.C., cph.3b11901.",
+    "credito_url": "https://www.loc.gov/pictures/collection/cph/item/2004680088/",
+    "licenza": "Pubblico dominio. La Library of Congress indica «No known restrictions on publication». Public Domain Mark 1.0 accompagna la riproduzione fotografica della stessa carta su Wikimedia Commons.",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Carta intera convertita dal TIFF della Library of Congress in WebP. Miniatura ritagliata sul volto e sulle spalle.",
+    "verificata": "2026-12-15"
+  }
+}

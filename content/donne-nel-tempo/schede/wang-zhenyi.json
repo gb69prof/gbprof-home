@@ -1,0 +1,248 @@
+{
+  "id": "wang-zhenyi",
+  "varianti": [
+    "王貞儀",
+    "王贞仪",
+    "Wáng Zhēnyí",
+    "Wang Deqing (王德卿)"
+  ],
+  "anno_ordinamento": 1768,
+  "ambito": "Astronomia, matematica, poesia e circolazione dei saperi nella Cina dei Qing",
+  "cronologia": "1768–1797. Nella propria prefazione indica il secondo anno dell’era Jiaqing, corrispondente al 1797.",
+  "luogo": "Jiangning, l’odierna Nanchino, il Jilin nordorientale, diverse province della Cina imperiale e Xuancheng.",
+  "sommario": "Un brano dell’astronomo Zhang Heng le lasciò un dubbio sulla luce della Luna. Durante una festa di famiglia Wang Zhenyi usò un tavolo, una lampada e uno specchio per ragionarci. Lo raccontò in uno scritto sopravvissuto insieme alle sue lettere e poesie. Di diversi manuali di calcolo ci sono giunti soltanto titoli e prefazioni.",
+  "documento": "La prefazione della raccolta del Padiglione Defeng e il racconto della lampada",
+  "domanda": "Che cosa vide cambiare Wang quando alzò la lampada? Rileggi la sua descrizione e indica quali parti del ragionamento sulle eclissi poteva verificare nella stanza e per quali occorrevano anche osservazioni del cielo.",
+  "revisione": "2026-12-15",
+  "fonti": [
+    {
+      "id": "prefazione",
+      "tipo": "Letteraria",
+      "riferimento": "Wang Zhenyi, 自序 (Prefazione dell’autrice), Defeng ting chuji, datata al 1797, trascrizione in Shidian Guji. Per la frase citata si è verificato anche il facsimile di Harvard, fascicolo I, immagine 5.",
+      "url": "https://www.shidianguji.com/book/CD0022/chapter/1libo1g31pkbo",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "lettera",
+      "tipo": "Letteraria",
+      "riferimento": "Wang Zhenyi, 上卜太夫人書 (Lettera alla signora Bu), Defeng ting chuji, juan 4. La scrittrice ricorda gli insegnamenti della nonna e il debito verso la destinataria.",
+      "url": "https://www.shidianguji.com/book/CD0022/chapter/1libo2hljg7cv",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "eclissi",
+      "tipo": "Documentaria",
+      "riferimento": "Wang Zhenyi, 月食解 (Spiegazione dell’eclissi di Luna), Defeng ting chuji, juan 7, in cinese. Brano iniziale su Mei Wending e Zhang Heng, descrizione dell’esperienza nel padiglione e schema geometrico commentato alla fine.",
+      "url": "https://www.shidianguji.com/zh/book/CD0022/chapter/1libo2ipw6nfu",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "terra",
+      "tipo": "Documentaria",
+      "riferimento": "Wang Zhenyi, 地圓論 (Sulla sfericità della Terra), Defeng ting chuji, juan 6. Discussione del rapporto fra percezione locale, punti di vista degli osservatori e forma del globo.",
+      "url": "https://www.shidianguji.com/zh/book/CD0022/chapter/1libo2ipw350q",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "calcolo",
+      "tipo": "Documentaria",
+      "riferimento": "Wang Zhenyi, 籌算易知自序 (Prefazione a un’introduzione al calcolo con le bacchette), Defeng ting chuji, juan 1. Testo nella parte finale della pagina del primo juan, con discussione delle otto procedure di Mei Wending.",
+      "url": "https://www.shidianguji.com/book/HY7105/chapter/1kyaqw57oj487",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "versi",
+      "tipo": "Letteraria",
+      "riferimento": "Wang Zhenyi, 題搗練圖 (Su un dipinto della battitura della seta), Defeng ting chuji. Testo cinese del componimento dedicato alla lavoratrice e al soldato lontano.",
+      "url": "https://www.shidianguji.com/book/CD0022/chapter/1libo2j6orx2j",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "storia",
+      "tipo": "Documentaria",
+      "riferimento": "Qing shi gao (Abbozzo di storia dei Qing), compilazione posteriore alla dinastia, juan 508, 詹枚妻王. Notizia su Wang, il padre, la nonna, i viaggi, il matrimonio e il passaggio degli scritti alla signora Kuai.",
+      "url": "https://www.shidianguji.com/zh/book/LS0025/chapter/1kt9614lbptev",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "colofoni",
+      "tipo": "Documentaria",
+      "riferimento": "Zhu Xuzeng e Jiang Guobang, postfazioni alla raccolta Defeng ting chuji. Dati sulla famiglia, elenco di altri titoli e testimonianze relative agli esemplari visti o cercati dai due studiosi.",
+      "url": "https://www.shidianguji.com/zh/book/CD0022/chapter/1libo2j6w6syx",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "limes",
+      "tipo": "Studio",
+      "riferimento": "Li Min (李敏), 清代女科学家王贞仪, studio su Wang Zhenyi nel periodico cinese di storia della scienza, 1997, n. 2. Discussione del lavoro astronomico e matematico, con rimandi ai singoli scritti.",
+      "url": "https://zgks.cbpt.cnki.net/portal/journal/portal/client/paper/7e1cbace28170b4a20d2dea376d5faa5",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "trasmissione",
+      "tipo": "Studio",
+      "riferimento": "Tingting Lan, A Textual Study on the Circulation, Survival and Loss of Wang Zhenyi’s Writings, Chinese Traditional Culture 14/6 (2026), pp. 1581–1588, DOI 10.12677/cnc.2026.146220. Confronto fra trasmissione privata, copie e raccolta in tredici juan.",
+      "url": "https://pdf.hanspub.org/cnc_1001157.pdf",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "raccolta",
+      "tipo": "Documentaria",
+      "riferimento": "Ming Qing Women’s Writings Digitization Project, scheda di De feng ting chu ji, tredici juan, edizione Jiang Guobang del 1916, Jinling congshu, voll. 30–31. Esemplare Harvard-Yenching Library, segnatura 9110/8174.4(30-31).",
+      "url": "https://mhdb.mh.sinica.edu.tw/mingqing/mqww/search/details-work.php?language=eng&workID=76",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "pagina",
+      "tipo": "Documentaria",
+      "riferimento": "Harvard-Yenching Library, De feng ting chu ji, fasc. I, vol. 30, DRS 2574793, fotogramma 5 del facsimile distribuito su Wikimedia Commons. Microfilm e riproduzione digitale della Harvard College Library, Cambridge (Massachusetts), 2004.",
+      "url": "https://commons.wikimedia.org/wiki/File:Harvard_drs_2574793_%E5%BE%B7%E9%A2%A8%E4%BA%AD%E5%88%9D%E9%9B%86_Fasc._1_%28v.30%29.pdf?page=5",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "venere",
+      "tipo": "Documentaria",
+      "riferimento": "IAU Working Group for Planetary System Nomenclature / USGS, Gazetteer of Planetary Nomenclature, Wang Zhenyi, feature 6487. Identificazione del cratere e decisione del 1994.",
+      "url": "https://planetarynames.wr.usgs.gov/Feature/6487",
+      "consultata": "2026-12-15"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "王 (Wang) è il cognome, 貞儀 (Zhenyi) il nome personale e 德卿 (Deqing) il nome di cortesia. Firmando la prefazione si presenta come donna di lettere di Jinling, uno dei nomi storici di Nanchino. I suoi scritti comprendono saggi sul cielo e sui calcoli, lettere, testi di critica e versi. Le edizioni riportano il nome anche nella grafia semplificata 王贞仪.",
+      "fonti": [
+        "prefazione",
+        "storia",
+        "raccolta"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Wang Zhenyi ricorda di avere passato una decina di giorni su una frase di Zhang Heng, astronomo cinese vissuto più di sedici secoli prima di lei. Come raggiunge la luce del Sole una Luna che vediamo alta nel cielo quando da noi è notte? Le tornò in mente la domanda una sera della Festa delle Lanterne. La famiglia aveva cenato nel Padiglione Defeng. Dal soffitto pendeva una lampada che illuminava due specchi rotondi ai lati di un grande tavolo. Wang prese lo specchio a occidente e lo posò sul pavimento. Il piano del tavolo gli intercettava la luce. Tirando la corda per sollevare la lampada, la luce arrivava di nuovo allo specchio. Della stanza ci ha lasciato una descrizione così precisa perché il lettore potesse seguire il passaggio che l’aveva aiutata a capire.\n\nEra nata nel 1768 e apparteneva a una famiglia di studiosi stabilita a Jiangning, l’odierna Nanchino. Il nonno Wang Zhefu, funzionario imperiale, aveva raccolto una vasta biblioteca. La sua destituzione e l’invio in servizio punitivo nel lontano Jilin cambiarono la vita della famiglia. Nelle fonti si incontrano versioni diverse dei primi spostamenti di Wang, ma la sua presenza in quella regione con la nonna Dong è attestata anche da una lettera che scrisse alla signora Bu. Alla nonna attribuiva la decisione di farle studiare poesia fin dai nove anni. Alla signora Bu ricordava di avere sottoposto propri componimenti e di averli ricevuti corretti. La sua formazione passò dunque anche attraverso mani femminili: una donna decise che dovesse imparare e un’altra lesse davvero quello che scriveva.\n\nIl soggiorno nel nord-est portò con sé esperienze difficili da immaginare guardando soltanto ai libri. Le notizie biografiche ricordano che Wang imparò a cavalcare e a tirare con l’arco. Tornata adolescente a sud del Fiume Azzurro, viaggiò con il padre Wang Xichen tra la capitale, lo Shaanxi, lo Hubei e il Guangdong. Nella prefazione racconta gli incontri con altre donne colte e gli scambi di poesie che finivano per riempire borse e casse. Poteva lavorare sui versi anche a partire da un’immagine. A un dipinto dedicò una poesia che segue una donna intenta a battere un tessuto di seta. Il suono dei colpi nella notte conduce il pensiero fino al soldato alla frontiera, esposto al freddo, e all’abito che dovrebbe raggiungerlo. È una scena costruita dalla poetessa, distinta dalle notizie sui suoi viaggi.\n\nPer lo studio del cielo poté utilizzare i libri di famiglia. Discusse in particolare i calcoli di Mei Wending, matematico della generazione precedente che aveva lavorato su metodi cinesi ed europei. Nel saggio sull’eclissi Wang separa due problemi che, guardando la Luna, possono sembrare uno solo. Durante il mese cambia la porzione illuminata che vediamo dalla Terra. Durante un’eclissi, invece, la Luna piena passa nell’ombra della Terra. Perché questo accada deve trovarsi vicino al punto in cui il suo percorso incrocia quello apparente del Sole. Lo specchio rischiarato a tratti e il tavolo che lo metteva in ombra la aiutarono a ragionare sull’interposizione. Per descrivere l’ingresso della Luna nell’ombra e la successiva ricomparsa aggiunse una costruzione geometrica fatta di cerchi e punti riconoscibili nel testo.\n\nLa stessa attenzione alle difficoltà di chi legge ricompare nella prefazione al suo scritto sul calcolo con le bacchette. Spiega di avere ripreso dallo scaffale, durante una lieve malattia, i sette libri di Mei Wending. Ne apprezzava l’efficacia, ma chi apriva quelle pagine per la prima volta rischiava di perdersi fra otto procedure. Scelse allora di concentrarsi sulla moltiplicazione e sulla divisione: chi le avesse comprese avrebbe avuto strumenti per affrontare le altre sei. Anche nel saggio sulla sfericità terrestre parte da un’obiezione accessibile a tutti. Se guardiamo lontano, la distesa davanti a noi sembra piana. Secondo Wang, lo sguardo di una persona che occupa un punto limitato della superficie non può decidere da solo quale forma abbia la Terra intera.\n\nIntorno ai venticinque anni, secondo il computo della biografia tradizionale, sposò Zhan Mei. I due componevano versi e si rispondevano in poesia. Nella prefazione del 1797 Wang racconta anche l’altro lato della vita matrimoniale: la responsabilità della casa le sottraeva tempo per scrivere. Il marito le suggerì di riunire i lavori. La richiesta concreta venne da un allievo di poesia, Xia Leshan, che desiderava ricopiarli. Wang riordinò con il marito le carte conservate in casa e ne bruciò una parte. Stima di averne giudicate conservabili soltanto due o tre su dieci. Scelse per la raccolta il nome del padiglione della famiglia e rispose a chi riteneva sconveniente che una donna maneggiasse il pennello e preparasse un libro.\n\nMorì nel 1797, prima di compiere trent’anni secondo il computo occidentale. Il suo lavoro rischiava di disperdersi fra case e raccolte private. Le testimonianze posteriori riferiscono che volle affidare le carte a un’amica nota come signora Kuai, nata nella famiglia Qian. Il marito le consegnò gli scritti. Attraverso l’amica e suo nipote Qian Yiji una parte passò ad altri lettori e copisti. Quando uno studioso successivo, Zhu Xuzeng, cercò alcuni dei titoli ricordati, riuscì talora a raccogliere informazioni sulla copia posseduta da altri senza poterla vedere. La differenza conta ancora oggi: di Wang si può leggere per esteso il saggio sull’eclissi, mentre di molti trattati specialistici disponiamo soprattutto di prefazioni, titoli o descrizioni.",
+      "fonti": [
+        "eclissi",
+        "storia",
+        "lettera",
+        "colofoni",
+        "limes",
+        "trasmissione",
+        "prefazione",
+        "versi",
+        "calcolo",
+        "terra",
+        "pagina"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "eclissi"
+        ],
+        [
+          "storia",
+          "lettera",
+          "colofoni",
+          "limes",
+          "trasmissione"
+        ],
+        [
+          "storia",
+          "prefazione",
+          "versi"
+        ],
+        [
+          "eclissi",
+          "limes",
+          "trasmissione"
+        ],
+        [
+          "calcolo",
+          "terra"
+        ],
+        [
+          "prefazione",
+          "pagina",
+          "storia"
+        ],
+        [
+          "storia",
+          "colofoni",
+          "trasmissione",
+          "eclissi"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nella Cina dei Qing fare astronomia significava anche stabilire come tenere insieme il corso del Sole, i mesi lunari e le stagioni in un calendario. Wang ricorda nel saggio sull’eclissi che dodici mesi lunari danno circa 354 giorni e spiega perché di tanto in tanto sia necessario aggiungere un mese. Nelle stesse pagine consulta Zhang Heng, il matematico Mei Wending e tavole di calcolo di tradizione europea. Il suo lessico nasce da questo confronto. Per capire quali libri una donna avesse concretamente a portata di mano occorre poi scendere alla scala della famiglia, delle amicizie e delle copie che era possibile procurarsi.",
+      "fonti": [
+        "eclissi",
+        "limes",
+        "trasmissione"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La raccolta intitolata Defeng ting chuji è giunta in una stampa del 1916 curata da Jiang Guobang. L’esemplare di Harvard comprende tredici juan, cioè suddivisioni del testo, legati in due fascicoli: nove juan di prosa, tre di poesie e uno di ci, componimenti scritti su schemi ritmici prestabiliti. La stessa edizione accoglie la prefazione dell’autrice e le postfazioni di lettori più tardi. I loro racconti aiutano a ricostruire il percorso delle carte, ma la distanza dagli eventi cambia da una pagina all’altra.",
+      "fonti": [
+        "raccolta",
+        "pagina",
+        "colofoni",
+        "trasmissione"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Come l’uccello che canta in primavera, come l’insetto che parla in autunno, dico soltanto quello che desidero dire». Traduzione redazionale dal cinese di un passo della prefazione del 1797. L’ultima espressione, 言所欲言而已, si può leggere nella metà sinistra della pagina riprodotta in apertura. Wang risponde a chi sospettava che volesse pubblicare per farsi un nome. Le frasi che la storia dinastica le attribuisce invece sul letto di morte ci arrivano attraverso una biografia successiva.",
+      "fonti": [
+        "pagina",
+        "prefazione",
+        "storia"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Wang stessa apre la Spiegazione dell’eclissi riconoscendo il lungo lavoro di altri astronomi. L’episodio della lampada è il ricordo che offre al lettore di come arrivò a capire un passaggio difficile. Non stabilisce una priorità nella scoperta della causa delle eclissi. Anche la reputazione di Wang come matematica richiede di chiedere quale testo si abbia davanti. La sua prefazione al manuale sulle bacchette permette di ricostruirne le scelte didattiche con più sicurezza di quanto possiamo ricostruire ogni singola dimostrazione del manuale oggi perduto.",
+      "fonti": [
+        "eclissi",
+        "calcolo",
+        "colofoni",
+        "trasmissione"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Le raccolte consultate non hanno permesso di verificare un ritratto personale risalente alla vita di Wang. In apertura si vede perciò una pagina realmente tramandata della sua opera. Le colonne si leggono dall’alto in basso e da destra verso sinistra. La pagina rende distinguibili le parole della scrittrice, il disegno tipografico dell’edizione del 1916 e la successiva riproduzione su microfilm. Non è un autografo.",
+      "fonti": [
+        "pagina",
+        "raccolta",
+        "prefazione"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "La circolazione di una copia privata ha reso possibile leggere oggi insieme la donna che descriveva un’eclissi e quella che discuteva con i lettori il diritto di far conoscere i propri versi. Un diverso riconoscimento è arrivato nel 1994, quando l’Unione Astronomica Internazionale ha approvato il nome Wang Zhenyi per un cratere di Venere. La scheda del repertorio planetario lo identifica con il numero 6487 e motiva la dedica con il suo lavoro di astronoma e matematica.",
+      "fonti": [
+        "colofoni",
+        "trasmissione",
+        "venere"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Documento visivo indiretto: edizione postuma",
+    "titolo": "Una pagina della prefazione di Wang Zhenyi",
+    "provenienza": "Harvard-Yenching Library, 9110/8174.4(30-31), Jinling congshu, vol. 30, fasc. I, immagine 5. Edizione Jiang Guobang, 1916, da un testo datato 1797. Facsimile DRS 2574793.",
+    "lettura": "Il foglio riporta la risposta di Wang a chi le rimproverava di scrivere. È una testimonianza delle sue parole. Per il suo volto manca un ritratto di provenienza verificata nelle raccolte consultate.",
+    "alt": "Pagina in bianco e nero con colonne verticali di caratteri cinesi entro un riquadro. Vi si legge il passo in cui Wang difende la scelta di scrivere.",
+    "file": "volto-wang-zhenyi.webp",
+    "miniatura": "miniatura-wang-zhenyi.webp",
+    "fonte": "raccolta",
+    "originale": "https://commons.wikimedia.org/wiki/File:Harvard_drs_2574793_%E5%BE%B7%E9%A2%A8%E4%BA%AD%E5%88%9D%E9%9B%86_Fasc._1_%28v.30%29.pdf?page=5",
+    "credito": "Harvard-Yenching Library. Microfilm e digitalizzazione della Harvard College Library, 2004, progetto McGill–Harvard-Yenching sulle scrittrici Ming e Qing. Copia digitale distribuita su Wikimedia Commons.",
+    "credito_url": "https://id.lib.harvard.edu/alma/990073809840203941/catalog",
+    "licenza": "Pubblico dominio, riproduzione di un’opera del 1916 secondo la politica della Harvard Library",
+    "licenza_url": "https://library.harvard.edu/about/policies/policy-access-digital-reproductions-works-public-domain",
+    "modifiche": "Facsimile integrale della quinta immagine convertito in WebP, con ritaglio quadrato del testo per la miniatura.",
+    "verificata": "2026-12-15"
+  }
+}

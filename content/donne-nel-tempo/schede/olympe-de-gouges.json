@@ -1,0 +1,290 @@
+{
+  "id": "olympe-de-gouges",
+  "varianti": [
+    "Marie Gouze",
+    "Marie Gouze, veuve Aubry"
+  ],
+  "anno_ordinamento": 1748,
+  "ambito": "Teatro, cittadinanza, critica della schiavitù e storia politica della Rivoluzione francese",
+  "cronologia": "7 maggio 1748 – 3 novembre 1793",
+  "luogo": "Montauban e Parigi, Francia",
+  "sommario": "Alle parigine si chiedeva di pagare le imposte. Perché nessuna di loro poteva decidere come spenderle? Una drammaturga di Montauban portò la domanda dentro la Dichiarazione dei diritti. Fra i suoi scritti ci sono anche un progetto di soccorso per l’inverno, un dramma sulla schiavitù e il manifesto che la condusse davanti al Tribunale rivoluzionario.",
+  "documento": "Les Droits de la femme, settembre 1791, articoli XIII e XIV",
+  "domanda": "Nell’articolo XIII, quale esperienza delle donne giustifica l’accesso agli impieghi pubblici? Che cosa aggiunge l’articolo XIV sul potere di decidere le imposte?",
+  "revisione": "2026-12-15",
+  "fonti": [
+    {
+      "id": "cronologia",
+      "tipo": "Studio",
+      "riferimento": "Assemblée nationale, Éléments biographiques, dossier Olympe de Gouges, 2015. Cronologia della vita, delle pubblicazioni e dell’arresto.",
+      "url": "https://www2.assemblee-nationale.fr/14/evenements/2015/anniversaire-d-olympe-de-gouges-7-mai-2015/elements-biographiques",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "biografia",
+      "tipo": "Studio",
+      "riferimento": "Olivier Blanc, «Marie Gouze, dite Olympe de Gouges», Dictionnaire des femmes de l’ancienne France, SIEFAR, 2020. Reti parigine, opere, posizioni politiche.",
+      "url": "https://siefar.org/gb/personnage/marie-gouze-dite-olympe-de-gouges/",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "filosofia",
+      "tipo": "Studio",
+      "riferimento": "Internet Encyclopedia of Philosophy, «Olympe de Gouges». La lingua dell’infanzia, il racconto epistolare, il contratto sociale e il rapporto fra famiglia e cittadinanza.",
+      "url": "https://iep.utm.edu/gouges/",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "archivi",
+      "tipo": "Documentaria",
+      "riferimento": "Olivier Blanc, «Sources d’une biographie d’Olympe de Gouges», Annales historiques de la Révolution française 262, 1985. Inventario ragionato degli atti notarili, degli scritti, dei carteggi e delle carte processuali.",
+      "url": "https://www.persee.fr/doc/ahrf_0003-4436_1985_num_262_1_3287",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "teatro",
+      "tipo": "Documentaria",
+      "riferimento": "Bibliothèque nationale de France, notice d’œuvre FRBNF17852462, Zamore et Mirza, ou L’heureux naufrage. Stampa, prima rappresentazione e rifacimento.",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb17852462p",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "schiavitu",
+      "tipo": "Letteraria",
+      "riferimento": "Olympe de Gouges, «Reflections on Negroes» (1788), in Julia Jorati (a cura di), Slavery in Early Modern Philosophy 1765–1800, Oxford University Press, pp. 178–182.",
+      "url": "https://doi.org/10.1093/9780197833599.003.0028",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "prefazione",
+      "tipo": "Letteraria",
+      "riferimento": "Olympe de Gouges, «Preface to Black Slavery, or the Happy Shipwreck» (1792), in Julia Jorati (a cura di), Slavery in Early Modern Philosophy 1765–1800, Oxford University Press, pp. 247–251.",
+      "url": "https://doi.org/10.1093/9780197833599.003.0039",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "lettera",
+      "tipo": "Letteraria",
+      "riferimento": "Olympe de Gouges, Lettre au peuple, ou Projet d’une caisse patriotique, par une citoyenne, 1788. Edizione in traduzione inglese annotata.",
+      "url": "https://olympedegouges.eu/docs/a.Lettre-au-peuple.pdf",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "ricoveri",
+      "tipo": "Letteraria",
+      "riferimento": "Olympe de Gouges, Remarques patriotiques, 1788, pp. 1–48. Edizione francese con trascrizione e rinvio alle pagine digitalizzate.",
+      "url": "https://fr.wikisource.org/wiki/Remarques_patriotiques",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "convento",
+      "tipo": "Letteraria",
+      "riferimento": "Olympe de Gouges, Le Couvent, ou les Vœux forcés, Parigi, Veuve Duchesne e Veuve Bailly, 1792. Il frontespizio ricorda la rappresentazione del 1790.",
+      "url": "https://fr.wikisource.org/wiki/Le_Couvent",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "diritti",
+      "tipo": "Letteraria",
+      "riferimento": "Olympe de Gouges, Déclaration des droits de la femme et de la citoyenne, 1791, edizione francese SIEFAR. Articoli VI, X, XI, XIII, XIV, XVI e XVII.",
+      "url": "https://siefar.org/wp-content/uploads/2015/09/Gouges-D%C3%A9claration.pdf",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "re",
+      "tipo": "Documentaria",
+      "riferimento": "Bibliothèque nationale de France, Recueil d’œuvres d’Olympe de Gouges, FRBNF48580324, pièce 13. Lettera al presidente della Convenzione, dicembre 1792.",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb48580324x",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "urne",
+      "tipo": "Letteraria",
+      "riferimento": "Olympe de Gouges, Les Trois Urnes, ou le salut de la patrie, par un voyageur aérien, luglio 1793. Traduzione inglese annotata del manifesto.",
+      "url": "https://www.olympedegouges.eu/docs/les-trois-urnes.pdf",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "processo",
+      "tipo": "Documentaria",
+      "riferimento": "Archives nationales, atto d’accusa di Antoine Fouquier-Tinville e carte del processo, 1793. Musée Carnavalet, Paris 1793–1794. Une année révolutionnaire, dossier della mostra, 2024, pp. 19–20.",
+      "url": "https://www.carnavalet.paris.fr/sites/default/files/2024-10/dp-fr-musee_carnavalet-paris_1793-1794-web.pdf#page=20",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "louvre",
+      "tipo": "Documentaria",
+      "riferimento": "Musée du Louvre, Département des Arts graphiques, Collection Edmond de Rothschild, Olympe de Gouges – Elle s’était offerte pour défendre Louis XVI, inv. 3807 DR/ Recto. Catalogo del disegno.",
+      "url": "https://collections.louvre.fr/ark:/53355/cl020537882",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "riproduzione",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, File:Olympe de Gouges - portrait.jpg. Riproduzione fotografica del disegno 3807 DR/ Recto, 1005 × 1400 pixel, dichiarazione di pubblico dominio PD-Art.",
+      "url": "https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges_-_portrait.jpg",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "suffragio",
+      "tipo": "Documentaria",
+      "riferimento": "Assemblée nationale, Chronologie du droit de vote et d’éligibilité des femmes, fino alle elezioni del 1945.",
+      "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-conquete-de-la-citoyennete-politique-des-femmes/chronologie-du-droit-de-vote-et-d-eligibilite-des-femmes",
+      "consultata": "2026-12-15"
+    },
+    {
+      "id": "busto",
+      "tipo": "Documentaria",
+      "riferimento": "Assemblée nationale, 71ème anniversaire de l’élection des 1ères députées, 19 ottobre 2016. Inaugurazione del busto nella salle des Quatre-Colonnes.",
+      "url": "https://www2.assemblee-nationale.fr/14/evenements/2016/71eme-anniversaire-de-l-election-des-1eres-deputees",
+      "consultata": "2026-12-15"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Marie Gouze negli atti familiari, vedova Aubry dopo il matrimonio, Olympe de Gouges nei libri e nei manifesti. Lo stesso nome d’autrice unisce sulla carta opere che raggiunsero pubblici diversi, dalle compagnie teatrali ai lettori di opuscoli politici. Negli scritti rivoluzionari adoperò anche la qualifica di cittadina, rivendicando la facoltà di intervenire nelle questioni comuni.",
+      "fonti": [
+        "biografia",
+        "archivi",
+        "lettera"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "A Montauban, nel sud della Francia, il nome che ricevette alla nascita, il 7 maggio 1748, fu Marie Gouze. In casa si parlava occitano. Sua madre, Anne Olympe, veniva da una famiglia di mercanti di stoffe. Per gli atti di famiglia suo padre era Pierre Gouze, macellaio. Marie avrebbe rivendicato un’altra ascendenza, quella del marchese Jean-Jacques Lefranc de Pompignan, poeta e membro dell’Académie française. Nel Mémoire de Madame de Valmont raccontò attraverso personaggi e lettere la storia di una figlia che cerca di ottenere il riconoscimento dei propri legami familiari. È una traccia preziosa del peso che attribuiva al nome e alla discendenza. La forma romanzesca impedisce però di usare quel libro come prova di paternità.\n\nIl 24 ottobre 1765, a diciassette anni, sposò Louis-Yves Aubry, che lavorava per l’intendente militare di Montauban. Il figlio Pierre nacque nel 1766 e Marie rimase vedova ancora giovanissima. Nei primi anni Settanta si stabilì a Parigi. Si legò a Jacques Biétrix de Rozières, senza risposarsi, e cominciò a farsi conoscere come Olympe de Gouges. Riprendeva così un nome della madre. Nei salotti parigini frequentò scrittori come Louis-Sébastien Mercier e Michel de Cubières. Il lavoro di drammaturga la portò presto fuori da quelle stanze. Per arrivare al pubblico doveva far leggere un testo agli attori, convincere una compagnia a metterlo in cartellone e, se la scena le restava chiusa, trovare lettori attraverso la stampa.\n\nUn suo dramma mette al centro due innamorati ridotti in schiavitù, Zamore e Mirza, e il rischio che corrono tentando la fuga. Nel 1785 il manoscritto arrivò alla Comédie-Française. Passarono quattro anni prima che il pubblico potesse vederlo, il 28 dicembre 1789. Nel frattempo de Gouges lo aveva pubblicato, nel 1788, accompagnandolo con una riflessione sulla schiavitù. Il colore della pelle, sosteneva, era una differenza che gli europei avevano trasformato nel pretesto per appropriarsi del lavoro e della libertà altrui. La storia del testo continuò dopo la prima. Nella prefazione del 1792 prese posizione contro l’insurrezione delle persone schiavizzate a Saint-Domingue. Poteva denunciare con forza la schiavitù e insieme rifiutare agli insorti il diritto di decidere con quali mezzi liberarsene. Le due edizioni permettono di seguire questa tensione dentro i suoi stessi scritti.\n\nPrima ancora della presa della Bastiglia, de Gouges era intervenuta su un problema che toccava chiunque entrasse in una bottega o cercasse lavoro. Lo Stato era indebitato. Chi avrebbe messo il denaro necessario a soccorrerlo? Nella Lettre au peuple del 1788, firmata da una cittadina, propose una cassa patriottica alimentata da contributi volontari. Nelle successive Remarques patriotiques osservò che un muratore morto sul lavoro poteva lasciare senza entrate una vedova e più bambini. Immaginò case aperte d’inverno per gli operai disoccupati, gli anziani e i bambini privi di sostegno. Vi si sarebbero potuti commissionare lavori nei mesi in cui i cantieri si fermavano. Rivolgendosi al re, ai lettori e alle autorità cittadine, faceva della destinazione del denaro pubblico un argomento sul quale anche una donna poteva presentare un progetto.\n\nAnche durante la Rivoluzione continuò a scrivere per il palcoscenico. Nell’ottobre 1790 andò in scena Le Couvent, ou les Vœux forcés. La protagonista è una ragazza alla quale si prepara una cerimonia di professione religiosa senza rispettarne la volontà. La sala del capitolo, i testimoni, le formule solenni consentivano agli spettatori di osservare da vicino il momento in cui una costrizione privata prendeva l’aspetto di una decisione pubblica e volontaria. La questione del consenso ricompare nella proposta che de Gouges avrebbe rivolto un anno più tardi a uomini e donne sul matrimonio. Chiedeva che i coniugi potessero concordare la gestione dei beni e che la sorte dei figli non dipendesse dal silenzio o dalla benevolenza di un padre.\n\nNel settembre 1791, mentre la Francia si dava una costituzione, uscì l’opuscolo Les Droits de la femme, con una dedica a Maria Antonietta. I diciassette articoli della Déclaration des droits de la femme et de la citoyenne seguivano la struttura della Dichiarazione del 1789. De Gouges cambiò nei punti decisivi chi poteva dire «noi». Nell’articolo VI le cittadine concorrono alla formazione della legge e possono essere ammesse agli impieghi pubblici secondo le loro capacità. Nell’XI una madre può dichiarare pubblicamente chi è il padre di suo figlio. Nel XIV chi contribuisce al mantenimento dello Stato può discutere l’ammontare, la riscossione e la durata delle imposte. Infine, nell’articolo XVI, de Gouges invitava a rovesciare la domanda che la Costituzione indirizzava alle donne. Con quale autorità una costituzione pretendeva di vincolarle, se una parte così grande della nazione era rimasta esclusa dalla sua redazione?\n\nLa caduta della monarchia nell’agosto 1792 aprì un conflitto su chi potesse parlare in nome del popolo e su come trattare chi appariva suo nemico. De Gouges si dichiarava indipendente dai partiti. Aveva simpatie per i deputati moderati, attaccò pubblicamente Robespierre e prese una posizione impopolare al processo contro il re deposto. Nel dicembre 1792 scrisse al presidente della Convenzione per offrirsi di affiancare i difensori di Luigi XVI, indicato nel titolo della lettera col nome civile di Louis Capet. Il catalogo della Bibliothèque nationale conserva la descrizione di quello stampato. La richiesta non la trasformò in avvocata del re. Rese pubblica però una scelta precisa nel momento in cui l’esecuzione di un avversario politico appariva a molti il compimento della Rivoluzione.\n\nNel luglio 1793, fra la rivolta di diversi dipartimenti e la guerra alle frontiere, scrisse Les Trois Urnes. Il manifesto proponeva di collocare tre urne sul tavolo del presidente di ciascuna assemblea locale. Gli elettori avrebbero potuto esprimersi per la repubblica una e indivisibile, per un governo federale o per la monarchia. De Gouges pensava che un voto esplicito avrebbe tolto a ogni fazione il pretesto di parlare per tutti. Fu arrestata il 20 luglio. Nel verbale dell’interrogatorio si legge che intendeva inviare il manifesto al presidente della Convenzione. Mentre era detenuta fece ancora pubblicare due scritti di autodifesa. L’accusatore pubblico Antoine Fouquier-Tinville utilizzò contro di lei la proposta di rimettere in discussione il regime. Condannata dal Tribunale rivoluzionario il 2 novembre, morì sulla ghigliottina a Parigi il 3 novembre 1793, a quarantacinque anni.",
+      "fonti": [
+        "cronologia",
+        "filosofia",
+        "archivi",
+        "biografia",
+        "teatro",
+        "schiavitu",
+        "prefazione",
+        "lettera",
+        "ricoveri",
+        "convento",
+        "diritti",
+        "suffragio",
+        "re",
+        "urne",
+        "processo"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "cronologia",
+          "filosofia",
+          "archivi"
+        ],
+        [
+          "cronologia",
+          "biografia",
+          "filosofia",
+          "teatro"
+        ],
+        [
+          "teatro",
+          "schiavitu",
+          "prefazione"
+        ],
+        [
+          "lettera",
+          "ricoveri",
+          "biografia"
+        ],
+        [
+          "convento",
+          "biografia",
+          "filosofia",
+          "diritti"
+        ],
+        [
+          "diritti",
+          "filosofia",
+          "suffragio"
+        ],
+        [
+          "biografia",
+          "cronologia",
+          "re"
+        ],
+        [
+          "urne",
+          "processo",
+          "cronologia"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nel passaggio dalla monarchia assoluta alla monarchia costituzionale, la partecipazione delle donne ai dibattiti, alle petizioni e alle manifestazioni conviveva con la loro esclusione dal voto politico. La proclamazione della repubblica nel settembre 1792 lasciò intatta quell’esclusione. Nel 1793 il conflitto fra gruppi della Convenzione, le rivolte interne e la guerra cambiarono anche il rischio personale che si correva facendo affiggere un testo politico.",
+      "fonti": [
+        "suffragio",
+        "cronologia",
+        "processo",
+        "urne"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Due oggetti diversi documentano l’ultimo intervento di de Gouges. Il manifesto conserva la procedura del voto che voleva proporre ai cittadini. L’atto d’accusa registra il significato che il pubblico accusatore attribuì a quella proposta. All’interrogatorio la sua risposta passa attraverso il verbale di un giudice. Accostare queste carte permette di seguire come un progetto per consultare la popolazione diventò una prova a carico della sua autrice.",
+      "fonti": [
+        "urne",
+        "processo",
+        "archivi"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Nell’articolo XIII de Gouges scrive della donna che «elle a part à toutes les corvées, à toutes les tâches pénibles», ossia «prende parte a tutte le corvée, a tutte le mansioni gravose» (traduzione redazionale). L’elenco dei lavori precede quello delle cariche alle quali rivendica accesso. Nel successivo articolo XIV la cittadina è autorizzata a discutere perfino la durata di un’imposta. Queste parole provengono dal testo che de Gouges diede alle stampe nel 1791.",
+      "fonti": [
+        "diritti"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "La vicinanza fra la celebre immagine del patibolo nell’articolo X e la morte dell’autrice ha favorito una lettura profetica della Dichiarazione. Gli atti giudiziari permettono di formulare una distinzione più precisa. L’accusa del 1793 riguarda il manifesto sulle tre forme di governo. Per comprendere il ruolo del genere nella sua vicenda occorre studiare anche chi aveva voce in assemblea, chi poteva stampare e come venivano accolti gli interventi di una donna.",
+      "fonti": [
+        "diritti",
+        "processo",
+        "urne",
+        "filosofia"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il Louvre conserva un acquerello anonimo francese del XVIII secolo nel quale il nome di Olympe de Gouges compare sul margine superiore. Sotto la figura una seconda iscrizione ricorda che si era offerta di difendere Luigi XVI. Dunque l’accostamento tra scrittrice e difesa del re fa già parte della storia del foglio. Il catalogo identifica la persona, senza datare la seduta o attestare una posa dal vivo.",
+      "fonti": [
+        "louvre",
+        "riproduzione",
+        "re"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "In Francia le donne ottennero il diritto di voto e di eleggibilità nel 1944 e votarono per la prima volta alle municipali del 1945. Il 19 ottobre 2016, nell’anniversario dell’elezione delle prime deputate francesi, l’Assemblée nationale inaugurò un busto di de Gouges. L’ingresso simbolico a Palazzo Borbone acquista un senso preciso accanto al suo articolo VI, che aveva reclamato per le cittadine la possibilità di concorrere alla formazione della legge.",
+      "fonti": [
+        "suffragio",
+        "busto",
+        "diritti"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto storico del XVIII secolo, esecuzione in vita non accertata",
+    "titolo": "Olympe de Gouges, seduta con un libro",
+    "provenienza": "Scuola francese, autore anonimo, XVIII secolo. Acquerello e grafite, 28 × 21,3 cm. Musée du Louvre, Département des Arts graphiques, Collection Edmond de Rothschild, inv. 3807 DR/ Recto. Provenienza Soulavie e Rothschild, dono del 1935.",
+    "lettura": "Il nome scritto sopra la figura identifica Olympe de Gouges. La nota sotto il ritratto ricorda la difesa di Luigi XVI offerta nel dicembre 1792. Il museo data il foglio al XVIII secolo, senza precisare se il volto sia stato disegnato prima o dopo la morte della scrittrice.",
+    "alt": "Una donna in abito chiaro siede in poltrona con un libro. Il nome Olympe de Gouges compare in alto. In basso una nota ricorda Luigi XVI.",
+    "file": "volto-olympe-de-gouges.webp",
+    "miniatura": "miniatura-olympe-de-gouges.webp",
+    "fonte": "louvre",
+    "originale": "https://collections.louvre.fr/ark:/53355/cl020537882",
+    "credito": "Anonimo francese, Musée du Louvre, Collection Edmond de Rothschild, 3807 DR/ Recto. Riproduzione digitale tramite Wikimedia Commons.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges_-_portrait.jpg",
+    "licenza": "Pubblico dominio, opera del XVIII secolo e riproduzione fedele bidimensionale (PD-Art, Wikimedia Commons).",
+    "licenza_url": "https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges_-_portrait.jpg#Licensing",
+    "modifiche": "Foglio intero ridimensionato e convertito in WebP. Miniatura quadrata ritagliata intorno al volto.",
+    "verificata": "2026-12-15"
+  }
+}
