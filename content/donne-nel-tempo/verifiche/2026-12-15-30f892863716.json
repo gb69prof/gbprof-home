@@ -1,0 +1,59 @@
+{
+  "lotto": "2026-12-15",
+  "verificato_il": "2026-12-15T05:13:40+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "7cb5b7e91623307d6a079a4115091a20777605c31b11bf4a12ff49b0a8a542c6",
+    "indice.json": "d9247e6eac0e9828e5f3d028d89bea4f38ed0c3a62c265ed0f7be2aeef9bccb4",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-caterina-ii-di-russia.webp": "96a76444762d11f6b9e7f07a604a1ea9e7b5f70d88010d34e9667dd9e46d736b",
+    "miniatura-mary-wollstonecraft.webp": "132c9f675e343bdcfe8160fb351b153569c70f747001a6d4fae5188923537bca",
+    "miniatura-micaela-bastidas.webp": "bfd79c4c6d8ae8caab6f3373774d534d626dcd00b7c1bf17687a598fc00087e9",
+    "miniatura-olympe-de-gouges.webp": "5b26d556493cb179b6da24f3a8e5162ec13629d5f984c6f15c3ffa5e21fdce31",
+    "miniatura-wang-zhenyi.webp": "3122feb691cd693526c1ddc83a52e6a63c70aa23a819464f81fdf83e29cce6e0",
+    "percorsi.html": "1c04c986dd6e150099f5d76305136ecd18855afff25623533818f19cd426679f",
+    "repertorio.html": "0fd2dc208ee51ebee0b7c97b846475a6976964608f4aac9b7c35779e674a0ad7",
+    "schede/caterina-ii-di-russia/index.html": "c6faaf4cfba67792f416cbe56b98759eab07ef09b54df05d6be6bfe206c8271b",
+    "schede/mary-wollstonecraft/index.html": "409cba61af04b37656ce165ba2ffb78424006dbefc41f4a4d9ae96a888622874",
+    "schede/micaela-bastidas/index.html": "61631154b65c033dbe5093948c3370e11f94c860a418ecbb7a288b77da5ec239",
+    "schede/olympe-de-gouges/index.html": "bbda5f327a1b7143d2ec1edb0d2fafdfd9b0ce57195c612312bfbcdc1e12526c",
+    "schede/wang-zhenyi/index.html": "dc4da38623f54829c99279e29f31cff9995647acb3882809964fcbd3c7d06479",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-caterina-ii-di-russia.webp": "6c5682647deb1af4527977b08625008fc5932f104ce9857370c2891bc59546d2",
+    "volto-mary-wollstonecraft.webp": "b8cc61cbfd6a1432aa759f354f0cb1dbfcb5384e84461c2b818ffb528d5b52c2",
+    "volto-micaela-bastidas.webp": "eef14787cd818eb471ef8eaa98ace1c3216ac989a5fb93fb2fc79c17d702567f",
+    "volto-olympe-de-gouges.webp": "c1d8b308552fbe0c2484472052f498a8b1dd5e48d5ea32837e7ddaf0d3833ced",
+    "volto-wang-zhenyi.webp": "053270a4faacfd87097cac5c208faad06edeb4f5c201dea999983ac26d111f0c"
+  },
+  "commit": "30f8928637166a33ce260908eda41a625673b051",
+  "commit_collaudato": "2e3669537a5b31e1f5919d97ab72874bf70a0a16",
+  "esito": "Deploy riuscito. Confrontate le pagine, le immagini e le miniature con i file di produzione.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/49461142230",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/49461234262",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/22",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/caterina-ii-di-russia/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/micaela-bastidas/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/olympe-de-gouges/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/mary-wollstonecraft/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/wang-zhenyi/",
+      "paragrafi_verificati": 7
+    }
+  ]
+}
