@@ -6,7 +6,9 @@
   const stage = el('viewer');
   const windowBox = one('.window');
   const img = el('projected');
-  const figs = all('.plate');
+  const plates = all('.plate');
+  const comic = all('.comic-page');
+  let figs = plates;
   const mask = one('.mask');
   let current = 0, scale = 1, masked = false, backFocus;
   document.body.classList.add('enabled');
@@ -45,6 +47,26 @@
     if (matchMedia('(max-width:760px)').matches) el('t-nemo').scrollIntoView({block:'center'});
   });
 
+  let page = 0;
+  function turnPage(i) {
+    if (i < 0 || i >= comic.length) return;
+    page = i;
+    comic.forEach((link,n) => link.hidden = n !== page);
+    el('comic-count').textContent = 'Tavola '+(page+1)+' di '+comic.length;
+    el('comic-back').disabled = page === 0;
+    el('comic-forward').disabled = page === comic.length-1;
+    if (page > 0) comic[page].querySelector('img').loading = 'eager';
+  }
+  turnPage(0);
+  el('comic-back').onclick = () => turnPage(page - 1);
+  el('comic-forward').onclick = () => turnPage(page + 1);
+  one('.comic-reader').addEventListener('keydown', e => {
+    if (e.altKey || e.metaKey || e.ctrlKey || !['ArrowLeft','ArrowRight'].includes(e.key)) return;
+    e.preventDefault();
+    const onImage = e.target.closest('.comic-page');
+    turnPage(page + (e.key === 'ArrowRight' ? 1 : -1));
+    if (onImage || e.target.disabled) comic[page].focus({preventScroll:true});
+  });
   function resize(center=false){
     if(!stage.open || !img.naturalWidth) return;
     const w = windowBox.clientWidth, h = windowBox.clientHeight;
@@ -76,12 +98,14 @@
   function render(i, start=false){
     if (i<0 || i>=figs.length) return;
     current = i;
-    scale = 1;
+    const reading = figs === comic;
+    if (!reading || start) scale = 1;
     const f = figs[current];
     const source = f.querySelector('img');
-    masked = i===0 && start && !mask.hidden;
+    if (reading) turnPage(i);
+    masked = !reading && i===0 && start && !mask.hidden;
     img.style.clipPath = masked ? 'inset(0 49% 0 0)' : '';
-    img.alt = masked ? 'Jabot scivola mentre balla con una dama.' : i===0 ? fullAlt : source.alt;
+    img.alt = masked ? 'Jabot scivola mentre balla con una dama.' : !reading && i===0 ? fullAlt : source.alt;
     const message = one('.film-message');
     img.style.visibility = 'hidden';
     message.textContent = 'Caricamento…';
@@ -95,14 +119,18 @@
       if(figs[i+1]) figs[i+1].querySelector('img').loading = 'eager';
     };
     img.onload = ready;
-    img.onerror = () => {message.textContent = 'Immagine non disponibile. Usa il collegamento alla fonte.';};
+    img.onerror = () => {message.textContent = reading ? 'Tavola non disponibile. Chiudi e scarica il PDF.' : 'Immagine non disponibile. Usa il collegamento alla fonte.';};
     img.src = source.src;
     if(img.complete) ready();
     el('pic-count').textContent = ('0'+(i+1)).slice(-2)+' / '+figs.length;
-    el('plate-title').textContent = f.dataset.title;
-    el('label').replaceChildren(...f.querySelector('figcaption').cloneNode(true).childNodes);
-    el('ask').textContent = masked ? 'Jabot scivola. Che cosa disegneresti nella seconda vignetta?' : f.dataset.q;
-    el('solution').textContent = f.dataset.guide;
+    el('plate-title').textContent = reading ? el('comic-title').textContent : f.dataset.title;
+    el('label').hidden = one('.question').hidden = el('reveal-guide').hidden = reading;
+    el('fit-width').hidden = !reading;
+    if (!reading) {
+      el('label').replaceChildren(...f.querySelector('figcaption').cloneNode(true).childNodes);
+      el('ask').textContent = masked ? 'Jabot scivola. Che cosa disegneresti nella seconda vignetta?' : f.dataset.q;
+      el('solution').textContent = f.dataset.guide;
+    }
     el('prev').disabled = i===0;
     el('next').disabled = i===figs.length-1;
     one('.filmfoot').scrollTop = 0;
@@ -114,26 +142,34 @@
     guide(!revealing);
   }
   if(typeof stage.showModal==='function'){
-    all('[data-plate]').forEach(button=>button.addEventListener('click', e=>{
+    all('[data-plate],.comic-page,#comic-open').forEach(button=>button.addEventListener('click', e=>{
       if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey) return;
       e.preventDefault();
       backFocus=button;
       document.body.classList.add('viewing');
       stage.showModal();
-      render(figs.indexOf(el('t-'+button.dataset.plate)),true);
+      figs = button.dataset.plate ? plates : comic;
+      render(figs === comic ? page : plates.indexOf(el('t-'+button.dataset.plate)),true);
       el('exit').focus({preventScroll:true});
     }));
-  } else {one('.project').hidden=true;}
+  } else {one('.project').hidden=true;el('comic-open').hidden=true;}
   el('exit').onclick = () => stage.close();
   stage.addEventListener('close',()=>{
     document.body.classList.remove('viewing');
-    backFocus?.focus({preventScroll:true});
+    const target = backFocus?.matches('.comic-page') ? comic[page] : backFocus;
+    target?.focus({preventScroll:true});
   });
   el('prev').onclick = () => render(current-1);
   el('next').onclick = () => masked?step():render(current+1);
   el('more').onclick = () => zoom(scale + .5);
   el('less').onclick = () => zoom(scale - .5);
   el('fit').onclick = () => zoom(1);
+  el('fit-width').onclick = () => {
+    if (!img.naturalWidth || !windowBox.clientHeight) return;
+    const ratio = windowBox.clientWidth * img.naturalHeight / (windowBox.clientHeight * img.naturalWidth);
+    scale = Math.min(4, Math.max(1,ratio));
+    resize(true);
+  };
   img.onclick = () => zoom(scale===4?1:scale+1);
   el('reveal-guide').onclick = step;
   stage.addEventListener('keydown',e=>{
