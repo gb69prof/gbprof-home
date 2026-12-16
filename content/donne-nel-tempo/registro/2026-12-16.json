@@ -1,0 +1,101 @@
+{
+  "data": "2026-12-16",
+  "nuove": [
+    "sojourner-truth",
+    "ada-lovelace",
+    "florence-nightingale",
+    "harriet-tubman",
+    "lakshmibai"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Sojourner Truth — La deposizione di Isabella Van Wagenen nel caso People vs. Solomon Gedney (1828) e i due resoconti del discorso di Akron, pubblicati da Marius Robinson nel 1851 e da Frances Dana Gage nel 1863.",
+    "Ada Lovelace — Le note A e G alla Macchina analitica e il carteggio con Charles Babbage",
+    "Florence Nightingale — Diagram of the Causes of Mortality in the Army in the East, in Notes on Matters Affecting the Health… of the British Army (1858)",
+    "Harriet Tubman — L’annuncio per la cattura di «Minty» (1849), la dichiarazione per il Congresso (circa 1898) e la legge sulla pensione (1899)",
+    "Lakshmibai — La petizione a lord Dalhousie del 16 febbraio 1854 e le lettere al commissario W. C. Erskine del giugno 1857, trasmesse in traduzione inglese."
+  ],
+  "errori": [
+    "sojourner-truth processo HTTP Error 503: Service Unavailable",
+    "sojourner-truth congresso HTTP Error 403: Forbidden",
+    "sojourner-truth petizione 202",
+    "ada-lovelace estate HTTP Error 503: Service Unavailable",
+    "ada-lovelace quaderno HTTP Error 403: Forbidden",
+    "ada-lovelace turing HTTP Error 403: Forbidden",
+    "ada-lovelace ritratto HTTP Error 403: Forbidden",
+    "ada-lovelace fotografia HTTP Error 403: Forbidden",
+    "florence-nightingale cronologia HTTP Error 403: Forbidden",
+    "florence-nightingale grafico HTTP Error 403: Forbidden",
+    "florence-nightingale mcdonald HTTP Error 403: Forbidden",
+    "florence-nightingale small HTTP Error 403: Forbidden",
+    "florence-nightingale fotografia HTTP Error 403: Forbidden",
+    "harriet-tubman annuncio HTTP Error 403: Forbidden",
+    "harriet-tubman larson HTTP Error 403: Forbidden",
+    "harriet-tubman combee HTTP Error 403: Forbidden",
+    "harriet-tubman hamilton HTTP Error 403: Forbidden",
+    "harriet-tubman foto HTTP Error 403: Forbidden",
+    "lakshmibai ray HTTP Error 403: Forbidden",
+    "lakshmibai dizionario HTTP Error 503: Service Unavailable",
+    "lakshmibai bhopal HTTP Error 503: Service Unavailable",
+    "lakshmibai stampa HTTP Error 429: Too Many Requests",
+    "lakshmibai diritti HTTP Error 429: Too Many Requests"
+  ],
+  "verifiche": [
+    "Verificati i rami, le PR e le 24 impronte della ricevuta del 15 dicembre, compreso il controllo dell’ingresso dalla sezione Lezioni. Nessun lotto già avviato per oggi.",
+    "Verificati i rimandi dei 37 paragrafi biografici, crediti e licenze, decodifica dei WebP. Test di ripresa e navigazione a 390, 768 e 1440 pixel, anche senza JavaScript. Controllati gli URL di 68 fonti.",
+    "Ricontrollati i collegamenti esterni segnalati nel lotto del 15 dicembre. HTTP 200: micaela-bastidas/guardia, micaela-bastidas/lettera, micaela-bastidas/corriere, micaela-bastidas/atti, micaela-bastidas/memoria."
+  ],
+  "da_fare": [
+    "Prossime figure: Elizabeth Blackwell, Yaa Asantewaa, Emmeline Pankhurst, Ida B. Wells, Anna Kuliscioff.",
+    "Ultima revisione settimanale: Ipparchia di Maronea, 14 dicembre. Prossimo riesame entro il 21 dicembre. Restano aperte le verifiche del registro precedente.",
+    "Ricontrollare gli indirizzi bibliografici esterni segnalati dal controllo HTTP.",
+    "Controlli HTTP del lotto precedente ancora aperti: caterina-ii-di-russia/province, caterina-ii-di-russia/scuola, micaela-bastidas/pares, micaela-bastidas/walker, olympe-de-gouges/schiavitu, olympe-de-gouges/prefazione, mary-wollstonecraft/fotografia, mary-wollstonecraft/dipinto, mary-wollstonecraft/incisione, wang-zhenyi/raccolta."
+  ],
+  "iconografie": [
+    {
+      "id": "sojourner-truth",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Sojourner Truth con il lavoro a maglia",
+      "provenienza": "Fotografo statunitense non identificato, 1864. Stampa all’albumina, 8,4 × 5,5 cm, su cartoncino da visita. Già collezione Ross J. Kelbaugh, acquistata nel 2023 dalla National Gallery of Art, Washington, inventario 2023.39.49.",
+      "originale": "https://api.nga.gov/iiif/63dc318b-68c7-4e62-8d83-c480a6e0c93b/full/!1400,1400/0/default.jpg",
+      "licenza": "Pubblico dominio per la fotografia del 1864. Riproduzione digitale rilasciata in Creative Commons Zero (CC0) dalla National Gallery of Art.",
+      "diritti": "https://www.nga.gov/terms-and-notices"
+    },
+    {
+      "id": "ada-lovelace",
+      "tipo": "Ritratto coevo inciso",
+      "opera": "Ada, contessa di Lovelace, con mantiglia e ventaglio",
+      "provenienza": "William Henry Mote, da Alfred Edward Chalon, incisione al punteggiato pubblicata nel 1839. Esemplare di confronto: National Portrait Gallery, Londra, NPG D5124. Qui è riprodotta l’impressione della Findens’ Gallery of Beauty, edizione datata dubitativamente intorno al 1841.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Engraved_portrait_of_Ada_Lovelace.png",
+      "licenza": "Pubblico dominio, Public Domain Mark 1.0",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "florence-nightingale",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Florence Nightingale in una carte de visite londinese",
+      "provenienza": "Londra, fotografia di William Edward Kilburn, circa 1856. Stampa dello studio H. Lenthall, successore di Kilburn, fra il 1862 e il 1877. Library of Congress, Prints & Photographs Division, Liljenquist Family Collection, LOT 14043-2, n. 1060. Recto LC-DIG-ppmsca-57163.",
+      "originale": "https://www.loc.gov/item/2018653939/",
+      "licenza": "Ritratto ottocentesco in pubblico dominio. Per la riproduzione della collezione la Library of Congress dichiara «No known restrictions on publication».",
+      "diritti": "https://wwws.loc.gov/rr/print/res/636_lilj.html"
+    },
+    {
+      "id": "harriet-tubman",
+      "tipo": "Ritratto fotografico coevo · 1868 o 1869",
+      "opera": "Harriet Tubman nello studio di Benjamin F. Powelson ad Auburn",
+      "provenienza": "Stampa fotografica all’albumina montata su cartoncino, carte de visite, 10 × 6 cm. Album di Emily Howland, collezione congiunta Library of Congress e Smithsonian National Museum of African American History and Culture. Segnatura LOT 15020, LCCN 2018645050, recto LC-DIG-ppmsca-54230.",
+      "originale": "https://www.loc.gov/item/2018645050/",
+      "licenza": "Fotografia ottocentesca in pubblico dominio negli Stati Uniti. Riproduzione digitale da originale, Library of Congress: «No known restrictions on publication».",
+      "diritti": "https://www.loc.gov/pictures/item/2018645050/"
+    },
+    {
+      "id": "lakshmibai",
+      "tipo": "Raffigurazione postuma, probabilmente intorno al 1860",
+      "opera": "Lakshmibai in una litografia bengalese",
+      "provenienza": "Becheram Das Datta, Kolkata (Bengala), probabilmente circa 1860. Litografia acquerellata su carta, foglio 28,3 × 41,6 cm. The Metropolitan Museum of Art, New York, inv. 2020.12.",
+      "originale": "https://images.metmuseum.org/CRDImages/as/original/DP-43073-001.jpg",
+      "licenza": "CC0 1.0, programma Open Access del Metropolitan Museum of Art.",
+      "diritti": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ]
+}
