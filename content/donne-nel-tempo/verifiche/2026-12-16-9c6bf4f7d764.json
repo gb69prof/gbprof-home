@@ -1,0 +1,59 @@
+{
+  "lotto": "2026-12-16",
+  "verificato_il": "2026-12-16T05:11:14+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "24c97bb9e08f27088b55e4dc20e806937e871e54093bd84ad525677d8fa0e991",
+    "indice.json": "184d00f1ab7f0fecb55f30546ce2ee8de99fa717ce6b5e6659a0c2477026ae75",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-ada-lovelace.webp": "08d28ee21a8283a560791aa5c168b4f7b3c4ba172960478eec2fbaff9a94ef44",
+    "miniatura-florence-nightingale.webp": "5cc77bcabcbda72a2f212658084b742e119e291b0849dd0faa21c22de7851e7a",
+    "miniatura-harriet-tubman.webp": "9d43d50787ffcd5d813be1d1b03c0b1584b97bff1470250fc775c7b5593370e0",
+    "miniatura-lakshmibai.webp": "4c7f31381edf0111ac28a4c7de87d34a463f49380b3fe7b2a893782c612f86b9",
+    "miniatura-sojourner-truth.webp": "f840d1e75b85f3b10248b3b33788b891aa04b0035d9a0392c6c9cfa2a1c59551",
+    "percorsi.html": "e3d1070c1ed24c1701151ac2a13ae936b55a65101b8cb282b598b1257637b17e",
+    "repertorio.html": "07b90f0f986e1d981bcdd5a9711d48dad1f8aef0f030a9eba4e1060ef7691586",
+    "schede/ada-lovelace/index.html": "c2d1a01f929a74c2b9d369397d4a9f32d83f16fd5c7cd34bcae0f09db83afb2f",
+    "schede/florence-nightingale/index.html": "7ca9bd88fe9558f08d4ee37086be0c9e7463e78b79ebcfaa733d840b62aac39f",
+    "schede/harriet-tubman/index.html": "3401805fcccde452969f1919e40b78ddbe230f4099198866181e099ac3b2c59b",
+    "schede/lakshmibai/index.html": "61bc97e5b1e97b0ea06fd6aea541fb67b179d3a08f5c04225b545302575bcfde",
+    "schede/sojourner-truth/index.html": "84a1bc9b248b8783024b9e8162dfc5c24f157993104e600406ea783b6b1d561f",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-ada-lovelace.webp": "9bd79369e3d54c33ecb9f8950482b97f93c1d62c7ddfb6ddf4db2a150cabc2b9",
+    "volto-florence-nightingale.webp": "5281104198e098928f3f2b0606730ab8c4d45a635a82205840ff1a3d61cfe426",
+    "volto-harriet-tubman.webp": "e70d9408ebdec23dc3c06b0554f5ea27934e175b92bcdf8866768feaca4c9b76",
+    "volto-lakshmibai.webp": "1e7f25f639f2b48af76f4b612cecf2af0f600324bd232f23337087401c352df9",
+    "volto-sojourner-truth.webp": "8ceecaaec64754a6460d6b9787eecb92c5143bcf2b72e7132310b8e20d15d0a5"
+  },
+  "commit": "9c6bf4f7d7640c863a50482cdcf2682ef0fa62cc",
+  "commit_collaudato": "fbe289282df4537bc82007747cf59e786357344e",
+  "esito": "Deploy riuscito. Confrontate le pagine, le immagini e le miniature con i file di produzione.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/49715942098",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/49716054919",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/23",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/sojourner-truth/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/ada-lovelace/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/florence-nightingale/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/harriet-tubman/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/lakshmibai/",
+      "paragrafi_verificati": 7
+    }
+  ]
+}
