@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 840" width="760" height="840">
+<title>Libera – Il diritto di arrivarci</title><desc>Tre vignette in una biblioteca: una studentessa non raggiunge un libro, immagina lo scaffale come una torre, poi propone di spostare i libri.</desc>
+<defs><pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-2 8L8 -2M4 12L12 4" stroke="#24211e" stroke-width="1.2"/></pattern><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#29231e"/></pattern></defs>
+<rect width="760" height="840" fill="#f7ecd6"/>
+<g font-family="Impact,Arial Black,sans-serif" fill="#211b1a"><text x="22" y="48" font-size="38" font-weight="900" transform="rotate(-1 22 48)">IL DIRITTO DI ARRIVARCI</text><text x="24" y="69" font-size="13" letter-spacing="2">LIBERA / 2026</text></g>
+<g stroke="#201b1b" stroke-linejoin="round" stroke-linecap="round">
+<!-- prima vignetta: scaffale -->
+<path d="M18 83L738 83 733 307 18 319Z" fill="#e6aa46" stroke-width="4"/>
+<path d="M28 92L225 89 225 306 29 310Z" fill="url(#dots)" stroke-width="2"/>
+<path d="M34 129L211 129M34 187L211 187M34 249L211 249M44 93V306M209 92V306" fill="none" stroke-width="7"/>
+<g fill="#f5e8cc" stroke-width="2"><path d="M50 102h25v27H50zM78 94h20v35H78zM102 100h24v29h-24zM132 92h18v37h-18zM154 97h30v32h-30zM50 142h25v44H50zM79 150h34v36H79zM116 139h19v47h-19zM140 145h40v41h-40zM50 202h33v46H50zM87 194h23v54H87zM114 211h28v37h-28zM148 200h32v48h-32z"/></g>
+<path d="M154 97h30v32h-30z" fill="#bd4335" stroke-width="2"/>
+<path d="M263 305Q252 265 280 237L314 219 345 233 371 305Z" fill="#364c59" stroke-width="4"/>
+<path d="M289 244L249 213 212 144 221 137 269 191 309 224" fill="#f2c3a0" stroke-width="4"/>
+<path d="M212 144L197 133 193 121 201 121 211 130 218 123 221 137Z" fill="#f2c3a0" stroke-width="3"/>
+<path d="M305 151Q337 132 354 163L361 187 373 197 355 204Q352 226 326 228L308 237 290 217 282 176Z" fill="#f2c3a0" stroke-width="4"/>
+<path d="M283 188Q259 145 302 134Q354 117 363 162L341 153 336 172 314 157 304 187 296 210 281 216Z" fill="#24201f" stroke-width="3"/>
+<path d="M342 180L354 179M341 174L353 170M349 209L359 208M317 219L326 223" fill="none" stroke-width="3"/>
+<path d="M283 237L301 262 321 236M330 245L352 305M277 270L285 301" fill="none" stroke-width="3"/>
+<path d="M272 260L284 276 293 292M336 249L347 276" fill="none" stroke="#f0e2c5" stroke-width="1.6"/>
+<path d="M393 111Q453 91 564 101Q651 103 672 128L677 169Q658 192 551 191L412 186 372 206 390 168Q370 141 393 111Z" fill="#fffbeb" stroke-width="3"/>
+<g stroke="none" fill="#211b1a" font-family="Arial,sans-serif" font-weight="bold" font-size="24" text-anchor="middle"><text x="530" y="140">È una biblioteca</text><text x="530" y="169">aperta a tutti, no?</text></g>
+<path d="M190 110L201 96M192 121L209 115M183 102L186 88" fill="none" stroke-width="2.4"/>
+<!-- seconda vignetta: soggettiva -->
+<path d="M18 330L397 321 411 600 18 610Z" fill="#25201f" stroke-width="4"/>
+<path d="M33 585L153 347 214 347 383 585Z" fill="#d9a64a" stroke-width="3"/>
+<path d="M35 590L144 349 161 348 99 590ZM306 588L203 350 221 350 384 590Z" fill="url(#h)" stroke-width="2"/>
+<path d="M136 383L237 381M121 418L258 417M105 459L286 456M85 507L322 503M64 564L357 559" stroke-width="7"/>
+<path d="M170 352L189 351 200 381 178 382Z" fill="#c24537" stroke="#f6ead0" stroke-width="2.4"/>
+<g fill="#f8edda" stroke-width="1.4"><path d="M143 393l19 0-5 24-23 0zM176 391h18l4 26h-21zM204 389h18l12 27h-23zM125 431h26l-5 26h-31zM160 425h28l2 32h-31zM202 430h25l14 26h-28zM245 425h15l19 31h-23zM111 470h34l-8 35h-36zM155 472h31l2 33h-35zM208 466h35l15 39h-42zM270 468h19l26 35h-29z"/></g>
+<path d="M62 577Q99 545 128 535L146 502 151 507 146 543 161 556 140 581 111 599 62 601Z" fill="#f2c3a0" stroke-width="3"/>
+<path d="M43 573L83 563 119 593 112 605 44 606Z" fill="#364c59" stroke-width="4"/>
+<path d="M39 344Q91 335 139 342L135 367 43 374Z" fill="#f7ecd6" stroke-width="2"/>
+<text x="87" y="360" text-anchor="middle" stroke="none" fill="#231d1c" font-family="Arial,sans-serif" font-style="italic" font-weight="bold" font-size="15">SOGGETTIVA</text>
+<path d="M230 342L371 342 367 392 267 390 231 410 246 388 230 388Z" fill="#fdf6e7" stroke-width="3"/>
+<text x="300" y="363" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" stroke="none" fill="#211b1a">Manca solo</text><text x="300" y="383" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" stroke="none" fill="#211b1a">l'ossigeno.</text>
+<!-- terza vignetta: soluzione -->
+<path d="M413 321L739 323 738 605 425 600Z" fill="#acb8a2" stroke-width="4"/>
+<path d="M425 469Q464 410 523 443L552 495 545 598 426 598Z" fill="#364c59" stroke-width="4"/>
+<path d="M472 376Q504 361 522 391L522 420 536 432 520 435Q510 460 485 452L470 466 448 446 450 407Z" fill="#f2c3a0" stroke-width="3.5"/>
+<path d="M450 432Q423 388 458 366Q501 345 522 384L502 377 487 392 477 378 467 417 458 438Z" fill="#24201f" stroke-width="3"/>
+<path d="M508 409l12 -3M508 399l10 -3M509 439l10 -3" fill="none" stroke-width="3"/>
+<path d="M510 487L562 512 615 482 623 493 566 543 519 526" fill="#f2c3a0" stroke-width="4"/>
+<path d="M615 482l13 -10 12 0-7 9 11 1-21 11Z" fill="#f2c3a0" stroke-width="2.4"/>
+<path d="M647 393L724 389 724 594 647 594ZM647 449L724 449M647 510L724 510" fill="#ead2a1" stroke-width="5"/>
+<g fill="#f7ecd6" stroke-width="2"><path d="M654 412h18v34h-18zM675 402h16v44h-16zM693 409h23v37h-23zM655 466h22v41h-22zM680 470h16v37h-16zM698 464h18v43h-18z"/></g><path d="M655 466h22v41h-22z" fill="#bd4335" stroke-width="2"/>
+<path d="M552 335Q615 325 700 340L718 357 712 386Q667 405 582 393L541 415 554 385Q535 362 552 335Z" fill="#fffbeb" stroke-width="3"/>
+<g font-family="Arial,sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#211b1a" stroke="none"><text x="631" y="355">E se i libri più richiesti</text><text x="631" y="376">li mettessimo qui?</text></g>
+<!-- conclusione -->
+<path d="M18 621L740 616 739 813 18 821Z" fill="#f2dcc1" stroke-width="4"/>
+<path d="M29 633L210 629 210 806 29 810Z" fill="#e6aa46" stroke-width="3"/>
+<path d="M36 667H203M36 720H203M36 773H203" stroke-width="5"/><g stroke-width="2" fill="#f6e9cd"><path d="M45 637h19v28H45zM67 639h23v26H67zM95 632h21v33H95zM124 635h35v30h-35zM46 686h24v33H46zM73 677h18v42H73zM95 680h22v39H95zM121 679h26v40h-26zM155 682h31v37h-31z"/></g>
+<path d="M121 679h26v40h-26z" fill="#bd4335" stroke-width="2"/>
+<path d="M252 815Q240 766 261 729L292 708 331 729 353 812Z" fill="#364c59" stroke-width="4"/>
+<path d="M270 724L229 704 146 694 144 706 223 729 273 750Z" fill="#f2c3a0" stroke-width="3"/>
+<path d="M146 694l-17 -5 -6 7 7 8 14 2Z" fill="#f2c3a0" stroke-width="2"/>
+<path d="M282 647Q314 636 331 663L330 682 341 690 329 696Q320 719 294 717L282 732 261 710 261 669Z" fill="#f2c3a0" stroke-width="3.5"/>
+<path d="M261 701Q238 660 272 642Q309 624 331 656L311 650 299 667 286 653 273 682 269 706Z" fill="#24201f" stroke-width="3"/>
+<path d="M316 676l11 -2M315 669l12 -4M315 700q8 4 13 -1" fill="none" stroke-width="2.5"/>
+<path d="M405 644Q494 627 670 644Q716 654 714 687L709 733Q662 750 468 735L365 760 410 710Q384 675 405 644Z" fill="#fff9e9" stroke-width="3"/>
+<g font-family="Arial,sans-serif" font-size="28" font-weight="bold" stroke="none" fill="#211b1a" text-anchor="middle"><text x="559" y="680">Non era un problema</text><text x="559" y="713">di statura.</text></g>
+<text x="720" y="796" text-anchor="end" stroke="none" fill="#211b1a" font-family="Arial,sans-serif" font-size="14" font-style="italic">Una scelta grafica, una scelta sociale.</text>
+</g></svg>
