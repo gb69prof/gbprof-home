@@ -1,0 +1,227 @@
+{
+  "id": "sojourner-truth",
+  "varianti": [
+    "Isabella Baumfree",
+    "Isabella Van Wagenen",
+    "Isabella Van Wagener"
+  ],
+  "anno_ordinamento": 1851,
+  "ambito": "Abolizionismo, predicazione e diritti delle donne",
+  "cronologia": "Nata intorno al 1797 nello Stato di New York. Parlò alla convenzione di Akron nel 1851. Morì a Battle Creek il 26 novembre 1883.",
+  "luogo": "Valle dell’Hudson, New York, Northampton, Akron, Washington e Battle Creek",
+  "sommario": "Nel 1828 Isabella Van Wagenen ottenne da un tribunale la liberazione del figlio Peter. Quindici anni dopo scelse il nome Sojourner Truth. Divenuta predicatrice, portò alle assemblee abolizioniste e per i diritti delle donne la propria esperienza di lavoratrice, madre e donna nata in schiavitù nello Stato di New York.",
+  "documento": "La deposizione di Isabella Van Wagenen nel caso People vs. Solomon Gedney (1828) e i due resoconti del discorso di Akron, pubblicati da Marius Robinson nel 1851 e da Frances Dana Gage nel 1863.",
+  "domanda": "Leggi i due resoconti del discorso di Akron. Quale argomento costruisce Truth con l’esempio della pinta in entrambi i testi? In quale compare la domanda che ha dato al discorso il titolo più noto e chi l’ha messa per iscritto?",
+  "revisione": "2026-12-16",
+  "fonti": [
+    {
+      "id": "memorie",
+      "tipo": "Letteraria",
+      "riferimento": "Sojourner Truth e Olive Gilbert, Narrative of Sojourner Truth: A Northern Slave, Boston, 1850. Racconto orale raccolto e redatto da Gilbert, con lettere di Peter. Trascrizione dell’Avalon Project, Yale Law School.",
+      "url": "https://avalon.law.yale.edu/19th_century/truth.asp",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "processo",
+      "tipo": "Documentaria",
+      "riferimento": "New York State Archives, People vs. Solomon Gedney, writ of habeas corpus and return, 1828, serie J0029, box 3. Deposizione, ricostruzione della causa e ordine del 14 marzo in “Duely & Constantly Kept”, seconda edizione, p. 45.",
+      "url": "https://www.archives.nysed.gov/sites/archives/files/duely_and_constantly_kept.pdf#page=45",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "profilo",
+      "tipo": "Studio",
+      "riferimento": "National Park Service, «Sojourner Truth», biografia storica. Cronologia, lingue parlate, famiglia, lavoro, partecipazione politica e sepoltura.",
+      "url": "https://home.nps.gov/people/sojourner-truth.htm",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "akron",
+      "tipo": "Documentaria",
+      "riferimento": "Marius Robinson, “Woman’s Rights Convention”, Anti-Slavery Bugle, Salem, Ohio, 21 giugno 1851, p. 4, e Frances Dana Gage, resoconto pubblicato nell’Independent di New York, 23 aprile 1863. Testi paralleli in Voices of Democracy, University of Maryland, edizione di Michael Phillips-Anderson.",
+      "url": "https://voicesofdemocracy.umd.edu/truth-address-at-the-womans-rights-convention-speech-text/",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "critica",
+      "tipo": "Studio",
+      "riferimento": "Michael Phillips-Anderson, “Sojourner Truth, Address at the Woman’s Rights Convention in Akron, Ohio (29 May 1851)”, Voices of Democracy, 7, 2012, pp. 21–46. Oratoria, contesto della convenzione, storia e attendibilità dei resoconti.",
+      "url": "https://voicesofdemocracy.umd.edu/wp-content/uploads/2014/07/truth-essay-pdf1.pdf",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "congresso",
+      "tipo": "Documentaria",
+      "riferimento": "American Equal Rights Association, Proceedings of the First Anniversary, New York, Church of the Puritans, 9–10 maggio 1867. Interventi di Sojourner Truth. Library of Congress, National American Woman Suffrage Association Collection.",
+      "url": "https://www.loc.gov/item/ca10003542/",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "petizione",
+      "tipo": "Documentaria",
+      "riferimento": "“Petition to Congress”, testo della petizione riprodotto nell’edizione ampliata della Narrative of Sojourner Truth, p. 199. Esemplare digitalizzato della Rochester Public Library.",
+      "url": "https://www.libraryweb.org/~digitized/books/Narrative_of_Sojourner_Truth.pdf#page=199",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "National Gallery of Art, Washington, Sojourner Truth, 1864, autore statunitense non identificato, stampa fotografica all’albumina su carte de visite, inv. 2023.39.49. Catalogo con fronte, retro, provenienza e diritti di riuso.",
+      "url": "https://www.nga.gov/artworks/227067-sojourner-truth",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "immagini",
+      "tipo": "Studio",
+      "riferimento": "National Gallery of Art, “Civil War and Its Aftermath”, sezione dedicata alla carte de visite di Sojourner Truth. Vendita delle fotografie, rappresentazione pubblica e sostegno economico alle campagne.",
+      "url": "https://www.nga.gov/educational-resources/uncovering-america/civil-war-and-its-aftermath",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "riuso",
+      "tipo": "Documentaria",
+      "riferimento": "National Gallery of Art, Terms and Notices, sezione Open Access. Condizioni CC0 delle riproduzioni di opere indicate dal museo come di pubblico dominio.",
+      "url": "https://www.nga.gov/terms-and-notices",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "memoria",
+      "tipo": "Documentaria",
+      "riferimento": "Architect of the Capitol, “Sojourner Truth Bust”, opera in bronzo di Artis Lane, 2009, Emancipation Hall, Washington, Capitol Visitor Center. Committenza e iconografia.",
+      "url": "https://www.aoc.gov/explore-capitol-campus/art/sojourner-truth-bust",
+      "consultata": "2026-12-16"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Nata in schiavitù con il nome di Isabella, cresciuta in una comunità di lingua olandese dello Stato di New York, divenne predicatrice itinerante, oratrice abolizionista e sostenitrice dei diritti delle donne. Usò il nome Sojourner Truth dal 1843. Negli atti precedenti occorre cercarla sotto nomi diversi, fra cui Isabella Van Wagenen.",
+      "fonti": [
+        "profilo",
+        "processo",
+        "memorie"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "La prima lingua di Isabella fu l’olandese. Era nata intorno al 1797 nella contea di Ulster, nella valle dell’Hudson, dove famiglie di origine neerlandese continuavano a possedere persone ridotte in schiavitù. Anche i suoi genitori, James ed Elizabeth, appartenevano alla famiglia Hardenbergh. Molti dei loro figli erano stati venduti. Nelle memorie di Isabella c’è un gesto con cui la madre teneva insieme quella famiglia dispersa. Di sera indicava ai bambini le stelle e la luna che potevano vedere anche i fratelli e le sorelle lontani. Quando Isabella aveva circa nove anni fu venduta a John Neely. Nella nuova casa si parlava inglese. Capire male un ordine poteva costarle una punizione, e la lingua che aveva imparato dalla madre divenne una ragione in più della sua vulnerabilità.\n\nDopo altre vendite finì nella fattoria di John Dumont. Lavorò per lui nei campi e in casa. I proprietari impedirono la sua relazione con Robert, schiavo in un’altra fattoria. In seguito visse con Thomas, anche lui schiavo di Dumont. Isabella ebbe cinque figli. Una legge dello Stato di New York fissava al 4 luglio 1827 la liberazione di chi, come lei, era nato prima del luglio 1799. Dumont le aveva promesso di anticiparla di un anno, poi ritirò la promessa. Nel 1826 Isabella partì portando con sé la piccola Sophia. Gli altri figli rimasero indietro. Isaac e Maria Van Wagenen accolsero madre e figlia e pagarono a Dumont venti dollari per il servizio che sosteneva di poter ancora esigere da Isabella.\n\nFu in casa dei Van Wagenen che apprese dove era finito il figlio Peter. Era stato portato in Alabama dopo essere passato di mano tra più uomini. La legge di New York vietava di trasferire fuori dallo Stato un bambino nella sua condizione, benché consentisse al proprietario della madre di pretendere ancora per anni il suo lavoro. Isabella cercò assistenza legale. Il 1º marzo 1828, con il cognome Van Wagenen, chiese a un magistrato di ordinare che il bambino fosse condotto davanti a lui perché fosse verificata la legittimità della sua detenzione. È questo il significato dell’atto di habeas corpus conservato negli archivi. Il 14 marzo si presentarono Peter e Solomon Gedney. Il magistrato accolse le prove della madre e ordinò la liberazione di Peter. Nelle carte la donna che avrebbe parlato a migliaia di persone compare ancora come Isabella.\n\nNel 1829 madre e figlio si trasferirono a New York. Isabella lavorava come domestica e frequentava ambienti di risveglio religioso. Nel 1839 Peter si imbarcò su una baleniera. Alcune delle sue lettere entrarono nelle memorie della madre. In quella dell’ottobre 1840 chiede notizie delle sorelle e parla delle punizioni subite a bordo. Dopo alcune lettere le sue tracce si perdono. Nel 1843 Isabella lasciò New York per predicare e scelse il nome Sojourner Truth. Il primo termine inglese indica chi dimora per un tempo in un luogo e poi riparte, il secondo significa «verità». Cantava e parlava nelle riunioni religiose. Aveva imparato ad ascoltare e interpretare le Scritture facendosele leggere. Questa conoscenza della Bibbia sarebbe entrata anche nei suoi interventi politici.\n\nA Northampton, nel Massachusetts, si unì a una comunità che cercava di organizzare il lavoro secondo princìpi di uguaglianza e partecipava alla lotta contro la schiavitù. Qui incontrò Frederick Douglass, William Lloyd Garrison e Olive Gilbert. A Gilbert raccontò la propria vita. Nel 1850 uscì a Boston la Narrative of Sojourner Truth, presentata nel titolo come la storia di una schiava del Nord. Il libro restituiva alla geografia della schiavitù americana una valle che molti lettori avrebbero potuto credere estranea a quella vicenda. La vendita di copie offriva a Truth una risorsa economica. Nel maggio 1851, alla convenzione sui diritti delle donne ad Akron, in Ohio, prese la parola di persona. Il lavoro agricolo che aveva sostenuto fin da giovane divenne il punto da cui mise in discussione l’idea che la fragilità fisica fosse una caratteristica di tutte le donne.\n\nNel 1857 si stabilì a Harmonia, nel Michigan, dove abitava la figlia Elizabeth. Durante la guerra civile incoraggiò gli uomini afroamericani ad arruolarsi nell’esercito dell’Unione. Un suo nipote, James Caldwell, entrò nel 54º reggimento del Massachusetts. A Washington nel 1864 lavorò con un’associazione che prestava soccorso alle persone uscite dalla schiavitù e incontrò il presidente Abraham Lincoln. Nella stessa città salì sui tram per contestare la segregazione dei passeggeri. A quegli anni appartiene anche una scelta che ci permette di vederla ancora oggi. Fece circolare piccoli ritratti fotografici con il proprio nome e li mise in vendita. Sul retro dell’esemplare qui riprodotto il copyright del 1864 è registrato a nome suo.\n\nNel maggio 1867, durante la riunione dell’American Equal Rights Association a New York, il dibattito sul voto riguardava da vicino la sua famiglia. Truth osservò che si discuteva molto dei diritti degli uomini neri e assai meno di quelli delle donne nere. Temeva che il potere conquistato dagli uni lasciasse intatta la dipendenza delle altre. Si occupò anche delle condizioni di chi, a Washington, viveva degli aiuti pubblici. Una petizione che portò in giro per raccogliere firme chiedeva al Congresso di riservare terre pubbliche nell’Ovest alle persone emancipate e di costruirvi alloggi per anziani e infermi. Il progetto non fu accolto. Nel 1872, a Battle Creek, Truth si presentò alle urne e fu respinta. Morì in quella città del Michigan il 26 novembre 1883 e vi fu sepolta, nel cimitero di Oak Hill.",
+      "fonti": [
+        "memorie",
+        "profilo",
+        "critica",
+        "processo",
+        "akron",
+        "ritratto",
+        "immagini",
+        "congresso",
+        "petizione"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "memorie",
+          "profilo",
+          "critica"
+        ],
+        [
+          "memorie",
+          "profilo"
+        ],
+        [
+          "processo",
+          "memorie"
+        ],
+        [
+          "memorie",
+          "profilo",
+          "critica"
+        ],
+        [
+          "memorie",
+          "profilo",
+          "akron",
+          "critica"
+        ],
+        [
+          "profilo",
+          "ritratto",
+          "immagini"
+        ],
+        [
+          "congresso",
+          "petizione",
+          "profilo"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "La libertà giuridica non arrivò nel medesimo giorno per tutti gli abitanti neri di New York. Le leggi sull’abolizione graduale distinguevano le persone secondo la data di nascita. Un bambino nato formalmente libero da madre schiava poteva restare obbligato a lavorare per il proprietario di lei fino all’età adulta. Ecco perché Isabella dovette ricorrere a un tribunale per Peter anche dopo aver conquistato la propria libertà. Più tardi la guerra civile e l’abolizione nazionale aprirono un’altra disputa su chi potesse votare, mantenersi con il proprio lavoro e muoversi liberamente negli spazi pubblici.",
+      "fonti": [
+        "processo",
+        "profilo",
+        "congresso"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La Narrative del 1850 passa spesso dalla terza persona al discorso diretto. Olive Gilbert ascolta, dispone la materia per capitoli, interviene e segnala persino omissioni del racconto. Le parole attribuite alla madre di Isabella compiono un passaggio ulteriore, dall’olandese dell’infanzia all’inglese della stampa. Il libro conserva anche lettere del figlio Peter, che fanno udire una voce distinta. Per la battaglia legale a suo favore disponiamo poi di un’altra famiglia di documenti. La deposizione del 1828 registra ciò che Isabella dichiarò allora, mentre l’ordine del magistrato attesta il risultato del procedimento.",
+      "fonti": [
+        "memorie",
+        "processo"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Non so leggere, ma so ascoltare» (traduzione redazionale dell’inglese riportato da Marius Robinson). Il 21 giugno 1851 l’Anti-Slavery Bugle pubblicò il suo resoconto del discorso tenuto poche settimane prima ad Akron. Subito dopo quelle parole Truth richiama episodi biblici per rispondere a chi negava autorità alle donne. In un altro passo porta l’esempio di due recipienti di diversa capacità. Anche concedendo per ipotesi che una donna disponga soltanto di una pinta, quale ragione ci sarebbe per riempirgliela a metà? L’argomento è suo secondo il testimone. La scelta delle parole e la punteggiatura ci arrivano attraverso la pagina preparata da Robinson.",
+      "fonti": [
+        "akron",
+        "critica"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il celebre ritornello «E non sono forse una donna?» compare nella ricostruzione di Frances Dana Gage, che presiedette la convenzione. Gage la pubblicò nel 1863, dodici anni dopo il discorso, durante la guerra civile. La formulazione è assente nel resoconto del 1851. Gage rende la parlata con la grafia di un dialetto meridionale e fa dire a Truth di aver partorito tredici figli. Le fonti biografiche ne documentano cinque, e la sua prima lingua fu l’olandese di New York. Le due versioni condividono il lavoro fisico, la misura di capacità e le donne della Bibbia. I punti in comune rendono riconoscibile il nucleo dell’intervento, mentre le discrepanze impediscono di attribuire a Truth ogni frase del racconto più tardo.",
+      "fonti": [
+        "akron",
+        "critica",
+        "memorie",
+        "profilo"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nella carte de visite del 1864 l’abito scuro, la cuffia, lo scialle e il lavoro a maglia compongono un ritratto destinato a essere acquistato e conservato. La frase sotto la stampa presenta l’acquisto come un patto con chi guarda. L’ombra venduta è la fotografia. La «sostanza» che il ricavato sostiene è la persona che si sposta, lavora e prende la parola. Il museo conserva anche il retro con l’indicazione del copyright rivendicato da Truth nel Michigan. Il catalogo lascia senza nome la persona che azionò la macchina fotografica.",
+      "fonti": [
+        "ritratto",
+        "immagini",
+        "riuso"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nel 2009 il Campidoglio degli Stati Uniti accolse il busto di Sojourner Truth realizzato dalla scultrice Artis Lane, su iniziativa del National Congress of Black Women. Fu la prima scultura del Campidoglio dedicata a una donna afroamericana. Lane la rappresentò con la cuffia e lo scialle riconoscibili nelle fotografie che Truth aveva venduto in vita. Tra il piccolo cartoncino passato di mano dopo una conferenza e il bronzo nell’Emancipation Hall corre così una continuità precisa, la sopravvivenza di un’immagine che la protagonista aveva contribuito personalmente a diffondere.",
+      "fonti": [
+        "memoria",
+        "ritratto",
+        "immagini"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Sojourner Truth con il lavoro a maglia",
+    "provenienza": "Fotografo statunitense non identificato, 1864. Stampa all’albumina, 8,4 × 5,5 cm, su cartoncino da visita. Già collezione Ross J. Kelbaugh, acquistata nel 2023 dalla National Gallery of Art, Washington, inventario 2023.39.49.",
+    "lettura": "Fotografia realizzata durante la vita di Sojourner Truth. Sotto il ritratto compare la frase «Vendo l’ombra per sostenere la sostanza» (traduzione redazionale). Il verso registra il copyright a nome di Truth nel 1864.",
+    "alt": "Ritratto fotografico dai toni bruni. Sojourner Truth siede con una cuffia bianca, gli occhiali, uno scialle chiaro e un lavoro a maglia. Accanto a lei un tavolino con un vaso di fiori. Sotto l’immagine si leggono il motto sulla vendita dell’ombra e il nome Sojourner Truth.",
+    "file": "volto-sojourner-truth.webp",
+    "miniatura": "miniatura-sojourner-truth.webp",
+    "fonte": "ritratto",
+    "originale": "https://api.nga.gov/iiif/63dc318b-68c7-4e62-8d83-c480a6e0c93b/full/!1400,1400/0/default.jpg",
+    "credito": "National Gallery of Art, Washington. Ross J. Kelbaugh Collection, Purchased with support from the Ford Foundation, 2023.39.49.",
+    "credito_url": "https://www.nga.gov/artworks/227067-sojourner-truth",
+    "licenza": "Pubblico dominio per la fotografia del 1864. Riproduzione digitale rilasciata in Creative Commons Zero (CC0) dalla National Gallery of Art.",
+    "licenza_url": "https://www.nga.gov/terms-and-notices",
+    "modifiche": "Fronte intero della carta convertito in WebP. Miniatura ritagliata sul volto e sulle spalle. Nessuna colorizzazione.",
+    "verificata": "2026-12-16"
+  }
+}

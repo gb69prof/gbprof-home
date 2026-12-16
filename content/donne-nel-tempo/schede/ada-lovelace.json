@@ -1,0 +1,261 @@
+{
+  "id": "ada-lovelace",
+  "varianti": [
+    "Augusta Ada Byron",
+    "Augusta Ada King, Countess of Lovelace",
+    "A. A. L."
+  ],
+  "anno_ordinamento": 1815,
+  "ambito": "Matematica, macchine calcolatrici e storia della programmazione",
+  "cronologia": "Londra, 10 dicembre 1815 – Londra, 27 novembre 1852.",
+  "luogo": "Londra e Ockham, nel Surrey, in Inghilterra.",
+  "sommario": "Nel 1843 Ada Lovelace spiegò su carta come una macchina ancora da costruire avrebbe potuto eseguire un calcolo, conservarne i risultati e riusarli nei passi successivi. Le lettere mostrano quanto lavoro, e quante correzioni, servissero per rendere intelligibile quella sequenza. In una delle sue note si domandò che cosa sarebbe accaduto se i numeri avessero rappresentato suoni.",
+  "documento": "Le note A e G alla Macchina analitica e il carteggio con Charles Babbage",
+  "domanda": "Nella nota A, quale condizione pone Lovelace perché la macchina possa comporre musica? Confrontala con la tavola della nota G: quali regole e quali dati occorre fornire perché il calcolo possa cominciare?",
+  "revisione": "2026-12-16",
+  "fonti": [
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "J. J. O’Connor ed E. F. Robertson, Augusta Ada Byron King, Countess of Lovelace, MacTutor History of Mathematics, University of St Andrews. Per nascita, famiglia, incontro con Mary Somerville, matrimonio e morte. La cronologia delle lezioni di De Morgan si basa sul carteggio riedito nel 2017.",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lovelace/",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "formazione",
+      "tipo": "Studio",
+      "riferimento": "Christopher Hollings, Ursula Martin e Adrian Rice, The early mathematical education of Ada Lovelace, BSHM Bulletin, 2017, DOI 10.1080/17498430.2017.1325297. Studio delle lettere di famiglia e della formazione precedente al 1840.",
+      "url": "https://mathshistory.st-andrews.ac.uk/BSHM/Hollings_Lovelace.pdf",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "lezioni",
+      "tipo": "Documentaria",
+      "riferimento": "Bodleian Libraries, Lovelace Byron papers, box 170. Corrispondenza Lovelace–De Morgan, 1840–1841, facsimili e trascrizioni, Clay Mathematics Institute. In particolare i fogli della lettera di Lovelace del 13 settembre 1840 e la risposta del 15 settembre, ff. 13–14.",
+      "url": "https://www.claymath.org/online-resources/ada-lovelaces-mathematical-papers/correspondence-with-de-morgan/",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "riesame",
+      "tipo": "Studio",
+      "riferimento": "Christopher Hollings, Ursula Martin e Adrian Rice, The Lovelace–De Morgan mathematical correspondence: A critical re-appraisal, Historia Mathematica 44 (2017), pp. 202–231. Ridatazione e lettura incrociata di esercizi, commenti e correzioni.",
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/69277277/The_Lovelace_De_Morgan_mathematical_correspondence.pdf",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "macchine",
+      "tipo": "Studio",
+      "riferimento": "Computer History Museum, The Babbage Engine: A Brief History. Il modello funzionante della prima Macchina alle differenze, il progetto della Macchina analitica e le schede perforate.",
+      "url": "https://www.computerhistory.org/babbage/history/",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "menabrea",
+      "tipo": "Documentaria",
+      "riferimento": "Luigi Federico Menabrea, Sketch of the Analytical Engine Invented by Charles Babbage, nella traduzione inglese di Ada Lovelace, Scientific Memoirs, III (1843). Originale francese pubblicato a Ginevra nel 1842. Testo a cura di Christopher D. Green, York University.",
+      "url": "https://www.yorku.ca/pclassic/Lovelace/menabrea.htm",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "note",
+      "tipo": "Documentaria",
+      "riferimento": "Ada Lovelace, Notes by the Translator, A–G, in Scientific Memoirs, III, 1843, pp. 666–731 per l’articolo completo. Trascrizione della York University. Nota A per schede, tessitura e musica; nota G per i limiti della macchina e la tavola dei numeri di Bernoulli.",
+      "url": "https://psychclassics.yorku.ca/Lovelace/lovelace.htm",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "estate",
+      "tipo": "Studio",
+      "riferimento": "John Fuegi e Jo Francis, Lovelace & Babbage and the Creation of the 1843 “Notes”, IEEE Annals of the History of Computing 25/4 (2003), pp. 16–26. Include passi delle lettere scambiate durante la preparazione e la correzione del testo.",
+      "url": "https://www.scss.tcd.ie/brian.coghlan/repository/J_Byrne/A_Lovelace/J_Fuegi_%26_J_Francis_2003.pdf",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "memorie",
+      "tipo": "Documentaria",
+      "riferimento": "Charles Babbage, Passages from the Life of a Philosopher, Londra, Longman, 1864, cap. VIII, The Analytical Engine. Testimonianza retrospettiva sul soggiorno a Torino e sul contributo di Lovelace all’esempio di Bernoulli. Edizione digitale Project Gutenberg.",
+      "url": "https://www.gutenberg.org/cache/epub/57532/pg57532-images.html",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "quaderno",
+      "tipo": "Documentaria",
+      "riferimento": "Science Museum Group, The Babbage Papers, Draft Notations and Sketches of Notations. Include una serie di notazioni datate 1836–1837 e uno schizzo di ciclo ripetitivo.",
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069642",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "greig",
+      "tipo": "Studio",
+      "riferimento": "Magnets and Mesmerism: Ada Lovelace at the Cusp of Reason and Romance, in Interdisciplinary Perspectives on Mesmer and His Legacy, capitolo 2, p. 88. Discussione della lettera di Ada a Woronzow Greig del novembre 1844 e della sua proposta di un calcolo del sistema nervoso.",
+      "url": "https://kar.kent.ac.uk/73400/1/257Interdisciplinary%20Perspectives%20on%20Mesmer%20and%20His%20Legacy.pdf#page=93",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "turing",
+      "tipo": "Documentaria",
+      "riferimento": "Alan M. Turing, Computing Machinery and Intelligence, Mind 59, n. 236 (1950), pp. 433–460, § 6, obiezione 6, pp. 450–451. DOI 10.1093/mind/LIX.236.433.",
+      "url": "https://academic.oup.com/mind/article/LIX/236/433/986238",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "National Portrait Gallery, Londra, Ada Lovelace, incisione al punteggiato di William Henry Mote da Alfred Edward Chalon, pubblicata nel 1839. Esemplare di riferimento NPG D5124, acquistato nel 1966.",
+      "url": "https://www.npg.org.uk/collections/search/portrait/mw39468/Ada-Lovelace",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "stampa",
+      "tipo": "Documentaria",
+      "riferimento": "Findens’ Gallery of Beauty or Court of Queen Victoria, ritratto inciso di Augusta Ada King, circa 1841 secondo la scheda della scansione, data dell’edizione incerta. Digitalizzazione distribuita da Kaldari, Wikimedia Commons, in pubblico dominio.",
+      "url": "https://commons.wikimedia.org/wiki/File:Engraved_portrait_of_Ada_Lovelace.png",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "fotografia",
+      "tipo": "Documentaria",
+      "riferimento": "National Portrait Gallery, Londra, Ada Lovelace, dagherrotipo di Antoine Claudet, circa 1843, NPG P2112. Scheda e confronto con l’altro ritratto fotografico coevo, NPG P2111.",
+      "url": "https://www.npg.org.uk/collections/search/portrait/mw309550/Ada-Lovelace",
+      "consultata": "2026-12-16"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Nata Augusta Ada Byron, fu Ada King dopo il matrimonio e contessa di Lovelace dal 1838. Negli Scientific Memoirs l’indicazione «Notes by the Translator» distingue le sue aggiunte dall’esposizione di Luigi Federico Menabrea. Le iniziali A. A. L. accompagnano le note. Le carte private consentono anche di seguirla in situazioni che la firma a stampa lascia fuori: mentre impara il calcolo, corregge un diagramma o discute con l’inventore.",
+      "fonti": [
+        "vita",
+        "note",
+        "lezioni",
+        "estate"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Nel 1828 una ragazza londinese chiese alla madre un libro di anatomia degli uccelli. Aveva osservato l’ala di una cornacchia morta e provava a costruirne altre con carta, seta e piume. A dodici anni Ada Byron immaginava un trattato sul volo e una macchina volante mossa dal vapore. Le lettere alla madre conservano insieme il progetto e i tentativi materiali. Ada era nata a Londra il 10 dicembre 1815, figlia del poeta George Gordon Byron e di Anne Isabella Milbanke, detta Annabella. I genitori si separarono poche settimane dopo la sua nascita. Il padre lasciò l’Inghilterra e morì in Grecia quando lei era ancora bambina. Fu la madre a organizzare un’istruzione privata in cui si alternavano aritmetica, geometria, musica e altre discipline.\n\nA diciassette anni, nel 1833, Ada conobbe il matematico e inventore Charles Babbage. Poté vedere in azione una piccola porzione della sua Macchina alle differenze. Gli ingranaggi traducevano in movimento delle ruote una successione di addizioni: il risultato su una colonna contribuiva a far avanzare il calcolo sulla successiva. Lo scopo era compilare con regolarità tavole numeriche utili, per esempio, alla navigazione. Nel 1834 Ada incontrò Mary Somerville, autrice di libri di matematica e scienze. Somerville le prestava o inviava libri, le proponeva problemi e discuteva con lei delle macchine di Babbage. In una lettera del giugno 1835 Ada racconta anche di aver accettato il suo invito a un concerto. La conversazione scientifica passava attraverso un’amicizia che continuava fuori dalle lezioni.\n\nL’8 luglio 1835 Ada sposò William King. Nacquero tre figli: Byron nel 1836, Annabella nel 1837 e Ralph Gordon nel 1839. Nel 1838 il marito ricevette il titolo di conte di Lovelace, dal quale deriva il nome con cui oggi è conosciuta. Tra il 1840 e il 1841 riprese sistematicamente gli studi matematici con Augustus De Morgan, docente a Londra, attraverso un corso per corrispondenza. Le carte conservate a Oxford mostrano come si svolgeva. Lei gli spediva dubbi su un passaggio o su una dimostrazione, lui rispondeva e a volte le indicava dove avesse dato per provato proprio ciò che doveva dimostrare. Nel settembre 1840 si lamentò della lentezza con cui imparava. De Morgan le consigliò di misurare il progresso dal tempo dedicato a capire un punto, anziché dal numero di pagine lette.\n\nIntanto Babbage aveva concepito una macchina diversa. Nella Macchina analitica una parte, chiamata «mulino», avrebbe eseguito le operazioni, un’altra, il «magazzino», avrebbe conservato quantità da usare di nuovo. Le istruzioni sarebbero arrivate attraverso schede perforate. Babbage ne discusse a Torino nel 1840. Due anni dopo l’ingegnere Luigi Federico Menabrea ne pubblicò a Ginevra una descrizione in francese che comprendeva già esempi di calcolo. Ada la tradusse in inglese e, discutendone con Babbage, vi aggiunse sette note, dalla A alla G. Nell’autunno del 1843 i lettori degli Scientific Memoirs si trovarono davanti un apparato più lungo del testo da cui era partito: per seguire ciò che la macchina avrebbe fatto bisognava immaginare pezzi, movimenti e istruzioni in assenza di un esemplare completo.\n\nLa nota G segue il calcolo dei numeri di Bernoulli, una successione di valori legati fra loro da una formula. Ada mostra, nella notazione del suo tempo, come ottenere B₇ a partire da B₁, B₃ e B₅ già disponibili. Preparare la tavola richiedeva più che scrivere un risultato esatto. A ogni passaggio occorreva indicare quale operazione ordinare, da quali colonne prendere i numeri e dove lasciare il valore ottenuto. Un gruppo di passaggi poteva essere ripetuto con dati diversi. Nelle lettere dell’estate Ada domanda a Babbage formule e dati, gli sottopone le scelte relative alle variabili e controlla la sequenza. Nelle memorie pubblicate nel 1864 Babbage racconta che aveva preparato il lavoro algebrico per l’esempio di Bernoulli e che lei gli aveva rimandato il calcolo dopo avervi trovato un errore. La tavola del 1843 descrive una procedura su carta: la macchina cui era destinata non arrivò a eseguirla.\n\nIl calcolo di Bernoulli spiega in dettaglio una possibilità della macchina. Nella nota A Ada immagina come si potrebbe cambiare il genere stesso del risultato. Le schede dei telai Jacquard determinavano quali fili sollevare e facevano apparire fiori o foglie sul tessuto. Per analogia, schede diverse avrebbero imposto alle stesse ruote sequenze diverse di operazioni. Ada si chiede allora che cosa accadrebbe se i numeri rappresentassero altezze musicali e le relazioni fra i suoni si lasciassero esprimere mediante regole. In quel caso, scrive, la macchina potrebbe produrre composizioni anche elaborate. Il passaggio decisivo consiste nel distinguere il numero conservato nella macchina dal significato che quel numero acquista per chi prepara le regole e interpreta il risultato.\n\nAlla vigilia della pubblicazione ci fu anche un disaccordo pratico. Babbage voleva spiegare le proprie controversie con il governo britannico sui finanziamenti. Ada si oppose al ritiro del lavoro quando emersero difficoltà sull’inserimento della sua dichiarazione. Le note uscirono e lei continuò a cercare terreni sui quali mettere alla prova il linguaggio della matematica. Nel novembre 1844 scrisse a Woronzow Greig della speranza di arrivare un giorno a un «calcolo del sistema nervoso». La lettera conserva un progetto di ricerca, di cui non conosciamo un trattato compiuto. Negli ultimi anni la salute peggiorò. Ada morì a Londra il 27 novembre 1852, a trentasei anni. La Macchina analitica rimase incompiuta e il documento sul quale ancora si discute del suo lavoro resta la pubblicazione che aveva voluto portare a termine.",
+      "fonti": [
+        "vita",
+        "formazione",
+        "macchine",
+        "note",
+        "lezioni",
+        "riesame",
+        "menabrea",
+        "estate",
+        "memorie",
+        "greig"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "vita",
+          "formazione"
+        ],
+        [
+          "macchine",
+          "vita",
+          "note"
+        ],
+        [
+          "vita",
+          "lezioni",
+          "riesame"
+        ],
+        [
+          "menabrea",
+          "note",
+          "macchine",
+          "estate"
+        ],
+        [
+          "note",
+          "estate",
+          "memorie",
+          "macchine"
+        ],
+        [
+          "note",
+          "menabrea"
+        ],
+        [
+          "estate",
+          "greig",
+          "vita",
+          "macchine"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Gran parte del calcolo necessario a chi navigava o osservava il cielo si consultava in tavole stampate. Calcolare e copiare i valori a mano introduceva errori. La Macchina alle differenze nasceva per produrre serie numeriche mediante addizioni ripetute. Nel progetto successivo, quello della Macchina analitica, cambiando le istruzioni si sarebbe potuta cambiare la procedura. Menabrea ne diede un esempio scegliendo un sistema di due equazioni con due incognite. È su questo secondo progetto che intervenne Lovelace.",
+      "fonti": [
+        "macchine",
+        "menabrea",
+        "note"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La scatola 170 dei Lovelace Byron papers della Bodleian Library conserva fogli che per lungo tempo furono letti in un ordine incerto. Riordinando il carteggio con De Morgan, gli storici della matematica hanno potuto distinguere le difficoltà dei primi mesi dai risultati successivi. Le lettere tra Ada e Babbage offrono invece un riscontro sulle settimane di lavoro redazionale del 1843. Le memorie dell’inventore, scritte ventun anni dopo, aggiungono un’ulteriore testimonianza, con la distanza propria di una ricostruzione autobiografica.",
+      "fonti": [
+        "lezioni",
+        "riesame",
+        "estate",
+        "memorie"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«La Macchina analitica tesse motivi algebrici proprio come il telaio Jacquard tesse fiori e foglie». Traduzione redazionale dall’inglese della nota A, pubblicata nel 1843. La frase è nelle note della traduttrice. Il paragone serviva a chi conosceva il telaio: leggere le istruzioni e produrre il disegno erano due operazioni distinguibili, anche quando il tessuto finito rendeva invisibili le schede. Nella nota G Lovelace fissa a quella potenza un limite: la macchina può eseguire ciò che sappiamo ordinarle. Il riferimento è al progetto meccanico di Babbage e a chi deve formulare le istruzioni.",
+      "fonti": [
+        "note",
+        "menabrea"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "L’espressione «prima programmatrice» cambia significato a seconda di ciò che si conta. Le carte di Babbage anteriori al 1843 contengono notazioni di operazioni, e Menabrea aveva già illustrato sequenze di calcolo. La nota G aggiunge una tavola analitica molto più sviluppata, concepita per mostrare a un pubblico come trattare un problema che richiede di riusare valori intermedi. La pubblicazione distingue gli autori delle note e dell’articolo. Le lettere documentano la collaborazione su formule e correzioni, ma non assegnano a una singola mano ogni casella della tavola.",
+      "fonti": [
+        "quaderno",
+        "menabrea",
+        "note",
+        "estate",
+        "memorie"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "William Henry Mote incise il ritratto da un disegno di Alfred Edward Chalon. La National Portrait Gallery data al 1839 la pubblicazione dell’incisione e identifica con certezza la modella. Per questa pagina si usa un’impressione riprodotta nella Findens’ Gallery of Beauty, con cornice decorativa. L’abbigliamento da sera, la mantiglia e il ventaglio mostrano come veniva presentata al pubblico una giovane aristocratica. Esiste anche un confronto fotografico: la National Portrait Gallery conserva due dagherrotipi di Antoine Claudet eseguiti dal vivo intorno al 1843.",
+      "fonti": [
+        "ritratto",
+        "stampa",
+        "fotografia"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nel 1950 Alan Turing riprese un passo della nota G nel suo articolo Computing Machinery and Intelligence. Lo chiamò «l’obiezione di Lady Lovelace» e gli dedicò una risposta: anche una macchina costruita secondo istruzioni può sorprendere chi l’ha programmata. La citazione portava la frase da una macchina meccanica ottocentesca alla discussione sui calcolatori elettronici e sull’apprendimento. Nel 1953 il volume Faster than Thought, curato da B. V. Bowden, ripropose il lavoro del 1843 a una generazione che aveva ormai visto funzionare i primi calcolatori elettronici.",
+      "fonti": [
+        "note",
+        "turing",
+        "formazione"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto coevo inciso",
+    "titolo": "Ada, contessa di Lovelace, con mantiglia e ventaglio",
+    "provenienza": "William Henry Mote, da Alfred Edward Chalon, incisione al punteggiato pubblicata nel 1839. Esemplare di confronto: National Portrait Gallery, Londra, NPG D5124. Qui è riprodotta l’impressione della Findens’ Gallery of Beauty, edizione datata dubitativamente intorno al 1841.",
+    "lettura": "L’iscrizione sotto la figura identifica la contessa di Lovelace. La cornice appartiene all’impressione qui digitalizzata. Il ritratto circolò mentre Ada era in vita.",
+    "alt": "Ada Lovelace guarda verso chi osserva. Un fiore le adorna i capelli e una mantiglia le ricade sulle spalle. Tiene un ventaglio chiuso davanti a sé. Una cornice incisa circonda la figura.",
+    "file": "volto-ada-lovelace.webp",
+    "miniatura": "miniatura-ada-lovelace.webp",
+    "fonte": "ritratto",
+    "originale": "https://commons.wikimedia.org/wiki/File:Engraved_portrait_of_Ada_Lovelace.png",
+    "credito": "William Henry Mote da Alfred Edward Chalon, Findens’ Gallery of Beauty. Scansione pubblicata da Kaldari su Wikimedia Commons.",
+    "licenza": "Pubblico dominio, Public Domain Mark 1.0",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Scansione in bianco e nero ridimensionata e convertita in WebP. La miniatura è un ritaglio quadrato attorno al volto e alle spalle.",
+    "verificata": "2026-12-16"
+  }
+}

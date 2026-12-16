@@ -1,0 +1,251 @@
+{
+  "id": "harriet-tubman",
+  "varianti": [
+    "Araminta Ross",
+    "Minty Ross",
+    "Harriet Tubman Davis"
+  ],
+  "anno_ordinamento": 1849,
+  "ambito": "Abolizionismo, guerra civile americana, suffragio e assistenza",
+  "cronologia": "Contea di Dorchester, Maryland, circa 1822 – Auburn, New York, 10 marzo 1913",
+  "luogo": "Maryland, Filadelfia, St. Catharines in Canada, Carolina del Sud e Auburn nello Stato di New York",
+  "sommario": "Tornò più volte nel Maryland per accompagnare parenti e amici fuori dalla schiavitù. Durante la guerra civile diresse un gruppo di esploratori per l’Unione. Ad Auburn volle che la casa dove dava ospitalità potesse accogliere le persone anziane anche dopo la sua morte.",
+  "documento": "L’annuncio per la cattura di «Minty» (1849), la dichiarazione per il Congresso (circa 1898) e la legge sulla pensione (1899)",
+  "domanda": "Confronta la dichiarazione di Tubman e la legge del 28 febbraio 1899. Quali lavori elenca lei? Come la identifica invece il Congresso nel concederle la pensione?",
+  "revisione": "2026-12-16",
+  "fonti": [
+    {
+      "id": "annuncio",
+      "tipo": "Documentaria",
+      "riferimento": "Eliza Brodess, avviso di ricompensa, Cambridge Democrat, 3 ottobre 1849. Riproduzione del Maryland Department of Natural Resources, Harriet Tubman Underground Railroad Visitor Center, Junior Ranger Book.",
+      "url": "https://dnr.maryland.gov/publiclands/Documents/Harriet-Tubman-Underground-Railroad/HTURVC_Junior-Ranger-Booklet.pdf#page=7",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "nps",
+      "tipo": "Studio",
+      "riferimento": "National Park Service, Harriet Tubman Underground Railroad National Historical Park, «Harriet Tubman». Ricostruzione dell’infanzia, del lavoro e del servizio in guerra.",
+      "url": "https://www.nps.gov/hatu/learn/historyculture/htubman.htm",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "larson",
+      "tipo": "Studio",
+      "riferimento": "Kate Clifford Larson, «Myths & Facts About Harriet Tubman», Maryland Office of Tourism. Confronto fra documenti, tradizioni e stime dei viaggi.",
+      "url": "https://www.visitmaryland.org/article/myths-facts-about-harriet-tubman",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "cronaca",
+      "tipo": "Studio",
+      "riferimento": "National Park Service, Harriet Tubman Special Resource Study, appendice cronologica, tappe 1844–1860.",
+      "url": "https://parkplanning.nps.gov/showFile.cfm?projectID=11008&sfid=53227#page=15",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "combee",
+      "tipo": "Studio",
+      "riferimento": "Edda L. Fields-Black, COMBEE: Harriet Tubman, the Combahee River Raid, and Black Freedom during the Civil War, Oxford University Press, 2024. Ricostruzione mediante fascicoli pensionistici e testimonianze familiari.",
+      "url": "https://academic.oup.com/book/55941",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "hamilton",
+      "tipo": "Studio",
+      "riferimento": "Edda L. Fields-Black, «Day Clean», in COMBEE, Oxford University Press, 2024, pp. 318–346. Minus Hamilton e la sua testimonianza raccolta da Thomas Wentworth Higginson.",
+      "url": "https://academic.oup.com/book/55941/chapter-abstract/439388966",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "bradford",
+      "tipo": "Documentaria",
+      "riferimento": "Sarah H. Bradford, Scenes in the Life of Harriet Tubman, Auburn, W. J. Moses, 1869. Include la lettera di Frederick Douglass del 29 agosto 1868, pp. 7–8. Trascrizione Project Gutenberg.",
+      "url": "https://www.gutenberg.org/cache/epub/57821/pg57821-images.html",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "critica",
+      "tipo": "Studio",
+      "riferimento": "University of Delaware Library, Museums and Press, Harriet Tubman: Legends and Literature, «Beginnings». Analisi della composizione della prima biografia di Bradford.",
+      "url": "https://exhibitions.lib.udel.edu/harriet-tubman-legends-literature/home/beginnings/",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "dichiarazione",
+      "tipo": "Documentaria",
+      "riferimento": "Harriet Tubman Davis, General Affidavit, circa 1898, Records of the U.S. House of Representatives, RG 233, National Archives. Riproduzione e trascrizione parziale, U.S. Capitol Visitor Center.",
+      "url": "https://www.visitthecapitol.gov/artifact/general-affidavit-harriet-tubman-davis-regarding-payment-government-services-rendered",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "legge",
+      "tipo": "Documentaria",
+      "riferimento": "National Archives, «Congress and Harriet Tubman’s Claim for a Pension». Proposta H.R. 4982, rapporto S. Rpt. 1619 e legge del 28 febbraio 1899, 30 Stat. 1539.",
+      "url": "https://www.archives.gov/legislative/resources/education/tubman",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "casa",
+      "tipo": "Studio",
+      "riferimento": "National Park Service, Harriet Tubman National Historical Park, «Harriet Tubman Home for Aged & Indigent Negroes».",
+      "url": "https://www.nps.gov/hart/learn/historyculture/home-for-the-aged.htm",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Benjamin F. Powelson, Portrait of Harriet Tubman, Auburn, 1868 o 1869. Library of Congress e Smithsonian National Museum of African American History and Culture, album Emily Howland, LCCN 2018645050.",
+      "url": "https://www.loc.gov/item/2018645050/",
+      "consultata": "2026-12-16"
+    },
+    {
+      "id": "attribuzione",
+      "tipo": "Studio",
+      "riferimento": "Samantha Putterman, verifica dell’attribuzione a Tubman della frase sui «mille schiavi», PolitiFact, 2 aprile 2019, con riscontri presso studiosi e istituzioni.",
+      "url": "https://politifact.com/factchecks/2019/apr/02/facebook-posts/harriet-tubman-never-said-she-could-have-freed-mor/",
+      "consultata": "2026-12-16"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Araminta Ross compare come «Minty» nell’annuncio che chiedeva la sua cattura. Harriet Tubman è il nome con cui si fece conoscere nel movimento abolizionista. Il cognome del secondo marito, Davis, compare nella pratica della pensione. L’anno di nascita si ricostruisce dalle testimonianze e dai documenti del Maryland. Il giorno preciso rimane incerto.",
+      "fonti": [
+        "annuncio",
+        "larson",
+        "dichiarazione"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Un annuncio pubblicato il 3 ottobre 1849 nel Maryland descriveva «Minty», circa ventisette anni, insieme a Harry e Ben. Eliza Brodess offriva fino a cento dollari per ciascuno dei tre se catturato fuori dallo Stato. Nella lingua del giornale erano proprietà da restituire. Erano anche una sorella e due fratelli che avevano cercato di partire insieme. I due uomini decisero di tornare. Minty avrebbe attraversato da sola il confine con la Pennsylvania quello stesso autunno. L’annuncio permette di datare il primo tentativo e mostra quanto fosse diverso il viaggio per chi partiva e per chi poteva chiedere alla legge di farlo tornare.\n\nEra nata con il nome di Araminta Ross, nella contea di Dorchester sulla costa orientale del Maryland, probabilmente all’inizio del 1822. Figlia di Harriet, detta Rit, e di Ben Ross, crebbe in una famiglia di nove figli. Quando Edward Brodess trasferì Rit e i bambini a Bucktown, Ben rimase separato da loro. Tre sorelle maggiori furono vendute e allontanate verso sud. Già da bambina Araminta passava dalla custodia di figli altrui alla cattura di animali nelle paludi, ceduta a pagamento ad altri datori di lavoro. Da adolescente fu colpita alla testa da un peso scagliato da un sorvegliante contro un altro uomo. Ne ricordò le conseguenze per tutta la vita, con improvvisi episodi di sonno o perdita di coscienza.\n\nLavorando con il padre al taglio e al trasporto del legname imparò a riconoscere canali, approdi e passaggi in un territorio che uno straniero avrebbe attraversato a fatica. I marinai afroamericani che portavano merci in altre città potevano riportare notizie di persone e vie percorribili. Intorno al 1844 sposò John Tubman, un uomo nero libero. Per lei il matrimonio non comportava l’emancipazione. In quegli anni cominciò a usare il nome Harriet, lo stesso di sua madre. Alla morte di Brodess nel 1849, i debiti da pagare resero concreta la prospettiva di una vendita. Raggiunta Filadelfia, trovò lavoro e contatti nell’ambiente abolizionista. I familiari erano rimasti nella stessa situazione dalla quale lei era appena uscita.\n\nNel 1850 collaborò alla fuga di sua nipote Kessiah e dei suoi due bambini. Proprio quell’anno il Fugitive Slave Act rafforzò i mezzi per ottenere la restituzione dei fuggitivi anche dagli Stati liberi. Per alcuni conveniva proseguire fino al Canada, dove a St. Catharines si formò una delle comunità alle quali Harriet fece riferimento. Le partenze richiedevano persone disposte a comunicare un’ora o un luogo senza esporre i parenti. Nel dicembre 1854, per avvertire i fratelli, fece scrivere a Jacob Jackson, un uomo nero libero del Maryland che conosceva personalmente. Nel 1857 tornò per i genitori anziani, quando il padre rischiava l’arresto per aver aiutato altre persone in fuga. Nel 1859 si accordò con il senatore William Seward per acquistare una casa nella zona di Auburn, nello Stato di New York, dove riunire la famiglia.\n\nFra il 1850 e il 1860 tornò circa tredici volte nel Maryland, accompagnando complessivamente una settantina di persone. Altre ricevettero informazioni e percorsero da sé la strada. La distinzione cambia il racconto. Per partire bisognava soppesare la possibilità di perdere definitivamente figli, genitori o coniugi, e chi prendeva quella decisione partecipava alla propria liberazione. La rete clandestina chiamata Underground Railroad viveva della fiducia fra quelle persone e chi poteva dare un passaggio, un letto o un avvertimento. Per Tubman tornare nello stesso territorio aveva un vantaggio concreto. Là conosceva famiglie, abitudini e vie d’acqua. La sua fede religiosa, che emerge nei racconti raccolti da Sarah Bradford, faceva parte del modo in cui spiegava il coraggio di ritornarvi.\n\nNel 1862 raggiunse Port Royal, sulla costa della Carolina del Sud, occupata dalle forze dell’Unione. Lavorò negli ospedali e diresse un gruppo di informatori ed esploratori. Sul Combahee, un fiume lungo il quale si succedevano le piantagioni di riso, conoscere le acque e ottenere la fiducia degli abitanti contava quanto poter disporre di battelli. Tra il 1º e il 2 giugno 1863 Tubman partecipò alla spedizione con il colonnello James Montgomery e soldati neri del Second South Carolina Volunteers. I militari distrussero beni e rifornimenti dei proprietari confederati. Più di settecento uomini, donne e bambini lasciarono le piantagioni raggiungendo le imbarcazioni dell’Unione. Fra i testimoni vi fu Minus Hamilton, allora in schiavitù, che raccontò a un ufficiale l’arrivo dei soldati neri in uniforme. Ricostruendo le parentele attraverso le domande di pensione, la storica Edda Fields-Black ha potuto seguire molte di quelle famiglie anche dopo quella giornata.\n\nTornata ad Auburn, Tubman diede ospitalità a chi aveva bisogno di cibo, cure o un tetto. Sposò il reduce Nelson Davis e la coppia adottò una bambina, Gertie. Partecipò al movimento per il voto alle donne. La celebrità procurata dalle conferenze pubbliche e dalla biografia di Bradford, uscita nel 1869, conviveva con il problema di mantenere la famiglia e gli ospiti. Dopo la morte di Nelson ottenne una pensione come vedova. Chiese poi al Congresso di considerare anche il lavoro che lei stessa aveva svolto per l’esercito. Nel 1899 la pensione mensile passò da otto a venti dollari. Durante l’esame della proposta fu riconosciuto il servizio prestato come infermiera, mentre il testo promulgato continuò a identificarla attraverso il nome e il reparto del marito.\n\nNegli ultimi anni cercò di dare una sede durevole all’assistenza degli anziani afroamericani poveri. Acquistò all’asta il terreno contiguo alla propria casa. Le risorse per aprire l’istituto tardavano a venire, così cedette la proprietà alla African Methodist Episcopal Zion Church, che si impegnò ad avviarlo e gestirlo. La casa entrò in funzione nel 1908. Quando Tubman stessa ebbe bisogno di cure, fu accolta nel John Brown Hall, l’edificio che serviva da infermeria e dormitorio. Morì il 10 marzo 1913 e venne sepolta nel cimitero di Fort Hill ad Auburn. La casa continuò a ricevere ospiti anche dopo la sua morte.",
+      "fonti": [
+        "annuncio",
+        "larson",
+        "nps",
+        "cronaca",
+        "bradford",
+        "casa",
+        "critica",
+        "combee",
+        "hamilton",
+        "legge",
+        "dichiarazione"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "annuncio",
+          "larson",
+          "nps",
+          "cronaca"
+        ],
+        [
+          "nps",
+          "larson",
+          "bradford"
+        ],
+        [
+          "nps",
+          "cronaca",
+          "larson"
+        ],
+        [
+          "cronaca",
+          "larson",
+          "nps",
+          "casa"
+        ],
+        [
+          "larson",
+          "bradford",
+          "critica"
+        ],
+        [
+          "nps",
+          "combee",
+          "hamilton"
+        ],
+        [
+          "nps",
+          "casa",
+          "legge",
+          "dichiarazione",
+          "critica"
+        ],
+        [
+          "casa",
+          "nps"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nel Maryland alcune famiglie afroamericane comprendevano insieme persone libere e persone in schiavitù. La casa di un parente poteva perciò costituire un punto d’appoggio, mentre la vendita di un solo componente poteva spezzare una famiglia intera. Durante la guerra civile l’avanzata dell’esercito federale offrì un’altra possibilità di fuga. Sul Combahee le persone che lavoravano nelle risaie presero decisioni sulla propria sorte mentre le operazioni erano ancora in corso.",
+      "fonti": [
+        "nps",
+        "larson",
+        "combee"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "In una lettera datata 29 agosto 1868 Frederick Douglass contrappose la visibilità della propria azione pubblica al lavoro che Harriet aveva dovuto compiere di notte, davanti a pochi testimoni. Scrisse quelle parole direttamente a lei, per sostenere la pubblicazione della sua storia. Bradford inserì la lettera in un volume che alterna ricordi raccolti oralmente, ritagli di stampa e testimonianze. Ciascuna di queste parti ha un autore e uno scopo propri.",
+      "fonti": [
+        "bradford",
+        "critica"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Nella dichiarazione presentata per il Congresso intorno al 1898, Tubman rivendicò il servizio «as commander of several men (eight or nine) as scouts», cioè «al comando di diversi uomini, otto o nove, in qualità di esploratori» (traduzione della redazione). È una dichiarazione personale trasmessa nella forma legale di un atto redatto per la pratica pensionistica. Le battute in prima persona nell’opera di Bradford sono invece ricordi orali messi per iscritto e rielaborati dalla biografa. La massima oggi diffusa sui mille schiavi che Tubman avrebbe potuto liberare se avessero saputo di essere schiavi è priva di attestazione riconducibile a lei.",
+      "fonti": [
+        "dichiarazione",
+        "bradford",
+        "critica",
+        "attribuzione"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il totale di trecento persone in diciannove viaggi, ripreso a lungo da Bradford, si può confrontare con i conteggi riferiti durante la vita di Tubman e con i nomi delle persone partite. Kate Clifford Larson distingue il gruppo accompagnato, chi ricevette istruzioni e chi si liberò sul Combahee durante la guerra. Anche la storia dell’operazione militare cambia in base all’archivio interrogato. I rapporti degli ufficiali privilegiano movimenti e risultati dei reparti. Le deposizioni per le pensioni consentono di ricostruire parentele e di dare un nome a persone scomparse dal racconto militare.",
+      "fonti": [
+        "larson",
+        "critica",
+        "combee",
+        "hamilton"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "La fotografia apparteneva a Emily Howland, insegnante e abolizionista che raccolse un album di ritratti. La stampa reca il nome di Harriet Tubman scritto a mano. L’indirizzo dello studio di Powelson, confrontato con gli annuari di Auburn, aiuta a datare la seduta. La fotografia fu acquistata con l’album nel 2017 dalla Library of Congress e dallo Smithsonian National Museum of African American History and Culture.",
+      "fonti": [
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Ad Auburn si possono ancora leggere la storia della libertà e quella della vecchiaia nello stesso luogo. La chiesa che aveva ricevuto da Tubman il terreno continuò a custodirlo e nel 1953 vi aprì un museo. La conservazione dei luoghi della sua vita permette di ricostruire anche il lavoro di cura, rimasto a lungo in secondo piano nelle narrazioni concentrate sulle fughe.",
+      "fonti": [
+        "casa",
+        "critica"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo · 1868 o 1869",
+    "titolo": "Harriet Tubman nello studio di Benjamin F. Powelson ad Auburn",
+    "provenienza": "Stampa fotografica all’albumina montata su cartoncino, carte de visite, 10 × 6 cm. Album di Emily Howland, collezione congiunta Library of Congress e Smithsonian National Museum of African American History and Culture. Segnatura LOT 15020, LCCN 2018645050, recto LC-DIG-ppmsca-54230.",
+    "lettura": "Tubman posò seduta in abiti civili nella città dove aveva stabilito la casa di famiglia. L’iscrizione manoscritta in basso identifica la persona. La data è una stima dei conservatori, basata anche sull’indirizzo dello studio.",
+    "alt": "Harriet Tubman seduta a figura intera, con una mano sullo schienale della sedia e l’altra in grembo, una gonna chiara e un corpetto scuro.",
+    "file": "volto-harriet-tubman.webp",
+    "miniatura": "miniatura-harriet-tubman.webp",
+    "fonte": "foto",
+    "originale": "https://www.loc.gov/item/2018645050/",
+    "credito": "Benjamin F. Powelson, Auburn, 1868 o 1869. Library of Congress, Prints and Photographs Division, e Smithsonian National Museum of African American History and Culture, album Emily Howland.",
+    "credito_url": "https://www.loc.gov/resource/ppmsca.54230/",
+    "licenza": "Fotografia ottocentesca in pubblico dominio negli Stati Uniti. Riproduzione digitale da originale, Library of Congress: «No known restrictions on publication».",
+    "licenza_url": "https://www.loc.gov/pictures/item/2018645050/",
+    "modifiche": "Recto integrale convertito in WebP. Miniatura quadrata ritagliata sul volto e sulla parte alta del busto.",
+    "verificata": "2026-12-16"
+  }
+}
