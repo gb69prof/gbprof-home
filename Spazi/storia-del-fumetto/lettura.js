@@ -23,7 +23,7 @@
   second(false, false);
   el('uncover').onclick = () => second(true);
   el('cover-again').onclick = () => second(false);
-  one('.teacher').onclick = () => {el('piano').open = true;};
+  all('a[href="#docenti"]').forEach(link => link.onclick = () => {el('piano').open = true;});
   if (location.hash === '#docenti') el('piano').open = true;
 
   const nemos = [
@@ -53,6 +53,7 @@
     const left=windowBox.scrollLeft, top=windowBox.scrollTop;
     const cx=(left+w/2)/Math.max(w,windowBox.scrollWidth);
     const cy=(top+h/2)/Math.max(h,windowBox.scrollHeight);
+    windowBox.classList.toggle('zoomed',scale>1);
     img.style.width = px+'px';
     img.style.height = py+'px';
     img.style.cursor = scale>=4?'zoom-out':'zoom-in';
@@ -81,8 +82,22 @@
     masked = i===0 && start && !mask.hidden;
     img.style.clipPath = masked ? 'inset(0 49% 0 0)' : '';
     img.alt = masked ? 'Jabot scivola mentre balla con una dama.' : i===0 ? fullAlt : source.alt;
-    img.onload = () => resize(true);
+    const message = one('.film-message');
+    img.style.visibility = 'hidden';
+    message.textContent = 'Caricamento…';
+    message.classList.remove('wait-for-prediction');
+    const ready = () => {
+      if (img.src!==source.src || !img.complete || !img.naturalWidth) return;
+      resize(true);
+      img.style.visibility = 'visible';
+      message.textContent = masked ? '?' : '';
+      message.classList.toggle('wait-for-prediction',masked);
+      if(figs[i+1]) figs[i+1].querySelector('img').loading = 'eager';
+    };
+    img.onload = ready;
+    img.onerror = () => {message.textContent = 'Immagine non disponibile. Usa il collegamento alla fonte.';};
     img.src = source.src;
+    if(img.complete) ready();
     el('pic-count').textContent = ('0'+(i+1)).slice(-2)+' / '+figs.length;
     el('plate-title').textContent = f.dataset.title;
     el('label').replaceChildren(...f.querySelector('figcaption').cloneNode(true).childNodes);
