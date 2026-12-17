@@ -1,0 +1,59 @@
+{
+  "lotto": "2026-12-17",
+  "verificato_il": "2026-12-17T05:09:36+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "b35b622cf06a5d65aff00fb794fec168cbf69758c29ad299081e26622e9c3ec3",
+    "indice.json": "c06f8c53dec24d0dfad06f33ef0c0d8b879865cdf44225a51a17e5f7f6daa444",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-anna-kuliscioff.webp": "ac4b93fb985784f9524884791247b4a7bb05d151679718238541b6e6d65231c9",
+    "miniatura-elizabeth-blackwell.webp": "85b4a217aff123fdc2762e01e9113363aa94355a592fb51171de0b4de2645e35",
+    "miniatura-emmeline-pankhurst.webp": "2a18ebef56f79a82473e1daacc6b78f06d1498761a0cd1803bf5cb043dc29e0a",
+    "miniatura-ida-b-wells.webp": "639c4ea49abb27ca9399b6347c7b5ed62c8600e717a7899f05afd3f11228012c",
+    "miniatura-yaa-asantewaa.webp": "0f48dc789a1ef908b7513e697b82882c885651f47b522d5d5a803234153236b4",
+    "percorsi.html": "7ad96fa4d822a6173fb98e8b0d63a4c33babe622d68868abeaaf601a6887e149",
+    "repertorio.html": "07dd2d4752eb603b175a4271cb6cdb4f686f7f123407eec3f75b330c48b8a631",
+    "schede/anna-kuliscioff/index.html": "d62cacdf2be3f75edad2655f22954a2117e65d8ebddca8aea14eb289193c1bb1",
+    "schede/elizabeth-blackwell/index.html": "b88a68bf3b224ec3f483df4ab1d66045cda54d53067d1f9c5b64ba1652373de9",
+    "schede/emmeline-pankhurst/index.html": "a77aecfe552e88d7f7c774828a1eed4472764b134a689d16df0f2614348b0158",
+    "schede/ida-b-wells/index.html": "fd06ef7913a2f1219a250daa53d884ba61c351693ef2552c3d59a838dcba254b",
+    "schede/yaa-asantewaa/index.html": "e276a997ee07a9e9f519feda498c6bbc8e67d832c6cdab159517f0a8cdb2898a",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-anna-kuliscioff.webp": "661d3e7e3d59e1e0c8ab1d231cd6fbfcf543f169623140c86d2149c8919e7862",
+    "volto-elizabeth-blackwell.webp": "f79561322e87fc68e58c6d974bd693ffbd5cf98c27387b3df0df4ce3409d0c3c",
+    "volto-emmeline-pankhurst.webp": "3b339cf164bf208e0b176391ebe3a445fd096d703c9d8934984cbd03561d9be9",
+    "volto-ida-b-wells.webp": "5476d69b0f214c12c1bd0e2322e15eac4cd966beb96a10ff6610ac8767f49006",
+    "volto-yaa-asantewaa.webp": "76cd5b551ee0adf7f0960a831f47a9cb6a874d507a9c00dcb9349031b5a41f27"
+  },
+  "commit": "a1bef59ddc74bef13baead1f5c5fefa05550cfcd",
+  "commit_collaudato": "2e287b9f8b90caf4a634dac4493726da1daf55f1",
+  "esito": "Deploy riuscito, verificate le pagine, le immagini e la navigazione da Lezioni.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/49973208485",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/49973297968",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/24",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/elizabeth-blackwell/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/yaa-asantewaa/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/emmeline-pankhurst/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/ida-b-wells/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/anna-kuliscioff/",
+      "paragrafi_verificati": 8
+    }
+  ]
+}
