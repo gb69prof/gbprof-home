@@ -1,0 +1,97 @@
+{
+  "data": "2026-12-17",
+  "nuove": [
+    "elizabeth-blackwell",
+    "yaa-asantewaa",
+    "emmeline-pankhurst",
+    "ida-b-wells",
+    "anna-kuliscioff"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Elizabeth Blackwell — Il diario del 24 novembre 1847, la deliberazione degli studenti di Geneva e la tesi Ship Fever del 1849.",
+    "Yaa Asantewaa — Il dibattito della Camera dei Comuni sul Seggio d’oro, 13 dicembre 1900",
+    "Emmeline Pankhurst — My Own Story (1914) e il dibattito alla Camera dei Comuni del 23 giugno 1913",
+    "Ida B. Wells — Southern Horrors (1892) e i primi due capitoli di A Red Record (1895)",
+    "Anna Kuliscioff — Il monopolio dell’uomo, conferenza del 27 aprile 1890, e la Polemica in famiglia sul suffragio femminile del 1910"
+  ],
+  "verifiche": [
+    "Le 24 impronte pubbliche del lotto precedente corrispondono alla ricevuta e la homepage contiene l’accesso da Lezioni.",
+    "Controllati 64 URL bibliografici.",
+    "Sul lotto precedente sono tornati raggiungibili 0 riferimenti. ",
+    "Verificati i rimandi di 38 paragrafi biografici, le didascalie e le immagini. Testati la ripresa del lotto e il percorso da Lezioni."
+  ],
+  "errori": [
+    "elizabeth-blackwell tesi 203",
+    "elizabeth-blackwell archivio HTTP Error 403: Forbidden",
+    "elizabeth-blackwell foto HTTP Error 403: Forbidden",
+    "yaa-asantewaa day HTTP Error 403: Forbidden",
+    "yaa-asantewaa den HTTP Error 403: Forbidden",
+    "yaa-asantewaa archivio vuota",
+    "emmeline-pankhurst purvis HTTP Error 403: Forbidden",
+    "emmeline-pankhurst famiglia HTTP Error 403: Forbidden",
+    "emmeline-pankhurst kenney HTTP Error 403: Forbidden",
+    "emmeline-pankhurst sylvia HTTP Error 403: Forbidden",
+    "emmeline-pankhurst marcia HTTP Error 403: Forbidden",
+    "emmeline-pankhurst leggi HTTP Error 403: Forbidden",
+    "emmeline-pankhurst foto HTTP Error 403: Forbidden",
+    "emmeline-pankhurst memoria HTTP Error 403: Forbidden",
+    "ida-b-wells treno HTTP Error 403: Forbidden",
+    "ida-b-wells horrors 202",
+    "ida-b-wells ritratto HTTP Error 403: Forbidden",
+    "anna-kuliscioff feltrinelli HTTP Error 503: Service Unavailable"
+  ],
+  "da_fare": [
+    "Prossime figure: Clara Zetkin, Nellie Bly, Marie Curie, Madam C. J. Walker, Maria Montessori.",
+    "Ricontrollare gli URL segnalati dal controllo HTTP. Per il lotto precedente rimangono: sojourner-truth/processo, sojourner-truth/congresso, sojourner-truth/petizione, ada-lovelace/estate, ada-lovelace/quaderno, ada-lovelace/turing, ada-lovelace/ritratto, ada-lovelace/fotografia, florence-nightingale/cronologia, florence-nightingale/grafico, florence-nightingale/mcdonald, florence-nightingale/small, florence-nightingale/fotografia, harriet-tubman/annuncio, harriet-tubman/larson, harriet-tubman/combee, harriet-tubman/hamilton, harriet-tubman/foto, lakshmibai/ray, lakshmibai/dizionario, lakshmibai/bhopal, lakshmibai/stampa, lakshmibai/diritti.",
+    "Riesame settimanale entro il 21 dicembre, dopo Ipparchia il 14 dicembre.",
+    "Yaa Asantewaa: approfondire la provenienza delle fotografie attribuite. In apertura è documentato il Seggio d’oro."
+  ],
+  "iconografie": [
+    {
+      "id": "elizabeth-blackwell",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Elizabeth Blackwell a ottantasei anni",
+      "provenienza": "Studio Elliott & Fry, Londra, agosto 1907. Stampa al carbone su carta, 14,6 × 9,9 cm, montata su cartoncino. Washington, National Portrait Gallery, Smithsonian Institution, inventario NPG.2020.43.",
+      "originale": "https://ids.si.edu/ids/deliveryService?id=NPG-NPG_2020_43_det&max_w=1000",
+      "licenza": "CC0 1.0, Smithsonian Open Access",
+      "diritti": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "yaa-asantewaa",
+      "tipo": "Documento visivo indiretto, successivo alla sua morte",
+      "opera": "Il Seggio d’oro e il suo custode",
+      "provenienza": "Kumasi, 31 gennaio 1935, cerimonie per la restaurazione della Confederazione asante. The National Archives, Kew, album CO 1069/44, particolare del foglio 6, CO 1069-44-6-1-001. Fotografo non indicato.",
+      "originale": "https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_CO_1069-44-6-1-001.jpg",
+      "licenza": "Open Government Licence v1.0 per la riproduzione, attribuzione a The National Archives UK.",
+      "diritti": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/"
+    },
+    {
+      "id": "emmeline-pankhurst",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Emmeline Pankhurst nel ritratto dello studio Matzene",
+      "provenienza": "Studio Matzene, Chicago. Negativo su vetro dell’agenzia Bain, datato 16 maggio 1912 nei dati dell’agenzia. Library of Congress, Prints and Photographs Division, George Grantham Bain Collection, LCCN 2014691830, LC-DIG-ggbain-12112.",
+      "originale": "https://tile.loc.gov/storage-services/service/pnp/ggbain/12100/12112v.jpg",
+      "licenza": "Fotografia statunitense d’epoca. La Library of Congress indica per la riproduzione «No known restrictions on publication».",
+      "diritti": "https://www.loc.gov/rr/print/res/274_bain.html"
+    },
+    {
+      "id": "ida-b-wells",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Ida B. Wells nello studio Garrity a Chicago",
+      "provenienza": "Sallie E. Garrity, Chicago, circa 1893. Stampa al collodio su cartoncino, immagine 13,9 × 9,8 cm. National Portrait Gallery, Smithsonian Institution, Washington, NPG.2009.36.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project.jpg",
+      "licenza": "Pubblico dominio per la scansione fedele dell’opera ottocentesca. Il museo contrassegna il proprio esemplare digitale CC0.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "anna-kuliscioff",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Anna Kuliscioff a Firenze",
+      "provenienza": "Mario Nunes Vais, Firenze, 1908. Gelatina al bromuro d’argento su vetro. Milano, Biblioteca Nazionale Braidense, fondo Sommariva, segnatura SOM. D. ls. I. 808. Identificativo SIRBeC IMM-2y010-0005858.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Nunes_Vais,_Mario_(1856-1932)_-_Anna_Kuliscioff_a_Firenze_(1908).jpg",
+      "licenza": "Fotografia e riproduzione in pubblico dominio, Public Domain Mark 1.0.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ]
+}
