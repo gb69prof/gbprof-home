@@ -1,0 +1,90 @@
+{
+  "data": "2026-12-18",
+  "nuove": [
+    "clara-zetkin",
+    "nellie-bly",
+    "marie-curie",
+    "madam-c-j-walker",
+    "maria-montessori"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Clara Zetkin — Il discorso di Gotha del 16 ottobre 1896 e la registrazione della seduta inaugurale del Reichstag del 30 agosto 1932",
+    "Nellie Bly — Ten Days in a Mad-House (1887), dal ricovero di Louise Schanz al ritorno sull’isola con i giurati",
+    "Marie Curie — Due comunicazioni all’Académie des sciences, aprile e dicembre 1898, dalla prima anomalia alla proposta di un nuovo elemento",
+    "Madam C. J. Walker — I censimenti del 1900 e del 1910, l’intervento di Chicago del 1912 e i comunicati delle agenti a Filadelfia nel 1917",
+    "Maria Montessori — Il manuale illustrato Dr. Montessori’s Own Handbook (1914), esercizi con i cilindri e le aste, e il resoconto della Costituente del 3 maggio 1947."
+  ],
+  "errori": [
+    "clara-zetkin dizionario HTTP Error 403: Forbidden",
+    "clara-zetkin fascismo HTTP Error 503: Service Unavailable",
+    "nellie-bly date HTTP Error 503: Service Unavailable",
+    "nellie-bly ritratto HTTP Error 403: Forbidden",
+    "marie-curie foto HTTP Error 403: Forbidden",
+    "madam-c-j-walker comunicato HTTP Error 403: Forbidden",
+    "madam-c-j-walker raccolta HTTP Error 403: Forbidden",
+    "madam-c-j-walker ritratto HTTP Error 403: Forbidden",
+    "maria-montessori lastra HTTP Error 403: Forbidden"
+  ],
+  "verifiche": [
+    "Le 24 risorse del lotto del 17 dicembre coincidono con la ricevuta conservata. Accesso dalla sezione Lezioni verificato.",
+    "Controllati 65 URL bibliografici.",
+    "Walker: il vecchio URL dell’inventario M 0399 restituiva 404. Sostituito con la collezione digitale ufficiale dell’Indiana Historical Society, raggiungibile con HTTP 200.",
+    "Verificati i richiami alle fonti per ciascuno dei 37 paragrafi della sezione Biografia. Decodificate e confrontate le immagini con le didascalie.",
+    "Test di ripresa, navigazione a 390, 768 e 1440 pixel e repertorio senza JavaScript completati.",
+    "Sul lotto precedente, sono tornati raggiungibili emmeline-pankhurst/kenney, emmeline-pankhurst/memoria."
+  ],
+  "da_fare": [
+    "Prossime figure: Rosa Luxemburg, Grazia Deledda, Qiu Jin, Virginia Woolf, Emmy Noether.",
+    "Ricontrollare i riferimenti esterni che non hanno risposto con HTTP 200.",
+    "Lotto del 17 dicembre, riferimenti ancora da ricontrollare: elizabeth-blackwell/tesi, elizabeth-blackwell/archivio, elizabeth-blackwell/foto, yaa-asantewaa/day, yaa-asantewaa/den, yaa-asantewaa/archivio, emmeline-pankhurst/purvis, emmeline-pankhurst/famiglia, emmeline-pankhurst/sylvia, emmeline-pankhurst/marcia, emmeline-pankhurst/leggi, emmeline-pankhurst/foto, ida-b-wells/treno, ida-b-wells/horrors, ida-b-wells/ritratto, anna-kuliscioff/feltrinelli.",
+    "Prossima revisione settimanale entro il 21 dicembre."
+  ],
+  "iconografie": [
+    {
+      "id": "clara-zetkin",
+      "tipo": "Ritratto fotografico coevo in una pubblicazione ufficiale",
+      "opera": "Clara Zetkin nel manuale del Reichstag",
+      "provenienza": "Deutscher Reichstag, Reichstags-Handbuch, II legislatura, Berlino 1924, p. 647. Bayerische Staatsbibliothek, bsb00000002, immagine 648. Il ritratto figurava già nell’edizione 1920, bsb00000001, immagine 484.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Clara_Zetkin_1920.jpg",
+      "licenza": "Pubblico dominio. Ritratto anonimo pubblicato nel manuale ufficiale, riproduzione fedele identificata in pubblico dominio da Wikimedia Commons.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "nellie-bly",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Elizabeth Cochrane nel ritratto di H. J. Myers",
+      "provenienza": "H. J. Myers, New York, circa 1890. Stampa fotografica, deposito U.S. Copyright Office U6318. Library of Congress, Prints and Photographs Division, LCCN 2006686293, LC-USZ62-136891.",
+      "originale": "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c36000/3c36800/3c36891r.jpg",
+      "licenza": "Pubblico dominio per registrazione ottocentesca negli Stati Uniti. Public Domain Mark 1.0 per la riproduzione.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "marie-curie",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Marie Curie seduta, in un negativo dell’agenzia Bain",
+      "provenienza": "Bain News Service, editore. Negativo su vetro, circa 1920–1925, luogo e fotografo non indicati. Library of Congress, Prints and Photographs Division, George Grantham Bain Collection, LC-B2-5450-16, LCCN 2014712466, copia digitale LC-DIG-ggbain-32313.",
+      "originale": "https://tile.loc.gov/storage-services/service/pnp/ggbain/32300/32313v.jpg",
+      "licenza": "La Library of Congress indica per questa riproduzione «No known restrictions on publication».",
+      "diritti": "https://www.loc.gov/rr/print/res/274_bain.html"
+    },
+    {
+      "id": "madam-c-j-walker",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Madam C. J. Walker nello studio Scurlock",
+      "provenienza": "Addison N. Scurlock, Washington (District of Columbia), circa 1912. Stampa alla gelatina d’argento, 15,1 × 10 cm. Dono di A’Lelia Bundles / Madam Walker Family Archives al National Museum of African American History and Culture, Smithsonian Institution. Inventario 2013.153.8.",
+      "originale": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2013_153_8_001",
+      "licenza": "Pubblico dominio. Il record Smithsonian del file digitale NMAAHC-2013_153_8_001 indica CC0.",
+      "diritti": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "maria-montessori",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Maria Montessori nella fotografia dell’agenzia Bain",
+      "provenienza": "Bain News Service, editore, circa 1910–1915. Negativo su vetro, fino a 5 × 7 pollici. Washington, Library of Congress, Prints and Photographs Division, George Grantham Bain Collection, LC-B2-2925-9. Identificativo digitale LC-DIG-ggbain-14964.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Maria_Montessori_LCCN2014694934.jpg",
+      "licenza": "Pubblico dominio negli Stati Uniti. Per la riproduzione della collezione Bain la Library of Congress dichiara «No known restrictions on publication».",
+      "diritti": "https://www.loc.gov/rr/print/res/274_bain.html"
+    }
+  ]
+}

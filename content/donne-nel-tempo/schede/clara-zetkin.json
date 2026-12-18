@@ -1,0 +1,239 @@
+{
+  "id": "clara-zetkin",
+  "varianti": [
+    "Clara Josephine Eißner",
+    "Klara Zetkin",
+    "Clara Eisner"
+  ],
+  "anno_ordinamento": 1857,
+  "ambito": "Stampa socialista, diritti delle lavoratrici e antifascismo",
+  "cronologia": "Wiederau, 5 luglio 1857 – Archangel’skoe, presso Mosca, 20 giugno 1933.",
+  "luogo": "Sassonia, Lipsia, Zurigo, Parigi, Stoccarda, Berlino e regione di Mosca.",
+  "sommario": "A Gotha chiese ai socialisti come pensavano di raggiungere le lavoratrici che, finite le ore in fabbrica, avevano ancora una casa a cui badare. Fu insegnante, redattrice e deputata. Nell’estate del 1932 il suo ultimo grande pubblico fu un Parlamento in cui il partito nazista aveva appena conquistato il maggior numero di seggi.",
+  "documento": "Il discorso di Gotha del 16 ottobre 1896 e la registrazione della seduta inaugurale del Reichstag del 30 agosto 1932",
+  "domanda": "A chi si rivolge Zetkin quando parla di organizzazione delle lavoratrici a Gotha? Nell’intervento del 1932, quali gruppi vorrebbe riunire e quale futuro politico immagina?",
+  "revisione": "2026-12-18",
+  "fonti": [
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "Kai-Britt Albrecht e Levke Harders, Clara Zetkin 1857–1933, Deutsches Historisches Museum, LeMO, 2014. Cronologia personale e politica.",
+      "url": "https://www.dhm.de/lemo/biografie/clara-zetkin",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "dizionario",
+      "tipo": "Studio",
+      "riferimento": "Bundesstiftung zur Aufarbeitung der SED-Diktatur, Zetkin, Clara, Biographische Datenbanken. Per il seminario, i figli, la redazione e i dissensi nel movimento comunista.",
+      "url": "https://www.bundesstiftung-aufarbeitung.de/de/recherche/kataloge-datenbanken/biographische-datenbanken/clara-zetkin?ID=5462",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "guerra",
+      "tipo": "Studio",
+      "riferimento": "1914-1918-online. International Encyclopedia of the First World War, Zetkin, Clara. Formazione socialista e opposizione alla guerra.",
+      "url": "https://encyclopedia.1914-1918-online.net/article/zetkin-clara/?format=pdf",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "gotha",
+      "tipo": "Documentaria",
+      "riferimento": "Clara Zetkin, discorso al congresso della socialdemocrazia tedesca, Gotha, 16 ottobre 1896. Traduzione inglese di Kai Schoenhals, in Selected Writings, a cura di Philip S. Foner, 1984, trascritta dal Marxists Internet Archive.",
+      "url": "https://www.marxists.org/archive/zetkin/1896/10/women.htm",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "giornata",
+      "tipo": "Studio",
+      "riferimento": "Deutsches Historisches Museum, Der Internationale Frauentag, LeMO Rückblick. Per la mobilitazione internazionale e la scelta successiva dell’8 marzo.",
+      "url": "https://www.dhm.de/lemo/rueckblick/internationaler-frauentag",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "oggetti",
+      "tipo": "Documentaria",
+      "riferimento": "Deutsches Historisches Museum, 8. März – ein Tag für die Frauen!, selezione di oggetti della collezione, dal volantino del 19 marzo 1911 alla Clara-Zetkin-Medaille.",
+      "url": "https://www.dhm.de/sammlung/unsere-sammlung/8-maerz-ein-tag-fuer-die-frauen/",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "copenaghen",
+      "tipo": "Studio",
+      "riferimento": "JahrBuch für Forschungen zur Geschichte der Arbeiterbewegung, I/2004, p. 167 e seguenti, sul ruolo di Clara Zetkin e Käthe Duncker nella mozione di Copenaghen. Biblioteca digitale della Friedrich-Ebert-Stiftung.",
+      "url": "https://library.fes.de/jbzg/jbzg2004_1.pdf#page=168",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "berna",
+      "tipo": "Documentaria",
+      "riferimento": "Conferenza internazionale delle donne socialiste, appello di Berna, marzo 1915, pubblicato nella Berner Tagwacht il 3 aprile. Traduzione in Clara Zetkin, Selected Writings, a cura di Philip S. Foner, pp. 131–132.",
+      "url": "https://files.libcom.org/files/Clara%20Zetkin%20-%20Selected%20Writings.pdf#page=78",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "fascismo",
+      "tipo": "Documentaria",
+      "riferimento": "Clara Zetkin, rapporto sul fascismo al comitato esecutivo dell’Internazionale comunista, 20 giugno 1923, traduzione inglese in Marxists Internet Archive.",
+      "url": "https://marxists.info/archive/zetkin/1923/06/ecci-fascism.htm",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "parlamento",
+      "tipo": "Studio",
+      "riferimento": "Deutscher Bundestag, Clara Zetkin, scheda storica sul mandato nel Reichstag della Repubblica di Weimar.",
+      "url": "https://www.bundestag.de/parlament/geschichte/100-jahre-weimar/zetkin-972640",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "audio",
+      "tipo": "Documentaria",
+      "riferimento": "Deutsches Rundfunkarchiv, Rede der Alterspräsidentin Clara Zetkin. Estratti della prima seduta, VI legislatura, 30 agosto 1932, KONF 664813. Nella stessa pagina la testimonianza di Herbert Warnke registrata nel 1972, IDNR 076851.",
+      "url": "https://www.dra.de/de/entdecken/der-klang-der-weimarer-zeit/rede-der-alterspraesidentin-clara-zetkin",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "manuale",
+      "tipo": "Documentaria",
+      "riferimento": "Deutscher Reichstag, Reichstags-Handbuch, II legislatura, Berlino, 1924, p. 647. Bayerische Staatsbibliothek, esemplare digitale bsb00000002, immagine 648.",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00000002?page=648",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "riproduzione",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Clara Zetkin 1920.jpg. Estratto della riproduzione del manuale del Reichstag del 1924, confronto con l’edizione del 1920 e nota sul pubblico dominio.",
+      "url": "https://commons.wikimedia.org/wiki/File:Clara_Zetkin_1920.jpg",
+      "consultata": "2026-12-18"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Nata Clara Josephine Eißner, usò il cognome del compagno Ossip Zetkin anche dopo la morte di lui e dopo il matrimonio con Georg Friedrich Zundel. Con quel nome firmò interventi sulla condizione operaia e fu eletta al Parlamento tedesco.",
+      "fonti": [
+        "vita",
+        "dizionario"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "A Lipsia, negli anni Settanta dell’Ottocento, una ragazza poteva prepararsi a insegnare e, negli stessi ambienti, sentir discutere di quanto poco spazio le donne avessero nella vita pubblica. Clara Josephine Eißner era nata nel 1857 a Wiederau, in un villaggio sassone dove molte famiglie lavoravano a domicilio. Suo padre Gottfried era il maestro del paese. Trasferitasi con la famiglia a Lipsia, Clara frequentò il seminario per maestre diretto da Auguste Schmidt, attiva nell’associazionismo femminile. Partecipò alle discussioni dell’Associazione generale delle donne tedesche e conobbe sia i circoli operai sia un esule russo, Ossip Zetkin. Aveva dunque incontrato due modi diversi di porre la questione dell’emancipazione prima di essere chiamata a scegliere con chi fare politica.\n\nLe leggi antisocialiste di Bismarck sconvolsero quell’ambiente. Ossip fu espulso dalla Germania. Clara lavorò come educatrice, passò per Zurigo, dove collaborò al giornale Der Sozialdemokrat, e nel 1882 lo raggiunse a Parigi. I due vissero insieme e lei adottò il suo cognome. In Francia nacquero Maxim e Kostja. Per la famiglia l’esilio significò anche affrontare la lunga malattia di Ossip, che morì nel 1889. Quell’anno, a Parigi, Clara prese la parola al congresso da cui sarebbe nata la Seconda Internazionale, un organismo di coordinamento dei partiti socialisti. Chiese che le donne potessero lavorare ed entrare con pieni diritti nella lotta sindacale e politica. Pensare di proteggerle escludendole dal lavoro salariato avrebbe lasciato intatta la loro dipendenza economica.\n\nVenute meno le leggi antisocialiste, rientrò in Germania e si stabilì a Stoccarda. Nei primi anni Novanta prese la direzione di Die Gleichheit, «L’uguaglianza», un giornale rivolto alle lavoratrici. La questione di che cosa pubblicare si legava a un’altra, molto concreta: chi poteva venire ad ascoltare un discorso la sera? Al congresso socialdemocratico di Gotha del 1896 Zetkin ricordò che molte mogli e madri non potevano frequentare le riunioni. Propose materiale scritto che le raggiungesse anche fuori dalla sala e persone incaricate di tenere i contatti sul posto. Nel suo ragionamento un salario poteva dare a una donna un margine di indipendenza dal marito mentre la esponeva a uno sfruttamento particolarmente duro. Il giornale e l’organizzazione servivano a far incontrare lavoratrici che vivevano questi problemi separatamente.\n\nNegli stessi anni sposò il pittore Georg Friedrich Zundel. A Stoccarda la sua attività acquistò una dimensione internazionale. Nel 1907 la conferenza delle donne socialiste la elesse alla guida del proprio segretariato. Tre anni dopo, a Copenaghen, Zetkin e Käthe Duncker presentarono la proposta di dedicare ogni anno una giornata alla mobilitazione delle donne, in primo luogo per il suffragio. Si può misurare la distanza fra la decisione di un congresso e il lavoro necessario a renderla pubblica osservando il volantino conservato dal museo storico tedesco. Invita alla prima giornata celebrata in Germania e reca una data che oggi sorprende: il 19 marzo 1911. L’accordo riguardava la ripetizione della campagna. L’8 marzo si consolidò come data comune soltanto più tardi.\n\nNell’agosto del 1914 le reti internazionali che aveva contribuito a costruire furono attraversate dalle frontiere della guerra. La direzione socialdemocratica tedesca sostenne lo sforzo bellico. Zetkin si oppose e nel marzo del 1915 riunì a Berna donne socialiste provenienti anche da paesi in guerra fra loro. L’appello uscito dall’incontro parla alle lavoratrici che vedevano partire i figli e i compagni. Le invita a organizzarsi per chiedere la pace ai rispettivi governi. Il documento consente di seguire il passaggio da un’esperienza familiare condivisa a una richiesta politica comune. L’opposizione le costò la detenzione e nel 1917 perse la direzione di Die Gleichheit. In quell’anno entrò nella socialdemocrazia indipendente, nata dalla scissione del partito, e nel 1919 aderì al Partito comunista tedesco.\n\nNel 1920 entrò nel Reichstag come deputata comunista. Le donne tedesche avevano conquistato da poco il diritto di voto e di eleggibilità che lei aveva reclamato per decenni. Continuò a lavorare per l’Internazionale comunista e trascorse periodi di cura in Unione Sovietica. Nel giugno 1923 presentò una relazione sul fascismo. Guardava in particolare all’Italia, dove Mussolini era arrivato al governo l’anno precedente. Ai suoi ascoltatori chiedeva di spiegare per quale ragione persone impoverite dalla guerra e dalla crisi si lasciassero attirare da un movimento che perseguitava le organizzazioni operaie. Se quel movimento era capace di reclutare seguaci, sosteneva Zetkin, per contrastarlo occorreva capire a quali aspettative prometteva di rispondere.\n\nNell’estate del 1932 il problema si ripresentò nella sala del Parlamento tedesco. Alle elezioni di luglio i nazionalsocialisti erano diventati il primo partito. Zetkin, settantacinquenne e ormai quasi cieca, si trovava in un sanatorio sovietico. Era la deputata più anziana e le spettava aprire la seduta. Tornò a Berlino accompagnata dal figlio Maxim. Il 30 agosto, davanti anche ai 230 deputati nazisti, esortò quanti vivevano del proprio lavoro a unirsi contro il fascismo. Concluse auspicando di poter un giorno aprire un congresso dei consigli di una Germania sovietica: nell’appello all’unità restava riconoscibile il progetto politico di una comunista. Tornata presso Mosca, dopo l’incendio del Reichstag del febbraio 1933 lanciò ancora un appello contro il regime, come dirigente del Soccorso rosso internazionale. Morì il 20 giugno ad Archangel’skoe. L’urna fu deposta presso le mura del Cremlino.",
+      "fonti": [
+        "vita",
+        "dizionario",
+        "guerra",
+        "gotha",
+        "copenaghen",
+        "giornata",
+        "oggetti",
+        "berna",
+        "parlamento",
+        "fascismo",
+        "audio"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "vita",
+          "dizionario",
+          "guerra"
+        ],
+        [
+          "vita",
+          "dizionario",
+          "guerra"
+        ],
+        [
+          "vita",
+          "gotha"
+        ],
+        [
+          "vita",
+          "copenaghen",
+          "giornata",
+          "oggetti"
+        ],
+        [
+          "vita",
+          "guerra",
+          "berna"
+        ],
+        [
+          "parlamento",
+          "vita",
+          "fascismo"
+        ],
+        [
+          "audio",
+          "vita",
+          "parlamento"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "La campagna per il suffragio si svolse dapprima nell’Impero tedesco. Il cambiamento di regime seguito alla sconfitta nella Grande guerra rese possibile votare ed essere elette. Zetkin fu dunque prima una militante che parlava mentre altre persone sceglievano i deputati, poi una parlamentare della Repubblica di Weimar.",
+      "fonti": [
+        "oggetti",
+        "parlamento"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "L’appello di Berna apparve sulla stampa svizzera nell’aprile 1915 come testo della conferenza. Documenta le parole che le partecipanti decisero di rendere pubbliche. Per la seduta del 1932 l’archivio radiofonico conserva sia la registrazione sia il ricordo di Herbert Warnke, incaricato di proteggere la deputata. Warnke raccontò l’episodio nel 1972, quarant’anni dopo.",
+      "fonti": [
+        "berna",
+        "audio"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Nell’intervento del 1932 Zetkin chiede una «Einheitsfront aller Werktätigen», un «fronte unito di tutti i lavoratori» (traduzione dal tedesco della redazione). Il Deutsches Rundfunkarchiv permette di ascoltare la sua voce nella seduta. Per Gotha si legge invece un discorso trasmesso a stampa: la versione inglese collegata è la traduzione di Kai Schoenhals, ripubblicata in rete. L’appello di Berna ha un’autrice collettiva, la conferenza.",
+      "fonti": [
+        "audio",
+        "gotha",
+        "berna"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Chiamarla ideatrice dell’8 marzo comprime in una formula tre vicende distinte. Le delegate discussero una campagna annuale nel 1910, gruppi locali ne organizzarono la prima edizione in giorni precisi e una conferenza successiva fissò la ricorrenza all’8 marzo. Il nome di Käthe Duncker sulla proposta e la data sul volantino tedesco permettono di ricostruire due passaggi che la formula nasconde.",
+      "fonti": [
+        "copenaghen",
+        "giornata",
+        "oggetti"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il manuale ufficiale del Reichstag illustrava la composizione della camera con i ritratti dei deputati. Quello di Zetkin compariva già nell’edizione del 1920 e fu riprodotto nel 1924, a pagina 647. La data della posa e il nome del fotografo restano sconosciuti.",
+      "fonti": [
+        "manuale",
+        "riproduzione"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nella Germania orientale una medaglia prese il nome di Clara Zetkin. Il museo storico tedesco la conserva accanto a volantini, fotografie e distintivi della Giornata internazionale delle donne. Guardati in successione, questi oggetti mostrano come una campagna nata per ottenere il voto sia diventata anche una celebrazione ufficiale e abbia continuato a ospitare rivendicazioni diverse.",
+      "fonti": [
+        "oggetti",
+        "giornata"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo in una pubblicazione ufficiale",
+    "titolo": "Clara Zetkin nel manuale del Reichstag",
+    "provenienza": "Deutscher Reichstag, Reichstags-Handbuch, II legislatura, Berlino 1924, p. 647. Bayerische Staatsbibliothek, bsb00000002, immagine 648. Il ritratto figurava già nell’edizione 1920, bsb00000001, immagine 484.",
+    "lettura": "Il repertorio parlamentare identifica la deputata. Si conoscono le date di pubblicazione, mentre la data dello scatto e il fotografo restano ignoti.",
+    "alt": "Clara Zetkin di tre quarti con cappello a tesa larga e collo scuro, nel ritratto a stampa del manuale parlamentare.",
+    "file": "volto-clara-zetkin.webp",
+    "miniatura": "miniatura-clara-zetkin.webp",
+    "fonte": "manuale",
+    "originale": "https://commons.wikimedia.org/wiki/File:Clara_Zetkin_1920.jpg",
+    "credito": "Deutscher Reichstag. Esemplare della Bayerische Staatsbibliothek. Estratto digitale tramite Wikimedia Commons.",
+    "licenza": "Pubblico dominio. Ritratto anonimo pubblicato nel manuale ufficiale, riproduzione fedele identificata in pubblico dominio da Wikimedia Commons.",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Conversione del ritratto in WebP e riduzione proporzionale per la miniatura.",
+    "verificata": "2026-12-18"
+  }
+}

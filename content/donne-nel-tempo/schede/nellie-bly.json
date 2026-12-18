@@ -1,0 +1,236 @@
+{
+  "id": "nellie-bly",
+  "varianti": [
+    "Elizabeth Jane Cochran",
+    "Elizabeth Cochrane Seaman",
+    "Nelly Bly"
+  ],
+  "anno_ordinamento": 1864,
+  "ambito": "Giornalismo d’inchiesta, viaggi, industria",
+  "cronologia": "5 maggio 1864 – 27 gennaio 1922",
+  "luogo": "Pennsylvania, Messico, New York, Vienna e fronti dell’Europa orientale",
+  "sommario": "Per vedere chi aveva il potere di far entrare e uscire una donna dal manicomio municipale di New York, Nellie Bly vi si fece ricoverare. Gli articoli che firmò, il brevetto che depositò da industriale e le lettere dei lettori che cercavano il suo aiuto raccontano i diversi mestieri di Elizabeth Cochrane.",
+  "documento": "Ten Days in a Mad-House (1887), dal ricovero di Louise Schanz al ritorno sull’isola con i giurati",
+  "domanda": "Quali circostanze erano già cambiate quando Bly tornò sull’isola con i giurati? Confronta il loro sopralluogo con il suo primo ricovero e spiega che cosa ciascuna visita poteva accertare.",
+  "revisione": "2026-12-18",
+  "fonti": [
+    {
+      "id": "origini",
+      "tipo": "Studio",
+      "riferimento": "Arlisha R. Norwood e Mariana Brandman, Nellie Bly, National Women’s History Museum. Famiglia, studi, lavoro al Dispatch e inchieste del 1894.",
+      "url": "https://www.womenshistory.org/stories/biographies/nellie-bly",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "percorso",
+      "tipo": "Studio",
+      "riferimento": "National Park Service, Nellie Bly. Lavoratrici di Pittsburgh, reportage dal Messico, diritti delle donne e attività giornalistica.",
+      "url": "https://www.nps.gov/people/nellie-bly.htm",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "messico",
+      "tipo": "Letteraria",
+      "riferimento": "Nellie Bly, Six Months in Mexico, edizione digitalizzata da Project Gutenberg, in particolare il resoconto della notizia sui giornalisti incarcerati.",
+      "url": "https://www.gutenberg.org/cache/epub/49314/pg49314-images.html",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "isola",
+      "tipo": "Letteraria",
+      "riferimento": "Nellie Bly, Ten Days in a Mad-House, New York, Ian L. Munro, 1887. Introduzione, cap. I–VII per l’ammissione, capp. VIII–XVI per la degenza, cap. XVII per il sopralluogo.",
+      "url": "https://www.gutenberg.org/cache/epub/59899/pg59899-images.html",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "inchiesta",
+      "tipo": "Studio",
+      "riferimento": "Alan K. Chen e Justin Marceau, Truth and Transparency, Cambridge University Press, cap. 1, pp. 4–6. Precedenti del giornalismo sotto copertura e limiti delle prove sugli effetti dell’inchiesta.",
+      "url": "https://assets.cambridge.org/97811084/85999/excerpt/9781108485999_excerpt.pdf",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "viaggio",
+      "tipo": "Letteraria",
+      "riferimento": "Nellie Bly, Around the World in Seventy-Two Days, 1890, soprattutto capp. I–V, IX e XVI–XVIII. Trascrizione del libro.",
+      "url": "https://en.wikisource.org/wiki/Around_the_World_in_Seventy-Two_Days",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "partenza",
+      "tipo": "Studio",
+      "riferimento": "PBS, American Experience, Excerpts from Around the World in 72 Days. Contesto della partenza ed estratti del racconto.",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/world-excerpts-around-world-72-days/",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "brevetto",
+      "tipo": "Documentaria",
+      "riferimento": "United States Patent Office, Elizabeth Cochrane Seaman, Garbage or refuse can, brevetto US703745A, 1 luglio 1902. Specifica, disegno e intestazione.",
+      "url": "https://patents.google.com/patent/US703745A/en",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "archivi",
+      "tipo": "Studio",
+      "riferimento": "Brooke Kroeger, Nellie Bly: She Did It All, Prologue, rivista dei National Archives statunitensi. Ricostruzione sui fascicoli federali della vicenda industriale, della guerra e del rientro.",
+      "url": "https://brookekroeger.com/nellie-bly-she-did-it-all/",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "cronaca",
+      "tipo": "Documentaria",
+      "riferimento": "Nellie Bly Online, 1919. Repertorio e articoli del New York Evening Journal, compresi i resoconti sui bambini abbandonati o scomparsi.",
+      "url": "https://nellieblyonline.net/1919-2/",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "date",
+      "tipo": "Studio",
+      "riferimento": "Pennsylvania House of Representatives Archives, Bly, Nellie, 1864–1922. Nascita e morte a New York al St. Mark’s Hospital.",
+      "url": "https://pahousearchives.klnpa.org/agents/people/227",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "Library of Congress, Prints and Photographs Division, Elizabeth Cochrane “Nellie Bly”, head-and-shoulders portrait. H. J. Myers, circa 1890. LCCN 2006686293, LC-USZ62-136891, deposito U6318.",
+      "url": "https://www.loc.gov/resource/cph.3c36891/",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "riuso",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, scheda della digitalizzazione LCCN 2006686293 della Library of Congress. Registrazione statunitense ottocentesca e Public Domain Mark.",
+      "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Cochrane_%22Nellie_Bly%22,_head-and-shoulders_portrait_LCCN2006686293.jpg",
+      "consultata": "2026-12-18"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Elizabeth Jane Cochran adottò la grafia Cochrane e usò Nellie Bly come firma giornalistica. Elizabeth Cochrane Seaman è il nome leggibile sul brevetto statunitense del 1902. Questi nomi permettono di seguirla in archivi che conservano documenti di diversa natura.",
+      "fonti": [
+        "origini",
+        "brevetto"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Elizabeth Jane Cochran conobbe presto la distanza che poteva separare la posizione di un padre dalle possibilità di una figlia. Era nata nel 1864 a Cochran’s Mills, in Pennsylvania. Suo padre Michael possedeva un mulino e ricopriva una carica giudiziaria locale. Morì quando lei aveva sei anni, senza lasciare un testamento. La famiglia dovette abbandonare la casa. Dopo la fine del secondo matrimonio della madre, Elizabeth tentò la via dell’insegnamento. Entrò a quindici anni in una scuola per la preparazione degli insegnanti, ma il denaro bastò appena per un trimestre. Anche la grafia Cochrane, con una e finale che avrebbe conservato nella sua firma civile, risale agli anni della scuola. A Pittsburgh cercò un impiego mentre i fratelli, pur con meno studi di lei, avevano davanti una scelta più ampia.\n\nUn giornale di Pittsburgh pubblicò un articolo su ciò che spettava alle ragazze nella vita familiare e nel lavoro. Elizabeth rispose al direttore. Per le giovani costrette a mantenersi, osservava, il matrimonio e la dipendenza da un salario maschile erano soluzioni che la povertà poteva rendere irrealizzabili. George Madden, direttore del Dispatch, le diede la possibilità di scrivere sul giornale. La nuova firma, Nellie Bly, veniva dal titolo di una canzone. Si occupò delle condizioni delle operaie e cercò occasioni per uscire dagli argomenti assegnati alle redattrici. Dal Messico inviò corrispondenze che raccolse poi in Six Months in Mexico. Nel libro ricorda di avere scritto dell’incarcerazione di giornalisti indipendenti. Racconta anche di avere scelto con cautela i temi finché era ancora nel paese. La cronaca pubblicata e le notizie che una corrispondente poteva raccogliere senza esporsi seguivano dunque confini diversi.\n\nA New York, nel settembre 1887, la redazione del World le affidò un incarico che prevedeva la possibilità di perdere la libertà di uscirne. Doveva entrare nel manicomio femminile di Blackwell’s Island, sull’East River, e riferire come si viveva al suo interno. Sotto il nome di Nellie Brown si presentò in un alloggio temporaneo per donne e tenne un comportamento che allarmò le altre ospiti. Seguirono il passaggio davanti a un giudice, l’esame al Bellevue Hospital e il trasferimento sull’isola. Ciascuno di quei passaggi comportava una decisione presa da altri sul suo conto. Il giornale aveva promesso di intervenire per farla uscire. Proprio quella promessa distingueva fin dall’inizio la sua esperienza da quella delle donne che stava per incontrare.\n\nUna volta ammessa, scrive Bly, riprese a parlare e ad agire come faceva di solito. Il mutamento ebbe un effetto che la colpì più della facilità con cui era riuscita a farsi ricoverare. Alle sue affermazioni veniva ormai attribuito il significato che sembrava compatibile con il giudizio già formulato su di lei. Il libro segue anche il percorso di Louise Schanz, una donna di lingua tedesca. Davanti a chi poteva decidere del suo internamento, Schanz non riusciva a farsi capire. Bly chiese come mai nessuno avesse chiamato un interprete. Sull’isola annotò che cosa arrivava sui piatti, come avveniva il bagno e quante ore le pazienti dovevano passare sedute. La storia di Schanz dava a quelle osservazioni un peso ulteriore. Per finire dietro la stessa porta poteva essere bastato che nessuno fosse in grado di ascoltare una risposta nella lingua in cui era stata data.\n\nDopo dieci giorni l’intervento di un legale del World rese possibile la sua uscita. I lettori conobbero il racconto sulle pagine del quotidiano e poi in volume. Chiamata a testimoniare sotto giuramento, Bly tornò sull’isola con i componenti del grand jury, l’organo incaricato di esaminare i fatti denunciati. Al secondo passaggio trovò locali e cibo in condizioni migliori e alcune donne che voleva far ascoltare erano già state trasferite o dimesse. Ai giurati poteva mostrare i luoghi, mentre per ciò che era scomparso restava la sua testimonianza. In seguito Bly collegò alla pubblicazione un aumento dei fondi cittadini. Gli studi sulla vicenda invitano a distinguere l’udienza e il sopralluogo, documentati, dalle decisioni di bilancio che erano già in discussione. La visibilità conquistata le permise intanto di entrare in altri ambienti di lavoro, fra cui una fabbrica di scatole e le agenzie che collocavano domestiche.\n\nNel 1889 propose di misurare sui veri orari di navi e ferrovie gli ottanta giorni concessi da Jules Verne al suo personaggio Phileas Fogg. Il 14 novembre partì verso est con un solo piccolo bagaglio. Per incontrare Verne e sua moglie ad Amiens dovette ritagliare il tempo tra due coincidenze. Attraversò l’Italia fino a Brindisi, proseguì per mare e passò da Colombo, Hong Kong e dal Giappone. Nel libro il lettore trova sia le tabelle di marcia sia il tempo perduto ad aspettare un piroscafo. Il World seguiva la viaggiatrice e faceva della domanda sul suo arrivo una gara per i lettori. Attraversati il Pacifico e gli Stati Uniti in treno, il 25 gennaio 1890 arrivò a Jersey City dopo poco più di settantadue giorni. Il tragitto compiuto da una donna in viaggio senza accompagnatore aveva anche reso visibile tutto ciò da cui dipendeva la velocità di una persona sola, dagli orari delle linee marittime al treno messo a disposizione per l’ultima traversata.\n\nLa celebrità del viaggio convivette negli anni successivi con il lavoro di cronista. Nel 1894 seguì la protesta dei lavoratori guidati da Jacob Coxey e lo sciopero di Pullman. Nel 1895 sposò l’industriale Robert Seaman. Entrando nella gestione della Iron Clad Manufacturing Company di Brooklyn passò dall’osservazione delle fabbriche alle scelte sui prodotti, sull’organizzazione del lavoro e sul credito. Un documento del luglio 1902 porta il suo nome civile di Elizabeth Cochrane Seaman. È il brevetto per un recipiente da rifiuti con sostegni interni che permettono di impilare più recipienti senza che si incastrino. Il disegno fa capire quale concreta difficoltà degli addetti alla raccolta stesse affrontando. La storia dell’impresa ebbe un esito meno favorevole. Il dissesto la coinvolse in procedimenti giudiziari e la spinse a cercare nuovi finanziamenti in Europa.\n\nQuando nel 1914 raggiunse l’Austria per cercare denaro da un conoscente, la guerra aveva cambiato le condizioni del viaggio. Riuscì a unirsi a un gruppo di corrispondenti e a mandare al New York Evening Journal servizi dai fronti russo e serbo visti dal versante austro-ungarico. Negli anni successivi lanciò appelli per vedove e orfani e rimase a Vienna anche dopo l’ingresso in guerra degli Stati Uniti. Rientrata nel 1919, ritrovò la sua firma sulle pagine dell’Evening Journal. Fra i casi di cui si occupò ci furono bambini abbandonati e famiglie che cercavano di ritrovarli. La rubrica le affidava un potere diverso da quello del travestimento giovanile. Erano i lettori a raccontarle le proprie difficoltà, nella speranza che un appello pubblico cambiasse qualcosa. Morì di polmonite a New York, al St. Mark’s Hospital, il 27 gennaio 1922.",
+      "fonti": [
+        "origini",
+        "date",
+        "percorso",
+        "messico",
+        "isola",
+        "inchiesta",
+        "viaggio",
+        "partenza",
+        "brevetto",
+        "archivi",
+        "cronaca"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "origini",
+          "date"
+        ],
+        [
+          "origini",
+          "percorso",
+          "messico"
+        ],
+        [
+          "isola",
+          "inchiesta"
+        ],
+        [
+          "isola"
+        ],
+        [
+          "isola",
+          "inchiesta"
+        ],
+        [
+          "viaggio",
+          "partenza",
+          "origini"
+        ],
+        [
+          "origini",
+          "brevetto",
+          "archivi"
+        ],
+        [
+          "archivi",
+          "cronaca",
+          "date"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "I quotidiani newyorkesi concorrenti cercavano lettori fra persone che non avrebbero mai avuto accesso ai reparti municipali. Un’inchiesta in prima persona poteva interessarle a come la città spendeva il denaro pubblico. Anche la notorietà della firma, le illustrazioni e l’attesa della puntata successiva contribuivano alle vendite. Il giro del mondo rese particolarmente evidente questo intreccio.",
+      "fonti": [
+        "inchiesta",
+        "viaggio"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Nel capitolo XVII di Ten Days in a Mad-House il lettore può confrontare due visite agli stessi reparti. La seconda è compiuta in presenza dei giurati e dei responsabili dell’assistenza pubblica. Nel brevetto del 1902 la prova assume una forma diversa. Seaman firma una specifica tecnica che deve permettere ad altri di comprendere come funziona l’oggetto.",
+      "fonti": [
+        "isola",
+        "brevetto"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Parlavo e agivo proprio come nella vita di tutti i giorni», scrive Bly nell’introduzione al reportage del 1887 (traduzione redazionale dall’inglese). Descrive il momento in cui aveva smesso di recitare. Le battute che nel resto del libro attribuisce a medici, infermiere e pazienti arrivano attraverso la sua ricostruzione successiva. Nel caso di Louise Schanz, la stessa barriera linguistica che la cronista denuncia limita ciò che può riferire della donna.",
+      "fonti": [
+        "isola"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "I dieci giorni e il sopralluogo successivo offrono due osservazioni circoscritte. La durata della degenza di ogni altra paziente e le condizioni dei reparti nei mesi successivi richiederebbero altre serie di documenti. Analoga cautela vale per i fondi pubblici. La vicinanza cronologica fra gli articoli e una decisione di spesa, da sola, non permette di attribuire a Bly l’intero incremento.",
+      "fonti": [
+        "isola",
+        "inchiesta"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "La Library of Congress identifica Elizabeth Cochrane nel ritratto fotografico di H. J. Myers, prodotto a New York intorno al 1890. La riproduzione deriva da un negativo di copia. Il nome della protagonista e il deposito del fotografo sono documentati dal catalogo.",
+      "fonti": [
+        "ritratto",
+        "riuso"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Le repliche delle sue imprese hanno reso celebre il gesto di entrare in un luogo interdetto al pubblico. La rilettura del reportage restituisce una questione che una rievocazione avventurosa rischia di perdere. Per la cronista c’era una redazione pronta a chiedere il rilascio. Per Louise Schanz persino trovare qualcuno che traducesse poteva essere decisivo.",
+      "fonti": [
+        "inchiesta",
+        "isola"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Elizabeth Cochrane nel ritratto di H. J. Myers",
+    "provenienza": "H. J. Myers, New York, circa 1890. Stampa fotografica, deposito U.S. Copyright Office U6318. Library of Congress, Prints and Photographs Division, LCCN 2006686293, LC-USZ62-136891.",
+    "lettura": "Il catalogo identifica Nellie Bly e accredita Myers come fotografo. La riproduzione digitale proviene da un negativo di copia in bianco e nero.",
+    "alt": "Nellie Bly vista di fronte, con i capelli raccolti e un abito scuro dal collo alto, su fondo chiaro.",
+    "file": "volto-nellie-bly.webp",
+    "miniatura": "miniatura-nellie-bly.webp",
+    "fonte": "ritratto",
+    "originale": "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c36000/3c36800/3c36891r.jpg",
+    "credito": "H. J. Myers, New York. Riproduzione digitale della Library of Congress, Prints and Photographs Division.",
+    "licenza": "Pubblico dominio per registrazione ottocentesca negli Stati Uniti. Public Domain Mark 1.0 per la riproduzione.",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Conversione in WebP dell’intera immagine. Miniatura quadrata ritagliata sul busto e sul volto.",
+    "verificata": "2026-12-18"
+  }
+}

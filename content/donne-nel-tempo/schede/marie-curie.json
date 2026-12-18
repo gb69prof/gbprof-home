@@ -1,0 +1,249 @@
+{
+  "id": "marie-curie",
+  "varianti": [
+    "Maria Salomea Skłodowska",
+    "Marie Skłodowska-Curie",
+    "Madame Curie"
+  ],
+  "anno_ordinamento": 1867,
+  "ambito": "Fisica, chimica e storia della radiologia",
+  "cronologia": "Varsavia, 7 novembre 1867 – Sancellemoz, in Alta Savoia, 4 luglio 1934.",
+  "luogo": "Varsavia, Parigi e Sceaux. Durante la Grande Guerra operò anche presso gli ospedali militari francesi.",
+  "sommario": "Un minerale che conteneva uranio dava un segnale più forte dell’uranio puro. Maria Skłodowska, conosciuta in Francia come Marie Curie, seguì quella discrepanza fino a riconoscervi la traccia di elementi sconosciuti. La stessa abitudine a chiedere che cosa permetta di vedere uno strumento la accompagnò, anni dopo, negli ospedali militari.",
+  "documento": "Due comunicazioni all’Académie des sciences, aprile e dicembre 1898, dalla prima anomalia alla proposta di un nuovo elemento",
+  "domanda": "Nella nota di aprile, perché confrontare un minerale naturale con un campione preparato in laboratorio? Nella nota di dicembre, quale osservazione di Demarçay offre una verifica indipendente dalla misura elettrica?",
+  "revisione": "2026-12-18",
+  "fonti": [
+    {
+      "id": "memorie",
+      "tipo": "Letteraria",
+      "riferimento": "Marie Curie, Pierre Curie, con Autobiographical Notes, New York, Macmillan, 1923, traduzione inglese accreditata a Charlotte e Vernon Kellogg. In particolare i capp. I e II delle Notes. Edizione digitale Project Gutenberg.",
+      "url": "https://www.gutenberg.org/files/69617/69617-h/69617-h.htm",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "polonia",
+      "tipo": "Studio",
+      "riferimento": "Naomi Pasachoff, Marie Curie and the Science of Radioactivity, Oxford University Press, 1996. Mostra del Center for History of Physics, American Institute of Physics (AIP), Polish Girlhood, sezione The Governess.",
+      "url": "https://history.aip.org/exhibits/curie/polgirl2_text.htm",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "Naomi Pasachoff e American Institute of Physics, Marie Curie and the Science of Radioactivity, edizione integrale illustrata, capitoli Student in Paris, Research Breakthroughs, Recognition and Disappointment e The Radium Institute.",
+      "url": "https://history.aip.org/exhibits/curie/curie.pdf",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "aprile",
+      "tipo": "Documentaria",
+      "riferimento": "M. Skłodowska-Curie, Rayons émis par les composés de l’uranium et du thorium, Comptes rendus de l’Académie des sciences, 126, 12 aprile 1898, pp. 1101–1103. Facsimile conservato dall’Académie.",
+      "url": "https://www.academie-sciences.fr/pdf/dossiers/Curie/Curie_pdf/CR1898_p1101.pdf",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "dicembre",
+      "tipo": "Documentaria",
+      "riferimento": "P. Curie, Mme P. Curie e G. Bémont, Sur une nouvelle substance fortement radio-active, contenue dans la pechblende, Comptes rendus, 127, 26 dicembre 1898, pp. 1215–1217. Traduzione inglese presso l’AIP.",
+      "url": "https://history.aip.org/exhibits/curie/discover_text.htm",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "lezione",
+      "tipo": "Documentaria",
+      "riferimento": "Marie Curie, Conférence Nobel, Stoccolma, 11 dicembre 1911. Testo francese riprodotto dal Musée Curie.",
+      "url": "https://musee.curie.fr/.uploads/2018-01/conference-nobel-1911_0-1a547a4a.pdf",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "cattedra",
+      "tipo": "Studio",
+      "riferimento": "Naomi Pasachoff, AIP, Tragedy and Adjustment (1906–1910), Life Goes On. Prima lezione e organizzazione della vita familiare dopo la morte di Pierre.",
+      "url": "https://history.aip.org/exhibits/curie/trag2.htm",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "stampa",
+      "tipo": "Studio",
+      "riferimento": "Naomi Pasachoff, AIP, Scandal and Recovery (1910–1913), Illness and Rebirth. Cronologia del Nobel, della malattia e del ritorno al laboratorio.",
+      "url": "https://history.aip.org/exhibits/curie/scandal2_text.htm",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "guerra",
+      "tipo": "Studio",
+      "riferimento": "Naomi Pasachoff, AIP, War Duty (1914–1919). Postazioni radiologiche e formazione delle tecniche.",
+      "url": "https://history.aip.org/exhibits/curie/war2.htm",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "dono",
+      "tipo": "Studio",
+      "riferimento": "Naomi Pasachoff, AIP, The Radium Institute (1919–1934), The Marie Curie Radium Campaign. Ricostruzione della raccolta di fondi negli Stati Uniti.",
+      "url": "https://history.aip.org/exhibits/curie/radinst1_text.htm",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "istituto",
+      "tipo": "Studio",
+      "riferimento": "Naomi Pasachoff, AIP, The Radium Institute (1919–1934), A World Center for the Study of Radioactivity. Organizzazione della ricerca nel dopoguerra.",
+      "url": "https://history.aip.org/exhibits/curie/radinst2_text.htm",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "varsavia",
+      "tipo": "Documentaria",
+      "riferimento": "Musée Curie, collezione ACJC, fotografia MCP228, Marie Curie plantant un arbre à l’Institut du Radium de Varsovie, 29 mai 1932.",
+      "url": "https://curiotheque.musee.curie.fr/s/en/item/19827",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "ultimi",
+      "tipo": "Studio",
+      "riferimento": "American Institute of Physics, Marie Curie: Her Story in Brief, Radium Campaigns, ultima parte. Ricerca di Irène e Frédéric, malattia e morte di Marie.",
+      "url": "https://history.aip.org/exhibits/curie/brief/05_campaigns/campaigns_3.html",
+      "consultata": "2026-12-18"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Library of Congress, Prints and Photographs Division, George Grantham Bain Collection, Mme. Curie, LCCN 2014712466, negativo LC-B2-5450-16.",
+      "url": "https://www.loc.gov/pictures/item/2014712466/",
+      "consultata": "2026-12-18"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Maria Skłodowska portò nel lavoro il cognome polacco e quello francese acquisito con il matrimonio. La nota scientifica dell’aprile 1898 la identifica come «Mme Sklodowska-Curie». L’ordine delle firme e il modo in cui viene presentata cambiano nelle successive pubblicazioni.",
+      "fonti": [
+        "aprile",
+        "dicembre",
+        "memorie"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Prima di trasferirsi a Parigi per studiare fisica, Maria Skłodowska contribuì a pagare gli studi di medicina di sua sorella Bronisława. Nella Varsavia in cui Maria era nata, sotto il dominio dell’impero russo, una giovane polacca poteva uscire dal ginnasio con ottimi voti e trovare comunque chiusa la porta dell’università. In casa, invece, insegnare era un mestiere familiare. La madre dirigeva una scuola e il padre insegnava matematica e fisica. Dopo la morte della madre, Maria proseguì gli studi, diede lezioni e frequentò corsi clandestini. Le sorelle si accordarono per sostenersi a turno. Maria andò a servizio come istitutrice in campagna e una parte della paga raggiunse Bronisława a Parigi. Con il consenso dei suoi datori di lavoro insegnava a leggere anche ai figli dei contadini. Al ritorno a Varsavia riuscì finalmente a fare pratica con gli strumenti in un laboratorio del Museo dell’industria e dell’agricoltura.\n\nNell’autunno del 1891 raggiunse la sorella a Parigi e si iscrisse alla facoltà di scienze. Le sue memorie conservano un particolare concreto della distanza tra le due scuole: per seguire i corsi di fisica dovette colmare da sola alcune lacune in matematica. Ottenne la licenza in fisica nel 1893 e quella in matematica nel 1894. Un incarico sulle proprietà magnetiche degli acciai la mise alla ricerca di uno spazio adatto agli esperimenti. Fu in questo periodo che conobbe Pierre Curie, un fisico che studiava i cristalli e il magnetismo. Lei prevedeva ancora di tornare in Polonia. La possibilità di continuare il lavoro in Francia prese forma insieme alla loro relazione. Si sposarono nel 1895 e due anni dopo nacque Irène. Quando Marie scelse il problema da affrontare per il dottorato, i raggi emessi spontaneamente dai sali di uranio, osservati da Henri Becquerel, costituivano ancora un enigma.\n\nPer confrontare due minerali non bastava dire che entrambi emettevano raggi. Marie misurò la piccolissima corrente elettrica che l’aria lasciava passare quando veniva attraversata dalle radiazioni. Si servì di strumenti di precisione sviluppati anche grazie alle ricerche di Pierre e del fratello Jacques. Dai primi confronti emerse una regolarità: di solito l’attività di un composto cresceva con la quantità di uranio presente. Due minerali naturali, la pechblenda e la calcolite, diedero invece un segnale più intenso persino di quello dell’uranio metallico. Marie preparò della calcolite a partire da sostanze pure. Il campione artificiale si comportò come ci si attendeva dal suo contenuto di uranio. A rendere speciale il minerale naturale poteva dunque essere un ingrediente presente in piccolissima quantità. Nella comunicazione dell’aprile 1898 Marie firmò da sola questa ipotesi. Restava da trovare la sostanza capace di spiegarla.\n\nPierre si unì alla ricerca. I due separavano i costituenti della pechblenda e, dopo ogni separazione, tornavano a misurare la corrente. L’attività si concentrava in parti del materiale con comportamenti chimici differenti. In luglio proposero per una di esse il nome polonio, in omaggio alla terra d’origine di Marie. In dicembre firmarono con il chimico Gustave Bémont una seconda comunicazione. Questa volta seguivano una sostanza che accompagnava il bario. I campioni via via più concentrati mostravano anche una riga luminosa estranea allo spettro noto del bario: la osservò lo specialista Eugène Demarçay. Due modi indipendenti di interrogare la materia indicavano così un nuovo elemento, il radio. Per ricavarne un sale abbastanza puro da misurare il peso atomico occorsero ancora anni di lavoro su grandi quantità di residui minerari. L’annuncio del 1898 e l’ottenimento del radio metallico nel 1910, con André Debierne, segnano due risultati distinti.\n\nNel 1903 Marie discusse la tesi e condivise con Pierre e Becquerel il Nobel per la fisica. La notorietà internazionale arrivò prima di un laboratorio all’altezza delle loro ricerche. Nel 1904 nacque la seconda figlia, Ève. Nell’aprile 1906 Pierre morì travolto da un carro a Parigi. Marie si trovò a dover decidere come crescere due bambine e che cosa fare del lavoro iniziato con lui. La facoltà le affidò il suo insegnamento. Il 5 novembre, davanti a un’aula affollata anche di curiosi, cominciò la lezione parlando dei mutamenti recenti della fisica. Per la prima volta una donna teneva un corso in quella veste alla Sorbona. Le responsabilità familiari non erano scomparse: il nonno paterno partecipò alla cura delle bambine. Nel 1911, mentre una campagna di stampa esponeva la relazione di Marie con il fisico Paul Langevin, le arrivò la notizia del Nobel per la chimica. Si recò a Stoccolma con la sorella e la figlia Irène. Nella conferenza spiegò come si fosse potuti risalire dai segnali di uno strumento alle proprietà di un elemento.\n\nNel 1914 il nuovo Istituto del radio a Parigi era pronto ad accogliere il suo laboratorio. Lo scoppio della guerra cambiò il lavoro più urgente. Un ferito poteva arrivare sul tavolo operatorio con un frammento metallico nel corpo e senza un’immagine che aiutasse il chirurgo a localizzarlo. Curie raccolse apparecchi per radiografie, procurò automobili e organizzò postazioni mobili accanto a quelle fisse degli ospedali. Le apparecchiature producevano raggi X grazie all’elettricità. Occorrevano persone capaci di farle funzionare, di ottenere un’immagine leggibile e di lavorare insieme ai medici. Marie stessa si recò negli ospedali e Irène, ancora adolescente, la affiancò. Dal 1916 l’Istituto ospitò corsi per preparare altre operatrici. L’esperienza che madre e figlia avevano maturato sul campo diventava così insegnamento per donne destinate ad altri reparti.\n\nDopo l’armistizio Curie tornò a dirigere un laboratorio nel quale giovani ricercatrici e ricercatori potevano seguire questioni diverse sulla radioattività. Un ostacolo comune era il costo dei materiali. Alla giornalista americana Marie Mattingly Meloney spiegò quanto avrebbe contato, per gli esperimenti, avere a disposizione un grammo di radio. Meloney trasformò quella richiesta in una sottoscrizione pubblica. Nel 1921 Curie attraversò l’Atlantico con le figlie e ricevette il dono raccolto dalle donne americane. Un secondo viaggio, nel 1929, aiutò a dotare anche Varsavia di radio. La città dalla quale era dovuta partire per studiare inaugurò il proprio istituto nel 1932. Una fotografia del 29 maggio la mostra nell’atto di piantare un albero sul posto. A Parigi continuò a formare gruppi di ricerca e a lavorare sul polonio e sull’attinio. Visse abbastanza per conoscere il risultato ottenuto nel 1934 da Irène e da Frédéric Joliot sulla radioattività artificiale. Morì di anemia aplastica il 4 luglio dello stesso anno, nel sanatorio di Sancellemoz. La malattia è messa in relazione con la lunga esposizione alle radiazioni.",
+      "fonti": [
+        "memorie",
+        "polonia",
+        "vita",
+        "aprile",
+        "lezione",
+        "dicembre",
+        "cattedra",
+        "stampa",
+        "guerra",
+        "dono",
+        "istituto",
+        "varsavia",
+        "ultimi"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "memorie",
+          "polonia"
+        ],
+        [
+          "memorie",
+          "vita"
+        ],
+        [
+          "aprile",
+          "lezione"
+        ],
+        [
+          "dicembre",
+          "lezione",
+          "vita"
+        ],
+        [
+          "memorie",
+          "cattedra",
+          "stampa",
+          "lezione"
+        ],
+        [
+          "guerra",
+          "memorie"
+        ],
+        [
+          "dono",
+          "istituto",
+          "varsavia",
+          "ultimi",
+          "vita"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "A Varsavia i corsi clandestini e le reti familiari offrivano alle donne possibilità di istruzione precluse dall’università. A Parigi l’iscrizione alla facoltà di scienze era possibile, ma occorrevano strumenti, locali, collaborazioni e qualcuno che presentasse i risultati all’Accademia. Il nome del fisico Gabriel Lippmann compare sulla prima nota di Marie proprio come presentatore della comunicazione.",
+      "fonti": [
+        "polonia",
+        "aprile",
+        "vita"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Si possono leggere le due note del 1898 una di seguito all’altra. Nella prima compare una tabella di misure su materiali diversi. Nella seconda i tre autori descrivono il segnale dopo ripetute separazioni del materiale e riferiscono la verifica di Demarçay. Il cambiamento fra le due pagine racconta come si passa da una domanda sulla composizione di una roccia a una proposta che altri laboratori possono mettere alla prova.",
+      "fonti": [
+        "aprile",
+        "dicembre"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«J’ai étudié la conductibilité de l’air», scrive Marie nella nota di aprile: «Ho studiato la conducibilità dell’aria» (traduzione redazionale dal francese). Il verbo in prima persona identifica il lavoro che rivendica. La voce collettiva della nota di dicembre appartiene ai tre firmatari. Per i ricordi di famiglia disponiamo invece del suo racconto retrospettivo pubblicato nel 1923 in un volume introdotto da Meloney. L’introduzione esprime il punto di vista della giornalista.",
+      "fonti": [
+        "aprile",
+        "dicembre",
+        "memorie"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Dire che Marie Curie «scoprì la radioattività» cancella una parte della storia. Becquerel osservò l’emissione spontanea dell’uranio. Marie costruì una ricerca quantitativa sulle sostanze che presentavano il fenomeno e ne propose il carattere atomico. Per il polonio, il radio e il suo isolamento occorre poi distinguere le date, i collaboratori e il tipo di prova raggiunta. Lo permette il confronto fra le firme del 1898 e la ricostruzione che Curie presentò nel 1911.",
+      "fonti": [
+        "aprile",
+        "dicembre",
+        "lezione"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nella fotografia di apertura Marie Curie è la donna seduta in primo piano, con le mani in grembo. Sul negativo compare il suo nome. Il catalogo della Library of Congress assegna alla lastra un intervallo approssimativo fra il 1920 e il 1925. Il record non precisa l’occasione della posa.",
+      "fonti": [
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Irène e Frédéric Joliot-Curie riuscirono a produrre in laboratorio nuclei radioattivi attraverso una trasformazione provocata sperimentalmente. Per questa scoperta ricevettero il Nobel per la chimica nel 1935, dopo la morte di Marie. L’istituto che lei aveva diretto aveva formato una generazione capace di formulare una domanda nuova sulla stessa proprietà della materia.",
+      "fonti": [
+        "ultimi",
+        "istituto",
+        "vita"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Marie Curie seduta, in un negativo dell’agenzia Bain",
+    "provenienza": "Bain News Service, editore. Negativo su vetro, circa 1920–1925, luogo e fotografo non indicati. Library of Congress, Prints and Photographs Division, George Grantham Bain Collection, LC-B2-5450-16, LCCN 2014712466, copia digitale LC-DIG-ggbain-32313.",
+    "lettura": "L’iscrizione sul negativo e il catalogo identificano la donna seduta. È una fotografia eseguita durante la vita di Curie.",
+    "alt": "Marie Curie seduta in una poltrona, in abito scuro, con i capelli raccolti, le mani in grembo e lo sguardo rivolto verso sinistra.",
+    "file": "volto-marie-curie.webp",
+    "miniatura": "miniatura-marie-curie.webp",
+    "fonte": "foto",
+    "originale": "https://tile.loc.gov/storage-services/service/pnp/ggbain/32300/32313v.jpg",
+    "credito": "Bain News Service. Library of Congress, Prints and Photographs Division, George Grantham Bain Collection.",
+    "licenza": "La Library of Congress indica per questa riproduzione «No known restrictions on publication».",
+    "licenza_url": "https://www.loc.gov/rr/print/res/274_bain.html",
+    "modifiche": "Conversione del fotogramma integrale in WebP. Miniatura ritagliata sul volto e sul busto.",
+    "verificata": "2026-12-18"
+  }
+}
