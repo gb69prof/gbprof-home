@@ -1,0 +1,59 @@
+{
+  "lotto": "2026-12-18",
+  "verificato_il": "2026-12-18T05:07:15+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "117206b7ce554e5bafffdf527b6396bf142dae1743791d0acd7374dd80010efa",
+    "indice.json": "768df09adfe88250e4fae3758e19647b1e16fb16f97876a5644a147fbeb0ccb1",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-clara-zetkin.webp": "ebf7971163156ecb182df1435fa374cd08326ee1c73102ce07fdaae32b835a48",
+    "miniatura-madam-c-j-walker.webp": "c8c25d43d79004878f7ef6bd7a4bf9670005545f20ffa6880396e204b4202f7b",
+    "miniatura-maria-montessori.webp": "6447becfedda365a243de4fc08466971a0e3b6c5afad515a0dd27d6e5d33addf",
+    "miniatura-marie-curie.webp": "df4396015742932364e76272d6f6eea5744d4598eabb7d6395d818a7d4608da8",
+    "miniatura-nellie-bly.webp": "33d02b173c26f2f6909282b3e8e245a47b79c0f97c2c051870c9fd2d35898464",
+    "percorsi.html": "d734d9d0bc28779ae3266562dd4f7912c56c877b279220428723ce2e4a7b0f32",
+    "repertorio.html": "1b4f3386bb7b52fd720df7fe9fa895cdb909636073a79ec58e82a7b3c55575f1",
+    "schede/clara-zetkin/index.html": "4884a3f0072373b3bb392648613d2ae730d12f4c3a18ae6e849aeb06fc39c4f2",
+    "schede/madam-c-j-walker/index.html": "5149cd97f8d1ea5f427621d7841ce984305595bfcb326e81fd652f6e490f069a",
+    "schede/maria-montessori/index.html": "84eb3452bf31ebe06f0f3dc0d5bbadacc7747d28bbcb0446895a1b79222f0bf5",
+    "schede/marie-curie/index.html": "57e9e3c9e0ad4d0d7ac50c810838e44dd8b55dce378aaf552dfcd5fe2345cdb2",
+    "schede/nellie-bly/index.html": "a0efa5eda1bcb69a95ad9213a03d2384af1218e4a7d014fdb730b4c17f4dbb71",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-clara-zetkin.webp": "4dc1b4e3638dfea0ea271064d0061791815da7520eef1d4177def94f7ca1db25",
+    "volto-madam-c-j-walker.webp": "12f86c01285e572ff1ef9e6f98e5b0afc54b9b84b22c75a20142a6ced92a4430",
+    "volto-maria-montessori.webp": "c65c0986bb892446689b5b8b0c44e93ec86c506552b3b33e84f0c8463f425b07",
+    "volto-marie-curie.webp": "6832ffb774a7c7b363feb5abe374317d1dab2ae8380f4e878a57d4adfd770e89",
+    "volto-nellie-bly.webp": "5c9004fa1ca1b28825781f8a6a064564b3a1c20b1a9fa60edef43bbf8dc9e587"
+  },
+  "commit": "2bc5ffef8241df0d0ccadbd6237c7c699b8e8d53",
+  "commit_collaudato": "f451077ce8fd20abb5558bee2802b16a873a0598",
+  "esito": "Deploy riuscito, verificate le pagine, le immagini e la navigazione da Lezioni.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/50222007325",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/50222115916",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/25",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/clara-zetkin/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/nellie-bly/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/marie-curie/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/madam-c-j-walker/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/maria-montessori/",
+      "paragrafi_verificati": 8
+    }
+  ]
+}
