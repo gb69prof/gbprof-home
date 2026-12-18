@@ -558,7 +558,7 @@ body:not(.game) :is(#view,header,#light,#doorTags,#road,#cover,#foot),body:is(.p
 #progress9::-webkit-progress-value,#progress9::-moz-progress-bar{background:var(--sun)}
 #status9{font-size:14px}
 #between9,.flat #ending9{background-position:center;background-size:cover}
-.flat #ending9{background-image:url(discesa/gate-0.webp)}
+.flat #ending9{background-image:url(discesa/gate-0.webp?v=12)}
 #between9:before,.flat #ending9:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0b1516f5,#0b161888,transparent);z-index:-1}
 .brand,.foot9{position:absolute;left:var(--edge);right:var(--edge)}
 .brand{top:var(--up)}
@@ -707,7 +707,7 @@ function bind(g){game=g}
 function init(){
   if(params.has('visita'))return lite()
   const src=document.createElement('script')
-  src.src='discesa/ritorno.js'
+  src.src='discesa/ritorno.js?v=12'
   src.onerror=()=>lite()
   timer=setTimeout(()=>{if(loading)lite()},40000)
   src.onload=()=>{
@@ -803,6 +803,7 @@ function getShot(){
  return [sub,key[0]+a[i][1],q,envelope]
 }
 const positions={bruto:[0,61,50,27,34],saffo:[0,35,49,39,31]}
+function scenePicture(src){return 'discesa/'+src+'.webp'+(src.includes('-')?'?v=12':'')}
 function change(src,pos,shot){
  if(src===showing)return
  const transition=!!showing&&!!current
@@ -814,15 +815,15 @@ function change(src,pos,shot){
   img.style.zIndex=1;img.hidden=false
   if(current)current.style.zIndex=0
   panel.dataset.clip=String(shot)
-  $('libPhotos').style.setProperty('--shot','url("discesa/'+src+'.webp")')
+  $('libPhotos').style.setProperty('--shot','url("'+scenePicture(src)+'")')
   if(transition){img.getBoundingClientRect();img.style.transition=''}
   img.classList.add('lit')
   current=img
  }
- img.onload=commit;img.src='discesa/'+src+'.webp'
+ img.onload=commit;img.src=scenePicture(src)
  if(img.complete&&img.naturalWidth)commit()
 }
-function warm(src){let img=new Image();img.src='discesa/'+src+'.webp'}
+function warm(src){let img=new Image();img.src=scenePicture(src)}
 function sync(){
  const t=now(),comment=t>=story.cut
  if(noAudio&&t>=story.duration-.006){finish();return}
@@ -898,7 +899,7 @@ function lite(){
 }
 function between(){
  if(key==='saffo')warm('gate-0')
- $('between9').style.backgroundImage='url(discesa/'+key+'-5.webp)'
+ $('between9').style.backgroundImage='url('+scenePicture(key+'-5')+')'
  show('between9',true);write('next9',key==='bruto'?'Sulla via di Saffo':'Verso il borgo')
 }
 function end(){
