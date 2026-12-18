@@ -80,9 +80,9 @@ select{font:inherit;border:0;background:#202a21;color:var(--paper);padding:4px;b
 <div class="row"><button class="glass" id="libReplay" hidden><svg><use href="#book"/></svg><span>Il racconto</span></button><button id="camera" class="icon" aria-label="Cambia visuale" title="Cambia visuale (C)"><svg><use href="#cam"/></svg></button>
 <button class="primary" id="use" hidden><kbd>E</kbd><span></span></button><button class="glass" id="auto"><svg><use href="#path"/></svg><span>Segui il sentiero</span></button><button id="sit" class="primary" hidden>Siediti e ascolta <svg><use href="#arrow"/></svg></button></div></div>
 <div id="recital" hidden><button class="icon" id="pauseBtn" aria-label="Pausa"><svg><use href="#pause"/></svg></button><input id="time" aria-label="Posizione della lettura" type="range" value="0" min="0" max="39.32" step=".01"><button class="glass" id="stand">Alzati</button></div>
-<section id="end" hidden><div class="micro gold">Giacomo Leopardi · 1819</div><h2>L’infinito</h2><div class="row"><button id="again" class="primary">Riascolta</button><button id="restart" class="glass">Torna al borgo</button></div></section>
+<section id="end" hidden><div class="micro gold">Giacomo Leopardi · 1819</div><h2>L’infinito</h2><div class="row"><button id="again" class="primary">Riascolta</button><button class="primary" id="continueHill" onclick="location.assign('discesa.html?v=9')">Scendi dal colle <svg><use href="#arrow"/></svg></button><button id="restart" class="glass">Torna al borgo</button></div></section>
 <div id="curtain" hidden><div><div class="micro gold">Recanati · 1819</div><h2 id="mt">Il sentiero</h2>
-<div class="row"><button class="primary" id="resume">Riprendi</button><button class="glass" id="summit">Vai alla siepe</button><button class="glass" id="home">Titolo</button></div>
+<div class="row"><button class="primary" id="resume">Riprendi</button><button class="glass" onclick="location.assign('discesa.html?v=9')">II · La discesa</button><button class="glass" id="summit">Vai alla siepe</button><button class="glass" id="home">Titolo</button></div>
 <button id="quick" class="gold"></button><div id="settings">
 <div>Ascolta i versi o metti in pausa <span>R · Ascolta</span></div><div>Mostra o nascondi i versi <span>T · Testo</span></div><div>Cammina o corri <span>WASD o frecce · Maiusc</span></div>
 <div>Guardati intorno <span>Trascina · rotella per lo zoom</span></div>
@@ -194,6 +194,35 @@ body.game #quick{display:inline-flex}
   <div id="enter" hidden>
    <div class="row" id="launchRow"><button class="primary" id="go3d">Entra in piazza <svg><use href="#arrow"/></svg></button><button id="stages"><svg><use href="#path"/></svg>Le tre soste</button><button id="openFace"><svg><use href="#user"/></svg>Il ritratto</button></div>
    <div id="choices"><select id="preset" aria-label="Qualità di avvio"><option value="fast">3D rapido</option><option value="full">3D dettagliato</option></select><button class="gold" id="goLib">Biblioteca <svg><use href="#book"/></svg></button><button id="goSilvia">Ascolta Silvia <svg><use href="#sound"/></svg></button><button id="goHill">Vai alla siepe <svg><use href="#path"/></svg></button></div>
+<style>
+#secondPart{display:inline-flex;align-items:center;text-align:left;gap:15px;background:linear-gradient(105deg,#0d181bd1,#121c19a1);border:1px solid #f7d79869;padding:5px 17px 5px 5px;border-radius:6px;backdrop-filter:blur(8px);margin-top:clamp(10px,2.4vh,24px);color:var(--paper);font:500 14px var(--sans);text-decoration:none;pointer-events:auto}
+#secondPart img{width:93px;height:53px;object-fit:cover;border-radius:3px}
+#secondPart i{display:block;font:italic 24px/1.1 var(--serif)}
+#secondPart small{display:block;color:#ffdd9e;font:10px/1.5 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+#secondPart:hover{background:#112023e8;border-color:var(--sun)}
+#landing{max-height:calc(100dvh - 135px);overflow-y:auto;scrollbar-width:none;touch-action:pan-y;padding:3px}
+#secondPart svg{width:21px;margin-left:10px}
+@media(max-width:700px){#landing{max-height:calc(100dvh - 137px)}#secondPart{gap:11px;padding-right:10px}#secondPart i{font-size:21px}#secondPart small{font-size:9px}#secondPart img{width:72px;height:48px}}
+@media(max-height:550px) and (orientation:landscape){#landing{max-height:96dvh}#secondPart{position:fixed;right:4%;bottom:3%;margin:0}#secondPart img{display:none}#secondPart{padding:9px 14px}#secondPart i{font-size:20px}#tourDown{padding-inline:10px}}
+</style>
+<a id="secondPart" href="discesa.html?v=9"><img src="discesa/bruto1.webp" alt=""><span><small>Parte II · Dieci anni dopo</small><i>La discesa · Bruto e Saffo</i></span><svg><use href="#arrow"/></svg></a>
+<style>
+@media(max-height:550px) and (orientation:landscape){
+ #landing{top:48%;bottom:auto;left:5%;right:auto;width:90vw;transform:translateY(-50%);overflow:visible}
+ #landing h1{font-size:12.9vh;margin:.06em 0}
+ #landing .date{font-size:5.5vh}
+ #choices{display:flex;max-width:95vw;flex-wrap:wrap;gap:6px}
+ #choices button,#choices select,#launchRow #openFace{font-size:12px;padding:4px}
+ #launchRow,#secondPart{margin:8px 0}
+ #launchRow .primary,#launchRow #stages{min-height:37px;font-size:13px}
+ #launchRow .primary{padding:0 12px}
+ #secondPart{position:static;padding:6px 12px}
+ #secondPart i{font-size:18px}
+ #secondPart small{font-size:9px}
+ #opening .brand{display:none}
+}
+</style>
+
   </div>
   <section id="readyBar" hidden><span id="stage" role="status"></span><div id="rangeBar"><div id="doneBar"></div></div><button id="abort" class="glass">Passa al percorso a tappe</button></section>
   <section id="problem" hidden><p id="why" role="alert"></p><div class="row"><button id="plainLib" class="glass">Biblioteca</button><button class="primary" id="guideNow">Percorso a tappe</button><button id="retry" class="glass">Riapri il menu</button></div></section>
@@ -203,7 +232,7 @@ body.game #quick{display:inline-flex}
 <div id="tour" hidden>
  <img id="still" alt=""><video id="walkFilm" preload="none" muted playsinline loop hidden aria-hidden="true"></video><div id="smoke"></div>
  <section class="row"><div><div id="count" class="micro gold"></div><h2 id="chapter"></h2></div><div class="row"><button id="tourLib" class="glass">Biblioteca</button><button class="glass" id="returnGame">Menu</button></div></section>
- <section><p id="verse" aria-live="polite"></p><div class="actions"><button class="glass" id="prevStop">Indietro</button><audio id="voice" controls preload="metadata"></audio><button id="tourAgain" class="glass" hidden>Riascolta</button><button class="primary" id="nextStop"></button></div></section>
+ <section><p id="verse" aria-live="polite"></p><div class="actions"><button class="glass" id="prevStop">Indietro</button><audio id="voice" controls preload="metadata"></audio><button id="tourAgain" class="glass" hidden>Riascolta</button><button class="primary" id="nextStop"></button><button class="glass" id="tourDown" hidden onclick="location.assign('discesa.html?visita=1')">II · La discesa</button></div></section>
 </div>
 
 <!-- The MIT License
@@ -883,7 +912,7 @@ function sync(){
 }
 const tourPlan=[0,1,2,3,4,5,'cucina',6,7,'bosco',8,9,'poetica',10,11]
 function stopAt(pos,played=false){
- const n=tourPlan[pos],special=typeof n==='string'
+ vis('tourDown',pos===tourPlan.length-1);const n=tourPlan[pos],special=typeof n==='string'
  endFilm();voice.pause();index=pos
  if(special)window.canti.close();else window.canti.tour(n)
  vis('voice',!special);vis('tourAgain',special)
