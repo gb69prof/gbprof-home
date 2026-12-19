@@ -1,12 +1,84 @@
-/* Animated preview: use the original image whenever motion is paused or reduced. */
 (() => {
- const hero=document.querySelector('.hero'), img=document.querySelector('.scene-art'), toggle=document.querySelector('.motion-toggle');
- const pref=window.matchMedia('(prefers-reduced-motion: reduce)'); let paused=false, visible=true;
- function sync(){const run=!pref.matches&&!paused&&visible&&!document.hidden; hero.classList.toggle('running',run); hero.classList.toggle('paused',!run); const src=run?img.dataset.animated:img.dataset.still; if(img.getAttribute('src')!==src) img.setAttribute('src',src); toggle.hidden=pref.matches; toggle.setAttribute('aria-pressed',String(paused)); toggle.textContent=paused?'Animazione: in pausa':'Animazione: attiva';}
- toggle.addEventListener('click',()=>{paused=!paused;sync()}); if(pref.addEventListener)pref.addEventListener('change',sync);else pref.addListener(sync); document.addEventListener('visibilitychange',sync); if('IntersectionObserver'in window)new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()},{threshold:0}).observe(hero);sync();
-})();
-(() => {
- const routes = {didattica:'lezioni.html',strumenti:'strumenti.html',laboratorio:'#spazi',archivio:'/Conversazioni-con-Libera/'};
- function routeOldLink(){const target=routes[location.hash.slice(1)];if(target) location.replace(target);}
- window.addEventListener('hashchange',routeOldLink);routeOldLink();
+  const book = document.getElementById('libro');
+  if (!book) return;
+
+  const home = document.getElementById('home-view') || book;
+  const pages = [...document.querySelectorAll('body > .directory-view')];
+  const dialog = book.querySelector('#searchBox');
+  const entry = dialog.querySelector('#filter');
+  const counter = dialog.querySelector('#count');
+  const finder = book.querySelector('.finder');
+  const norm = text => text.toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '').replace(/[°º]/g, '').trim();
+  const items = [...dialog.querySelectorAll('li')].map(row => ({
+    row,
+    text: norm([row.querySelector('a').firstChild.textContent, row.querySelector('small').textContent, row.dataset.keys].join(' '))
+  }));
+
+  function search() {
+    const keys = norm(entry.value).replace(/^(i|ii|iii|iv|v)(?= anno|$)/,
+      roman => ['', 'i', 'ii', 'iii', 'iv', 'v'].indexOf(roman)).split(/\s+/);
+    let hits = 0;
+    for (const {row, text} of items) {
+      row.hidden = !keys.every(key => text.includes(key));
+      if (!row.hidden) hits++;
+    }
+    counter.textContent = hits === 0 ? 'Nessun risultato. Prova con un anno o una materia.'
+      : hits === items.length ? hits + ' collegamenti nell’indice'
+      : hits === 1 ? '1 risultato' : hits + ' risultati';
+    dialog.scrollTop = 0;
+  }
+  if (typeof dialog.showModal === 'function') finder.hidden = false;
+  finder.addEventListener('click', () => {
+    entry.value = '';
+    search();
+    dialog.showModal();
+    entry.focus();
+  });
+  dialog.querySelector('#close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog || event.target.closest('a')) dialog.close();
+  });
+  entry.addEventListener('input', search);
+  entry.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing && entry.value.trim()) {
+      event.preventDefault();
+      dialog.querySelector('li:not([hidden]) a')?.click();
+    }
+  });
+
+  const aliases = new Map([
+    ['didattica', '#lezioni'], ['laboratorio', '#spazi'],
+    ['archivio', '/Conversazioni-con-Libera/']
+  ]);
+  function displayPage() {
+    if (dialog.open) dialog.close();
+    const key = location.hash.slice(1);
+    if (aliases.has(key)) {
+      location.replace(aliases.get(key));
+      return;
+    }
+    const active = pages.find(page => page.id === key);
+    home.hidden = Boolean(active);
+    for (const page of pages) page.style.display = page === active ? 'block' : 'none';
+    if (active) {
+      window.scrollTo(0, 0);
+      const title = active.querySelector('h1');
+      if (title) {
+        title.tabIndex = -1;
+        title.focus({preventScroll:true});
+      }
+    } else if (key === 'sapere-dialogo') {
+      window.scrollTo(0, 0);
+      document.getElementById(key).focus({preventScroll:true});
+    } else if (['porte', 'contenuto', 'top', 'come-lavoro', ''].includes(key)) {
+      const index = document.getElementById('porte');
+      if (key === 'porte' || key === 'contenuto') index.focus({preventScroll:true});
+      if (key === 'come-lavoro') document.getElementById(key).scrollIntoView({block:'center'});
+      else if ((key === 'porte' || key === 'contenuto') && matchMedia('(max-width:800px)').matches) index.scrollIntoView();
+      else window.scrollTo(0, 0);
+    }
+  }
+  window.addEventListener('hashchange', displayPage);
+  displayPage();
 })();
