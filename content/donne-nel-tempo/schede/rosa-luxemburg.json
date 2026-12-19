@@ -1,0 +1,254 @@
+{
+  "id": "rosa-luxemburg",
+  "varianti": [
+    "Róża Luksemburg",
+    "Rosalie Luxemburg",
+    "Junius"
+  ],
+  "anno_ordinamento": 1871,
+  "ambito": "Pensiero politico, economia e movimento operaio",
+  "cronologia": "Zamość, 5 marzo 1871 – Berlino, 15 gennaio 1919.",
+  "luogo": "Polonia sotto il dominio russo, Svizzera e Germania.",
+  "sommario": "Un registro universitario, un giornale rivoluzionario e una lettera che parla di un bufalo permettono di seguire il lavoro di una donna che attraversò confini, partiti e carceri per interrogare le possibilità del socialismo europeo.",
+  "documento": "La lettera a Sophie Liebknecht dal carcere di Breslavia, prima del 24 dicembre 1917, e l’ultimo articolo sulla rivolta berlinese, 14 gennaio 1919.",
+  "domanda": "Nella lettera a Sophie che cosa Rosa vede con i suoi occhi, che cosa apprende dai soldati e che cosa immagina? Come cambia la lettura del cortile quando riconosci queste tre voci?",
+  "revisione": "2026-12-19",
+  "fonti": [
+    {
+      "id": "matricole",
+      "tipo": "Documentaria",
+      "riferimento": "Universitätsarchiv Zürich, Matrikeledition 1833–1924, Rosa Luxemburg, matricole 8692 e 9599. Annotazioni sul curriculum e sul dottorato del 1897.",
+      "url": "https://www.matrikel.uzh.ch/active/static/13688.htm",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "tesi",
+      "tipo": "Documentaria",
+      "riferimento": "Rosa Luxemburg, Die industrielle Entwickelung Polens, Lipsia, Duncker & Humblot, 1898. Catalogo CiNii Books, esemplare della Biblioteca di economia dell’Università di Tokyo.",
+      "url": "https://ci.nii.ac.jp/ncid/BA24764692?l=en",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "Kai-Britt Albrecht, Rosa Luxemburg, Lebendiges Museum Online, Deutsches Historisches Museum, aggiornamento 2022. Cronologia scolastica, politica, giudiziaria e degli ultimi mesi.",
+      "url": "https://www.dhm.de/lemo/biografie/rosa-luxemburg",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "cronologia",
+      "tipo": "Studio",
+      "riferimento": "Rosa-Luxemburg-Stiftung, Rosa Luxemburg – Lebensdaten. Congresso del 1893, attività in Polonia, insegnamento e detenzione.",
+      "url": "https://www.rosalux.de/stiftung/rosa-luxemburg-1/lebensdaten",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "pensiero",
+      "tipo": "Studio",
+      "riferimento": "Stanford Encyclopedia of Philosophy, Rosa Luxemburg, §§ 1–5 e 7. Per il contesto familiare, il lavoro di redazione, il dibattito su riforma e rivoluzione e la ricezione.",
+      "url": "https://plato.stanford.edu/entries/luxemburg/",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "sciopero",
+      "tipo": "Documentaria",
+      "riferimento": "Rosa Luxemburg, Massenstreik, Partei und Gewerkschaften, 1906. Edizione inglese del 1925, The Mass Strike, Political Party and Trade Unions, capp. III–IV, Marxists Internet Archive.",
+      "url": "https://www.marxists.org/archive/luxemburg/1906/mass-strike/",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "guerra",
+      "tipo": "Studio",
+      "riferimento": "1914-1918-online. International Encyclopedia of the First World War, Luxemburg, Rosa, 24 settembre 2019. L’opposizione alla guerra e la crisi della socialdemocrazia.",
+      "url": "https://encyclopedia.1914-1918-online.net/article/luxemburg-rosa/",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "lettera",
+      "tipo": "Documentaria",
+      "riferimento": "Rosa Luxemburg, lettera a Sophie Liebknecht, Breslavia, prima del 24 dicembre 1917, Gesammelte Briefe, vol. 5, Berlino, 1984, pp. 346–350. Trascrizione tedesca, Rosa-Luxemburg-Stiftung.",
+      "url": "https://rosaluxemburg.org/de/material/535/",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "lettura",
+      "tipo": "Documentaria",
+      "riferimento": "Rosa-Luxemburg-Stiftung, Rosa Luxemburg an Sophie Liebknecht (Dez. 1917). Lettura moderna di un estratto, voce di Hanna Petkoff.",
+      "url": "https://rosaluxemburg.org/de/material/2963/",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "rivoluzione",
+      "tipo": "Documentaria",
+      "riferimento": "Rosa Luxemburg, Zur russischen Revolution, manoscritto del 1918 edito da Paul Levi nel 1922. Marxists Internet Archive, edizione inglese, The Russian Revolution, in particolare il cap. VI.",
+      "url": "https://www.marxists.org/archive/luxemburg/1918/russian-revolution/index.htm",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "gennaio",
+      "tipo": "Studio",
+      "riferimento": "German History in Documents and Images, Betty Scholem on the Chaos of Revolution (January 1919). Introduzione storica alle lettere di una testimone berlinese.",
+      "url": "https://germanhistorydocs.org/en/weimar-germany-1918-1933/betty-scholem-on-the-chaos-of-revolution-january-1919",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "ordine",
+      "tipo": "Documentaria",
+      "riferimento": "Rosa Luxemburg, Die Ordnung herrscht in Berlin, Die Rote Fahne, n. 14, 14 gennaio 1919. Testo tedesco da Gesammelte Werke, vol. 4, pp. 531–536.",
+      "url": "https://www.marxists.org/deutsch/archiv/luxemburg/1919/01/ordnung.htm",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "Deutsches Historisches Museum, Berlino, Rosa Luxemburg, Deutsches Reich, um 1900, inv. F 52/2554. Catalogo LeMO.",
+      "url": "https://www.dhm.de/lemo/bestand/objekt/rosa-luxemburg-um-1900",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "copia",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Rosa Luxemburg Pinkau.jpg. Copia identificata come ritratto di Karl Pinkau, con provenienza DHM, opera in pubblico dominio.",
+      "url": "https://commons.wikimedia.org/wiki/File:Rosa_Luxemburg_Pinkau.jpg",
+      "consultata": "2026-12-19"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Nei registri dell’Università di Zurigo è Rosa Luxemburg. Nella stampa politica si incontra anche Junius, lo pseudonimo scelto per scrivere sulla socialdemocrazia tedesca in guerra. La sua attività si svolse in polacco e in tedesco e attraversò i movimenti operai di entrambi i paesi.",
+      "fonti": [
+        "matricole",
+        "guerra",
+        "pensiero"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Nell’inverno del 1889 una giovane uscita dal secondo ginnasio femminile di Varsavia si iscrisse a scienze naturali all’Università di Zurigo. Il registro conserva il suo nome, Rosa Luxemburg, e il numero di matricola 8692. Arrivava da un territorio polacco sottoposto allo zar. Era nata il 5 marzo 1871 a Zamość, ultima di cinque figli in una famiglia ebrea. Il padre Eliasz commerciava in legname. La madre, Line Löwenstein, leggeva e faceva conoscere ai figli la letteratura polacca e tedesca. A Varsavia, dove la famiglia si era trasferita, Rosa studiò in una scuola frequentata soprattutto dalle figlie dei funzionari russi. Ancora ragazza entrò in contatto con ambienti socialisti clandestini. Lasciò la Polonia quando la sua attività la esponeva al rischio dell’arresto.\n\nA Zurigo cambiò materia di studio e trovò persone con le quali lavorare anche al di là dell’università. Tra queste c’era Leo Jogiches, un rivoluzionario di Vilna, che divenne suo compagno e collaboratore politico. I due parteciparono alla fondazione della socialdemocrazia del Regno di Polonia e alla redazione del giornale in lingua polacca Sprawa Robotnicza, «La causa operaia». Al congresso socialista internazionale riunito a Zurigo nel 1893, Luxemburg chiese di rappresentare la nuova organizzazione. I delegati le negarono il mandato. Era in discussione anche la strada da seguire per i lavoratori polacchi. L’indipendenza nazionale doveva precedere l’azione comune con gli operai degli altri territori dell’impero? Luxemburg riteneva determinanti i legami economici attraverso le frontiere. Dedicò il suo dottorato proprio allo sviluppo dell’industria polacca e al suo rapporto con il mercato russo. Conseguì il titolo nel 1897. Il libro tratto dalla tesi uscì a Lipsia l’anno successivo.\n\nNel 1898 si trasferì a Berlino. Il matrimonio di convenienza con Gustav Lübeck le aveva dato la cittadinanza tedesca. Nell’autunno parlò al congresso socialdemocratico di Stoccarda e cominciò a intervenire in una controversia che riguardava il lavoro quotidiano del partito. Valeva la pena battersi per un salario migliore, per una legge a tutela degli operai, per conquistare seggi in Parlamento? Tanto Luxemburg quanto il suo interlocutore Eduard Bernstein davano valore a queste conquiste. Il dissenso nasceva dal passo successivo. Bernstein attribuiva alle riforme graduali la capacità di trasformare la società. In Riforma sociale o rivoluzione? Luxemburg sostenne che una vittoria parziale poteva insegnare ai lavoratori a organizzarsi e a esercitare un potere collettivo. Rinunciare a cambiare i rapporti di proprietà avrebbe però lasciato in piedi il sistema dal quale dipendeva la loro condizione.\n\nLa rivoluzione del 1905 le permise di misurare queste idee con quanto accadeva nelle fabbriche e nelle strade. In dicembre tornò clandestinamente a Varsavia, attraversata dagli scioperi e sottoposta alla legge marziale. Fu arrestata nel marzo del 1906 e passò anche per la Cittadella, il carcere-fortezza della città. Dopo la liberazione su cauzione raggiunse la Finlandia. Lì scrisse un opuscolo sugli scioperi di massa destinato a lettori tedeschi. Seguendo le vicende russe descriveva un movimento difficile da dirigere a comando. Una disputa sulla giornata di lavoro poteva allargarsi a una richiesta di libertà politiche. Una mobilitazione contro il governo poteva a sua volta dare a un gruppo di operai la forza di avanzare rivendicazioni sul posto di lavoro. Dal 1907 insegnò economia alla scuola del partito a Berlino. Preparando le lezioni incontrò un problema che la occupò per anni: come fa un sistema che produce sempre di più a trovare nuovi mercati? Nell’Accumulazione del capitale, uscita nel 1913, collegò l’espansione economica alla conquista e allo sfruttamento di società lontane.\n\nAlla vigilia della guerra prese la parola in una manifestazione nell’area di Francoforte contro l’obbedienza a un eventuale ordine di combattere. Un tribunale la condannò a un anno di carcere nel febbraio del 1914. In agosto i deputati socialdemocratici votarono i crediti che permettevano al governo di finanziare la guerra. Per una militante che aveva lavorato tra più paesi, quella scelta aprì una frattura dentro il suo stesso partito. Con Karl Liebknecht, Clara Zetkin e altri oppositori cercò di mantenere un contatto tra chi rifiutava la guerra. Scrisse in carcere una critica alla condotta della socialdemocrazia che circolò sotto lo pseudonimo di Junius. Scontata la pena, recuperò per pochi mesi la libertà. Nel luglio del 1916 fu nuovamente rinchiusa, questa volta per una misura di detenzione preventiva. Da Wronke e poi da Breslavia continuò a scrivere ad amici e compagni.\n\nDa Breslavia, prima del Natale 1917, mandò a Sophie Liebknecht una lettera che seguiva la guerra fin dentro il cortile del carcere. Vi arrivavano carri carichi di uniformi che le detenute dovevano rammendare. Un giorno il carico era tanto alto che i bufali aggiogati faticavano a passare la soglia. Rosa raccontò di aver visto un soldato colpire gli animali e una sorvegliante intervenire. Seppe dai soldati che quei bufali erano stati portati dalla Romania come preda di guerra. Quando descrisse a Sophie i pascoli dai quali erano stati strappati, la sua immaginazione si spinse oltre ciò che poteva vedere dalla prigione. Nelle stesse condizioni di isolamento cercava di capire le notizie che venivano dalla Russia. Nel 1918 dedicò alla rivoluzione bolscevica un manoscritto in cui difese la scelta di tentare una trasformazione socialista e criticò le restrizioni alla discussione pubblica. Si chiedeva come avrebbe potuto imparare a governare una popolazione privata della possibilità di esprimere il proprio dissenso.\n\nLiberata nel novembre del 1918, tornò a Berlino durante il crollo dell’impero tedesco. Lavorò con Liebknecht al quotidiano Die Rote Fahne e partecipò tra dicembre e gennaio al congresso di fondazione del Partito comunista tedesco. Voleva che i consigli degli operai e dei soldati avessero il potere. Al congresso sostenne anche la partecipazione alle elezioni per l’Assemblea nazionale e sul punto fu messa in minoranza. In gennaio la destituzione del capo della polizia di Berlino provocò proteste e scontri. Il 14, mentre il governo riprendeva il controllo della città, Luxemburg pubblicò un articolo sull’«ordine» ristabilito. Il giorno dopo fu catturata insieme a Liebknecht e portata all’Hotel Eden, sede di un comando militare. Uscì dall’albergo nelle mani dei soldati e fu assassinata. Il suo corpo, gettato nel Landwehrkanal, fu ritrovato il 31 maggio. Il testo sulla rivoluzione russa rimase tra le sue carte fino alla pubblicazione postuma, curata nel 1922 da Paul Levi.",
+      "fonti": [
+        "matricole",
+        "vita",
+        "pensiero",
+        "tesi",
+        "cronologia",
+        "sciopero",
+        "guerra",
+        "lettera",
+        "rivoluzione",
+        "gennaio",
+        "ordine"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "matricole",
+          "vita",
+          "pensiero"
+        ],
+        [
+          "matricole",
+          "tesi",
+          "cronologia",
+          "pensiero"
+        ],
+        [
+          "vita",
+          "pensiero",
+          "cronologia"
+        ],
+        [
+          "cronologia",
+          "sciopero",
+          "pensiero"
+        ],
+        [
+          "vita",
+          "guerra",
+          "cronologia",
+          "lettera"
+        ],
+        [
+          "lettera",
+          "rivoluzione",
+          "cronologia"
+        ],
+        [
+          "vita",
+          "gennaio",
+          "ordine",
+          "rivoluzione"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nella parte di Polonia governata dallo zar, la stampa socialista doveva spesso servirsi di redazioni all’estero e di reti clandestine. In Germania la SPD poteva eleggere deputati, tenere congressi, aprire una scuola di partito. Chi si spostava dall’uno all’altro ambiente si confrontava con modi diversi di praticare la politica. Nel 1914 l’appoggio parlamentare alla guerra divise persone che si erano formate nelle stesse organizzazioni.",
+      "fonti": [
+        "vita",
+        "pensiero",
+        "guerra"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Le due iscrizioni universitarie attestano l’inizio degli studi scientifici e il passaggio a un percorso diverso. La prima dà come anno di nascita il 1870. La seconda e il curriculum presentato dalla stessa Luxemburg indicano il 1871, anno adottato anche dal Deutsches Historisches Museum. Per ricostruire l’episodio di Berlino del gennaio 1919 si può affiancare al suo articolo una testimonianza esterna, le lettere della berlinese Betty Scholem: ciascuna osservatrice scrive da una posizione e per destinatari differenti.",
+      "fonti": [
+        "matricole",
+        "vita",
+        "ordine",
+        "gennaio"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Und der ganze herrliche Krieg zog an mir vorbei.» «E tutta quella splendida guerra mi sfilò davanti» (traduzione redazionale dal tedesco). Rosa lo scrive a Sophie dopo aver descritto un soldato che si allontana fischiettando. L’aggettivo «splendida» suona diversamente dopo la scena del bufalo ferito. La trascrizione rimanda alle Lettere raccolte, volume 5, pagine 346–350. L’audio che l’accompagna è una lettura successiva dell’attrice Hanna Petkoff. Il timbro della voce che ascoltiamo è il suo.",
+      "fonti": [
+        "lettera",
+        "lettura"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "L’espressione «rivolta spartachista» può far pensare a un piano eseguito secondo gli ordini dei due dirigenti più noti. Le proteste ebbero invece un motivo immediato, il licenziamento del capo della polizia, e coinvolsero gruppi diversi con obiettivi divergenti. L’ultimo articolo di Luxemburg difende gli insorti ed esamina una sconfitta. Per capire quali scelte ritenesse possibili occorre leggerlo insieme ai suoi interventi favorevoli alla partecipazione elettorale, precedenti agli scontri.",
+      "fonti": [
+        "gennaio",
+        "ordine",
+        "vita",
+        "pensiero"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il Deutsches Historisches Museum identifica il soggetto e colloca lo scatto intorno al 1900 nell’Impero tedesco. L’inventario museale consente di risalire alla fotografia completa. La copia in pubblico dominio usata qui è già ritagliata sul busto. Wikimedia Commons la attribuisce al fotografo Karl Pinkau. Nella scheda museale consultata il nome dell’autore non compare.",
+      "fonti": [
+        "ritratto",
+        "copia"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Dopo il 1919 poterono circolare insieme testi nati in condizioni molto diverse, dalle polemiche preparate per la stampa a pagine che l’autrice aveva lasciato inedite. Pubblicando nel 1922 il manoscritto sulla Russia, Paul Levi mise a disposizione dei lettori un problema che la vittoria di una rivoluzione non risolveva: come garantire a chi dissente la possibilità di prendere parte alla vita pubblica. La storia editoriale conta perché quelle pagine entrarono nel dibattito quando Luxemburg non poteva più rispondere ai suoi lettori.",
+      "fonti": [
+        "rivoluzione",
+        "pensiero",
+        "cronologia"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Rosa Luxemburg intorno al 1900",
+    "provenienza": "Impero tedesco, circa 1900. Deutsches Historisches Museum, Berlino, inventario F 52/2554. Attribuzione a Karl Pinkau nella scheda della riproduzione.",
+    "lettura": "Il soggetto è identificato dal museo. La riproduzione utilizzata isola il busto e mantiene il volto e l’abbigliamento visibili nella fotografia d’archivio.",
+    "alt": "Rosa Luxemburg con i capelli raccolti e un abito chiaro dal bordo di pizzo scuro, rivolta leggermente di lato.",
+    "file": "volto-rosa-luxemburg.webp",
+    "miniatura": "miniatura-rosa-luxemburg.webp",
+    "fonte": "ritratto",
+    "originale": "https://commons.wikimedia.org/wiki/File:Rosa_Luxemburg_Pinkau.jpg",
+    "credito": "Deutsches Historisches Museum, Berlino. Fotografia attribuita a Karl Pinkau, riproduzione tramite Wikimedia Commons.",
+    "licenza": "Pubblico dominio. Wikimedia Commons identifica come libera la riproduzione della fotografia di Karl Pinkau (1859–1922).",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Copia digitale già ritagliata, ridotta e convertita in WebP. Miniatura ricavata dal busto.",
+    "verificata": "2026-12-19"
+  }
+}

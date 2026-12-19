@@ -13,14 +13,14 @@
   "sommario": "Una lavandaia cresciuta dopo l’abolizione della schiavitù costruì una rete di scuole e di agenti di vendita. Nel 1917 il loro congresso prese posizione contro i linciaggi.",
   "documento": "I censimenti del 1900 e del 1910, l’intervento di Chicago del 1912 e i comunicati delle agenti a Filadelfia nel 1917",
   "domanda": "Nel racconto di Chicago, in quale punto Walker diventa il soggetto del verbo «promuovere»? Quale azione delle agenti riunite nel 1917 allarga quel racconto individuale?",
-  "revisione": "2026-12-18",
+  "revisione": "2026-12-19",
   "fonti": [
     {
       "id": "censimenti",
       "tipo": "Documentaria",
       "riferimento": "Missy McNatt, Madam C. J. Walker’s Rags-to-Riches Story Found in the Holdings of the National Archives, 2021. Riproduce i censimenti federali del 1900 (righe 5–7) e del 1910 (63–64), la domanda di passaporto del 1913 e la petizione del 1917.",
       "url": "https://prologue.blogs.archives.gov/2021/07/22/madam-c-j-walkers-rags-to-riches-story-found-in-the-holdings-of-the-national-archives/",
-      "consultata": "2026-12-18"
+      "consultata": "2026-12-19"
     },
     {
       "id": "michals",
@@ -55,7 +55,14 @@
       "tipo": "Documentaria",
       "riferimento": "1917 National Convention of Madam C.J. Walker Agents, Press Releases from the First National Convention of Madam Walker Agents, 1917. Indiana Historical Society, M 0399, box 12, folder 1, consultabile dalla Civil Rights Digital Library.",
       "url": "https://crdl.usg.edu/record/xhs_mcjw_165",
-      "consultata": "2026-12-18"
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "risoluzioni",
+      "tipo": "Documentaria",
+      "riferimento": "Indiana Historical Society, Walker Agent Convention Resolutions, 1917, Madam C. J. Walker Papers, M 0399, box 12, folder 1. Prima pagina, M0399_BOX12_FOLDER1_001, dal resoconto del discorso di Walker al testo della protesta inviata al presidente Wilson.",
+      "url": "https://images.indianahistory.org/digital/collection/m0399/id/9554/",
+      "consultata": "2026-12-19"
     },
     {
       "id": "filadelfia",
@@ -83,14 +90,14 @@
       "tipo": "Documentaria",
       "riferimento": "Smithsonian Transcription Center, Madam C. J. Walker Collection. Raccolta di documenti sull’impresa, sulle scuole e sulla cultura della bellezza afroamericana.",
       "url": "https://transcription.si.edu/initiatives/madam-c-j-walker-collection",
-      "consultata": "2026-12-18"
+      "consultata": "2026-12-19"
     },
     {
       "id": "ritratto",
       "tipo": "Documentaria",
       "riferimento": "Addison N. Scurlock, Photograph of Madam C.J. Walker, Washington, circa 1912, stampa alla gelatina d’argento. National Museum of African American History and Culture, inv. 2013.153.8.",
-      "url": "https://nmaahc.si.edu/object/nmaahc_2013.153.8",
-      "consultata": "2026-12-18"
+      "url": "https://www.si.edu/object/nmaahc_2013.153.8",
+      "consultata": "2026-12-19"
     }
   ],
   "sezioni": [
@@ -105,7 +112,7 @@
     },
     {
       "titolo": "Biografia",
-      "testo": "Nel censimento del 1900 una famiglia di St. Louis occupa tre righe. Gli adulti si chiamano John e Sarah Davis. Con loro vive una ragazza registrata come Lellia McWilliams. Niente, nei tre cognomi con cui la donna e sua figlia sarebbero comparse nei documenti, rende immediato riconoscere la futura Madam Walker. Sarah era nata Breedlove il 23 dicembre 1867, nei pressi di Delta, in Louisiana. I suoi genitori, Minerva e Owen, erano stati ridotti in schiavitù in quella piantagione. Sarah fu la prima dei loro figli a nascere libera. I documenti militari e amministrativi sulla tenuta permettono di localizzare il mondo dei genitori. Le vicende della bambina si ricostruiscono soprattutto attraverso le testimonianze successive.\n\nRimasta orfana a sette anni, Sarah andò a vivere con la sorella maggiore Louvenia e il cognato a Vicksburg, sull’altra sponda del Mississippi. Le sorelle lavorarono nei campi di cotone. Sarah si sposò a quattordici anni con Moses McWilliams e nel 1885 nacque Lelia, la sua unica figlia. Quando Moses morì, la bambina aveva due anni. A St. Louis Sarah raggiunse i fratelli che lavoravano come barbieri. Lavò e stirò biancheria per mantenere sé stessa e far studiare Lelia. La chiesa metodista episcopale africana le diede accesso a una comunità di famiglie e associazioni. In quegli anni si risposò con John Davis. Il censimento li registra ancora insieme nel 1900.\n\nIl lavoro dei fratelli le aveva fatto conoscere i problemi dei clienti alle prese con capelli e cuoio capelluto. Quando lei stessa cominciò a perdere i capelli, provò preparati diversi. Una delle persone da cui imparò il mestiere fu Annie Turnbo Malone, imprenditrice nera che vendeva prodotti della linea Poro servendosi di una rete di dimostratrici. Sarah lavorò per lei. Una dimostrazione a domicilio richiedeva di saper applicare il prodotto sulla cliente, spiegare come adoperarlo da sola e tornare a raccogliere gli ordini. Nel 1905 Sarah si trasferì a Denver. Cominciò a vendere una propria pomata porta a porta e, sposato Charles Joseph Walker, scelse il nome professionale con cui sarebbe comparsa sulle confezioni. Charles contribuì a curare la pubblicità e gli ordini per posta.\n\nPer vendere lontano da Denver servivano donne capaci di insegnare ad altre ciò che avevano appreso. A Pittsburgh madre e figlia organizzarono una scuola, il Lelia College. Nel 1910 Walker stabilì il centro dell’impresa a Indianapolis. Il censimento di quell’anno registra sia lei sia Charles come fabbricanti nel settore dei prodotti per capelli. La sede riuniva fabbrica, laboratorio, scuola e salone. Una cliente poteva entrare per un trattamento e incontrare una professionista che aveva imparato il mestiere nella stessa azienda. Dopo il corso, un’agente poteva vendere nella propria città e guadagnare una commissione sugli ordini. Una lettera del 1913 racconta che per una delle venditrici questo lavoro offriva possibilità di guadagno prima impensabili. La lettera dà voce a un’esperienza individuale. I redditi delle altre agenti dipendevano dalle loro vendite.\n\nNel 1912 Walker si presentò a Chicago al congresso della National Negro Business League. Il programma degli oratori non le riservava un posto. Prese la parola per spiegare agli imprenditori riuniti come fosse passata dai campi alla lavanderia, dalla cucina alla produzione. Raccontò la propria avanzata usando la lingua delle promozioni sul lavoro, fino al momento in cui si era data un impiego da sé. Intanto Lelia contribuiva ad aprire a Harlem un salone e una scuola, e la madre cominciava a viaggiare anche fuori dagli Stati Uniti. Sulla domanda di passaporto del 1913 si legge la firma «Sarah Walker». Un elenco dei passeggeri registra il suo rientro da Cuba nel 1914. Accostare quei documenti alla pubblicità permette di seguire la stessa donna tra il nome usato dalle clienti e quello scritto di suo pugno.\n\nNel 1917 le agenti si ritrovarono a Filadelfia. Il congresso premiò i risultati commerciali e le iniziative di beneficenza. Le delegate discussero anche del linciaggio avvenuto a Memphis e delle aggressioni contro gli afroamericani di East St. Louis. Dai lavori uscirono comunicati che chiedevano al presidente Woodrow Wilson di sollecitare il Congresso a intervenire. La rete grazie alla quale arrivavano ordini e istruzioni di vendita poteva ora far arrivare alla stampa una richiesta politica comune. Nello stesso anno Walker partecipò anche alla petizione del comitato della marcia silenziosa contro i linciaggi. L’obiettivo indicato nel documento era fare di quella violenza un reato perseguibile a livello federale.\n\nNegli ultimi anni fece costruire a Irvington, nello Stato di New York, una residenza progettata dall’architetto afroamericano Vertner Woodson Tandy, Villa Lewaro. Continuò a sostenere scuole e organizzazioni per i diritti civili. Alla campagna contro i linciaggi della NAACP destinò cinquemila dollari. Nell’aprile del 1919 si ammalò gravemente durante un viaggio a St. Louis. Riportata a Villa Lewaro, vi morì il 25 maggio, a cinquantun anni. Il testamento e la sua integrazione del 1919 restituiscono anche l’ultima fase della sua attività di imprenditrice. Una quota di un terzo nell’impresa passava a Lelia. Gli altri due terzi erano affidati a fiduciari con disposizioni per il mantenimento della villa e per la beneficenza. La liquidazione dell’eredità richiese tempo, anche per le questioni fiscali.",
+      "testo": "Nel censimento del 1900 una famiglia di St. Louis occupa tre righe. Gli adulti si chiamano John e Sarah Davis. Con loro vive una ragazza registrata come Lellia McWilliams. Per riconoscere la futura Madam Walker occorre seguire la madre attraverso i cambiamenti di nome. Sarah era nata Breedlove il 23 dicembre 1867, nei pressi di Delta, in Louisiana. I suoi genitori, Minerva e Owen, erano stati ridotti in schiavitù in quella piantagione. Sarah fu la prima dei loro figli a nascere libera. I documenti militari e amministrativi sulla tenuta permettono di localizzare il mondo dei genitori. Le vicende della bambina si ricostruiscono soprattutto attraverso le testimonianze successive.\n\nRimasta orfana a sette anni, Sarah andò a vivere con la sorella maggiore Louvenia e il cognato a Vicksburg, sull’altra sponda del Mississippi. Le sorelle lavorarono nei campi di cotone. Sarah si sposò a quattordici anni con Moses McWilliams e nel 1885 nacque Lelia, la sua unica figlia. Quando Moses morì, la bambina aveva due anni. A St. Louis Sarah raggiunse i fratelli che lavoravano come barbieri. Lavò e stirò biancheria per mantenere sé stessa e far studiare Lelia. La chiesa metodista episcopale africana le diede accesso a una comunità di famiglie e associazioni. In quegli anni si risposò con John Davis. Il censimento li registra ancora insieme nel 1900.\n\nIl lavoro dei fratelli le aveva fatto conoscere i problemi dei clienti alle prese con capelli e cuoio capelluto. Quando lei stessa cominciò a perdere i capelli, provò preparati diversi. Una delle persone da cui imparò il mestiere fu Annie Turnbo Malone, imprenditrice nera che vendeva prodotti della linea Poro servendosi di una rete di dimostratrici. Sarah lavorò per lei. Una dimostrazione a domicilio richiedeva di saper applicare il prodotto sulla cliente, spiegare come adoperarlo da sola e tornare a raccogliere gli ordini. Nel 1905 Sarah si trasferì a Denver. Cominciò a vendere una propria pomata porta a porta e, sposato Charles Joseph Walker, scelse il nome professionale con cui sarebbe comparsa sulle confezioni. Charles contribuì a curare la pubblicità e gli ordini per posta.\n\nPer vendere lontano da Denver servivano donne capaci di insegnare ad altre ciò che avevano appreso. A Pittsburgh madre e figlia organizzarono una scuola, il Lelia College. Nel 1910 Walker stabilì il centro dell’impresa a Indianapolis. Il censimento di quell’anno registra sia lei sia Charles come fabbricanti nel settore dei prodotti per capelli. La sede riuniva fabbrica, laboratorio, scuola e salone. Una cliente poteva entrare per un trattamento e incontrare una professionista che aveva imparato il mestiere nella stessa azienda. Dopo il corso, un’agente poteva vendere nella propria città e guadagnare una commissione sugli ordini. Una lettera del 1913 racconta che per una delle venditrici questo lavoro offriva possibilità di guadagno prima impensabili. La lettera dà voce a un’esperienza individuale. I redditi delle altre agenti dipendevano dalle loro vendite.\n\nNel 1912 Walker si presentò a Chicago al congresso della National Negro Business League. Il programma degli oratori non le riservava un posto. Prese la parola per spiegare agli imprenditori riuniti come fosse passata dai campi alla lavanderia, dalla cucina alla produzione. Raccontò la propria avanzata usando la lingua delle promozioni sul lavoro, fino al momento in cui si era data un impiego da sé. Intanto Lelia contribuiva ad aprire a Harlem un salone e una scuola, e la madre cominciava a viaggiare anche fuori dagli Stati Uniti. Sulla domanda di passaporto del 1913 si legge la firma «Sarah Walker». Un elenco dei passeggeri registra il suo rientro da Cuba nel 1914. Accostare quei documenti alla pubblicità permette di seguire la stessa donna tra il nome usato dalle clienti e quello scritto di suo pugno.\n\nNel 1917 le agenti si ritrovarono a Filadelfia. Il congresso premiò i risultati commerciali e le iniziative di beneficenza. A organizzare l’incontro fu l’unione locale delle agenti, presieduta da Margaret Thompson. Gli Stati Uniti erano entrati in guerra da pochi mesi. Nel suo intervento Walker affrontò un dilemma che le violenze contro gli afroamericani rendevano urgente. Si poteva dichiarare lealtà al proprio paese e insieme protestare contro ciò che vi accadeva? A chi la ascoltava disse che proprio quella lealtà doveva lasciare intatta la forza della protesta. Le rappresentanti scrissero al presidente Woodrow Wilson. Ricordarono il linciaggio di Memphis e le violenze di East St. Louis e gli chiesero di usare la sua influenza perché il Congresso intervenisse con una legge. La rete nata per distribuire prodotti e formare venditrici aveva dato a donne di città diverse l’occasione di rivolgersi insieme al presidente. Nello stesso anno Walker partecipò alla petizione del comitato della marcia silenziosa. In quel documento, conservato nell’archivio di famiglia, si chiedeva espressamente che il linciaggio e la violenza delle folle diventassero reati federali.\n\nNegli ultimi anni fece costruire a Irvington, nello Stato di New York, una residenza progettata dall’architetto afroamericano Vertner Woodson Tandy, Villa Lewaro. Continuò a sostenere scuole e organizzazioni per i diritti civili. Alla campagna contro i linciaggi della NAACP destinò cinquemila dollari. Nell’aprile del 1919 si ammalò gravemente durante un viaggio a St. Louis. Riportata a Villa Lewaro, vi morì il 25 maggio, a cinquantun anni. Il testamento e la sua integrazione del 1919 restituiscono anche l’ultima fase della sua attività di imprenditrice. Una quota di un terzo nell’impresa passava a Lelia. Gli altri due terzi erano affidati a fiduciari con disposizioni per il mantenimento della villa e per la beneficenza. La liquidazione dell’eredità richiese tempo, anche per le questioni fiscali.",
       "fonti": [
         "censimenti",
         "michals",
@@ -116,7 +123,8 @@
         "filadelfia",
         "comunicato",
         "villa",
-        "fondo"
+        "fondo",
+        "risoluzioni"
       ],
       "riferimenti_paragrafi": [
         [
@@ -146,7 +154,8 @@
         [
           "filadelfia",
           "comunicato",
-          "censimenti"
+          "censimenti",
+          "risoluzioni"
         ],
         [
           "villa",
@@ -174,11 +183,12 @@
     },
     {
       "titolo": "La sua voce",
-      "testo": "Nel resoconto dell’intervento di Chicago del 1912, Walker usa l’espressione «I promoted myself», qui tradotta «mi sono promossa da sola». Poco prima aveva descritto i passaggi fra i lavori con il verbo al passivo. Il cambio di forma le permette di presentare in pubblico la decisione di produrre e vendere in proprio. Leggiamo un discorso tramandato in forma scritta. A Filadelfia, invece, le richieste indirizzate al presidente furono formulate a nome delle delegate.",
+      "testo": "Nel resoconto dell’intervento di Chicago del 1912, Walker usa l’espressione «I promoted myself», qui tradotta «mi sono promossa da sola». Poco prima aveva descritto i passaggi fra i lavori con il verbo al passivo. Il cambio di forma le permette di presentare in pubblico la decisione di produrre e vendere in proprio. Leggiamo un discorso tramandato in forma scritta. Il foglio di Filadelfia del 1917 consente di seguire un altro passaggio di voce. In alto il redattore mette fra virgolette le parole di Walker sulla lealtà e sulla protesta. Più sotto compare il saluto a Wilson e inizia un secondo testo. Qui il «noi» indica le rappresentanti riunite in congresso. Sono loro a chiedere al presidente un intervento legislativo.",
       "fonti": [
         "discorso",
         "censimenti",
-        "comunicato"
+        "comunicato",
+        "risoluzioni"
       ]
     },
     {
@@ -220,6 +230,6 @@
     "licenza": "Pubblico dominio. Il record Smithsonian del file digitale NMAAHC-2013_153_8_001 indica CC0.",
     "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "modifiche": "Stampa integrale ridimensionata e convertita in WebP. Miniatura quadrata ritagliata sul volto e sulle spalle.",
-    "verificata": "2026-12-18"
+    "verificata": "2026-12-19"
   }
 }

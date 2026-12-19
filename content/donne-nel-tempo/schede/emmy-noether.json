@@ -1,0 +1,234 @@
+{
+  "id": "emmy-noether",
+  "varianti": [
+    "Amalie Emmy Noether"
+  ],
+  "anno_ordinamento": 1882,
+  "ambito": "Matematica, fisica teorica e storia dell’università",
+  "cronologia": "Erlangen, 23 marzo 1882 – Bryn Mawr, 14 aprile 1935.",
+  "luogo": "Erlangen, Norimberga e Gottinga in Germania, Bryn Mawr e Princeton negli Stati Uniti.",
+  "sommario": "A diciotto anni dovette chiedere al ministero il permesso di ascoltare una lezione. Vent’anni dopo i matematici venivano a Gottinga per studiare con lei. I suoi documenti permettono di ricostruire insieme le idee che attraversarono l’oceano e gli ostacoli che la costrinsero ad attraversarlo di persona.",
+  "documento": "La domanda di ammissione come uditrice del 1900 e il curriculum per l’abilitazione del 1919",
+  "domanda": "Confronta la domanda del 1900 con il curriculum del 1919. A chi si rivolge Noether in ciascun documento? Quali prove offre della sua preparazione e quale nuovo ruolo rivendica nel secondo?",
+  "revisione": "2026-12-19",
+  "fonti": [
+    {
+      "id": "istanza",
+      "tipo": "Documentaria",
+      "riferimento": "Emmy Noether, domanda al prorettorato del 2 ottobre 1900, Universitätsarchiv Erlangen, A 3/2 Nr. 113, senza paginazione. Facsimile, trascrizione tedesca e annotazioni amministrative pubblicati da Cordula Tollmien.",
+      "url": "https://emmy-noether.net/Curriculum-vitae/Antrag-auf-Zulassung-als-Gasthoererin-in-Erlangen-2-10-1900/",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "dottorato",
+      "tipo": "Documentaria",
+      "riferimento": "Emmy Noether, curriculum autografo per il dottorato, 1907, e redazione a stampa. Universitätsarchiv Erlangen, Promotionsakte Emmy Noether 1907/08, riproduzioni a cura di Cordula Tollmien.",
+      "url": "https://emmy-noether.net/Curriculum-vitae/Handschriftlicher-Lebenslauf-zur-Promotion-1907/",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "curriculum",
+      "tipo": "Documentaria",
+      "riferimento": "Emmy Noether, curriculum per l’abilitazione, copia di altra mano registrata il 4 giugno 1919. Universitätsarchiv Göttingen, Kur. 12099, Personalakte Prof. Dr. Emmy Noether. Trascrizione critica tedesca di Cordula Tollmien.",
+      "url": "https://emmy-noether.net/Goettingen-1915-bis-1919/Habilitation/Emmy-Noethers-Lebenslauf-von-1919/",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "teoremi",
+      "tipo": "Documentaria",
+      "riferimento": "Emmy Noether, Invariante Variationsprobleme, Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-physikalische Klasse, 1918, pp. 235–257. Facsimile con pagine affiancate alla trascrizione.",
+      "url": "https://de.wikisource.org/wiki/Index:InvarianteVariationsprobleme.djvu",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "biografia",
+      "tipo": "Studio",
+      "riferimento": "Neue Deutsche Biographie, voce Noether, Amalie Emmy, edizione digitale Deutsche Biographie, GND 118588443. Studi, incarichi e lavori di algebra degli anni Venti.",
+      "url": "https://www.deutsche-biographie.de/gnd118588443.html",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "universita",
+      "tipo": "Studio",
+      "riferimento": "Georg-August-Universität Göttingen, Emmy Noether (1882 to 1935), profilo istituzionale. Per l’abilitazione e le condizioni di insegnamento.",
+      "url": "https://www.uni-goettingen.de/en/74993.html",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "mactutor",
+      "tipo": "Studio",
+      "riferimento": "J. J. O’Connor ed E. F. Robertson, Emmy Amalie Noether, MacTutor History of Mathematics Archive, University of St Andrews. Comprende il programma del 1916–17 e un passo della lettera a Hasse del 6 marzo 1934 tradotto in inglese.",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "weyl",
+      "tipo": "Documentaria",
+      "riferimento": "Hermann Weyl, commemorazione di Emmy Noether, 1935. Testo inglese riprodotto nell’archivio MacTutor, University of St Andrews.",
+      "url": "https://mathshistory.st-andrews.ac.uk/Extras/Weyl_Noether/",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "princeton",
+      "tipo": "Documentaria",
+      "riferimento": "Institute for Advanced Study, Shelby White and Leon Levy Archives Center, Director’s Office, Visitor and Assistant Records, box 9, fascicolo Noether. Corrispondenza sul suo ruolo di visitatrice.",
+      "url": "https://albert.ias.edu/entities/archivalmaterial/fa62b3ff-6cc5-43d4-a61d-377dbdf177c4",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "esilio",
+      "tipo": "Studio",
+      "riferimento": "Institute for Advanced Study, Emmy Noether’s Paradise, 2017. Ricostruzione dell’esilio dai documenti dell’istituto, con lettera di Oswald Veblen ad Abraham Flexner del 28 febbraio 1935.",
+      "url": "https://www.ias.edu/ideas/2017/emmy-noether%E2%80%99s-paradise",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "stampa",
+      "tipo": "Documentaria",
+      "riferimento": "Cordula Tollmien, Emmy Noether: Fotos, prima fotografia della raccolta. Provenienza Herbert Heisig, poi Ilse Sponsel. Confronto fra immagini e discussione della datazione.",
+      "url": "https://www.cordula-tollmien.de/noetherfotos.html",
+      "consultata": "2026-12-19"
+    },
+    {
+      "id": "riproduzione",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Noether.jpg, riproduzione della fotografia identificata dalla Mathematical Association of America, con indicazioni di pubblico dominio.",
+      "url": "https://commons.wikimedia.org/wiki/File:Noether.jpg",
+      "consultata": "2026-12-19"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Amalie Emmy Noether, matematica tedesca, studiò e insegnò tra Erlangen e Gottinga e negli ultimi due anni di vita lavorò negli Stati Uniti. Nei documenti universitari compare con il nome completo. Nei lavori scientifici e nelle lettere usò Emmy.",
+      "fonti": [
+        "istanza",
+        "curriculum",
+        "princeton"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Il 2 ottobre 1900 Emmy Noether presentò una domanda al prorettorato dell’università della sua città. Aveva diciotto anni. Spiegava di avere superato ad Ansbach gli esami per insegnare francese e inglese e di avere studiato privatamente il programma di matematica del ginnasio. Voleva entrare nelle aule di matematica, fisica e filologia moderna. La lettera fece il giro degli uffici e l’8 ottobre ottenne il consenso del ministero bavarese. Il particolare decisivo è nella parola che scelse per designare se stessa: uditrice. Poteva ascoltare le lezioni con il permesso dei docenti. Per presentarsi agli esami come gli studenti iscritti le occorreva ancora un titolo che la scuola femminile frequentata a Erlangen non rilasciava. Era nata lì il 23 marzo 1882 da Ida Kaufmann e Max Noether, professore di matematica. Conosceva l’università attraverso il mestiere del padre molto prima che l’università la riconoscesse come studentessa.\n\nPreparò da privatista l’esame di maturità e lo superò a Norimberga nel 1903. Passò l’inverno a Gottinga, dove poté seguire, fra gli altri, David Hilbert e Felix Klein. Nell’autunno 1904 tornò a Erlangen e questa volta si immatricolò. Paul Gordan la guidò nella tesi sugli invarianti, espressioni che conservano determinate proprietà mentre cambia il modo di rappresentare un oggetto matematico. Il 13 dicembre 1907 affrontò la prova orale e ottenne il dottorato con il massimo riconoscimento. Nel seminario di Erlangen avrebbe poi collaborato alle esercitazioni e alle discussioni scientifiche per diversi anni senza un incarico stabile. Con Ernst Fischer trovò un nuovo interlocutore. Nel curriculum successivo gli attribuì una svolta precisa: l’aveva indotta a cercare dietro ai procedimenti di calcolo le relazioni che permettevano di capire insieme problemi diversi.\n\nNella primavera del 1915 Hilbert e Klein la chiamarono a Gottinga. Nel loro gruppo la teoria della relatività di Einstein aveva aperto un problema sulle leggi di conservazione e occorreva una persona esperta di invarianti. Il contributo di Noether diede origine a due teoremi, pubblicati nel 1918. Per avvicinarsi al primo si può prendere il caso del tempo. Quando, in un sistema descritto dalle leggi considerate, spostare l’origine del tempo lascia invariata la descrizione dell’azione fisica, a questa simmetria corrisponde la conservazione dell’energia. Si capisce così la portata della domanda che aveva affrontato. La proprietà che rimane uguale cambiando il punto di vista può rivelare quale quantità si conserva durante un processo. In testa alla pubblicazione si leggono sia il suo nome di autrice sia quello di Klein, che presentò il lavoro alla società scientifica di Gottinga il 26 luglio.\n\nIntanto nella stessa università si discuteva se una donna potesse conseguire l’abilitazione che autorizzava a insegnare a proprio nome. Per il semestre invernale 1916–17 l’orario del seminario di fisica matematica annunciava Hilbert, con l’assistenza della dottoressa Noether, il lunedì dalle quattro alle sei. Dal curriculum di lei sappiamo che in quegli anni teneva regolarmente relazioni al seminario. Fra la dicitura del programma e il racconto del lavoro svolto si vede la distanza fra un titolo riconosciuto e la pratica di una lezione. Noether conseguì l’abilitazione nel 1919, dopo la caduta dell’Impero tedesco. Nel 1922 ricevette il titolo di professoressa straordinaria, ancora senza stipendio. Soltanto l’anno seguente le fu affidato un insegnamento di algebra con una piccola retribuzione fissa.\n\nProprio allora le idee che discuteva a lezione cominciavano a cambiare il modo di insegnare l’algebra. Nel 1921 pubblicò un lavoro sugli ideali negli anelli. Un anello, in questo linguaggio, è un insieme di oggetti fra i quali si possono eseguire somme, sottrazioni e prodotti secondo certe regole: gli interi e i polinomi ne danno due esempi familiari. Noether cercava quali proprietà bastassero a far valere uno stesso ragionamento in ambienti così diversi. A Gottinga i colloqui con gli allievi proseguivano oltre le lezioni e nello scambio di lettere. Nel 1924 vi arrivò dall’Olanda Bartel van der Waerden. Il suo futuro manuale di algebra moderna avrebbe portato anche quelle conversazioni davanti a studenti di altri paesi. Al congresso internazionale di Zurigo del 1932 fu Noether stessa a presentare i risultati delle sue ricerche. Quell’anno condivise con Emil Artin il premio Ackermann-Teubner.\n\nNell’aprile del 1933 il regime nazista la sospese dall’insegnamento per la sua origine ebraica. Hermann Weyl, suo collega, ricordò in seguito che continuò a riunire gli allievi in casa quando le aule le furono precluse. Per tornare a lavorare in un ateneo dovette attraversare l’Atlantico. Il Bryn Mawr College, in Pennsylvania, le offrì una posizione temporanea grazie agli aiuti destinati agli studiosi espulsi dalla Germania. Nell’ottobre 1933 partì e venne accolta dalla matematica Anna Johnson Pell Wheeler. Al primo seminario americano lavorò con tre studentesse e una docente sul primo volume del manuale di van der Waerden. Un testo nato anche dal suo insegnamento a Gottinga le serviva ora per discutere con un nuovo gruppo, in un’altra lingua e in un altro sistema universitario.\n\nDal febbraio 1934 raggiungeva ogni settimana l’Institute for Advanced Study di Princeton per tenere lezioni. In una lettera del 6 marzo a Helmut Hasse osservò che una parte del suo pubblico era abituata a calcolare esempi espliciti e che qualcuno aveva già smesso di seguire il corso. È una rara occasione per vedere l’incontro fra due modi di fare matematica attraverso il giudizio della docente stessa. Nell’estate di quell’anno rivide il fratello Fritz in Germania e tornò negli Stati Uniti per un secondo anno. Mentre i colleghi americani cercavano fondi per darle una prospettiva più lunga, le sue lezioni all’Institute proseguivano su invito informale. Nell’aprile 1935 fu operata per un tumore. Dopo alcuni giorni di apparente miglioramento le condizioni peggiorarono improvvisamente e morì a Bryn Mawr il 14 aprile. Aveva cinquantatré anni.",
+      "fonti": [
+        "istanza",
+        "curriculum",
+        "biografia",
+        "dottorato",
+        "teoremi",
+        "esilio",
+        "universita",
+        "mactutor",
+        "weyl",
+        "princeton"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "istanza",
+          "curriculum",
+          "biografia"
+        ],
+        [
+          "dottorato",
+          "biografia",
+          "curriculum"
+        ],
+        [
+          "teoremi",
+          "esilio",
+          "universita"
+        ],
+        [
+          "curriculum",
+          "mactutor",
+          "universita"
+        ],
+        [
+          "biografia",
+          "mactutor"
+        ],
+        [
+          "weyl",
+          "esilio",
+          "mactutor"
+        ],
+        [
+          "mactutor",
+          "princeton",
+          "esilio"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nel sistema universitario tedesco dell’epoca, tre passaggi avevano conseguenze diverse: l’immatricolazione consentiva di seguire un corso di studi con diritto agli esami, il dottorato certificava una ricerca originale e l’abilitazione permetteva di tenere lezioni a proprio nome. Anche dopo l’ultimo passaggio, ottenere un salario o una cattedra restava una decisione distinta. Gli atti di Noether permettono di seguire queste differenze dal banco dell’uditrice fino al registro dei docenti.",
+      "fonti": [
+        "istanza",
+        "universita",
+        "curriculum"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La domanda del 1900 reca, oltre al testo sottoscritto da Noether, le tracce del percorso amministrativo. La scheda del 1919 si conserva in una copia redatta da un’altra mano, con data di ricezione. L’articolo del 1918 è invece un testo scientifico firmato, pubblicato negli atti della società di Gottinga. I tre documenti rispondono a domande differenti: che cosa chiedeva di poter fare, quale lavoro rivendicava come già svolto e che cosa metteva a disposizione della comunità scientifica.",
+      "fonti": [
+        "istanza",
+        "curriculum",
+        "teoremi"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Als Hörerin», «come uditrice» (traduzione dal tedesco della redazione): sono le parole della sua domanda del 1900. Noether scrive formalmente di sé in terza persona, elenca le qualifiche e nomina gli insegnanti privati che possono documentare la sua preparazione. Nel curriculum del 1919 parla in prima persona e riconosce il debito verso Fischer. Le parole sono le sue, ma il testo giunto nell’archivio di Gottinga è una copia, come osserva la curatrice Cordula Tollmien. Il ricordo delle lezioni in casa nel 1933 è invece una testimonianza di Weyl, pronunciata dopo la morte della collega.",
+      "fonti": [
+        "istanza",
+        "curriculum",
+        "weyl"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Un programma universitario dice a chi apparteneva formalmente un corso. Per ricostruire chi discuteva i problemi con gli studenti occorrono anche il curriculum e i ricordi dei partecipanti. Una cautela simile vale per Princeton: il fascicolo americano documenta gli inviti dell’Institute for Advanced Study, mentre il suo incarico di insegnamento era al Bryn Mawr College. Attribuirle una cattedra all’Università di Princeton trasformerebbe una città in un datore di lavoro.",
+      "fonti": [
+        "universita",
+        "curriculum",
+        "princeton"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nella fotografia conservata da amici della famiglia la giovane Noether posa con una mano appoggiata a una sedia. Per la datazione Cordula Tollmien confronta l’abbigliamento e altre immagini. Propone gli anni intorno al 1900 e segnala che in passato lo scatto era stato collocato dopo il dottorato. La fotografia resta una testimonianza del suo aspetto, mentre il documento che attesta il suo ingresso nelle aule è la domanda del 2 ottobre.",
+      "fonti": [
+        "stampa",
+        "riproduzione",
+        "istanza"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "La fama seguita alla morte ha avuto due vie. I fisici hanno continuato a usare i teoremi che collegano le simmetrie alle leggi fisiche. Attraverso i corsi e i manuali, l’algebra che Noether aveva discusso con i suoi allievi è entrata nella formazione ordinaria dei matematici. La commemorazione di Weyl appartiene a un terzo genere, il ricordo personale: documenta quanto contasse, agli occhi di un collega, il sapere trasmesso nel dialogo quotidiano.",
+      "fonti": [
+        "mactutor",
+        "esilio",
+        "weyl"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Emmy Noether accanto a una sedia",
+    "provenienza": "Germania, probabilmente intorno al 1900. Fotografo ignoto. Esemplare già di Herbert Heisig, amico di Fritz Noether, passato a Ilse Sponsel. La fonte non riporta un inventario della stampa. Riproduzione della Mathematical Association of America, identificativo digitale 5506847067.",
+    "lettura": "L’identificazione deriva dalla provenienza familiare documentata da Cordula Tollmien. La data è proposta per confronto con altre fotografie e con l’abbigliamento.",
+    "alt": "Emmy Noether in piedi, con camicetta chiara, fiocco al collo e cintura scura. Una mano poggia sulla spalliera di una sedia.",
+    "file": "volto-emmy-noether.webp",
+    "miniatura": "miniatura-emmy-noether.webp",
+    "fonte": "stampa",
+    "originale": "https://commons.wikimedia.org/wiki/File:Noether.jpg",
+    "credito": "Fotografo anonimo. Provenienza Herbert Heisig e Ilse Sponsel. Riproduzione digitale Mathematical Association of America, via Wikimedia Commons.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Noether.jpg",
+    "licenza": "Fotografia anonima storica e riproduzione digitale indicate come pubblico dominio da Wikimedia Commons.",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Conversione in WebP e ridimensionamento. L’apertura conserva l’intera immagine distribuita, la miniatura ritaglia il volto e le spalle.",
+    "verificata": "2026-12-19"
+  }
+}
