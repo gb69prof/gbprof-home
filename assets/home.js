@@ -58,15 +58,18 @@
       location.replace(aliases.get(key));
       return;
     }
-    const active = pages.find(page => page.id === key);
+    // A skip link targets the main element inside its directory.
+    const target = document.getElementById(key);
+    const active = pages.find(page => page.contains(target));
     home.hidden = Boolean(active);
     for (const page of pages) page.style.display = page === active ? 'block' : 'none';
     if (active) {
       window.scrollTo(0, 0);
-      const title = active.querySelector('h1');
-      if (title) {
-        title.tabIndex = -1;
-        title.focus({preventScroll:true});
+      const destination = target === active ? active.querySelector('h1') : target;
+      if (destination) {
+        destination.tabIndex = -1;
+        destination.focus({preventScroll:true});
+        if (target !== active) destination.scrollIntoView({block:'start'});
       }
     } else if (key === 'sapere-dialogo') {
       window.scrollTo(0, 0);

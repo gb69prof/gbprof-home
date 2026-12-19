@@ -5,7 +5,12 @@ s=(r/'home-source.html').read_text()
 css=(r/'assets/style.css').read_text()
 js=(r/'assets/home.js').read_text()
 s=re.sub(r'<link rel="preload"[^>]+>','',s)
-s=s.replace('<link rel="stylesheet" href="assets/style.css">','<style>'+css+'''\n.directory-view{display:none}.directory-view:target{display:block}body:has(>.directory-view:target)>#home-view{display:none}\n</style>''')
+s=s.replace('<link rel="stylesheet" href="assets/style.css">','<style>'+css+'''
+.directory-view{display:none}
+.directory-view:target{display:block}
+.directory-view:has(:target){display:block}
+body:has(>.directory-view:target,>.directory-view :target)>#home-view{display:none}
+</style>''')
 s=s.replace('<script src="assets/home.js" defer></script>','')
 s=s.replace('<body>','<body><div id="home-view">')
 s=s.replace('href="lezioni.html"','href="#lezioni"').replace('href="strumenti.html"','href="#strumenti"').replace('href="/Spazi/"','href="#spazi"')

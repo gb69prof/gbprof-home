@@ -147,7 +147,10 @@ img.scene-art{object-fit:contain;object-position:center}
 .lessons-redesign .lesson-other .lesson-year-cover{flex:none}
 .lessons-redesign .lesson-other .lesson-year-copy{flex:1}
 
-.directory-view{display:none}.directory-view:target{display:block}body:has(>.directory-view:target)>#home-view{display:none}
+.directory-view{display:none}
+.directory-view:target{display:block}
+.directory-view:has(:target){display:block}
+body:has(>.directory-view:target,>.directory-view :target)>#home-view{display:none}
 </style>
 <style>/* Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
 Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
@@ -765,15 +768,18 @@ html{scroll-padding-top:0;scroll-behavior:auto}
       location.replace(aliases.get(key));
       return;
     }
-    const active = pages.find(page => page.id === key);
+    // A skip link targets the main element inside its directory.
+    const target = document.getElementById(key);
+    const active = pages.find(page => page.contains(target));
     home.hidden = Boolean(active);
     for (const page of pages) page.style.display = page === active ? 'block' : 'none';
     if (active) {
       window.scrollTo(0, 0);
-      const title = active.querySelector('h1');
-      if (title) {
-        title.tabIndex = -1;
-        title.focus({preventScroll:true});
+      const destination = target === active ? active.querySelector('h1') : target;
+      if (destination) {
+        destination.tabIndex = -1;
+        destination.focus({preventScroll:true});
+        if (target !== active) destination.scrollIntoView({block:'start'});
       }
     } else if (key === 'sapere-dialogo') {
       window.scrollTo(0, 0);
