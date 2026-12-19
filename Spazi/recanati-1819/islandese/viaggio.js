@@ -112,7 +112,7 @@ function exit(){
 }
 let bridgeTimer=null,delayLeft=0
 function fourthUrl(auto=false){
- const url=new URL('../ginestra/?v=16',location.href)
+ const url=new URL('../ginestra/?v=17',location.href)
  if(auto)url.searchParams.set('auto','1')
  if(muted)url.searchParams.set('muted','1')
  if(lite)url.searchParams.set('visita','1')
