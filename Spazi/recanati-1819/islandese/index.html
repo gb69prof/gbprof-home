@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171715">
+<title>La Natura e un Islandese · Il viaggio di Leopardi | gbprof</title>
+<meta name="description" content="Sulle orme dell’Islandese. Un viaggio tra le Operette morali di Giacomo Leopardi, dall’Islanda all’incontro con la Natura.">
+<link rel="preload" as="image" href="scene/natura.webp" fetchpriority="high">
+<link rel="stylesheet" href="stile.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="play" viewBox="0 0 24 24"><path d="m6 4 13 8-13 8z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="forward" viewBox="0 0 24 24"><path d="m5 5 11 7-11 7zm14 0v14"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zm12-1q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zm13 0 6 6m-6 0 6-6"/></symbol>
+<symbol id="cc" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="3"/><path d="M5 11h3m3 0h7M5 15h7m3 0h3"/></symbol>
+<symbol id="wide" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 6h1m0 6H3m0 6h1M8 6h12M8 12h12M8 18h12"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="walk" viewBox="0 0 24 24"><circle cx="14" cy="4" r="1.8"/><path d="m5 12 2-3 5-2 2 4 5 2m-7-6-2 7 5 3 2 5m-7-8-1 4-4 4"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 4v14c4 0 7 0 10 2 3-2 6-2 10-2V4c-3 0-7 0-10 2v14"/></symbol>
+</defs></svg>
+<div id="sky" aria-hidden="true"><img class="visible" alt="" src="scene/natura.webp"><img alt=""></div>
+<canvas id="world" hidden aria-hidden="true"></canvas>
+<canvas id="air" aria-hidden="true"></canvas>
+<div id="shade"></div>
+<section id="cover" class="screen">
+ <header><a href="../?v=15"><svg class="back"><use href="#arrow"/></svg>Recanati</a><button class="chip" id="browse"><svg><use href="#list"/></svg>Le tappe</button></header>
+ <main>
+ <div class="eyebrow marked">Giacomo Leopardi <b>·</b> Operette morali</div>
+ <h1>La Natura<br><i>e un Islandese</i></h1>
+ <p>Segui Giacomo sulle orme dell’uomo che attraversò il mondo per sfuggire al dolore.</p>
+ <div class="actions">
+ <button class="gold" id="start"><svg><use href="#play"/></svg>Avvia il tour</button>
+ <button class="chip" id="free"><svg><use href="#walk"/></svg>Cammina con Giacomo</button>
+ </div>
+ <div class="meta">Parte III <b>·</b> 15 tappe <b>·</b> 8 minuti</div>
+ </main>
+ <footer><button id="credits"><svg><use href="#book"/></svg>Testo e voci</button><button id="quality" aria-pressed="true"><span class="lume"></span><span id="qname">Scena 3D</span></button></footer>
+</section>
+<section id="game" class="screen" hidden>
+ <header>
+ <div id="tag"><div class="eyebrow" id="where"></div><h2 id="title"></h2></div>
+ <nav>
+ <button class="chip" id="mode" title="Cambia modalità"></button>
+ <button class="chip" id="chapters" aria-label="Tappe"><svg><use href="#list"/></svg><span>Tappe</span></button>
+ <button class="chip circle" id="leave" aria-label="Torna alla copertina" title="Torna alla copertina"><svg><use href="#close"/></svg></button>
+ </nav>
+ </header>
+ <div id="joystick" hidden><i></i></div>
+ <div id="way" hidden><span id="wayText"></span><button class="gold" id="arrive" hidden>Prosegui <svg><use href="#arrow"/></svg></button></div>
+ <div id="bottom">
+  <div id="words"><div id="speaker" class="eyebrow"></div><div id="phrase"></div></div>
+  <div class="toolbar">
+   <input type="range" id="seek" min="0" step="0.05" value="0" aria-label="Posizione nella tappa">
+   <div class="tools">
+   <button id="prev" title="Tappa precedente (←)" aria-label="Tappa precedente"><svg class="back"><use href="#forward"/></svg></button>
+   <button class="gold circle" id="toggle" aria-label="Pausa" title="Pausa (spazio)"><svg><use href="#pause"/></svg></button>
+   <button id="next" title="Tappa successiva (→)" aria-label="Tappa successiva"><svg><use href="#forward"/></svg></button>
+   <span id="clock"></span>
+   <span id="remaining"></span>
+   <button id="volume" title="Audio (V)" aria-label="Audio"><svg><use href="#sound"/></svg></button>
+   <button id="text" title="Sottotitoli (T)" aria-label="Sottotitoli" aria-pressed="true"><svg><use href="#cc"/></svg></button>
+   <button id="full" title="Schermo intero (F)" aria-label="Schermo intero"><svg><use href="#wide"/></svg></button>
+   </div>
+  </div>
+ </div>
+ <button class="gold" id="continue" hidden><svg><use href="#play"/></svg>Riprendi il tour</button>
+</section>
+<div id="message" role="status" hidden></div>
+<section id="end" class="screen" hidden>
+ <div class="eyebrow">Giacomo Leopardi · Operette morali</div>
+ <h2>La domanda rimane</h2>
+ <p>La Natura spiega come il mondo si conserva.<br>Ha risposto alla domanda dell’Islandese?</p>
+ <div class="actions"><button id="again" class="gold">Riascolta il confronto</button><button id="home" class="chip">Torna al menu</button></div>
+ <a href="../?v=15"><svg class="back"><use href="#arrow"/></svg>Torna a Recanati</a>
+</section>
+<dialog id="panel">
+<header><h2>Il viaggio</h2><button class="circle chip" aria-label="Chiudi" id="closePanel"><svg><use href="#close"/></svg></button></header>
+<div id="booklet">
+<div id="stops"></div>
+<div id="notes"><h3>Testo e voci</h3>
+<p>Da Giacomo Leopardi, <a target="_blank" rel="noopener" href="https://it.wikisource.org/wiki/Operette_morali/Dialogo_della_Natura_e_di_un_Islandese">Dialogo della Natura e di un Islandese</a>, nelle <i>Operette morali</i>. Il viaggio e il confronto sono una parafrasi in prosa, con una cornice narrativa originale.</p>
+<p>Nell’operetta l’Islandese racconta a ritroso la sua fuga. Qui Giacomo ne ripercorre le esperienze in un itinerario immaginario. Le regioni corrispondono al racconto, l’ordine delle soste è una scelta di regia.</p>
+<p>I leoni e la bufera sono due versioni alternative della stessa fine. La riflessione di Giacomo sulla «pazzia» umana è una proposta di lettura, aggiunta dopo il finale del museo.</p>
+<p>Le voci sono sintetiche e recitano un adattamento. Giacomo usa la voce italiana Nicola di <a target="_blank" rel="noopener" href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro</a> (Apache 2.0). Per l’Islandese si è usata la voce <a target="_blank" rel="noopener" href="https://huggingface.co/Einrich99/PiperTTS-UGO-Italian">Ugo, di Einrich99</a> e per la Natura <a target="_blank" rel="noopener" href="https://huggingface.co/rhasspy/piper-voices/tree/main/it/it_IT/serena/high">Serena</a> di Piper, basata su <a target="_blank" rel="noopener" href="https://huggingface.co/datasets/committa/serena-synthetic-it-27h">serena-synthetic-it-27h</a> di Marco Baccarani (<a target="_blank" rel="noopener" href="https://committa.it">Committa</a>). Il modello Ugo e i dati di Serena sono distribuiti con licenza <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Ritmo, timbro e riverbero sono stati adattati alle scene.</p>
+
+<p>Suoni ambientali rielaborati e mixati con passi, fuoco e urti sintetizzati. Registrazioni di Freesound con licenza <a target="_blank" rel="noopener" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> di <a target="_blank" rel="noopener" href="https://freesound.org/people/Nox_Sound/sounds/690205/">Nox_Sound</a> (onde a Vík), <a target="_blank" rel="noopener" href="https://freesound.org/people/kyles/sounds/454213/">kyles</a> (vento), <a target="_blank" rel="noopener" href="https://freesound.org/people/BlondPanda/sounds/778374/">BlondPanda</a> (temporale), <a target="_blank" rel="noopener" href="https://freesound.org/people/AugustSandberg/sounds/202876/">AugustSandberg</a> (savana), <a target="_blank" rel="noopener" href="https://freesound.org/people/gladkiy/sounds/333224/">gladkiy</a> (foresta), <a target="_blank" rel="noopener" href="https://freesound.org/people/GJ55GB/sounds/488348/">GJ55GB</a> e <a target="_blank" rel="noopener" href="https://freesound.org/people/stratcat322/sounds/270383/">stratcat322</a> da <a target="_blank" rel="noopener" href="https://freesound.org/people/roman_cgr/sounds/223978/">roman_cgr</a> (leoni).</p>
+
+<p>Paesaggi, ritratti e immagini di scena creati per questa visita con l’IA. Terreno e personaggi in 3D con <a target="_blank" rel="noopener" href="https://threejs.org/">Three.js</a>. Modello dei leoni adattato da <a target="_blank" rel="noopener" href="https://grab3d.com/models/animals/lion/">Grab3D</a> (CC0). Carattere <a href="OFL.txt">Cormorant Garamond</a>.</p>
+<p>Per camminare usa W, A, S, D, le frecce o il comando circolare. Nel tour usa lo spazio per la pausa e le frecce per cambiare tappa.</p></div>
+</div>
+</dialog>
+<audio id="voice" src="voci/01.mp3" preload="auto" playsinline></audio>
+<script src="testo.js"></script><script src="suoni.js"></script>
+<script src="personaggi.js"></script><script src="leoni.js"></script><script src="viaggio.js"></script>
+</body></html>
