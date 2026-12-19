@@ -3,6 +3,7 @@
   if (!book) return;
 
   const home = document.getElementById('home-view') || book;
+  const bookTitle = document.title;
   const pages = [...document.querySelectorAll('body > .directory-view')];
   const dialog = book.querySelector('#searchBox');
   const entry = dialog.querySelector('#filter');
@@ -62,6 +63,7 @@
     const target = document.getElementById(key);
     const active = pages.find(page => page.contains(target));
     home.hidden = Boolean(active);
+    document.title = active ? active.getAttribute('aria-label') + ' — gbprof' : bookTitle;
     for (const page of pages) page.style.display = page === active ? 'block' : 'none';
     if (active) {
       window.scrollTo(0, 0);

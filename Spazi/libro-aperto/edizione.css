@@ -1,0 +1,359 @@
+/* Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
+Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org/
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE. */
+@font-face{font-family:Frontespizio;src:url(data:font/woff2;base64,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) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Corsivo;src:url(data:font/woff2;base64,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) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+/* Capitoli */
+body{margin:0;background:#19352e}
+.folio,.folio *,.folio :before,.folio :after{box-sizing:border-box}
+.folio{color-scheme:light;--ink:#2e241c;--rubric:#812522;--edge:#ab8550;--paper:#fcf5e2;--body:Georgia,"Times New Roman",serif;--title:Frontespizio,"Bodoni MT",Georgia,serif;--italic:Corsivo,"Garamond",Georgia,serif;--grain:url("data:image/svg+xml,%3Csvg width='170' height='170' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n' x='0%25' y='0%25' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' stitchTiles='stitch' baseFrequency='.69' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='170' height='170' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E");
+font:1rem/1.42 var(--body);color:var(--ink);-webkit-font-smoothing:antialiased;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:var(--grain),radial-gradient(ellipse at 48% 37%,#385346,#1d3830 67%,#10241f 100%);--wide:min(94vw,1330px,max(1100px,158svh));padding-bottom:4px}
+.folio :where(h1,h2,h3,h4,p,figure,ul,ol,li){margin:0;padding:0;font:inherit}
+.folio :where(a,input,button,summary){color:inherit;font:inherit}
+.folio :where(a){text-decoration:none;text-underline-offset:.2em;text-decoration-thickness:1px}
+.folio :where(a:hover,summary:hover){color:var(--rubric);text-decoration:underline}
+.folio :focus-visible{outline:3px solid #8b3925;outline-offset:3px}
+.folio :where(img,svg){display:block;max-width:100%;height:auto}
+.folio :where(h1,h2,h3,h4,p){overflow-wrap:anywhere}
+.folio [hidden]{display:none!important}
+.folio [tabindex="-1"]:focus{outline:none}
+.folio [id]{scroll-margin-top:1rem}
+.folio .skip{position:fixed;top:-160px;left:12px;background:var(--paper);color:var(--ink);padding:12px 20px;z-index:10}
+.folio .skip:focus{top:12px}
+.folio .bar,.folio .f-end{display:flex;align-items:center;width:var(--wide);color:#f8edd6;gap:1.7rem;justify-content:center;flex-wrap:wrap}
+.folio .bar{min-height:3.8rem;justify-content:space-between;flex-wrap:nowrap;padding:0 .45em}
+.folio .bar a,.folio .f-end a,.folio .switch{display:inline-flex;min-height:44px;align-items:center;color:inherit}
+.folio .bar a:hover,.folio .f-end a:hover,.folio .switch:hover{color:#fff5da}
+.folio .bar :focus-visible,.folio .f-end :focus-visible,.folio .switch:focus-visible{outline-color:#fff0b2}
+.folio .brandline{font:400 1.76rem/1 var(--title);letter-spacing:-.06em}
+.folio .brandline:after{content:".";color:#ecc285}
+.folio .f-end{font-size:.94rem;color:#ede2cc;gap:0 2rem;padding:3px 0}
+.folio .edgenav{display:flex;gap:1.7rem;align-items:center}
+.folio .edgenav{justify-content:end}
+.folio .bar{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:1em}
+.folio .bar>a:first-child{justify-self:start}
+.folio .cover{position:relative;width:min(93vw,1330px,max(1040px,154svh));border:2px solid #380d0a;background:linear-gradient(90deg,#67241b,#812d23 47%,#411511 50%,#74251b 53%,#69231b);border-radius:10px 11px 12px 10px;padding:9px 16px 21px;box-shadow:inset 0 0 0 2px #9b4935,inset 0 0 0 4px #521813,inset 0 0 0 5px #ab7144,0 4px 3px #080b0a83,0 12px 18px #05090865,0 28px 65px #04140f52}
+.folio .cover:before{content:"";position:absolute;inset:14px 8px 10px;border-radius:5px;background:repeating-linear-gradient(0deg,#c5b188 0 1px,#f5e6c3 1px 2px,#ac9769 2px 3px,#e2cd9d 3px 5px);box-shadow:0 2px 4px #270a09,-1px 0 #a7854f,1px 0 #a7854f}
+.folio .cover:after{pointer-events:none;content:"";position:absolute;bottom:0;left:calc(50% - 35px);width:70px;height:21px;background:linear-gradient(90deg,transparent,#5b331c57 25%,#27170cd6 49%,#2c1f1280 55%,transparent);z-index:2}
+.folio .volume{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr auto;font-size:clamp(.838rem,min(1.245vw,2.16svh),1.125rem);min-height:clamp(39rem,min(57vw,calc(100svh - 7.4rem)),50rem);isolation:isolate}
+.folio .leaf{position:absolute;top:0;bottom:0;width:50%;z-index:-1;background-color:var(--paper);background-image:var(--grain),radial-gradient(ellipse at center,#fffdf4 5%,#fff9eb 60%,#f3e7ce 99%);box-shadow:0 1px 2px #7e623791}
+.folio .leaf.left{left:0;border-radius:3px 28px 24px 4px / 3px 9px 7px 4px;box-shadow:-1px 1px 2px #6f502987,-3px 2px #e0cda3,-4px 3px #b29b70,-6px 5px #efe0c3,-7px 6px #bb9f6e}
+.folio .leaf.right{right:0;border-radius:28px 3px 4px 24px / 9px 3px 4px 7px;box-shadow:1px 1px 2px #6f502994,3px 2px #e0cda3,4px 3px #b29b70,6px 5px #efe0c3,7px 6px #bda37a}
+.folio .leaf:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,#a07d4124 0,transparent 2%,transparent 73%,#fffefa54 82%,#e2d5b527 90%,#94744a24 95%,#6b4c2d62 99%,#442c18b0 100%)}
+.folio .right:after{transform:scaleX(-1)}
+.folio .frame{position:absolute;top:1.45em;left:1.45em;bottom:1.45em;width:calc(50% - 3.5em);border:1px solid #a78752c7;box-shadow:0 0 0 4px #fbf3e2,0 0 0 5px #b4996787;pointer-events:none;color:#906a32}
+.folio .frame svg{position:absolute;width:2.35em;height:2.35em}
+.folio .frame svg:nth-child(1){top:-5px;left:-5px}
+.folio .frame svg:nth-child(2){top:-5px;right:-5px;transform:rotate(90deg)}
+.folio .frame svg:nth-child(3){bottom:-5px;right:-5px;transform:rotate(180deg)}
+.folio .frame svg:nth-child(4){bottom:-5px;left:-5px;transform:rotate(270deg)}
+.folio .ribbon{position:absolute;z-index:2;top:-9px;right:3.28em;width:2.45em;height:6.1em;filter:drop-shadow(1px 3px 2px #27120e48);pointer-events:none;color:#f6d992}
+.folio .ribbon:before{position:absolute;content:"";inset:0;clip-path:polygon(0 0,100% 0,100% 100%,50% 83%,0 100%);background:linear-gradient(#410e10,#ad4231 7%,transparent 19%),linear-gradient(90deg,#591418,#912424 7%,#b7533c 10%,#84201e 13%,#751919 38%,#9b2a26 79%,#8e2320 87%,#be5947 90%,#681217 94%,#551015)}
+.folio .ribbon svg{width:59%;position:relative;margin:56% auto 0}
+.folio .cover{width:var(--wide);display:block}
+.folio .volume{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;min-height:clamp(39rem,min(58vw,calc(100svh - 10.4rem)),50rem);font-size:clamp(.855rem,min(1.24vw,2.09svh),1.118rem)}
+.folio .ribbon{right:2.6em;height:5.6em}
+.folio .front,.folio .verso{position:relative;display:flex;align-items:center;justify-content:space-evenly;flex-direction:column;text-align:center;min-width:0;gap:.8em}
+.folio .front{padding:3.36em 3.75em 3.36em 3.2em}
+.folio .verso{align-items:stretch;justify-content:center;gap:1.25em;padding:2.45em 3.6em 2.05em 4.2em}
+.folio .running{font:max(.81em,.78rem)/1.4 var(--body);color:#723129;text-transform:uppercase;letter-spacing:.175em;text-wrap:balance}
+.folio .front h1{font:400 4.28em/1.12 var(--title);letter-spacing:-.058em;text-wrap:balance}
+.folio .front .ital{color:var(--rubric);font:italic 400 1.99em/1.08 var(--italic);text-wrap:balance;margin-top:.34em}
+.folio .front .engraving{width:min(23em,94%);height:auto;mix-blend-mode:multiply;aspect-ratio:1.5;object-fit:contain}
+.folio .lead{max-width:36ch;font-size:max(1.14em,1.05rem);line-height:1.48;text-wrap:pretty}
+.folio .floret{width:5.8em;min-width:76px;color:#862e25}
+.folio .sectionmark{display:flex;justify-content:center;align-items:center;gap:1em;width:100%;color:var(--rubric)}
+.folio .sectionmark:before,.folio .sectionmark:after{content:"";height:1px;background:#ae8452;width:3em}
+.folio .division{width:100%;text-align:center}
+.folio .division h2{display:flex;align-items:center;justify-content:center;gap:.65em;color:#812522;font:italic 400 1.81em/1.15 var(--italic)}
+.folio .division h2:before,.folio .division h2:after{content:"";height:1px;background:#aa844f;flex:1}
+.folio .tabs{display:flex;justify-content:center;align-items:stretch;margin-top:.38em;border-bottom:1px solid #ad8853;padding-bottom:.36em}
+.folio .tabs a,.folio .tabs [aria-current]{display:flex;align-items:center;justify-content:center;gap:.2em;position:relative;flex:1;min-width:0;min-height:44px;font-size:max(1.13em,1rem);color:#67241f;line-height:1.12}
+.folio .tabs a+a:before,.folio .tabs a+[aria-current]:before,.folio .tabs [aria-current]+a:before{content:"";height:46%;width:1px;background:#b59772;position:absolute;left:0;top:27%}
+.folio .tabs a:hover,.folio .tabs [aria-current]{background:#76271f;color:#fff9eb;text-decoration:none}
+.folio .tabs .label{font-size:.95em}
+.folio .jump{color:#76251d;font-size:max(1.12em,1rem);text-decoration:underline;text-decoration-color:#a27651;display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+.folio .jump:hover{color:#391417;text-decoration-color:currentColor}
+.folio .chapterhead{display:grid;justify-items:center;gap:.55em}
+.folio .chapterhead h2{font:400 2.67em/1.12 var(--title);letter-spacing:-.04em;text-wrap:balance}
+.folio .index-list{display:flex;flex-direction:column;justify-content:space-evenly;align-items:stretch;text-align:left;gap:.24em}
+.folio .entry{display:flex;position:relative;flex-direction:column;justify-content:center;min-height:44px;padding:.34em 0;gap:.2em}
+.folio .entry-line{display:flex;align-items:baseline;gap:.66em}
+.folio .entry-line b{font:400 1.68em/1.17 var(--title);letter-spacing:-.026em;overflow-wrap:anywhere}
+.folio .entry-line i{flex:1;min-width:12px;height:2px;align-self:flex-end;margin-bottom:.49em;background:radial-gradient(circle at center,#89724f 0 .86px,transparent 1px) 0 50%/6px 2px repeat-x}
+.folio .entry-line em{font:400 1.1em/1 var(--body);color:var(--rubric);text-align:right;min-width:1.2em;white-space:nowrap}
+.folio .desc{font-size:max(1.02em,1rem);line-height:1.34;color:#5b4b3b;text-wrap:pretty}
+.folio .entry:is(:hover,:focus-visible){text-decoration:none}
+.folio .entry:is(:hover,:focus-visible) b{color:var(--rubric);text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:1px}
+.folio .entry:is(:hover,:focus-visible) i{height:1px;background:var(--rubric)}
+.folio .compact{gap:.77em;padding-top:2.3em;padding-bottom:1.9em}
+.folio .compact .chapterhead{gap:.33em}
+.folio .compact h2{font-size:2.32em}
+.folio .compact .entry{gap:.15em;padding:.27em 0}
+.folio .compact .entry-line b{font-size:1.37em}
+.folio .compact .desc{font-size:max(.946em,.985rem);line-height:1.23}
+.folio .compact .index-list{gap:.17em}
+.folio .compact .floret{width:5.1em}
+.folio .verso:not(.brief) .index-list{flex:1}
+.folio .brief{gap:2.9em}
+.folio .brief .index-list{gap:2.9em}
+.folio .brief .entry{gap:.77em}
+.folio .brief .entry-line b{font-size:1.93em}
+.folio .brief .desc{font-size:max(1.1em,1rem);line-height:1.52}
+.folio .go{font-size:max(1.06em,1rem);color:var(--rubric);text-decoration:underline;text-decoration-color:#ba9366}
+.folio .verso .index-list:has([hidden]){justify-content:flex-start}
+.folio .hub-filter{width:92%;max-width:23rem}
+.folio .hub-filter label{display:block;color:#702720;font-size:max(1.09em,1rem);margin-bottom:.55em}
+.folio .hub-filter input{padding:.56em .83em;font-size:max(1.06em,1rem);color:var(--ink);background:#fffcf3b5;border:1px solid #96784f;width:100%;border-radius:0;min-height:44px}
+.folio .hub-filter input::placeholder{opacity:1;color:#726047}
+.folio .hub-empty{margin:2em 0;color:#692323;font-size:1.16em}
+.folio .front.lesson-front{gap:.78em;padding-block:3em}
+.folio .lesson-front .engraving{width:min(17em,79%)}
+.folio .lesson-front .ital{margin-top:.18em}
+.folio .lesson-front h1{font-size:3.9em}
+.folio .lesson-front .timeline .tabs{border:0;padding-bottom:0}
+.folio .timeline a{gap:.48em}
+.folio .timeline a:after{content:"↗";font-size:.8em}
+.folio .plate-list{width:var(--wide);color:#f8ecd4;text-align:center;margin-top:.48rem}
+.folio .switch{list-style:none;cursor:pointer;padding:0 1em;gap:.6em;font-size:1.05rem;text-decoration:underline;text-underline-offset:.24em;text-decoration-color:#bfa886}
+.folio .switch::-webkit-details-marker{display:none}
+.folio .switch:after{content:"＋";display:block}
+.folio .plate-list[open] .switch:after{content:"−"}
+.folio .supplement{padding:clamp(18px,3.2vw,50px);background:var(--paper) var(--grain);color:#31241a;text-align:left;margin:1rem auto;width:var(--wide);border:4px double #a88351;box-shadow:0 5px 22px #04140f72}
+.folio .supplement h2,.folio .supplement h3,.folio .supplement h4{font:400 clamp(1.35rem,2vw,1.75rem)/1.2 var(--title);letter-spacing:-.025em;margin:.37em 0}
+.folio .supplement p{margin:.5em 0;font-size:1.04rem}
+.folio .supplement a:not(.area-card,.lesson-timeline,.choice,.novel-cover-link){color:var(--rubric);text-decoration:underline;min-height:44px;display:inline-flex;align-items:center}
+.folio :is(.illustrated,.projects,.lessons-timelines,.hub-grid,.choices,.extra-grid){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2em}
+.folio :is(.lesson-timeline,.project,.area-card,.choice,.novel-door){min-width:0}
+.folio .supplement img{display:block;width:100%;object-fit:cover;aspect-ratio:16/9;height:auto}
+.folio .supplement .lesson-timeline img{object-fit:contain;max-height:11rem}
+.folio .supplement .tag,.folio .supplement .number,.folio .supplement .area-number{display:inline-block;color:#763729;letter-spacing:.035em;font-size:.92rem;margin:.7em 0 .21em}
+.folio .supplement :is(.area-end,.lesson-cta,.enter){display:flex;gap:.5em;color:var(--rubric);text-decoration:underline;margin:.6em 0;align-items:center;min-height:40px}
+.folio .supplement>h2{font-size:2rem;border-bottom:1px solid #ad8853;padding-bottom:.3em;margin:.92em 0}
+.folio .supplement>h2:first-child{margin-top:0}
+.folio .hub-portrait{max-width:440px;margin:0 auto 2em;text-align:center}
+.folio .hub-portrait img{aspect-ratio:auto}
+.folio .area-title h1{font-size:3.3em}
+.folio .area-menu{font-size:max(1.06em,1rem)}
+.folio .area-menu summary{cursor:pointer;color:var(--rubric);padding:.55em 0;min-height:44px;text-decoration:underline;text-underline-offset:.2em}
+.folio .area-menu ul{list-style:none;margin:.35em 0}
+.folio .area-menu li a{display:flex;justify-content:center;align-items:center;min-height:44px}
+.folio .area-body{justify-content:space-evenly;gap:.65em;text-align:left}
+.folio .area-body .chapterhead{text-align:center;margin-bottom:.75em}
+.folio .area-body .projects{display:flex;flex-direction:column;gap:.95em}
+.folio .area-body .project{display:block!important;border-bottom:1px solid #a889605e;padding-bottom:.58em!important}
+.folio .area-body .project:last-child{border-bottom:0}
+.folio .area-body .project>div:has(>img:not(.space-icon)){width:4.8em;min-height:0!important;aspect-ratio:1;float:right;margin:.35em 0 .25em .65em}
+.folio .area-body .project>div{padding:0!important}
+.folio .area-body .space-icon{float:right;width:2.72em;height:2.72em;color:#76432a;margin:.3em 0 .2em .6em}
+.folio .area-body h4{font:400 max(1.58em,1.3rem)/1.15 var(--title)!important;letter-spacing:-.02em;margin:.08em 0 .22em}
+.folio .area-body p,.folio .planned{font-size:max(.99em,1rem);line-height:1.38;color:#544535}
+.folio .interest-status,.folio .eyebrow{display:block;color:#864426;font-size:max(.87em,.88rem);margin-bottom:.48em;letter-spacing:.02em}
+.folio .area-body a{display:inline-flex;align-items:center;color:var(--rubric);text-decoration:underline;text-decoration-color:#a27651;font-size:max(1em,1rem);min-height:44px;margin-right:.42em}
+.folio .area-body a:hover{color:#3e1b17;text-decoration-color:currentColor}
+.folio .area-body .extra-nav{display:grid;border-top:1px solid #a88960;padding-top:.52em}
+.folio .supplement .novel-door,.folio .supplement .david-goya-door{display:grid;grid-template-columns: minmax(10rem,22%) 1fr;align-items:center;gap:1.8em;margin:1.45rem 0 0}
+.folio .supplement .novel-door img{object-fit:contain;aspect-ratio:auto;max-height:18rem}
+.folio .supplement .david-goya-door{grid-template-columns:1fr 1fr}
+.folio .david-goya-images{display:flex}
+.folio .david-goya-images img{width:50%;aspect-ratio:4/5}
+.folio .novel-contents{display:flex;flex-direction:column;align-items:flex-start}
+.folio .nina-private{display:flex;align-items:center;gap:.6em}
+.folio .front .planned{font-style:italic}
+.folio .u-preface .engraving{width:min(13em,68%)}
+.folio .u-preface h1{font-size:3.2em}
+.folio .u-preface .entry{gap:.1em;padding:.26em 0}
+.folio .u-preface .index-list{width:100%;gap:.4em}
+.folio .u-preface .entry-line b{font-size:1.4em}
+.folio .u-preface .desc{line-height:1.3}
+@media(min-width:801px) and (max-width:1080px){
+ .folio{--wide:96vw}
+ .folio .front{padding-inline:2.3em 2.72em}
+ .folio .verso{padding-inline:3em 2.12em}
+ .folio .ribbon{right:1.65em;width:2em}
+ .folio .front h1{font-size:3.4em}
+ .folio .area-title h1{font-size:2.85em}
+ .folio .chapterhead h2{font-size:2.12em}
+ .folio .entry-line b{font-size:1.51em}
+ .folio .brief .entry-line b{font-size:1.67em}
+ .folio .tabs .label{display:none}
+ .folio .sectionmark{gap:.63em}
+ .folio .compact .entry-line b{font-size:1.35em}
+}
+@media(min-width:801px) and (max-height:880px){
+ .folio .bar{min-height:3rem}
+ .folio .volume{font-size:clamp(.845rem,min(1.25vw,1.91svh),1rem);min-height:clamp(35rem,calc(100svh - 9rem),45rem)}
+ .folio .compact{padding-block:1.45em 1.05em;gap:.35em}
+ .folio .compact .entry{padding:.18em 0}
+ .folio .compact .index-list{gap:.07em}
+ .folio .front.lesson-front{padding-block:2.3em;gap:.42em}
+ .folio .lesson-front .engraving{width:min(16em,75%)}
+ .folio .compact .desc{font-size:.96rem}
+ .folio .verso:not(.compact){padding-block:1.82em}
+ .folio .ribbon{height:5em}
+}
+@media(max-width:800px){
+ .folio{--wide:min(95vw,610px);justify-content:flex-start}
+ .folio .bar{font-size:.99rem;padding:0 .25rem;min-height:3.24rem;gap:.5rem;display:flex}
+ .folio .bar .brandline{display:none}
+ .folio .edgenav{gap:1.14em}
+ .folio .edgenav .prev{display:none}
+ .folio .bar>a:first-child{margin-right:auto}
+ .folio .cover{padding:5px 9px 14px 7px;border-radius:6px}
+ .folio .cover:before{inset:7px 4px 6px}
+ .folio .cover:after,.folio .frame,.folio .leaf.left{display:none}
+ .folio .leaf.right{width:100%;border-radius:2px 3px 3px 2px;box-shadow:1px 1px 1px #6f502994,2px 2px #ebd8b0,3px 3px #b29b70,4px 4px #e9dabc}
+ .folio .right:after{background:linear-gradient(90deg,#a07d4124 0,transparent 2%,transparent 94%,#92744527 97%,#6b4c2d59 99%,#3d251aba)}
+ .folio .volume{display:block;min-height:0;font-size:1rem;--pad:clamp(18px,6.1vw,40px)}
+ .folio .ribbon{right:5%;width:clamp(22px,6.6vw,29px);height:clamp(52px,14.8vw,70px);top:-6px}
+ .folio .front,.folio .front.lesson-front{gap:.65em;padding:1.48em var(--pad) .5em}
+ .folio .running{font-size:.74rem;letter-spacing:.12em;padding-inline:1.7rem}
+ .folio .front h1,.folio .lesson-front h1{font-size:clamp(2.44rem,10.5vw,3.35rem)}
+ .folio .front .ital{font-size:1.45rem;margin-top:.19em}
+ .folio .front .engraving,.folio .lesson-front .engraving{width:min(52%,26svh,210px)}
+ .folio .front .lead{font-size:1.02rem;line-height:1.35;text-wrap:balance}
+ .folio .front>.sectionmark{display:none}
+ .folio .front .division h2{font-size:1.52rem}
+ .folio .tabs{margin-top:.15em;padding-bottom:.14em}
+ .folio .tabs a,.folio .tabs [aria-current]{font-size:1.15rem}
+ .folio .tabs .label{display:none}
+ .folio .verso,.folio .verso.compact,.folio .verso.brief{padding:.5em var(--pad) 1.45em;gap:.6em}
+ .folio .chapterhead{display:flex;justify-content:center;align-items:center;gap:.93em}
+ .folio .chapterhead h2,.folio .compact h2{font-size:clamp(1.66rem,6.3vw,2.1rem);color:#7e2925;line-height:1.17}
+ .folio .chapterhead .floret{display:none}
+ .folio .chapterhead:before,.folio .chapterhead:after{content:"";height:1px;background:#aa844f;flex:1}
+ .folio .index-list,.folio .compact .index-list{gap:3px}
+ .folio .verso .entry,.folio .u-preface .entry{padding:.5em 0;gap:.26rem}
+ .folio .entry-line{gap:.43em}
+ .folio .entry-line em{font-size:1rem}
+ .folio .entry-line b,.folio .u-preface .entry-line b,.folio .compact .entry-line b,.folio .brief .entry-line b{font-size:clamp(1.25rem,5.35vw,1.45rem)}
+ .folio .desc,.folio .brief .desc,.folio .compact .desc{font-size:1rem;line-height:1.3}
+ .folio .brief .index-list{gap:1.1rem}
+ .folio .brief .go{display:inline-flex;align-items:center;min-height:34px;font-size:1rem}
+ .folio .hub-filter{width:100%}
+ .folio .hub-filter label{margin-bottom:.3em;font-size:1rem}
+ .folio .f-end{gap:0 1.1rem;font-size:.91rem}
+ .folio .switch{font-size:1rem}
+ .folio .supplement :is(.novel-door,.david-goya-door){display:block}
+ .folio .supplement .novel-door img,.folio .david-goya-images{margin:0 auto 1rem}
+ .folio .area-body .projects{gap:.65em}
+ .folio .area-body .chapterhead{margin-bottom:.38em}
+ .folio .area-title h1{font-size:clamp(2.1rem,9.2vw,2.9rem)}
+ .folio .area-title .area-menu{font-size:1rem}
+ .folio .front.year-front .lead{display:none}
+ .folio .front.u-preface .entry-line b{font-size:1.33rem}
+}
+@media(min-width:525px) and (max-width:800px){
+ .folio .tabs .label{display:inline}
+ .folio .bar .brandline{display:inline-flex}
+ .folio .edgenav{flex:0 1 auto}
+}
+@media(max-width:370px){
+ .folio .bar,.folio .tabs a{font-size:.955rem}
+ .folio .front h1{font-size:2.2rem}
+ .folio .front .ital{font-size:1.36rem}
+ .folio .area-title h1{font-size:2.05rem}
+ .folio .f-end{gap:0 .74rem}
+}
+@media(min-width:801px){
+ .folio .volume:after{position:absolute;pointer-events:none;content:"";width:2px;left:calc(50% - 1px);top:6px;bottom:2px;background:linear-gradient(to right,#8c704c,#67482b)}
+}
+@media print{
+ .folio,.folio .cover{color:black;background:white;box-shadow:none;border:0;display:block;width:100%;padding:0}
+ .folio .volume{display:block}
+ .folio .bar,.folio .f-end,.folio .ribbon,.folio .leaf,.folio .frame,.folio .cover:after,.folio .cover:before,.folio .volume:after,.folio .switch,.folio .hub-filter{display:none}
+ .folio .front,.folio .verso{padding:1em;gap:.55em}
+ .folio .front .engraving{width:10em}
+ .folio .entry,.folio .project{break-inside:avoid}
+}

@@ -2,7 +2,7 @@ from pathlib import Path
 import base64,re
 r=Path(__file__).resolve().parents[1]
 s=(r/'home-source.html').read_text()
-css=(r/'assets/style.css').read_text()
+css=(r/'Spazi/libro-aperto/edizione.css').read_text().split('/* Capitoli */',1)[1]
 js=(r/'assets/home.js').read_text()
 s=re.sub(r'<link rel="preload"[^>]+>','',s)
 s=s.replace('<link rel="stylesheet" href="assets/style.css">','<style>'+css+'''
@@ -23,14 +23,9 @@ for name in ['lezioni','strumenti','spazi']:
  page=(r/'Spazi/index.html' if name=='spazi' else r/f'{name}.html').read_text()
  body=re.search(r'<body>(.*?)</body>',page,re.S)[1]
  body=body.replace('href="index.html#porte"','href="#porte"').replace('href="index.html"','href="#top"')
- body=body.replace('← Le quattro porte','← Torna all’indice')
- if name=='spazi':
-  body=body.replace('href="/#porte"','href="#porte"').replace('href="/"','href="#top"')
-  style=re.search(r'<style>(.*?)</style>',page,re.S)[1]
-  panes+=f'<style>{style}</style>'
+ body=body.replace('href="/#','href="#')
+ body=body.replace('href="/"','href="#top"')
  body=body.replace('id="contenuto"',f'id="contenuto-{name}"').replace('href="#contenuto"',f'href="#contenuto-{name}"')
- # Legacy strumenti ID would collide with the new page anchor.
- body=body.replace('id="strumenti"','id="strumenti-progetti"')
  panes+=f'<section id="{name}" class="directory-view" aria-label="{name.capitalize()}">{body}</section>'
 # Publish one self-contained entrypoint. No changes to server routing or other projects.
 s=s.replace('</body>', '</div>'+panes+'<script>'+js+'</script></body>')

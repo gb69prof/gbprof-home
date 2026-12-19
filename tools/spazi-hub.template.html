@@ -1,88 +1,33 @@
 <!doctype html>
 <html lang="it">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#080e13"><meta name="description" content="Otto aree tematiche per esplorare i progetti di gbprof."><title>Spazi e passioni — gbprof</title><link rel="stylesheet" href="/assets/style.css">
-<style>
-/* Vetrina Spazi, anche nel bundle #spazi. Grafica locale e leggera. */
-#spazi,body:has(>main.spaces-hub){background:radial-gradient(ellipse at 15% 0,#253a48,transparent 48%),linear-gradient(145deg,#102632,#08151f 75%);min-height:100vh;color:#f4ede2}
-#spazi .directory-header,body:has(>main.spaces-hub) .directory-header{width:min(1200px,calc(100% - 48px));padding-block:18px 8px}
-#spazi .directory-header>a,body:has(>main.spaces-hub) .directory-header>a{color:#e8c38a;text-decoration:none}
-.spaces-hub{width:min(1200px,calc(100% - 48px));margin:0 auto;padding:clamp(30px,5vw,68px) 0 56px;color:#f4ede2;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-.spaces-hub .hub-kicker{display:block;color:#e8c38a;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
-.spaces-hub h1{font:400 clamp(44px,7vw,84px)/1.02 Georgia,serif;letter-spacing:-.045em;margin:14px 0 12px;color:#f5ead8}
-.spaces-hub .hub-lead{font:400 clamp(18px,2.1vw,24px)/1.5 Georgia,serif;max-width:48ch;color:#c9d7df;margin:0}
-.spaces-hub .hub-sub{font-size:14px;line-height:1.65;color:#c7d3d8;max-width:70ch;margin:14px 0 26px}
-.spaces-hub .hub-toolbar{display:flex;flex-wrap:wrap;gap:14px;align-items:end;justify-content:space-between;border-top:1px solid #b49d7350;padding:18px 0 14px}
-.spaces-hub .hub-toolbar h2{font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:650;color:#e8c38a;margin:0 0 6px}
-.spaces-hub .hub-filter[hidden],.spaces-hub .area-card[hidden],.spaces-hub .hub-empty[hidden]{display:none!important}
-.spaces-hub .hub-filter{width:min(100%,340px);margin:0}
-.spaces-hub .hub-filter label{display:block;font-size:12px;color:#d2dce1;margin-bottom:5px}
-.spaces-hub .hub-filter input{box-sizing:border-box;width:100%;font:inherit;font-size:16px;min-height:44px;border:1px solid #9fbdc36b;border-radius:9px;background:#10222e;color:#fff;padding:10px 14px}
-.spaces-hub .hub-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.spaces-hub a.area-card{--tone:#e8c38a;display:flex;flex-direction:column;min-width:0;border:1px solid #a6bdc435;border-radius:15px;overflow:hidden;background:#132a38;color:#f4ede2;text-decoration:none;box-shadow:0 10px 24px #0002;transition:border-color .2s,transform .2s}
-.spaces-hub .area-card:hover{border-color:var(--tone);transform:translateY(-3px)}
-.spaces-hub a:focus-visible,.spaces-hub input:focus-visible{outline:3px solid #f7dca7;outline-offset:4px}
-.spaces-hub .area-art{height:116px;position:relative;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 60%,#354b58,#142935 78%);color:var(--tone);border-bottom:1px solid #a6bdc426}
-.spaces-hub .area-art svg{width:135px;height:108px;display:block}
-.spaces-hub .area-number{position:absolute;left:15px;top:12px;font-size:11px;letter-spacing:.13em;color:var(--tone)}
-.spaces-hub .area-copy{padding:16px 16px 15px;display:flex;flex-direction:column;flex:1}
-.spaces-hub .area-copy h3{font:400 clamp(21px,2.05vw,27px)/1.14 Georgia,serif;margin:0 0 8px;color:#f4ede2;letter-spacing:-.025em}
-.spaces-hub .area-copy p{color:#c7d5dc;font-size:13px;line-height:1.55;margin:0 0 17px}
-.spaces-hub .area-end{display:flex;gap:6px;align-items:center;justify-content:space-between;border-top:1px solid #a6bdc42c;padding-top:11px;margin-top:auto;color:var(--tone);font-size:12px;font-weight:650}
-.spaces-hub .area-end span:last-child{font-size:18px;line-height:1}
-.spaces-hub .hub-empty{color:#e8c38a;margin-top:20px}
-.spaces-hub .hub-note{border-top:1px solid #b49d7350;margin:26px 0 0;padding-top:16px;color:#c7d3d8;font:italic 16px/1.5 Georgia,serif}
-@media(max-width:1000px){.spaces-hub .hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.spaces-hub .area-art{height:106px}}
-@media(max-width:530px){.spaces-hub,#spazi .directory-header,body:has(>main.spaces-hub) .directory-header{width:calc(100% - 32px)}.spaces-hub .hub-grid{grid-template-columns:1fr}.spaces-hub .area-card{display:grid!important;grid-template-columns:92px minmax(0,1fr)}.spaces-hub .area-card[hidden]{display:none!important}.spaces-hub .area-art{height:auto;min-height:124px;border-bottom:0;border-right:1px solid #a6bdc426}.spaces-hub .area-art svg{width:82px;height:78px}.spaces-hub .area-number{left:10px;top:9px}.spaces-hub .area-copy{padding:14px}.spaces-hub .area-copy p{margin-bottom:9px}.spaces-hub .area-copy h3{font-size:24px}.spaces-hub .hub-filter{width:100%}}
-@media(prefers-reduced-motion:reduce){.spaces-hub a.area-card{transition:none}.spaces-hub .area-card:hover{transform:none}}
-@media print{.spaces-hub,.spaces-hub .area-card{color:#111!important;background:white!important}.spaces-hub .area-copy h3,.spaces-hub .area-copy p,.spaces-hub h1,.spaces-hub .hub-lead,.spaces-hub .hub-sub,.spaces-hub .area-end{color:#111!important}.spaces-hub .hub-filter{display:none!important}}
-
-/* Ritratto introduttivo: un'unica immagine WebP, proporzioni originali. */
-.spaces-hub .hub-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,36%);align-items:center;gap:clamp(24px,4vw,56px);margin-bottom:26px}
-.spaces-hub .hub-hero-copy{min-width:0}
-.spaces-hub .hub-hero .hub-sub{margin-bottom:0}
-.spaces-hub .hub-portrait{margin:0;min-width:0;width:100%;max-width:380px;justify-self:end}
-.spaces-hub .hub-portrait img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:15px;box-shadow:0 12px 32px #0004;border:1px solid #b49d734d;box-sizing:border-box}
-@media(max-width:760px){.spaces-hub .hub-hero{grid-template-columns:minmax(0,1fr) minmax(160px,35%);gap:20px}.spaces-hub .hub-hero h1{font-size:clamp(40px,7vw,62px)}}
-@media(max-width:530px){.spaces-hub .hub-hero{grid-template-columns:1fr;gap:18px;margin-bottom:22px}.spaces-hub .hub-portrait{justify-self:start;max-width:340px}.spaces-hub .hub-portrait img{border-radius:12px}}
-
-/* Otto accessi fotografici: ritagli della tavola approvata, testo HTML separato. */
-.spaces-hub .area-art{height:auto;aspect-ratio:25/19;display:block;overflow:hidden;background:#102532}
-.spaces-hub .area-art .area-photo{display:block;width:100%;height:100%;object-fit:cover}
-.spaces-hub .area-number{z-index:1;left:10px;top:10px;padding:5px 8px;border-radius:6px;background:#08151ee8;color:#fff;font-weight:650;font-size:11px;line-height:1.1;letter-spacing:.08em}
-.spaces-hub .area-card{border-top:2px solid var(--tone)}
-.spaces-hub .area-copy h3{font-size:clamp(21px,2.05vw,27px)}
-@media(min-width:761px) and (max-width:1000px){.spaces-hub .hub-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(min-width:531px) and (max-width:760px){.spaces-hub .hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:530px){
-  .spaces-hub .area-card{grid-template-columns:minmax(104px,39%) minmax(0,1fr)}
-  .spaces-hub .area-art{display:flex;align-items:center;aspect-ratio:auto;min-height:124px;background:#102532}
-  .spaces-hub .area-art .area-photo{width:100%;height:auto;object-fit:contain}
-  .spaces-hub .area-number{left:6px;top:6px;font-size:10px;padding:4px 6px}
-  .spaces-hub .area-copy{padding:12px}
-  .spaces-hub .area-copy h3{font-size:clamp(19px,5vw,24px)}
-  .spaces-hub .area-copy p{font-size:12px}
-}
-</style>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142c27">
+<meta name="description" content="Otto aree tematiche per esplorare i progetti di gbprof.">
+<title>Spazi e passioni — gbprof</title>
+<link rel="stylesheet" href="/Spazi/libro-aperto/edizione.css?v=1">
 </head>
 <body>
+<div class="folio spaces-hub">
 <a class="skip" href="#contenuto">Vai al contenuto</a>
-<header class="directory-header wrap"><a href="/#porte">← Le quattro porte</a><a class="footer-brand" href="/">gbprof</a></header>
-<main id="contenuto" class="spaces-hub" aria-labelledby="spaces-title">
-  <div class="hub-hero">
-    <div class="hub-hero-copy">
-      <span class="hub-kicker">IDEE · ESPERIENZE · POSSIBILITÀ</span>
-      <h1 id="spaces-title">Spazi e passioni</h1>
-      <p class="hub-lead">Un universo di conoscenze da esplorare.</p>
-      <p class="hub-sub">Otto mondi, infinite possibilità. Scegli un’area: al suo interno troverai i progetti, i laboratori e i percorsi da visitare.</p>
-    </div>
-    <figure class="hub-portrait"><img src="/Spazi/sezioni/passioni.webp" width="640" height="480" loading="lazy" decoding="async" alt="Un cammino tra natura, libri, arte, testimonianze della storia e cielo stellato."></figure>
-  </div>
-  <div class="hub-toolbar"><h2>Esplora le otto aree</h2><div class="hub-filter" hidden><label for="spaces-filter">Cerca un tema o un progetto</label><input type="search" id="spaces-filter" placeholder="Es. cervello, Foscolo, DNA…" autocomplete="off"></div></div>
-  <div class="hub-grid">%%CARDS%%</div>
-  <p class="hub-empty" aria-live="polite" hidden>Nessuna area corrisponde alla ricerca. Prova un altro termine.</p>
-  <p class="hub-note">Una passione può diventare un percorso: basta trovare una domanda che valga la pena di seguire.</p>
+<nav class="bar" aria-label="Navigazione del libro"><a href="/#porte">← Indice generale</a><a class="brandline" aria-label="gbprof, pagina iniziale" href="/">gbprof</a><div class="edgenav"><a class="prev" href="/#strumenti">← Strumenti</a><a href="/Spazi/archivio/">Archivio →</a></div></nav>
+<main class="cover" id="contenuto" tabindex="-1">
+<div class="volume">
+<div class="leaf left"></div><div class="leaf right"></div><div class="frame" aria-hidden="true"><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg></div><div class="ribbon" aria-hidden="true"><svg viewBox="0 0 30 42" fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M15 39Q23 29 15 21L15 4M15 28Q3 29 4 19Q12 20 15 28M16 21Q16 12 25 10Q25 19 16 21M15 16Q14 9 7 8Q6 14 15 16"/><path fill="currentColor" d="M15 1l2.4 4-2.4 4-2.4-4z"/></svg></div>
+<div class="front "><p class="running">Capitolo III</p>
+<div><h1 id="spaces-title">Spazi</h1><p class="ital">Percorsi e passioni</p></div>
+<img class="engraving" src="/Spazi/libro-aperto/spazi.webp" width="512" height="341" loading="lazy" decoding="async" alt="">
+<div class="sectionmark"><svg class="floret" aria-hidden="true" viewBox="-68 -15 136 30" fill="currentColor"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/><g transform="scale(-1 1)"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/></g><path d="M0-14C2-10 7-7 0 3C-7-7-2-10 0-14M0 6Q5 10 0 14Q-5 10 0 6"/></svg></div><div class="hub-filter" hidden><label for="spaces-filter">Cerca un tema o un progetto</label><input type="search" id="spaces-filter" placeholder="Es. cervello, Foscolo, DNA…" autocomplete="off"></div></div><div class="verso places"><div class="chapterhead"><h2>Le otto aree</h2><svg class="floret" aria-hidden="true" viewBox="-68 -15 136 30" fill="currentColor"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/><g transform="scale(-1 1)"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/></g><path d="M0-14C2-10 7-7 0 3C-7-7-2-10 0-14M0 6Q5 10 0 14Q-5 10 0 6"/></svg></div>
+<nav class="index-list" aria-label="Aree tematiche">
+%%INDEX%%
+</nav><p class="hub-empty" role="status" hidden>Nessun risultato. Prova con un altro tema.</p></div>
+</div>
 </main>
-<footer class="footer"><nav class="wrap directory-footer" aria-label="Informazioni sui materiali didattici"><a href="/privacy.html">Privacy dei materiali</a><a href="/accessibilita.html">Accessibilità</a><a href="mailto:gb.prof.69@gmail.com">Contatti</a></nav></footer>
+<details class="plate-list"><summary class="switch">Sfoglia le otto aree illustrate</summary>
+<div class="supplement"><figure class="hub-portrait"><img src="/Spazi/sezioni/passioni.webp" width="640" height="480" loading="lazy" decoding="async" alt="Un cammino tra natura, libri, arte, testimonianze della storia e cielo stellato."></figure><div class="hub-grid">%%CARDS%%</div></div></details>
+<footer class="f-end" data-gbprof-compliance-footer aria-label="Informazioni sui materiali didattici"><a href="/privacy.html">Privacy dei materiali</a><a href="/accessibilita.html">Accessibilità</a><a href="mailto:gb.prof.69@gmail.com">Contatti</a></footer>
+</div>
 <script src="/Spazi/sezioni/filter.js" defer></script>
 </body>
 </html>
