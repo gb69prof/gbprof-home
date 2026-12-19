@@ -6,10 +6,11 @@ const q=new URLSearchParams(location.search),data=window.tappe,canvas=$('world')
 const {sin,cos,PI,max,min,abs,hypot,floor}=Math,clamp=(n,a=0,b=1)=>max(a,min(b,n)),pad=n=>String(n).padStart(2,'0')
 const ease=x=>clamp(x)**2*(3-2*clamp(x)),clock=t=>floor(t/60)+':'+pad(floor(t%60))
 const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches
-let lite=q.has('visita')||reduced,muted=q.has('muted'),subs=true,active=false,paused=false
-let chapter=0,scene=data[0],engine=null,promise=null,audio=null,restore=false,token=0,task=0,prevTime=0,stamp=0,lastT=-1
+let lite=q.has('visita')||reduced,muted=['1','true',''].includes(q.get('muted')),subs=true,active=false,paused=false
+let chapter=0,scene=data[0],engine=null,promise=null,backup=false,restore=false,token=0,task=0,prevTime=0,stamp=0,lastT=-1
 let silent=false,offset=0,origin=0,drag=false,noteTimer,shown=$('sky').firstElementChild,current='soglia',msg='',resumeLater=false
-let future=null,cache=[]
+let future=null,cache=[],problem='',anchor=null,retries=0
+const track=(n,solo=false)=>(solo?'voci/':'audio/')+pad(n+1)+'.mp3'
 const icon=(id,k)=>$(id).querySelector('use').setAttribute('href','#'+k)
 const mode=m=>{document.body.dataset.page=m;for(const key of ['cover','game','end'])hide(key,key!==m)}
 const guida=$('lettura')
@@ -59,8 +60,12 @@ function controls(){
  $('prev').disabled=!chapter
  const p=paused?'Riprendi':'Pausa'
  $('toggle').title=p+' (spazio)';$('toggle').setAttribute('aria-label',p)
- icon('toggle',paused?'play':'pause');icon('volume',muted?'mute':'sound')
- $('volume').setAttribute('aria-pressed',String(!muted));$('volume').setAttribute('aria-label',muted?'Attiva audio':'Disattiva audio')
+ icon('toggle',paused?'play':'pause')
+ const off=muted||silent||!!problem
+ const label=off?'Attiva la voce':'Disattiva audio'
+ $('volume').setAttribute('aria-pressed',String(!off));$('volume').setAttribute('aria-label',label);$('volume').title=label+' (V)'
+ icon('volume',off?'mute':'sound')
+ hide('riattiva',!active||!!problem||(!silent&&!muted))
  $('text').setAttribute('aria-pressed',String(subs));hide('words',!subs)
  voice.muted=muted;hide('full',!document.fullscreenEnabled)
  $('quality').setAttribute('aria-pressed',String(!lite))
@@ -70,36 +75,98 @@ function controls(){
 function preload(){
  const images=[...new Set([scene.image,...scene.lines.map(r=>r.image),...(inserts[chapter]||[]),data[chapter+1]?.lines[0].image].filter(Boolean))]
  cache=images.map(key=>{const im=new Image();im.src=picture(key);return im})
- if(chapter<data.length-1){future=new Audio();future.preload='auto';future.src='voci/'+pad(chapter+2)+'.mp3'}
+ if(chapter<data.length-1){future=new Audio();future.preload='auto';future.src=track(chapter+1)}
 }
-function now(){return clamp(silent?offset+(paused?0:(performance.now()-origin)*.001):voice.currentTime||0,0,scene.duration)}
-function silentPlay(){
- if(!active||silent)return
- offset=now();origin=performance.now();silent=true;voice.pause();subs=true;controls()
- notice('La traccia non risponde. La visita continua con i sottotitoli.')
+// Una traccia stereo per scena contiene voce ed effetti. La lettura senza
+// effetti rimane disponibile su un percorso indipendente per il recupero.
+function now(){
+ const pos=silent?offset+(paused?0:(performance.now()-origin)*.001):(anchor??voice.currentTime)
+ return clamp(pos||0,0,scene.duration)
 }
-function sound(){if(!audio&&!muted)try{audio=window.creaSuoni()}catch{}}
-function ambience(go){audio?.update(chapter,now(),go&&!muted,false,0)}
+function warning(reason=''){
+ problem=reason
+ hide('ascolto',!reason);hide('continue',!reason);hide('leggiSolo',reason!=='load')
+ if(!reason)return
+ notice('')
+ const failed=reason==='load'
+ write('avvisoAudio',failed?'La voce non si è caricata. Ho fermato la scena.':'Per sentire la voce di Giacomo, avvia l’audio qui.')
+ write('azioneAudio',failed?'Riprova con la voce':'Ascolta Giacomo')
+}
+function waitForClick(reason){
+ pause();warning(reason);controls();render(0,true)
+}
+function position(t){
+ anchor=t
+ // Alcuni browser consentono il posizionamento solo dopo loadedmetadata.
+ if(voice.readyState>=1&&!voice.error){
+  try{voice.currentTime=t;anchor=null}catch{}
+ }
+}
+voice.addEventListener('loadedmetadata',()=>{
+ if(active&&!silent&&anchor!==null)position(anchor)
+})
+function loadTrack(t,solo=false,force=false){
+ token++;backup=solo;silent=false
+ const url=track(chapter,solo)
+ if(force||voice.error||voice.getAttribute('src')!==url){
+   voice.src=force?url+'?ripresa='+(++retries):url
+   voice.load()
+ }
+ position(t);lastT=-1;stamp=performance.now()
+}
+function recover(){
+ if(!active||silent||paused)return
+ const t=Math.max(now(),lastT,0)
+ if(backup){
+  anchor=t
+  waitForClick('load')
+  return
+ }
+ loadTrack(t,true)
+ notice('Riprendo con la sola voce di Giacomo.',2300)
+ play()
+}
 function play(){
  if(!active)return
- paused=false;stamp=origin=prevTime=performance.now();hide('continue',true);controls();sound()
- const k=token
- if(!silent)voice.play().catch(e=>{
-   if(k!==token||paused||!active||e.name==='AbortError')return
-   if(e.name==='NotAllowedError'){pause();hide('continue',false);return}
-   silentPlay()
- })
+ if(problem){resumeVoice();return}
+ paused=false;stamp=origin=prevTime=performance.now();controls()
+ const k=++token
+ if(!silent){
+   if(voice.error){recover();return}
+   voice.play().catch(e=>{
+    if(k!==token||paused||!active||e.name==='AbortError')return
+    if(e.name==='NotAllowedError'){waitForClick('gesture');return}
+    recover()
+   })
+ }
  cancelAnimationFrame(task);task=requestAnimationFrame(loop)
 }
 function pause(){
  if(paused||!active)return
  if(silent)offset=now()
- paused=true;voice.pause();ambience(false);cancelAnimationFrame(task);controls()
+ paused=true;token++;voice.pause();cancelAnimationFrame(task);controls()
+}
+function resumeVoice(){
+ if(!active)return
+ const reload=silent||problem==='load'||voice.error
+ const at=now()
+ muted=false;warning();notice('')
+ if(reload)loadTrack(at,false,true)
+ controls()
+ play()
+}
+function setVolume(){
+ if(problem||silent){resumeVoice();return}
+ muted=!muted;controls()
+ if(!muted&&!paused)play()
+}
+function captionsOnly(){
+ offset=now();voice.pause();token++;silent=true;subs=true;warning();notice('');play()
 }
 function select(n,t=0,stopped=false){
  if(n>=data.length){finish();return}
  if(n<0)return
- cancelAnimationFrame(task);if(active)ambience(false);voice.pause()
+ cancelAnimationFrame(task);voice.pause();warning()
  chapter=n;scene=data[n];token++;active=true;paused=stopped;silent=false
  lastT=-1;drag=false;hide('continue',true);notice('');mode('game')
  document.body.dataset.luz=chapter<3?'ricordo':chapter===3?'frattura':'vero'
@@ -109,17 +176,18 @@ function select(n,t=0,stopped=false){
  $('next').setAttribute('aria-label',$('next').title)
  document.querySelectorAll('#stops button').forEach((b,i)=>b.setAttribute('aria-current',String(i===chapter)))
  seek.max=scene.duration;seek.value=t
- const url='voci/'+pad(chapter+1)+'.mp3'
- if(voice.getAttribute('src')!==url||voice.error){voice.src=url;voice.load()}
- voice.currentTime=t
+ loadTrack(t)
  controls();init3D();preload()
  if(chapter>=4)prepareNest()
  if(!stopped)play()
  render(0,true)
 }
-function begin(step=0){sound();select(step);$('toggle').focus({preventScroll:true})}
+function begin(step=0,explicit=false){
+ if(explicit)muted=false
+ select(step);$('toggle').focus({preventScroll:true})
+}
 function exit(){
- cancelAnimationFrame(task);ambience(false);active=false;paused=true;token++;voice.pause();hide('world',true);hide('continue',true)
+ cancelAnimationFrame(task);warning();active=false;paused=true;token++;voice.pause();hide('world',true);hide('continue',true)
  delete document.body.dataset.luz;hide('fermo',true);hide('eco',true);hide('message',true);ctx.clearRect(0,0,fx.width,fx.height)
 }
 function comparison(){
@@ -135,7 +203,7 @@ function finish(){
 }
 function leave(){exit();mode('cover');poster('soglia');controls();$('start').focus({preventScroll:true})}
 function setTime(t){
-  if(silent){offset=t;origin=performance.now()}else{voice.currentTime=t;if(!paused&&voice.paused)play()}
+  if(silent){offset=t;origin=performance.now()}else{position(t);if(!paused&&voice.paused)play()}
  stamp=performance.now();lastT=-1;render(0,true)
 }
 function loop(time){
@@ -144,7 +212,7 @@ function loop(time){
  {
   if(!silent){
     if(t!==lastT){stamp=time;lastT=t}
-    else if(time-stamp>11000&&!drag)silentPlay()
+    else if(time-stamp>8000&&!drag){recover();return}
   }
   if(!drag&&(t>=scene.duration-.012||(!silent&&voice.ended))){select(chapter+1);return}
  }
@@ -213,7 +281,7 @@ function render(dt,force=false){
  poster(bg)
  hide('world',!use)
  atmosfera(s,t,bg)
- if(!paused)ambience(true)
+
 }
 function atmosfera(s,t,bg){
  const w=min(innerWidth,1360),h=Math.round(w*fx.clientHeight/innerWidth)
@@ -282,16 +350,16 @@ for(const [j,item] of data.entries()){
 }
 panel.addEventListener('close',()=>{if(active&&restore)play();restore=false})
 on('closePanel',()=>panel.close());on('browse',()=>contents());on('chapters',()=>contents());on('credits',()=>contents(true))
-on('start',()=>begin());on('again',()=>begin());on('endIndex',()=>contents());on('home',leave)
+on('start',()=>begin(0,true));on('again',()=>begin(0,true));on('endIndex',()=>contents());on('home',leave)
 on('quality',()=>{lite=!lite;if(!lite)init3D();controls()})
-on('leave',leave);on('continue',play);on('toggle',()=>paused?play():pause())
+on('leave',leave);on('continue',resumeVoice);on('riattiva',resumeVoice);on('leggiSolo',captionsOnly);on('toggle',()=>paused?play():pause())
 on('next',()=>select(chapter+1));on('prev',()=>select(chapter-1))
-on('text',()=>{subs=!subs;controls()});on('volume',()=>{muted=!muted;sound();controls();ambience(!paused)})
+on('text',()=>{subs=!subs;controls()});on('volume',setVolume)
 on('full',()=>{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});else document.documentElement.requestFullscreen().catch(()=>{})})
 seek.addEventListener('input',()=>setTime(+seek.value))
 seek.addEventListener('pointerdown',()=>drag=true)
 for(const e of ['pointerup','pointercancel','blur'])window.addEventListener(e,()=>{drag=false})
-voice.addEventListener('error',silentPlay)
+voice.addEventListener('error',()=>{if(voice.error)recover()})
 window.addEventListener('keydown',e=>{
  if(!active||panel.open||guida.open||e.altKey||e.ctrlKey||e.metaKey)return
  if(e.target===seek&&e.key.startsWith('Arrow'))return

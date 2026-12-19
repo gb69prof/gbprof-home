@@ -82,7 +82,7 @@ select{font:inherit;border:0;background:#202a21;color:var(--paper);padding:4px;b
 <div id="recital" hidden><button class="icon" id="pauseBtn" aria-label="Pausa"><svg><use href="#pause"/></svg></button><input id="time" aria-label="Posizione della lettura" type="range" value="0" min="0" max="39.32" step=".01"><button class="glass" id="stand">Alzati</button></div>
 <section id="end" hidden><div class="micro gold">Giacomo Leopardi · 1819</div><h2>L’infinito</h2><div class="row"><button id="again" class="primary">Riascolta</button><button class="primary" id="continueHill" onclick="location.assign('discesa.html?v=17')">Scendi dal colle <svg><use href="#arrow"/></svg></button><button id="restart" class="glass">Torna al borgo</button></div></section>
 <div id="curtain" hidden><div><div class="micro gold">Recanati · 1819</div><h2 id="mt">Il sentiero</h2>
-<div class="row"><button class="primary" id="resume">Riprendi</button><button class="glass" onclick="location.assign('discesa.html?v=17')">II · La discesa</button><button class="glass" onclick="location.assign('./islandese/?v=17')">III · L’Islandese</button><button class="glass" onclick="location.assign('./ginestra/?v=17')">IV · La ginestra</button><button class="glass" onclick="location.assign('./epilogo/?v=17')">Epilogo · Dal vago al vero</button><button class="glass" id="summit">Vai alla siepe</button><button class="glass" id="home">Titolo</button></div>
+<div class="row"><button class="primary" id="resume">Riprendi</button><button class="glass" onclick="location.assign('discesa.html?v=17')">II · La discesa</button><button class="glass" onclick="location.assign('./islandese/?v=17')">III · L’Islandese</button><button class="glass" onclick="location.assign('./ginestra/?v=17')">IV · La ginestra</button><button class="glass" onclick="location.assign('./epilogo/?v=18')">Epilogo · Dal vago al vero</button><button class="glass" id="summit">Vai alla siepe</button><button class="glass" id="home">Titolo</button></div>
 <button id="quick" class="gold"></button><div id="settings">
 <div>Ascolta i versi o metti in pausa <span>R · Ascolta</span></div><div>Mostra o nascondi i versi <span>T · Testo</span></div><div>Cammina o corri <span>WASD o frecce · Maiusc</span></div>
 <div>Guardati intorno <span>Trascina · rotella per lo zoom</span></div>
@@ -437,7 +437,7 @@ body.game #quick{display:inline-flex}
  <a id="secondPart" href="discesa.html?v=17"><img src="discesa/bruto1.webp" alt=""><span><small>Parte II · Discesa</small><i>Bruto e Saffo</i></span><svg><use href="#arrow"/></svg></a>
  <a id="thirdPart" href="./islandese/?v=17"><img src="islandese/scene/natura.webp" alt="" fetchpriority="low" decoding="async"><span><small>Parte III<span> · Operette morali</span></small><i><span>La Natura e un </span><span>L’</span>Islandese</i></span><svg><use href="#arrow"/></svg></a>
  <a id="fourthPart" href="./ginestra/?v=17"><img src="ginestra/scene/fiore.webp" alt="" fetchpriority="low" decoding="async"><span><small>Parte IV · Canti</small><i>La ginestra</i></span><svg><use href="#arrow"/></svg></a>
- <a id="epilogue" href="./epilogo/?v=17"><img src="epilogo/scene/soglia.webp" alt="" fetchpriority="low" decoding="async"><span><small>Epilogo · Sintesi</small><i>Dal vago al vero</i></span><svg><use href="#arrow"/></svg></a>
+ <a id="epilogue" href="./epilogo/?v=18"><img src="epilogo/scene/soglia.webp" alt="" fetchpriority="low" decoding="async"><span><small>Epilogo · Sintesi</small><i>Dal vago al vero</i></span><svg><use href="#arrow"/></svg></a>
 </nav>
   </div>
   <section id="readyBar" hidden><span id="stage" role="status"></span><div id="rangeBar"><div id="doneBar"></div></div><button id="abort" class="glass">Passa al percorso a tappe</button></section>
@@ -2026,7 +2026,7 @@ on('gHold',()=>{if(bridgeTimer!==null)holdBridge();else{remaining=Math.max(3000,
 on('gProceed',()=>openPart('./islandese/?tour=1&v=17',true))
 on('gToThird',()=>openPart('./islandese/?tour=1&v=17'))
 on('gToFourth',()=>openPart('./ginestra/?v=17'))
-on('gToEpilogue',()=>openPart('./epilogo/?v=17'))
+on('gToEpilogue',()=>openPart('./epilogo/?v=18'))
 window.addEventListener('pagehide',holdBridge)
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&finished)holdBridge()})
 function select(i){

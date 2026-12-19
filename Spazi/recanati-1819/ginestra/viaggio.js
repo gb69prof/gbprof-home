@@ -117,7 +117,7 @@ function exit(){
 }
 let bridgeTimer=null,delayLeft=0
 function epilogueUrl(auto=false){
- const url=new URL('../epilogo/?v=17',location.href)
+ const url=new URL('../epilogo/?v=18',location.href)
  if(auto)url.searchParams.set('auto','1')
  if(muted)url.searchParams.set('muted','1')
  if(lite)url.searchParams.set('visita','1')

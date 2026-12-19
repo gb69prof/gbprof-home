@@ -7,7 +7,7 @@
 <title>Dal vago al vero · Il viaggio di Leopardi | gbprof</title>
 <meta name="description" content="Giacomo Leopardi ripercorre in prima persona il viaggio da Recanati al Vesuvio. Epilogo in otto scene, con una guida alla lettura.">
 <link rel="preload" as="image" href="scene/soglia.webp" fetchpriority="high">
-<link rel="stylesheet" href="stile.css">
+<link rel="stylesheet" href="stile.css?v=18">
 <link rel="icon" href="data:,">
 </head>
 <body>
@@ -70,7 +70,12 @@
    </div>
   </div>
  </div>
- <button class="gold" id="continue" hidden><svg><use href="#play"/></svg>Ascolta Giacomo</button>
+ <button class="chip" id="riattiva" hidden><svg><use href="#sound"/></svg>Attiva la voce</button>
+ <div id="ascolto" hidden>
+  <p id="avvisoAudio" role="status"></p>
+  <button class="gold" id="continue" hidden><svg><use href="#sound"/></svg><span id="azioneAudio">Ascolta Giacomo</span></button>
+  <button id="leggiSolo" hidden>Continua con i sottotitoli</button>
+ </div>
 </section>
 <div id="message" role="status" hidden></div>
 <section id="end" class="screen" hidden>
@@ -115,8 +120,8 @@
  </article>
  <footer><button class="gold" id="riprendi">Torna alla scena</button><button id="inizio">Riascolta la scena</button></footer>
 </dialog>
-<audio id="voice" src="voci/01.mp3" preload="auto" playsinline></audio>
-<script src="testo.js"></script><script src="suoni.js"></script>
+<audio id="voice" src="audio/01.mp3" preload="auto" playsinline></audio>
+<script src="testo.js"></script>
 <script src="../islandese/personaggi.js"></script><script>window.creaGiovane=window.creaGiacomo</script>
-<script src="../ginestra/personaggi.js"></script><script>window.creaMaturo=window.creaGiacomo</script><script src="viaggio.js"></script>
+<script src="../ginestra/personaggi.js"></script><script>window.creaMaturo=window.creaGiacomo</script><script src="viaggio.js?v=18"></script>
 </body></html>

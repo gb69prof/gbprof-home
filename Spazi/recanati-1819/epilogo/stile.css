@@ -110,3 +110,10 @@ body[data-luz=vero] #game #tag h2{font-family:system-ui,sans-serif;font-size:cla
  #end p{font-size:20px;max-width:31em}
  #confronto{height:44vh;width:min(100%,119vh)}
 }
+
+#ascolto{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);padding:20px 24px;max-width:91vw;width:max-content;background:#100f0dea;border:1px solid #fce0ae6b;box-shadow:0 6px 40px #0007;backdrop-filter:blur(15px);border-radius:16px;display:grid;justify-items:center;gap:12px;text-align:center}
+#ascolto p{font-size:15px;line-height:1.45;max-width:33ch;text-wrap:balance}
+#ascolto #continue{position:static;transform:none;min-height:48px}
+#leggiSolo{min-height:32px;text-decoration:underline;text-underline-offset:4px}
+#riattiva{position:absolute;top:25%;right:var(--gutter);background:#141410da;color:#fff0c7;min-height:36px;font-size:13px}
+@media(max-height:490px){#ascolto{top:41%;padding:8px 16px;gap:6px}#ascolto p{font-size:13px;max-width:46ch}#ascolto #continue{min-height:37px}#leggiSolo{min-height:27px}#riattiva{top:27%}}
