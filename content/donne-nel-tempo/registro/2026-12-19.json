@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-19",
+  "nuove": [
+    "rosa-luxemburg",
+    "grazia-deledda",
+    "qiu-jin",
+    "virginia-woolf",
+    "emmy-noether"
+  ],
+  "revisioni": [
+    "madam-c-j-walker"
+  ],
+  "attivita": [
+    "Rosa Luxemburg — La lettera a Sophie Liebknecht dal carcere di Breslavia, prima del 24 dicembre 1917, e l’ultimo articolo sulla rivolta berlinese, 14 gennaio 1919.",
+    "Grazia Deledda — La lettera ad Angelo De Gubernatis del 20 febbraio 1894 e l’apertura di Canne al vento (1913)",
+    "Qiu Jin — L’appello ai duecento milioni di compatriote (1904) e il primo numero del giornale Zhongguo nübao (1907).",
+    "Virginia Woolf — A Room of One’s Own (1929), capitoli I e III, e il frammento della trasmissione BBC Craftsmanship (1937).",
+    "Emmy Noether — La domanda di ammissione come uditrice del 1900 e il curriculum per l’abilitazione del 1919",
+    "Madam C. J. Walker — I censimenti del 1900 e del 1910, l’intervento di Chicago del 1912 e i comunicati delle agenti a Filadelfia nel 1917",
+    "Riesame settimanale di Madam Walker. Identificata Margaret Thompson come presidente dell’unione locale. Confrontati i due fogli della risoluzione del 1917: distinti l’intervento personale di Walker, la protesta collettiva delle delegate a Wilson e la petizione della marcia silenziosa. Ricontrollati censimenti e passaporto."
+  ],
+  "errori": [
+    "qiu-jin greene HTTP Error 403: Forbidden",
+    "qiu-jin giornale HTTP Error 403: Forbidden",
+    "qiu-jin fondo HTTP Error 403: Forbidden",
+    "virginia-woolf archivio risposta vuota",
+    "madam-c-j-walker comunicato HTTP Error 403: Forbidden",
+    "madam-c-j-walker raccolta HTTP Error 403: Forbidden",
+    "madam-c-j-walker ritratto HTTP Error 403: Forbidden"
+  ],
+  "verifiche": [
+    "Confrontate con la ricevuta del 18 dicembre tutte le 24 risorse, verificato l’accesso da Lezioni.",
+    "Controllati 80 riferimenti bibliografici nelle sei schede del lotto.",
+    "Noether: il vecchio indirizzo Flickr 5506847067 risponde 404. Il credito e la bibliografia rinviano alla copia identificata e consultata su Commons e alla documentazione della stampa.",
+    "Verificati collegamenti ai paragrafi biografici, didascalie e immagini. Superati build e check, prove di ripresa e navigazione a 390, 768 e 1440 pixel e senza JavaScript."
+  ],
+  "da_fare": [
+    "Prossime figure: Hannah Arendt, Frida Kahlo, Simone de Beauvoir, Funmilayo Ransome-Kuti, Rachel Carson.",
+    "Ricontrollare i collegamenti bibliografici esterni con risposte incomplete o errore.",
+    "Precedenti segnalazioni con risposta ancora incompleta: clara-zetkin/dizionario, clara-zetkin/fascismo, nellie-bly/date, nellie-bly/ritratto, marie-curie/foto, madam-c-j-walker/comunicato, madam-c-j-walker/raccolta, madam-c-j-walker/ritratto, maria-montessori/lastra.",
+    "Prossimo riesame settimanale entro il 26 dicembre."
+  ],
+  "iconografie": [
+    {
+      "id": "rosa-luxemburg",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Rosa Luxemburg intorno al 1900",
+      "provenienza": "Impero tedesco, circa 1900. Deutsches Historisches Museum, Berlino, inventario F 52/2554. Attribuzione a Karl Pinkau nella scheda della riproduzione.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Rosa_Luxemburg_Pinkau.jpg",
+      "licenza": "Pubblico dominio. Wikimedia Commons identifica come libera la riproduzione della fotografia di Karl Pinkau (1859–1922).",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "grazia-deledda",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Grazia Deledda con una mano al viso",
+      "provenienza": "Fotografia datata 1926 nei repertori, autore personale e numero d’inventario non indicati. Provenienza dichiarata della riproduzione su Commons: Nobel Foundation. Esemplare digitale qui utilizzato: Comune di Bologna, Patto per la lettura, oggetto media-grazia-deledda-jpeg.",
+      "originale": "https://assets.culturabologna.it/8183eeb6-1373-41dd-a055-ec1bf07efc42-grazia-deledda.jpeg/658e92357ddaf83a37526e47323880e7e339b4c0.jpg",
+      "licenza": "Pubblico dominio per la fotografia e la copia digitale indicata dal Comune di Bologna. Public Domain Mark 1.0.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "qiu-jin",
+      "tipo": "Ritratto fotografico coevo, documentato anche in una stampa commemorativa del 1907",
+      "opera": "Qiu Jin in abito giapponese con una lama",
+      "provenienza": "Fotografo ignoto, primi anni del Novecento, entro il luglio 1907. La posa è attestata nel memoriale Qiu yu qiu feng, curato da Huang Min, Shanghai, 1907. Esemplare di confronto conservato dalle Sheridan Libraries, Johns Hopkins University Women’s Suffrage Collection, MS-0857.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Qiu_jin.jpg",
+      "licenza": "Pubblico dominio della fotografia e della riproduzione fedele secondo la scheda del file su Wikimedia Commons (PD-China e PD-US).",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "virginia-woolf",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Virginia Woolf con la mano appoggiata al viso",
+      "provenienza": "Fotografo non identificato, circa 1927. Stampa di circa 10 × 15 cm. Harvard University, Houghton Library, Virginia Woolf Monk’s House photographs, MS Thr 564, box 2, scheda hou02507c00059.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Virginia_Woolf_1927.jpg",
+      "licenza": "Pubblico dominio. La University of Victoria e Wikimedia Commons identificano come libera la riproduzione della fotografia anonima.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "emmy-noether",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Emmy Noether accanto a una sedia",
+      "provenienza": "Germania, probabilmente intorno al 1900. Fotografo ignoto. Esemplare già di Herbert Heisig, amico di Fritz Noether, passato a Ilse Sponsel. La fonte non riporta un inventario della stampa. Riproduzione della Mathematical Association of America, identificativo digitale 5506847067.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Noether.jpg",
+      "licenza": "Fotografia anonima storica e riproduzione digitale indicate come pubblico dominio da Wikimedia Commons.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "madam-c-j-walker",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Madam C. J. Walker nello studio Scurlock",
+      "provenienza": "Addison N. Scurlock, Washington (District of Columbia), circa 1912. Stampa alla gelatina d’argento, 15,1 × 10 cm. Dono di A’Lelia Bundles / Madam Walker Family Archives al National Museum of African American History and Culture, Smithsonian Institution. Inventario 2013.153.8.",
+      "originale": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2013_153_8_001",
+      "licenza": "Pubblico dominio. Il record Smithsonian del file digitale NMAAHC-2013_153_8_001 indica CC0.",
+      "diritti": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ]
+}
