@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101716">
+<title>Con Leopardi · Da Recanati al Vesuvio in realtà virtuale | gbprof</title>
+<meta name="description" content="Un viaggio in prima persona attraverso il pensiero di Leopardi. Entra con il visore o esplora in 3D sullo schermo.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="stile.css">
+<link rel="preload" href="../assets/il-colle.webp" as="image">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="vr" viewBox="0 0 28 22"><path d="M4 5 6 2h16l2 3M4 5h20q2 0 2 3v9q0 2-2 2h-5q-2 0-3-2l-1-2h-2l-1 2q-1 2-3 2H4q-2 0-2-2V8q0-3 2-3Z"/><circle cx="8" cy="11" r="2.4"/><circle cx="20" cy="11" r="2.4"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="book" viewBox="0 0 32 28"><path d="M16 25Q9 21 1 23V3Q9 1 16 5Q23 1 31 3V23Q23 21 16 25V5M5 8l7 1M5 12l7 1M5 16l7 1M20 9l7-1M20 13l7-1M20 17l7-1"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3ZM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></symbol>
+<symbol id="silent" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3ZM16 9l5 6M21 9l-5 6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m6 4 13 8-13 8Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 4v16M16 4v16" stroke-width="3"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11"/></symbol>
+<symbol id="subs" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 11h4m3 0h5M6 15h7m3 0h2"/></symbol>
+</defs></svg>
+<main id="cover">
+ <header><a href="../?v=19"><svg><use href="#book"/></svg> gbprof <span> / </span> Il viaggio di Leopardi</a><button id="help">Come si gioca</button></header>
+ <article>
+  <div class="eyebrow"><svg><use href="#vr"/></svg> Realtà virtuale</div>
+  <h1>Con Leopardi</h1>
+  <p class="sub">Da Recanati al Vesuvio</p>
+  <p id="origin">65 tappe &nbsp; · &nbsp; 5 capitoli &nbsp; · &nbsp; 50 minuti</p>
+  <div class="modes" role="group" aria-label="Modalità di visita"><button id="guided" aria-pressed="true">Tour guidato</button><button id="free" aria-pressed="false">Visita libera</button></div>
+  <div class="actions">
+   <button id="enterVR" class="gold" hidden disabled><svg><use href="#vr"/></svg> Entra in VR</button>
+   <button id="preview" disabled>Esplora in 3D <svg><use href="#arrow"/></svg></button>
+   <button id="stereo" hidden disabled><svg><use href="#vr"/></svg>Visore per smartphone</button>
+   <button id="resume" hidden>Riprendi</button>
+  </div>
+  <p id="status" role="status">Controllo del visore…</p>
+ </article>
+ <section class="journey">
+  <div><span class="small">Inizia da</span><button id="browse">Tutte le tappe <svg><use href="#list"/></svg></button></div>
+  <nav id="parts" aria-label="Capitoli"></nav>
+ </section>
+</main>
+<canvas id="world" tabindex="0" hidden aria-label="Ambiente tridimensionale"></canvas>
+<section id="screen" hidden>
+ <div id="upper"><button id="back" title="Torna all’inizio"><svg class="rev"><use href="#arrow"/></svg></button><div><span id="where" class="small"></span><h2 id="title"></h2></div>
+ <button id="index"><svg><use href="#list"/></svg> Tappe</button></div>
+ <div id="lower">
+  <div id="caption" hidden><small id="speaker"></small><div id="phrase"></div></div>
+  <div class="bar">
+   <button id="prev" aria-label="Tappa precedente"><svg class="rev"><use href="#arrow"/></svg></button>
+   <button id="toggle" aria-label="Pausa"><svg><use href="#pause"/></svg></button>
+   <button id="next" aria-label="Tappa successiva"><svg><use href="#arrow"/></svg></button>
+   <input id="seek" aria-label="Tempo nella tappa" type="range" step=".05" min="0" max="60">
+   <span id="clock"></span>
+   <button id="volume" aria-label="Audio"><svg><use href="#sound"/></svg></button>
+   <button id="text" title="Sottotitoli" aria-label="Sottotitoli" aria-pressed="true"><svg><use href="#subs"/></svg></button>
+   <button id="mode" title="Cambia modalità"></button>
+  </div>
+ </div>
+ <div id="stick" aria-label="Trascina per camminare"><b></b></div>
+ <div id="toast" role="status" hidden></div>
+</section>
+<button id="endStereo" hidden>× &nbsp; Esci</button>
+<div id="loading" hidden role="status">Entro nella scena…</div>
+<dialog id="guide">
+ <form method="dialog"><button aria-label="Chiudi">×</button></form>
+ <div class="small">Con Leopardi</div><h2>Come si gioca</h2>
+ <h3>Nel visore</h3>
+ <p>Apri questa pagina nel browser del visore e scegli <b>Entra in VR</b>. Se richiesto, consenti l’accesso alla realtà virtuale. Puoi stare seduto o in piedi. Resta nella tua area di gioco.</p>
+ <p>Punta a terra e premi il grilletto per spostarti sul cerchio luminoso. Con la levetta sinistra cammini, con la destra ruoti a scatti. Puoi anche voltarti e chinarti.</p>
+ <p>Abbassa lo sguardo per vedere i comandi. Punta e seleziona con il grilletto o il gesto previsto dal visore. Premi A o seleziona un punto vuoto per aprire l’indice. Senza puntatori, fissa un comando per due secondi.</p>
+ <h3>Visore per smartphone</h3>
+ <p>Metti il telefono in orizzontale e scegli <b>Visore per smartphone</b>. Consenti l’uso dei sensori se il browser lo chiede. In questa vista affiancata puoi guardarti intorno ruotando la testa. Per selezionare, fissa un comando per due secondi. Se il telefono non invia l’orientamento, puoi trascinare la vista sullo schermo.</p>
+ <h3>Sullo schermo</h3><p>Trascina per guardarti intorno. Cammina con i tasti <b>W A S D</b> o con il comando a sfioramento. Usa le frecce per cambiare tappa e la barra spaziatrice per la pausa.</p>
+ <h3>Il percorso</h3><p>Nel tour guidato la visita prosegue dopo ogni ascolto. Nella visita libera decidi tu quando passare alla tappa successiva. La posizione di lettura resta su questo dispositivo.</p>
+ <details><summary>Progetto, voci e fonti</summary><p>gbprof · Ricostruzione didattica. I testi in prima persona alternano versi e parafrasi, con interpretazioni vocali sintetiche. Le ambientazioni sono ricostruzioni artistiche.</p>
+ <p>Le fonti e i crediti sono nelle pagine del <a href="../">borgo</a>, della <a href="../discesa.html">discesa</a>, dell’<a href="../islandese/">Islandese</a>, della <a href="../ginestra/">Ginestra</a> e dell’<a href="../epilogo/">epilogo</a>. Motore <a href="../islandese/THREE-LICENSE.txt">Three.js</a>.</p></details>
+</dialog>
+<dialog id="directory"><form method="dialog"><button aria-label="Chiudi">×</button></form><div class="small">Il percorso</div><h2>Le tappe</h2><div id="stops"></div></dialog>
+<noscript>Attiva JavaScript per entrare nel percorso.</noscript>
+<script src="../islandese/leoni.js"></script>
+<script src="../islandese/personaggi.js"></script><script>window.creaGiovane=window.creaGiacomo</script>
+<script src="../ginestra/personaggi.js"></script><script>window.creaMaturo=window.creaGiacomo</script>
+<script src="../islandese/suoni.js"></script><script>window.sound3=window.creaSuoni</script>
+<script src="../ginestra/testo.js"></script><script src="../ginestra/suoni.js"></script><script>window.sound4=window.creaSuoni</script>
+<script type="module" src="viaggio.js"></script>
+</body></html>

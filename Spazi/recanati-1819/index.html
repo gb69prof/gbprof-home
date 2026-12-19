@@ -186,7 +186,14 @@ body.game #quick{display:inline-flex}
 }
 @media(max-height:490px) and (orientation:landscape){#landing h1{font-size:14vh}#opening .brand{display:none}#launchRow{margin:14px 0 9px}#landing{top:50%}#launchRow .primary{min-height:39px}#opening footer{display:flex;justify-content:flex-end}#opening footer i{display:none}#landing.busy h1{font-size:12vh}#landing.busy .date{display:none}#tour>section{margin:13px var(--edge)}}
 </style>
+<style>
+#accessoVisore{position:absolute;top:clamp(13px,3.4vh,40px);right:var(--edge);display:inline-flex;align-items:center;gap:10px;min-height:42px;padding:0 18px;border-radius:32px;text-decoration:none;color:#ffe6b4;border:1px solid #fbe2ad80;background:#0c191ad9;z-index:8;font:500 14px/1 system-ui;pointer-events:auto;backdrop-filter:blur(10px)}
+#accessoVisore svg{width:26px;height:22px;fill:none;stroke:currentColor;stroke-width:1.65}
+#accessoVisore:is(:hover,:focus-visible){color:#18201f;background:#ffe1a3}
+@media(max-width:600px),(max-height:535px){#accessoVisore{font-size:12px;gap:7px;top:12px;min-height:34px;padding:0 13px}#accessoVisore svg{width:22px}}
+</style>
 <div id="opening">
+ <a id="accessoVisore" href="./vr/" aria-label="Con Leopardi in realtà virtuale"><svg viewBox="0 0 28 22" aria-hidden="true"><path d="M4 5 6 2h16l2 3M4 5h20q2 0 2 3v9q0 2-2 2h-5q-2 0-3-2l-1-2h-2l-1 2q-1 2-3 2H4q-2 0-2-2V8q0-3 2-3Z"/><circle cx="8" cy="11" r="2.4"/><circle cx="20" cy="11" r="2.4"/></svg>Visore VR</a>
  <div class="micro brand"><svg><use href="#book"/></svg>gbprof</div>
  <div id="landing">
   <div class="micro">Giacomo Leopardi</div><h1>L’infinito</h1><p class="date">Recanati, 1819</p><p id="frontTag">Esplorazione libera o tour guidato · 51 min</p>
