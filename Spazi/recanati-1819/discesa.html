@@ -493,7 +493,7 @@ body.narrating :is(header,#light,#doorTags,#road,#cue,#words,#poetry,#tour,#open
  <p class="preface">Dieci anni dopo <i>L’infinito</i>, Giacomo lascia il borgo alle spalle.<br>Oltre la siepe, due voci lo attendono sullo stesso sentiero.</p>
  <div class="row"><button id="descend" class="primary">Scendi dal colle<svg><use href="#arrow"/></svg></button><button id="manual"><svg><use href="#path"/></svg>Cammina tu</button></div>
  </div>
- <div class="foot9"><a href="./?v=15">← &nbsp; Parte I &nbsp;·&nbsp; L’infinito</a><button id="select9">Gli incontri e le fonti <svg><use href="#book"/></svg></button></div>
+ <div class="foot9"><a href="./?v=16">← &nbsp; Parte I &nbsp;·&nbsp; L’infinito</a><button id="select9">Gli incontri e le fonti <svg><use href="#book"/></svg></button></div>
 </section>
 <dialog id="chapters9" aria-labelledby="navtitle">
  <button class="icon exit9" aria-label="Chiudi">×</button>
@@ -503,7 +503,7 @@ body.narrating :is(header,#light,#doorTags,#road,#cue,#words,#poetry,#tour,#open
   <button data-go="saffo"><img src="discesa/saffo1.webp" alt=""><span><small>II &nbsp;·&nbsp; Leucade</small><i>Ultimo canto di Saffo</i></span></button>
  </div>
  <div class="options9"><button id="read9"><svg><use href="#book"/></svg>Versi e fonti</button><button id="reset9"><svg><use href="#path"/></svg>Ricomincia dal colle</button></div>
- <div class="options9 small"><a href="./?v=15">Torna a L’infinito</a><a href="discesa.html?visita=1" id="switch9">Visita senza 3D</a></div>
+ <div class="options9 small"><a href="./?v=16">Torna a L’infinito</a><a href="discesa.html?visita=1&amp;v=16" id="switch9">Visita senza 3D</a></div>
 </dialog>
 <dialog id="book9" aria-labelledby="bookTitle">
  <button class="icon exit9" aria-label="Chiudi">×</button>
@@ -531,15 +531,15 @@ body.narrating :is(header,#light,#doorTags,#road,#cue,#words,#poetry,#tour,#open
  <div class="text9"><p class="micro gold">Recanati &nbsp;·&nbsp; Sul versante dei campi</p>
  <h2>«Viviamo, Porfirio mio,<br>e confortiamoci insieme»</h2>
  <p class="preface"><i>Dialogo di Plotino e di Porfirio</i></p>
- <div class="row"><a id="third9" class="primary" href="./islandese/?v=15">III · La Natura e un Islandese <svg><use href="#arrow"/></svg></a><button id="again9">Gli incontri</button><button id="essayLink"><svg><use href="#book"/></svg>La svolta</button></div>
+ <div class="row"><a id="third9" class="primary" href="./islandese/?v=16">III · La Natura e un Islandese <svg><use href="#arrow"/></svg></a><button id="again9">Gli incontri</button><button id="essayLink"><svg><use href="#book"/></svg>La svolta</button></div>
  </div>
- <div class="foot9"><a href="./?v=15">← &nbsp; Parte I &nbsp;·&nbsp; L’infinito</a><button id="walkAgain">Ricomincia dal colle</button></div>
+ <div class="foot9"><a href="./?v=16">← &nbsp; Parte I &nbsp;·&nbsp; L’infinito</a><button id="walkAgain">Ricomincia dal colle</button></div>
 </section>
 <section id="between9" hidden>
  <div class="text9"><p class="micro gold">La discesa &nbsp;·&nbsp; Senza 3D</p>
  <h2 id="next9"></h2>
  <div class="row"><button id="forward9" class="primary">Prosegui <svg><use href="#arrow"/></svg></button><button id="replay9">Riascolta</button></div></div>
- <div class="foot9"><a href="./?v=15">← &nbsp; Parte I</a><button id="visits9">Incontri e fonti</button></div>
+ <div class="foot9"><a href="./?v=16">← &nbsp; Parte I</a><button id="visits9">Incontri e fonti</button></div>
 </section>
 <style>body{background:#121711;--edge:clamp(22px,4.2vw,86px)}
 body:not(.game) :is(#view,header,#light,#doorTags,#road,#cover,#foot),body:is(.prologue,.arrived) :is(header,#light,#road,#cue,#words,#doorTags),#doorTags{display:none!important}
@@ -911,7 +911,7 @@ function lite(){
  clearTimeout(timer);loading=false;manual=true;window.halted=true
  if(game)window.stopWorld?.()
  body.classList.add('flat');body.classList.remove('game','prologue');show('greeting',false);show('loading9',false)
- $('switch9').href='discesa.html?v=15';write('switch9','Apri in 3D')
+ $('switch9').href='discesa.html?v=16';write('switch9','Apri in 3D')
  if(active)endFn=between;else choose(requested==='saffo'?'saffo':'bruto')
 }
 function between(){
@@ -920,7 +920,7 @@ function between(){
  show('between9',true);write('next9',key==='bruto'?'Pochi passi fino a Saffo':'Verso la valle')
 }
 function end(){
- if(manual)$('third9').href='./islandese/?v=15&visita=1'
+ if(manual)$('third9').href='./islandese/?v=16&visita=1'
  body.classList.add('arrived');show('between9',false);show('ending9',true)
 }
 function reset(){

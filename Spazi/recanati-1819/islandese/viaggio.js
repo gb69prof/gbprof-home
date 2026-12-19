@@ -51,6 +51,7 @@ function controls(){
  $('quality').setAttribute('aria-pressed',String(!lite))
  write('qname',lite?'Immagini · 3D disattivato':'Scena 3D')
  hide('free',lite)
+ $('toFourth').href=fourthUrl()
 }
 function preload(){
  const images=(chapter===0?['camino','ecla']:chapter===1?['camino','tropici']:chapter>5?sources:[]).concat(data[chapter+1]?.image||[])
@@ -91,7 +92,8 @@ function select(n,t=0,stopped=false){
  view={x:0,z:0,phase:0,walk:0,yaw:0,clock:0}
  $('game').dataset.step=String(chapter+1)
  write('where',pad(chapter+1)+' / 15  ·  '+scene.where);write('title',scene.title)
- $('next').title=n===14?'Concludi':'Tappa successiva (→)'
+ $('next').title=n===14?'Concludi la parte III':'Tappa successiva (→)'
+ $('next').setAttribute('aria-label',$('next').title)
  document.querySelectorAll('#stops button').forEach((b,i)=>b.setAttribute('aria-current',String(i===chapter)))
  seek.max=scene.duration;seek.value=t
  const url='voci/'+pad(chapter+1)+'.mp3'
@@ -102,12 +104,51 @@ function select(n,t=0,stopped=false){
  if(!stopped)play()
  render(0,true)
 }
-function begin(walk=false,step=0){sound();manual=walk&&!lite;select(step);$('toggle').focus({preventScroll:true})}
+function begin(walk=false,step=0){pauseBridge();sound();manual=walk&&!lite;select(step);$('toggle').focus({preventScroll:true})}
 function exit(){
+ pauseBridge()
  cancelAnimationFrame(task);ambience(false);active=false;paused=true;token++;voice.pause();hide('world',true);hide('continue',true)
  keys={};manual=false;hide('message',true);ctx.clearRect(0,0,fx.width,fx.height)
 }
-function finish(){exit();poster('africa');mode('end');$('again').focus({preventScroll:true})}
+let bridgeTimer=null,delayLeft=0
+function fourthUrl(auto=false){
+ const url=new URL('../ginestra/?v=16',location.href)
+ if(auto)url.searchParams.set('auto','1')
+ if(muted)url.searchParams.set('muted','1')
+ if(lite)url.searchParams.set('visita','1')
+ return url.href
+}
+function pauseBridge(){
+ if(bridgeTimer===null)return
+ clearInterval(bridgeTimer);bridgeTimer=null
+ write('delay','In pausa');icon('holdBridge','play')
+ $('holdBridge').title='Riprendi il conto alla rovescia'
+ $('holdBridge').setAttribute('aria-label',$('holdBridge').title)
+}
+function proceed(){
+ pauseBridge()
+ location.assign(fourthUrl(true))
+}
+function runBridge(){
+ const deadline=performance.now()+delayLeft
+ icon('holdBridge','pause')
+ $('holdBridge').title='Sospendi l’avvio automatico della parte IV'
+ $('holdBridge').setAttribute('aria-label',$('holdBridge').title)
+ const tick=()=>{
+  if(document.hidden||$('end').hidden||panel.open){pauseBridge();return}
+  delayLeft=Math.max(0,deadline-performance.now())
+  if(!delayLeft){proceed();return}
+  write('delay','Avvio fra '+Math.ceil(delayLeft/1000)+' s')
+ }
+ bridgeTimer=setInterval(tick,200);tick()
+}
+on('proceed',proceed)
+on('holdBridge',()=>{if(bridgeTimer!==null)pauseBridge();else runBridge()})
+function finish(){
+ exit();poster('africa');mode('end')
+ delayLeft=15000;runBridge();$('end').scrollTop=0
+ $('holdBridge').focus({preventScroll:true})
+}
 function leave(){exit();poster('natura');mode('cover');controls();$('start').focus({preventScroll:true})}
 function goNext(){
  if(manual&&chapter<7&&-view.z<distance()-.12){
@@ -194,7 +235,7 @@ function render(dt,force=false){
  if(!drag)seek.value=t
  seek.style.setProperty('--pos',100*t/scene.duration+'%')
  write('clock',clock(t)+' / '+clock(Math.round(scene.duration)))
- write('remaining','Restano '+clock(Math.ceil(data.slice(s).reduce((a,b)=>a+b.duration,0)-t)))
+ write('remaining','Alla parte IV · '+clock(Math.ceil(data.slice(s).reduce((a,b)=>a+b.duration,0)-t+15)))
  let [id,lip]=linesAt(t),bg=scene.image,actor=s<7?'Giacomo':''
  if(s===1&&t>4.3&&t<14.9&&!manual){bg='camino';actor=''}
  if(s===6&&t>13.55&&!manual){bg='natura';actor='spalle'}
@@ -318,7 +359,15 @@ padEl.onpointerdown=e=>{padEl.setPointerCapture(e.pointerId);joystick(e)}
 padEl.onpointermove=e=>{if(padEl.hasPointerCapture(e.pointerId))joystick(e)}
 padEl.onlostpointercapture=reset
 window.addEventListener('keydown',e=>{
- if(!active||panel.open||e.altKey||e.ctrlKey||e.metaKey)return
+ if(panel.open||e.altKey||e.ctrlKey||e.metaKey)return
+ if(!$('end').hidden){
+  if(e.key==='Escape'){e.preventDefault();leave()}
+  if(e.code==='Space'&&(e.target===$('holdBridge')||!e.target.closest('button,a'))){
+   e.preventDefault();if(!e.repeat)$('holdBridge').click()
+  }
+  return
+ }
+ if(!active)return
  if(manual&&/^Key[ASWD]$|^Arrow|^Shift/.test(e.code)){e.preventDefault();keys[e.code]=true;return}
  if(e.target===seek&&e.key.startsWith('Arrow'))return
  if(e.code==='Space'&&e.target.closest('button')&&e.target!==$('toggle')&&e.target.matches(':focus-visible'))return
@@ -328,10 +377,10 @@ window.addEventListener('keydown',e=>{
 window.addEventListener('keyup',e=>delete keys[e.code])
 window.addEventListener('resize',()=>{if(active&&paused)render(0,true)})
 document.addEventListener('visibilitychange',()=>{
- if(document.hidden){resumeLater=active&&!paused&&!panel.open;if(resumeLater)pause()}
+ if(document.hidden){pauseBridge();resumeLater=active&&!paused&&!panel.open;if(resumeLater)pause()}
  else if(resumeLater&&active){resumeLater=false;play()}
 })
-window.addEventListener('pagehide',()=>{if(active)pause()})
+window.addEventListener('pagehide',()=>{pauseBridge();if(active)pause()})
 $('sky').style.setProperty('--env','url(scene/natura.webp)')
 mode('cover');controls()
 if(q.get('auto')==='1')begin()
