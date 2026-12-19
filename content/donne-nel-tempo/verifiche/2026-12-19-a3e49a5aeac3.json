@@ -1,0 +1,66 @@
+{
+  "lotto": "2026-12-19",
+  "verificato_il": "2026-12-19T05:05:21+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "cdd8c35cd5a1619d821c49692691016cc1d5231e3196a934484b7569e762c083",
+    "indice.json": "a8a0549a66b15c207688f8e405a57a32f782903ea0b6e75d6acbf67f4232995c",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-emmy-noether.webp": "91af614dc352bfdc10361ec6c22949b83aff1dc594afc113d1bb79d7886eba84",
+    "miniatura-grazia-deledda.webp": "0fa6860de731b78132fc92216242000b3716e7bff4c503046609728cf92c06bf",
+    "miniatura-madam-c-j-walker.webp": "c8c25d43d79004878f7ef6bd7a4bf9670005545f20ffa6880396e204b4202f7b",
+    "miniatura-qiu-jin.webp": "05ef42ff24df05abda312e408c8e71f3e7007a2ab07f54d50d851b4eacde5b93",
+    "miniatura-rosa-luxemburg.webp": "afd6ede5e8f1043868c8b73945eabefeb9fe8d8044ed82805b7a26bdc1cc6926",
+    "miniatura-virginia-woolf.webp": "a421c8400d85aee0fd62f5c51b8ef1c628acbfe0e1af9b7b0f5ef0a1e10abd98",
+    "percorsi.html": "c53918ac0cebc3ed0289b618f0509e9af51ca11c65be8967074fd723aa34da64",
+    "repertorio.html": "4406234a4ddc8cfa9c975124e21a8a2a24a9c530336567ce870593511de8474d",
+    "schede/emmy-noether/index.html": "1fee179a5e23b86fd16eb0146cacfb06455ac1a323a2876aaddaca25687f8e4f",
+    "schede/grazia-deledda/index.html": "50a91587ce8a379ca6932f6b3dae957a78fab156e7c14a8f6371c23cbbb26ab5",
+    "schede/madam-c-j-walker/index.html": "e2a8663f4e20553ee7ad58149a5cbd8a0fa4d14fafe997e874c016d1f385b1ac",
+    "schede/qiu-jin/index.html": "70bc66b431c1bb357851d2643f9f4371cf0102762a79bfac230e754ecf5b713c",
+    "schede/rosa-luxemburg/index.html": "426a07509a7a75ecdbac2e55f6e9dc5d28c7104300f6f9af083901336a68d0eb",
+    "schede/virginia-woolf/index.html": "df9376702beeee748f5caac32506793bfeb3cd684aa35837e9d07933c28274f6",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-emmy-noether.webp": "2ffdf32a8d63d2000b85caed543228169dba2898b6b265c8629a2f81eb71edbc",
+    "volto-grazia-deledda.webp": "02c22bff9cb1948cf8d8f4b842282f5b2f7218514ee6bb01e3b8941378a94a5f",
+    "volto-madam-c-j-walker.webp": "12f86c01285e572ff1ef9e6f98e5b0afc54b9b84b22c75a20142a6ced92a4430",
+    "volto-qiu-jin.webp": "6b341b09644f4f76b005192fa798695d5219931cf4fa81cdd8ff66a7a5b1eb69",
+    "volto-rosa-luxemburg.webp": "3729527ab18bd917d9b6082b067a83d2bd35e0bf4356adc554ddc5ebefaa55b8",
+    "volto-virginia-woolf.webp": "a23e2db0c6bf8f400b1ed7e8a5168ec150e447cdcf70540d3f57bc13d94712d8"
+  },
+  "commit": "a3e49a5aeac3228f1bb1fb4bf67bc582fc28a656",
+  "commit_collaudato": "bfeef09866d4da99667acb4c953829b5e17cd09f",
+  "esito": "Deploy riuscito, verificate le pagine, le immagini e la navigazione da Lezioni.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/50441059384",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/50441152825",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/26",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/rosa-luxemburg/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/grazia-deledda/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/qiu-jin/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/virginia-woolf/",
+      "paragrafi_verificati": 9
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/emmy-noether/",
+      "paragrafi_verificati": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/madam-c-j-walker/",
+      "paragrafi_verificati": 7
+    }
+  ]
+}
