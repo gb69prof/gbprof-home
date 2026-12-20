@@ -1,0 +1,255 @@
+{
+  "id": "simone-de-beauvoir",
+  "varianti": [
+    "Simone Lucie Ernestine Marie Bertrand de Beauvoir",
+    "Simone Bertrand de Beauvoir"
+  ],
+  "anno_ordinamento": 1908,
+  "ambito": "Filosofia, letteratura e storia del femminismo",
+  "cronologia": "Parigi, 9 gennaio 1908 – Parigi, 14 aprile 1986.",
+  "luogo": "Parigi, Marsiglia e Rouen in Francia. Viaggi di studio e conferenze negli Stati Uniti.",
+  "sommario": "Da bambina, Simone de Beauvoir vide che sua sorella e lei avrebbero dovuto guadagnarsi da vivere in una famiglia che le aveva educate al matrimonio. Da filosofa si chiese come si impari a diventare la donna che gli altri si aspettano. Nei suoi libri la domanda attraversa una classe di scuola, un giornale al tempo della guerra e perfino una stanza d’ospedale.",
+  "documento": "Simone de Beauvoir, Le Deuxième Sexe (1949), tomo II, L’expérience vécue, capitolo «Enfance». Estratto in lingua originale a cura del MIT.",
+  "domanda": "Nelle prime due selezioni dell’estratto, chi assegna alla bambina un ruolo? Quale ostacolo richiama la domanda di Marie Bashkirtseff sulle gonne? Distingui la testimonianza che Beauvoir raccoglie dalla spiegazione che ne offre.",
+  "revisione": "2026-12-20",
+  "fonti": [
+    {
+      "id": "identita",
+      "tipo": "Documentaria",
+      "riferimento": "Bibliothèque nationale de France, autorità Beauvoir, Simone de (1908-1986), FRBNF11890854.",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb11890854p",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "Shannon Mussett, Simone de Beauvoir (1908–1986), Internet Encyclopedia of Philosophy, §§ Biography, Novels, Autobiographical Works.",
+      "url": "https://iep.utm.edu/simone-de-beauvoir/",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "studi",
+      "tipo": "Studio",
+      "riferimento": "Stanford Encyclopedia of Philosophy, Simone de Beauvoir, revisione 2023, §§ 1, 3, 6–7, 10–14.",
+      "url": "https://plato.stanford.edu/entries/beauvoir/",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "edizioni",
+      "tipo": "Documentaria",
+      "riferimento": "Bibliothèque nationale de France, Simone de Beauvoir. Bibliographie sélective, febbraio 2020. Edizioni delle opere e dei diari.",
+      "url": "https://www.bnf.fr/sites/default/files/2020-02/biblio%20beauvoir%20fev20.pdf",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "zaza",
+      "tipo": "Letteraria",
+      "riferimento": "Simone de Beauvoir, Les Inséparables, prefazione di Sylvie Le Bon de Beauvoir, L’Herne, 2020. Scheda dell’editore sul racconto composto nel 1954.",
+      "url": "https://www.editionsdelherne.com/publication/les-inseparables/",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "lamblin",
+      "tipo": "Documentaria",
+      "riferimento": "Bianca Lamblin, Mémoires d’une jeune fille dérangée, Paris, Balland, 1993. Catalogo BnF, FRBNF35585428.",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb355854288",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "lettura-lamblin",
+      "tipo": "Studio",
+      "riferimento": "Le Monde, Une trahison sartrienne, 7 maggio 1993. Ricezione del libro di Bianca Lamblin e confronto con la corrispondenza pubblicata.",
+      "url": "https://www.lemonde.fr/archives/article/1993/05/07/une-trahison-sartrienne_3954029_1819218.html",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "secondo-sesso",
+      "tipo": "Letteraria",
+      "riferimento": "Simone de Beauvoir, Le Deuxième Sexe, Gallimard, 1949. MIT OpenCourseWare, 21G.311, Introduction to French Culture, estratti in francese, p. 1.",
+      "url": "https://ocw.mit.edu/courses/21g-311-introduction-to-french-culture-spring-2014/666a43874b8e3c2f2feb54f7184d9cd5_MIT21G_311S14_Extrait_de.pdf",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "boupacha",
+      "tipo": "Documentaria",
+      "riferimento": "Simone de Beauvoir, Pour Djamila Boupacha, Le Monde, 2 giugno 1960.",
+      "url": "https://www.lemonde.fr/archives/article/1960/06/02/pour-djamila-boupacha_2092987_1819218.html",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "sequestro",
+      "tipo": "Documentaria",
+      "riferimento": "Le Monde, Un article sur le cas de Djamila Boupacha provoque la saisie du « Monde » à Alger et un communiqué du gouvernement, 3 giugno 1960.",
+      "url": "https://www.lemonde.fr/archives/article/1960/06/03/un-article-sur-le-cas-de-djamila-boupacha-provoque-la-saisie-du-monde-a-alger-et-un-communique-du-gouvernement_2093607_1819218.html",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "manifesto",
+      "tipo": "Documentaria",
+      "riferimento": "Claudine Monteil, Du Deuxième Sexe de Simone de Beauvoir au Manifeste des 343, testimonianza per il cinquantenario, Assemblée nationale, 2021.",
+      "url": "https://www2.assemblee-nationale.fr/15/evenements/2021/manifeste-des-343-c-etait-il-y-a-cinquante-ans/temoignage-de-claudine-monteil",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "intervista",
+      "tipo": "Documentaria",
+      "riferimento": "Institut national de l’audiovisuel, Simone de Beauvoir : pourquoi je suis féministe, Questionnaire, TF1, 6 aprile 1975, intervista di Jean-Louis Servan-Schreiber, CAA00016153.",
+      "url": "https://catalogue.ina.fr/doc/TV-RADIO/DA_CAA00016153/simone-de-beauvoir-pourquoi-je-suis-feministe",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "collezione",
+      "tipo": "Documentaria",
+      "riferimento": "Government Press Office, Israel, National Photo Collection, Moshe Milner, aeroporto di Lod, 14 marzo 1967. Fotogramma D804-110.",
+      "url": "https://gpophotoeng.gov.il/fotoweb/Grid.fwx?search=D804-110.jpg",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "diritti",
+      "tipo": "Documentaria",
+      "riferimento": "Government Press Office, Israel, Simone De Beauvoir (cropped). Wikimedia Commons, didascalia d’agenzia, cronologia dei ritagli e licenza CC BY-SA 3.0.",
+      "url": "https://commons.wikimedia.org/wiki/File:Simone_De_Beauvoir_(cropped).jpg",
+      "consultata": "2026-12-20"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Scrittrice e filosofa francese, Simone de Beauvoir lavorò come insegnante e redattrice prima che i suoi romanzi, saggi e memorie raggiungessero un pubblico internazionale. Il suo nome è legato all’esistenzialismo, la corrente che si interroga su ciò che una persona può fare della propria vita nelle condizioni concrete in cui si trova.",
+      "fonti": [
+        "identita",
+        "studi"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "A Parigi, dove era nata il 9 gennaio 1908, Simone aveva a disposizione due educazioni sotto lo stesso tetto. Georges, suo padre, appassionato di teatro, le sceglieva i libri e ne incoraggiava la scrittura. Françoise, sua madre, seguiva da vicino la formazione cattolica di Simone e della sorella minore Hélène. Le difficoltà economiche della famiglia dopo la Grande Guerra trasformarono il significato degli studi. Senza la dote sulla quale si contava per un matrimonio borghese, le figlie avrebbero avuto bisogno di un mestiere. Per il padre era la misura di una perdita di posizione. Per Simone preparare un esame divenne anche il modo concreto di decidere dove e come vivere.\n\nAlla scuola cattolica Désir conobbe Élisabeth Lacoin, chiamata Zaza. Le due ragazze potevano leggere e discutere insieme, ma le aspettative delle famiglie pesavano in modo diverso sulle loro scelte. Simone perse la fede durante l’adolescenza e proseguì gli studi di filosofia. Nel 1929 arrivò seconda al concorso nazionale per l’insegnamento della disciplina, subito dopo Jean-Paul Sartre, che aveva conosciuto durante la preparazione. Quello stesso anno Zaza morì. Quasi trent’anni dopo, nelle Memorie d’una ragazza perbene, Beauvoir raccontò il proprio ingresso nella vita adulta accanto alla vicenda interrotta dell’amica. Aveva anche provato a narrarla in un romanzo breve, dando alle due protagoniste altri nomi. Quel manoscritto rimase tra le sue carte.\n\nIl concorso le portò uno stipendio e anni di spostamenti. Insegnò filosofia prima a Marsiglia, poi a Rouen e a Parigi. Con Sartre mantenne un legame che ammetteva altri rapporti affettivi, senza sposarsi. Per conoscere quegli anni possediamo anche il racconto di una delle sue allieve. Bianca Lamblin, allora Bianca Bienenfeld, era adolescente quando conobbe l’insegnante. Divenne sua amante ed ebbe poi una relazione con Sartre. Molti anni dopo, letta la corrispondenza pubblicata della coppia, Lamblin scrisse la propria versione di ciò che aveva vissuto. Nelle sue memorie il lettore incontra la giovane che affidava i propri sentimenti a una professoressa adulta e poté sapere soltanto in seguito come i due ne parlavano tra loro.\n\nSotto l’occupazione tedesca di Parigi uscì L’invitata, nel 1943. Nel romanzo Françoise e Pierre vogliono aprire alla giovane Xavière il loro mondo di lavoro e affetti. Françoise scopre quanto sia difficile lasciare all’altra persino il diritto di giudicarla. Beauvoir affidò a personaggi capaci di ferirsi una domanda che riprese nei saggi di quegli anni. Se ciascuno ha il potere di scegliere, che cosa accade quando la scelta di uno restringe la vita di un altro? Dopo la Liberazione, nel 1945, contribuì a fondare la rivista Les Temps modernes. La redazione le diede un luogo in cui intervenire su eventi ancora in corso e ospitò in anteprima alcune pagine del suo lavoro sulle donne.\n\nNel 1947 andò negli Stati Uniti per tenere conferenze. A New York lo scrittore afroamericano Richard Wright le fece conoscere più da vicino la segregazione. Il diario di viaggio pubblicato l’anno seguente registra anche la difficoltà di raccontare dall’esterno una discriminazione che la visitatrice bianca poteva attraversare senza subirla allo stesso modo. A Chicago conobbe lo scrittore Nelson Algren, con cui ebbe una lunga relazione. In questi anni lavorava al Secondo sesso, uscito in due tomi nel 1949. Da una parte studiò i racconti con cui filosofi, medici e romanzieri avevano definito il femminile. Dall’altra seguì una bambina che cresce, viene educata a piacere, scopre quali occupazioni e quali spazi le sono accessibili. Accostando queste esperienze poteva chiedere come una consuetudine finisse per sembrare naturale persino a chi la viveva.\n\nNel 1954 vinse il premio Goncourt con I mandarini. I suoi protagonisti sono scrittori che escono dalla Resistenza e devono decidere che cosa fare di un giornale, di un’alleanza politica e di un’informazione scomoda. Pochi anni dopo Beauvoir dovette scegliere personalmente se intervenire su un caso che riguardava la Francia in guerra in Algeria. Il 2 giugno 1960 firmò su Le Monde un articolo su Djamila Boupacha, giovane algerina che aveva denunciato torture e violenza sessuale durante la detenzione. Assistita dall’avvocata Gisèle Halimi, Boupacha chiedeva che la sua denuncia fosse istruita. Beauvoir ne portò il racconto davanti ai lettori francesi. Il giorno dopo il giornale riferì il sequestro del numero ad Algeri e la risposta del governo. È un effetto immediato dell’articolo che possiamo datare.\n\nNel 1964, in Una morte dolcissima, raccontò le ultime settimane di sua madre. Nella stanza d’ospedale il corpo di Françoise passava dalle mani delle figlie a quelle di medici e infermiere. Simone provò a ricostruire che cosa ognuno avesse saputo, taciuto o deciso mentre la malata era ancora lì. Tornò a occuparsi di chi vede ridursi il proprio potere sulla vita nella Vecchiaia, pubblicata nel 1970. Allargò lì l’inchiesta ai redditi, al lavoro e al posto che una società assegna a chi invecchia. Intanto in Francia prendeva forza il movimento per la libertà di scegliere se avere figli. Nel 1971 Beauvoir scrisse e firmò il manifesto delle 343 donne che dichiaravano pubblicamente di avere abortito. Firmare con il proprio nome esponeva le partecipanti mentre l’aborto era ancora perseguito.\n\nNel 1975 apparve in televisione a discutere del proprio femminismo con il giornalista Jean-Louis Servan-Schreiber. Una ragazza che aveva conosciuto Beauvoir solo nelle antologie poteva ora ascoltarla rispondere alle obiezioni di un interlocutore. Quando Sartre morì, nel 1980, Beauvoir tornò a un compito già affrontato per la madre, raccontare il declino di una persona vicina mentre era ancora viva nella propria memoria. La cerimonia degli addii uscì nel 1981. Beauvoir morì a Parigi il 14 aprile 1986 e fu sepolta con Sartre nel cimitero di Montparnasse. Dopo la sua morte i lettori avrebbero potuto leggere anche le pagine che aveva tenuto per sé durante quella lunga conversazione, a cominciare dai suoi quaderni di gioventù.",
+      "fonti": [
+        "identita",
+        "vita",
+        "studi",
+        "zaza",
+        "edizioni",
+        "lamblin",
+        "lettura-lamblin",
+        "secondo-sesso",
+        "boupacha",
+        "sequestro",
+        "manifesto",
+        "intervista"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "identita",
+          "vita",
+          "studi"
+        ],
+        [
+          "vita",
+          "studi",
+          "zaza",
+          "edizioni"
+        ],
+        [
+          "vita",
+          "lamblin",
+          "lettura-lamblin"
+        ],
+        [
+          "studi",
+          "vita",
+          "edizioni"
+        ],
+        [
+          "studi",
+          "vita",
+          "secondo-sesso"
+        ],
+        [
+          "studi",
+          "vita",
+          "boupacha",
+          "sequestro"
+        ],
+        [
+          "studi",
+          "manifesto",
+          "edizioni"
+        ],
+        [
+          "intervista",
+          "studi",
+          "identita",
+          "vita"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Il Secondo sesso raggiunse un pubblico che in Francia usciva dall’occupazione e discuteva su come ricostruire il paese. La redazione di Les Temps modernes mise l’indagine sulle donne accanto alle discussioni degli intellettuali sulla libertà del dopoguerra. Vent’anni più tardi, nei gruppi femministi, lettura e azione presero una forma nuova. Claudine Monteil ricorda le riunioni con Beauvoir e la battaglia condotta in comune per poter parlare pubblicamente dell’aborto.",
+      "fonti": [
+        "studi",
+        "manifesto"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "In Mémoires d’une jeune fille dérangée, il titolo scelto da Bianca Lamblin risponde alle Memorie d’una ragazza perbene. Dove Beauvoir raccontava la propria educazione, l’ex allieva rivendicò il diritto di raccontare che cosa aveva significato per lei l’incontro con l’insegnante. Il libro uscì nel 1993, dopo la morte di Beauvoir e la pubblicazione di lettere che Lamblin non conosceva all’epoca degli avvenimenti. La distanza nel tempo fa parte di questa testimonianza.",
+      "fonti": [
+        "lamblin",
+        "lettura-lamblin"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«On ne naît pas femme : on le devient.» In italiano, nella traduzione della redazione, «Non si nasce donna, lo si diventa». Sono parole scritte da Beauvoir nel Secondo sesso. Il capitolo prosegue osservando il bambino che conosce il mondo attraverso le mani e gli occhi, prima di comprendere quali gesti gli adulti assegnano a una femmina o a un maschio. Nel secondo brano selezionato dal MIT compare anche una domanda sulle gonne. A parlare in quel punto è la pittrice e diarista Marie Bashkirtseff, citata da Beauvoir. Dell’autrice possediamo inoltre la voce registrata nell’intervista televisiva del 6 aprile 1975.",
+      "fonti": [
+        "secondo-sesso",
+        "intervista"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Nel racconto su Zaza, scritto nel 1954, le ragazze si chiamano Sylvie e Andrée. Le lettere e i ricordi dell’amica entrarono in una costruzione narrativa. Attribuire alla vera Élisabeth ogni battuta di Andrée cancellerebbe il lavoro della romanziera. Anche nel caso di Djamila Boupacha importa riconoscere chi ha assistito ai fatti. L’articolo è un documento diretto dell’intervento pubblico di Beauvoir. Per la violenza denunciata trasmette la testimonianza della prigioniera e il lavoro della sua avvocata.",
+      "fonti": [
+        "zaza",
+        "boupacha",
+        "studi"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il fotogramma intero conserva una scena d’accoglienza all’aeroporto di Lod. La didascalia del servizio identifica Beauvoir e Sartre in arrivo e gli scrittori Avraham Shlonsky e Leah Goldberg venuti a riceverli. Il dettaglio qui riprodotto isola il volto di Beauvoir. Il numero D804-110 permette di ritrovare l’intera inquadratura nell’archivio fotografico israeliano.",
+      "fonti": [
+        "collezione",
+        "diritti"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nei decenni successivi, la pubblicazione dei diari e la rilettura dei romanzi hanno permesso di seguire la formazione delle idee di Beauvoir anche prima della notorietà di Sartre. Un’altra storia ha impiegato più di sessant’anni a raggiungere i lettori. Nel 2020 Sylvie Le Bon de Beauvoir ha presentato il racconto inedito sull’amicizia con Zaza, pubblicato con il titolo Les Inséparables. Oggi quella ragazza può essere incontrata sia nella memoria autobiografica dell’amica sia nel personaggio che ne nacque.",
+      "fonti": [
+        "studi",
+        "zaza",
+        "edizioni"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Simone de Beauvoir all’aeroporto di Lod",
+    "provenienza": "Moshe Milner, 14 marzo 1967. National Photo Collection of Israel, Photography Department, Government Press Office. Inventario digitale D804-110.",
+    "lettura": "Dettaglio del servizio d’agenzia sull’arrivo di Simone de Beauvoir e Jean-Paul Sartre in Israele. La didascalia originale identifica la scrittrice.",
+    "alt": "Primo piano in bianco e nero di Simone de Beauvoir con un foulard a motivi geometrici sui capelli, lo sguardo rivolto di lato.",
+    "file": "volto-simone-de-beauvoir.webp",
+    "miniatura": "miniatura-simone-de-beauvoir.webp",
+    "fonte": "collezione",
+    "originale": "https://commons.wikimedia.org/wiki/File:Simone_De_Beauvoir_(cropped).jpg",
+    "credito": "Fotografia di Moshe Milner, Government Press Office (Israel). Ritagli su Wikimedia Commons di JB Hoang Tam e Goszei.",
+    "credito_url": "https://gpophotoeng.gov.il/fotoweb/Grid.fwx?search=D804-110.jpg",
+    "licenza": "Creative Commons Attribuzione – Condividi allo stesso modo 3.0 Unported (CC BY-SA 3.0), applicata anche ai due derivati WebP.",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modifiche": "Il dettaglio pubblicato su Commons è stato convertito in WebP. La miniatura presenta un ulteriore ritaglio quadrato e ridimensionamento.",
+    "verificata": "2026-12-20"
+  }
+}

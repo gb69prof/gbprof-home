@@ -1,0 +1,226 @@
+{
+  "id": "rachel-carson",
+  "varianti": [
+    "Rachel Louise Carson"
+  ],
+  "anno_ordinamento": 1907,
+  "ambito": "Biologia marina, letteratura scientifica e storia dell’ambiente",
+  "cronologia": "Springdale, Pennsylvania, 27 maggio 1907 – Silver Spring, Maryland, 14 aprile 1964.",
+  "luogo": "Pennsylvania, Chesapeake Bay, costa del Maine e Washington, Stati Uniti.",
+  "sommario": "Prima di domandarsi perché gli uccelli avessero smesso di cantare, Rachel Carson aveva insegnato ai suoi lettori a guardare dentro una pozza lasciata dalla marea. Dalle osservazioni di biologi, medici e cittadini ricostruì il viaggio dei pesticidi attraverso ambienti che si credevano separati.",
+  "documento": "Rachel Carson, Silent Spring, prima puntata sul New Yorker, 16 giugno 1962, e dichiarazione alla sottocommissione del Senato statunitense, 4 giugno 1963.",
+  "domanda": "Carson apre il racconto con una cittadina immaginaria e chiude la sua introduzione spiegando come l’ha costruita. Quale prova dovresti cercare per passare dal silenzio degli uccelli all’identificazione della sua causa?",
+  "revisione": "2026-12-20",
+  "fonti": [
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "Jade Ryerson, Rachel Carson, U.S. National Park Service. Profilo biografico e storia delle lettere a Dorothy Freeman.",
+      "url": "https://www.nps.gov/people/rachel-carson.htm",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "racconto",
+      "tipo": "Letteraria",
+      "riferimento": "Rachel Carson, A Battle in the Clouds, St. Nicholas, settembre 1918. Esemplare digitalizzato, Yale University Library, record 2003110.",
+      "url": "https://collections.library.yale.edu/catalog/2003110",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "maine",
+      "tipo": "Documentaria",
+      "riferimento": "University of New England, Maine Women Writers Collection, Rachel Carson Collection, 1946–1964. Nota biografica e descrizione della raccolta.",
+      "url": "https://library.une.edu/mwwc/collections/rachel-carson-collection-1946-1964/",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "servizio",
+      "tipo": "Studio",
+      "riferimento": "U.S. Fish and Wildlife Service, Rachel Carson (1907–1964), Author of the Modern Environmental Movement. Radio, ingresso nel servizio federale e carriera editoriale.",
+      "url": "https://www.fws.gov/staff-profile/rachel-carson-1907-1964-author-modern-environmental-movement",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "studio",
+      "tipo": "Studio",
+      "riferimento": "Science History Institute, Rachel Carson. Profilo scientifico, storia dei libri sul mare, genesi e ricezione di Silent Spring.",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/rachel-carson/",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "undersea",
+      "tipo": "Letteraria",
+      "riferimento": "Rachel L. Carson, Undersea, The Atlantic Monthly, settembre 1937. Testo del saggio.",
+      "url": "https://www.theatlantic.com/magazine/archive/1937/09/undersea/652922/",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "campo",
+      "tipo": "Documentaria",
+      "riferimento": "U.S. Fish and Wildlife Service, Robert Hines and Rachel Carson. Fotografia di lavoro nelle Florida Keys, circa 1955.",
+      "url": "https://www.fws.gov/media/robert-hines-and-rachel-carson",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "archivio",
+      "tipo": "Documentaria",
+      "riferimento": "Beinecke Rare Book and Manuscript Library, Yale University, Guide to the Rachel Carson Papers, YCAL MSS 46. Inventario di corrispondenza, manoscritti e materiali di lavoro.",
+      "url": "https://ead-pdfs.library.yale.edu/1604.pdf",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "primavera",
+      "tipo": "Letteraria",
+      "riferimento": "Rachel Carson, Silent Spring – I, The New Yorker, 16 giugno 1962. Prima puntata, compresa la favola iniziale.",
+      "url": "https://www.newyorker.com/magazine/1962/06/16/silent-spring-part-1",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "senato",
+      "tipo": "Documentaria",
+      "riferimento": "Rachel Carson, Statement Before Congress, 4 giugno 1963, sottocommissione del Senato degli Stati Uniti. Estratto riprodotto dal Rachel Carson Council.",
+      "url": "https://rachelcarsoncouncil.org/about-rcc/about-rachel-carson/rachel-carsons-statement-before-congress-1963/",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "decisione",
+      "tipo": "Documentaria",
+      "riferimento": "U.S. Environmental Protection Agency, DDT – A Brief History and Status. Iter amministrativo e portata della decisione statunitense del 1972.",
+      "url": "https://www.epa.gov/ingredients-used-pesticide-products/ddt-brief-history-and-status",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "U.S. Fish and Wildlife Service, Rachel L. Carson, circa 1944. Catalogo fotografico, file 8515.jpg. La scheda indica Public Domain.",
+      "url": "https://www.fws.gov/media/rachel-l-carson",
+      "consultata": "2026-12-20"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Rachel Louise Carson, biologa e scrittrice statunitense. Si formò come zoologa e lavorò per l’amministrazione federale della pesca e della fauna selvatica prima di vivere dei proventi dei suoi libri.",
+      "fonti": [
+        "vita",
+        "servizio"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Il primo testo che possiamo leggere di Rachel Carson racconta un combattimento aereo. Nel settembre 1918 la rivista per ragazzi St. Nicholas stampò A Battle in the Clouds. L’autrice aveva undici anni e viveva a Springdale, in Pennsylvania, lontano tanto dal fronte europeo quanto dall’oceano che avrebbe descritto da adulta. A casa, sua madre Maria le trasmise l’abitudine di osservare gli animali e le piante. Quando nel 1925 una borsa di studio le permise di iscriversi al Pennsylvania College for Women di Pittsburgh, Carson aveva in mente una carriera letteraria. Fu l’incontro con la docente Mary Scott Skinker a farle cambiare indirizzo. Studiando biologia imparò a chiedersi quali osservazioni autorizzassero una conclusione. Continuò a scrivere, e quel modo di interrogare le prove divenne parte del suo mestiere.\n\nNel 1929, dopo la laurea, raggiunse il laboratorio di biologia marina di Woods Hole, nel Massachusetts. Era la prima volta che vedeva l’oceano. Alla Johns Hopkins University ottenne nel 1932 un master in zoologia. Gli anni della Depressione imposero alla famiglia scelte alle quali i suoi titoli di studio offrivano poche risposte immediate. Divise il tempo tra il laboratorio e l’insegnamento, poi nel 1934 interruppe il percorso verso il dottorato. Dopo la morte del padre, nel 1935, il suo stipendio divenne essenziale. Due anni dopo morì anche la sorella maggiore. Rachel e sua madre si occuparono delle due bambine che la sorella aveva lasciato. È in quegli anni di responsabilità domestiche che Carson trovò una via per lavorare insieme con gli animali e con le parole.\n\nIl Bureau of Fisheries, l’ufficio federale che studiava e amministrava le risorse della pesca, cercava qualcuno capace di trasformare la scienza in trasmissioni radiofoniche. Nel 1935 Carson preparò i testi per Romance Under the Waters. Parlava a persone che dovevano figurarsi un animale o un fondale senza avere una tavola illustrata davanti. Nel 1936 entrò in servizio come biologa. Un esempio del modo in cui risolse quel problema di scrittura si legge in Undersea, uscito sull’Atlantic nel 1937. Il lettore parte dalla riva, un punto dal quale gli occhi umani ricevono pochissime informazioni, e segue la luce mentre si affievolisce nell’acqua. Sul fondo, perfino ciò che cade dall’alto diventa parte della vita di altri organismi. Da questa ricerca nacque il primo libro, Under the Sea-Wind (1941). Al momento dell’uscita trovò pochi lettori.\n\nIl lavoro federale le diede accesso a ricerche che pochi lettori avrebbero incontrato nelle pubblicazioni specialistiche. Scrisse sugli ambienti protetti e arrivò nel 1949 a dirigere il lavoro editoriale del Fish and Wildlife Service. Per The Sea Around Us raccolse indizi che provenivano da discipline diverse. I fondali portavano la traccia di tempi geologici lunghissimi, mentre maree e correnti trasformavano continuamente l’acqua in cui vivevano gli animali. Il libro del 1951 raggiunse un pubblico abbastanza vasto da consentirle, l’anno seguente, di lasciare l’impiego. Per il successivo, The Edge of the Sea, tornò alla scala di una singola pozza. Una fotografia del servizio federale la mostra nelle Florida Keys con l’illustratore Robert Hines, alla ricerca di esemplari per le figure del volume. Il libro uscì nel 1955. Dietro le sue pagine c’erano due lavori svolti fianco a fianco, riconoscere quelle forme viventi e renderle riconoscibili agli altri.\n\nSulla costa del Maine conobbe Dorothy Freeman, con la quale intrecciò una relazione affettiva affidata, nelle lunghe separazioni, alle lettere. La corrispondenza divenne uno spazio in cui raccontare un’osservazione della natura o la fatica di una giornata. A casa le responsabilità crescevano ancora. Nel 1957 morì una delle nipoti che Carson aveva contribuito ad allevare. Rimase un bambino di cinque anni, Roger, e Carson lo adottò. Nel 1958 perse la madre. Nello stesso periodo tornò a una questione affiorata già nel 1945, quando aveva provato, senza successo, a interessare il Reader’s Digest agli effetti del DDT. Le campagne di disinfestazione su ampie superfici mettevano ora in contatto cittadini, naturalisti e funzionari che cercavano una spiegazione alla morte di animali estranei al bersaglio previsto.\n\nPer scrivere Silent Spring, Carson dovette misurare la distanza tra un allarme e una prova. Un uccello trovato morto dopo un trattamento era un fatto da registrare. Per capire che cosa gli fosse accaduto servivano informazioni sul luogo, sulle sostanze presenti nell’ambiente e sul cibo dell’animale. Interrogò specialisti, lesse studi e confrontò episodi lontani tra loro. Le carte conservate a Yale permettono di seguire la raccolta dei materiali e il passaggio alle stesure del libro. Nel 1960 si sottopose a una mastectomia mentre la ricerca era ancora in corso. Quando nel giugno 1962 il New Yorker cominciò a pubblicarne il testo, i lettori incontrarono per prima cosa una cittadina dove con la primavera erano cessati i canti degli uccelli. Carson stessa spiegò il procedimento. Aveva riunito in un luogo immaginario eventi verificatisi in luoghi diversi. Il lavoro dei capitoli successivi consisteva nel riportare il lettore dalle conseguenze visibili alle loro cause.\n\nAlla pubblicazione del volume, nel 1962, seguì una disputa pubblica. Monsanto fece circolare il racconto di un mondo devastato dagli insetti per prospettare i rischi di rinunciare agli insetticidi. La domanda che Carson aveva posto riguardava la scelta dei trattamenti, la possibilità di limitarli e la responsabilità per i danni prodotti fuori dall’area che si voleva proteggere. Nel 1963 sostenne le sue ragioni in televisione e il 4 giugno si rivolse a una sottocommissione del Senato. Agli uomini chiamati a scrivere le leggi ricordò che l’acqua, la terra e gli alimenti collegavano ciò che accadeva all’esterno con ciò che entrava nel corpo umano. Chiese che il Congresso agisse già nella sessione in corso. Morì di cancro il 14 aprile 1964 a Silver Spring, nel Maryland. La decisione statunitense di cancellare nel 1972 la maggior parte degli usi del DDT venne dopo la sua morte, al termine di un procedimento del quale furono responsabili altri.",
+      "fonti": [
+        "racconto",
+        "vita",
+        "maine",
+        "studio",
+        "servizio",
+        "undersea",
+        "campo",
+        "archivio",
+        "primavera",
+        "senato",
+        "decisione"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "racconto",
+          "vita",
+          "maine"
+        ],
+        [
+          "maine",
+          "studio"
+        ],
+        [
+          "servizio",
+          "undersea",
+          "studio"
+        ],
+        [
+          "servizio",
+          "studio",
+          "campo"
+        ],
+        [
+          "vita",
+          "studio"
+        ],
+        [
+          "studio",
+          "archivio",
+          "primavera"
+        ],
+        [
+          "studio",
+          "senato",
+          "vita",
+          "decisione"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Il DDT era stato largamente impiegato durante la Seconda guerra mondiale per controllare gli insetti che trasmettevano malattie. Nel dopoguerra se ne estesero gli usi agricoli. Le osservazioni sull’accumulo della sostanza nei tessuti e sui suoi effetti sulla fauna introdussero una domanda che le statistiche sui raccolti lasciavano aperta. Chi doveva occuparsi delle conseguenze che comparivano altrove o anni dopo?",
+      "fonti": [
+        "studio",
+        "decisione"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "A Yale si conservano corrispondenza, manoscritti e materiali preparatori. Consentono di ricostruire parte del lavoro che precedette la pubblicazione dei libri. La fotografia con Robert Hines documenta un diverso momento della ricerca. La didascalia del servizio federale identifica i due collaboratori e collega la raccolta nelle Florida Keys alla preparazione delle illustrazioni di The Edge of the Sea.",
+      "fonti": [
+        "archivio",
+        "campo"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«It was a spring without voices», scrisse Carson nella finzione che apre la prima puntata di Silent Spring («Era una primavera senza voci», traduzione di Libera). La frase appartiene alla narratrice e prepara una domanda precisa. Che cosa si può imparare su un paesaggio ascoltando ciò che è scomparso? La dichiarazione al Senato del 1963 conserva un altro registro della stessa autrice. Nel testo preparato per i legislatori passa dalle prove raccolte alla richiesta esplicita di una decisione pubblica. Il Rachel Carson Council ne riproduce un estratto scritto.",
+      "fonti": [
+        "primavera",
+        "senato"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "La selezione di lettere a Dorothy Freeman pubblicata nel 1995 dalla nipote di Freeman aiuta a ricostruire la loro intimità e il reciproco sostegno. Le due donne distrussero parte della corrispondenza. L’edizione restituisce quindi solo una parte di ciò che si dissero. Anche per la nascita dell’ambientalismo americano occorre distinguere le scale. La ricostruzione del Science History Institute permette di riconoscere il lavoro di quanti raccolsero i dati e l’intervento specifico di Carson, che li organizzò in un’argomentazione rivolta al pubblico.",
+      "fonti": [
+        "vita",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il Fish and Wildlife Service identifica la donna della fotografia come Rachel L. Carson e colloca lo scatto intorno al 1944, durante gli anni del suo impiego federale. Conserva la riproduzione con il nome di file 8515.jpg. La scheda attribuisce il credito al servizio e dichiara la fotografia di pubblico dominio. Il fotografo individuale e il numero d’inventario della stampa originale restano ignoti.",
+      "fonti": [
+        "ritratto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nel 1972 l’Environmental Protection Agency concluse il procedimento sul DDT cancellandone gran parte degli usi negli Stati Uniti. La decisione seguì anni di ulteriori studi, controlli e controversie. La sua portata geografica e le eccezioni contano. Presentarla come un divieto mondiale decretato da Carson cancellerebbe proprio il problema che aveva consegnato ai lettori, quello di giudicare una scelta concreta sulla base dei suoi benefici, dei danni e delle alternative disponibili.",
+      "fonti": [
+        "decisione",
+        "studio"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Rachel L. Carson, circa 1944",
+    "provenienza": "U.S. Fish and Wildlife Service, U.S. Department of the Interior. Fotografia datata circa 1944 dal catalogo. File digitale 8515.jpg, senza numero d’inventario della stampa indicato.",
+    "lettura": "Il catalogo identifica Rachel Carson. Lo scatto risale agli anni del servizio federale. La data è approssimativa.",
+    "alt": "Rachel Carson sorride verso l’obiettivo, con i capelli raccolti e il colletto chiaro sopra una giacca scura.",
+    "file": "volto-rachel-carson.webp",
+    "miniatura": "miniatura-rachel-carson.webp",
+    "fonte": "ritratto",
+    "originale": "https://www.fws.gov/sites/default/files/images/2005-04/8515.jpg",
+    "credito": "U.S. Fish and Wildlife Service (USFWS), Rachel L. Carson. Fotografo individuale non indicato.",
+    "licenza": "Pubblico dominio (Public Domain), come indicato dal catalogo USFWS per questa fotografia.",
+    "licenza_url": "https://www.fws.gov/media/rachel-l-carson",
+    "modifiche": "Fotografia intera ridimensionata e convertita in WebP. Miniatura quadrata ritagliata sul volto.",
+    "verificata": "2026-12-20"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "id": "frida-kahlo",
+  "varianti": [
+    "Magdalena Carmen Frida Kahlo Calderón",
+    "Frieda Kahlo"
+  ],
+  "anno_ordinamento": 1907,
+  "ambito": "Pittura e cultura visiva",
+  "cronologia": "Coyoacán, 6 luglio 1907 – Coyoacán, 13 luglio 1954.",
+  "luogo": "Messico, Stati Uniti e Francia. La casa di famiglia a Coyoacán, oggi parte di Città del Messico, divenne anche la sua aula di pittura.",
+  "sommario": "In un doppio ritratto del 1931 Frida Kahlo mise pennelli e tavolozza nelle mani del marito Diego Rivera. Affidò a un uccello, in alto, il compito di dire chi aveva dipinto entrambi. Da Coyoacán a Detroit e a Parigi fece del proprio corpo un soggetto per la pittura e trovò forme diverse per raccontarlo.",
+  "documento": "Frieda and Diego Rivera, olio su tela, aprile 1931. Il cartiglio permette di identificare autrice, luogo, data e destinatario. San Francisco Museum of Modern Art, inv. 36.6061.",
+  "domanda": "Nel doppio ritratto di San Francisco, copri prima la scritta in alto e poi rileggila. A chi attribuiresti il lavoro di pittore nei due casi? Motiva la tua lettura con due dettagli del quadro.",
+  "revisione": "2026-12-20",
+  "fonti": [
+    {
+      "id": "cronologia",
+      "tipo": "Studio",
+      "riferimento": "Museo Frida Kahlo, Frida: vida y obra. Cronologia illustrata con fotografie e documenti, in particolare 1922–1926, 1932, 1937 e 1953–1954.",
+      "url": "https://www.museofridakahlo.org.mx/frida/",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "biografia",
+      "tipo": "Studio",
+      "riferimento": "Museo Frida Kahlo, Biografía de Frida Kahlo. Origini, esposizioni e insegnamento alla Esmeralda, in particolare pp. 1 e 10–12 del PDF.",
+      "url": "https://www.museofridakahlo.org.mx/wp/wp-content/uploads/2022/08/Biografias-Frida-Kahlo.pdf",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "ritratto-doppio",
+      "tipo": "Documentaria",
+      "riferimento": "Frida Kahlo, Frieda and Diego Rivera, 1931. San Francisco Museum of Modern Art, inv. 36.6061. Opera, audiodescrizione e trascrizione tradotta del cartiglio.",
+      "url": "https://www.sfmoma.org/artwork/36.6061/",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "detroit",
+      "tipo": "Studio",
+      "riferimento": "Agata Ignaciuk e María Jesús Santesmases, On the Cover: The Politics of Seeing Pregnancy, Technology and Culture 66 (2025), pp. 937–957, in particolare figg. 1–2.",
+      "url": "https://digibug.ugr.es/bitstream/handle/10481/107189/Ignaciuk%2C%20Santesmases%2C%20Seeing%20%20pregnancy%20AM3.pdf?isAllowed=y&sequence=1",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "cornice",
+      "tipo": "Documentaria",
+      "riferimento": "Frida Kahlo, The Frame, circa 1938. Centre Pompidou, Musée national d’art moderne, inv. JP 929 P (1). Tecnica e acquisto dello Stato francese nel 1939.",
+      "url": "https://www.centrepompidou.fr/fr/ressources/oeuvre/EaZN1kV",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "lettera",
+      "tipo": "Documentaria",
+      "riferimento": "Frida Kahlo, lettera da Parigi a Nickolas Muray, 27 febbraio 1939. Archives of American Art, Smithsonian Institution, Nickolas Muray papers, item 761.",
+      "url": "https://www.si.edu/object/frida-kahlo-paris-france-letter-nickolas-muray-new-york-ny%3AAAADCD_item_761",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "capelli",
+      "tipo": "Documentaria",
+      "riferimento": "Frida Kahlo, Self-Portrait with Cropped Hair, 1940. Museum of Modern Art, New York, scheda di collezione.",
+      "url": "https://www.moma.org/collection/works/78333",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "abiti",
+      "tipo": "Studio",
+      "riferimento": "Palais Galliera e Museo Frida Kahlo, Frida Kahlo, au-delà des apparences, 2022–2023. Dossier della mostra sugli abiti, i corsetti, la fotografia e la casa di Coyoacán.",
+      "url": "https://www.palaisgalliera.paris.fr/sites/default/files/files/2024-12/DP%20FR%20FRIDA%20BD.pdf",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "stampa",
+      "tipo": "Documentaria",
+      "riferimento": "Guillermo Kahlo, Portrait of Frida Kahlo, negativo datato 16 ottobre 1932. Sotheby’s, Latin American Art, 2014, asta N09152, lotto 148. Provenienze della stampa e rinvio al catalogo del Museo Frida Kahlo, Frida Kahlo, sus fotos, p. 297.",
+      "url": "https://www.sothebys.com/en/auctions/ecatalogue/2014/latin-american-art-n09152/lot.148.html",
+      "consultata": "2026-12-20"
+    },
+    {
+      "id": "foto-libera",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Frida Kahlo, by Guillermo Kahlo.jpg. Soggetto, autore, provenienza Sotheby’s, storia del file e condizioni di pubblico dominio della riproduzione.",
+      "url": "https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo.jpg",
+      "consultata": "2026-12-20"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Magdalena Carmen Frida Kahlo Calderón fu una pittrice messicana. Nei primi lavori usò anche la grafia Frieda, che si legge nel cartiglio del dipinto conservato a San Francisco. Dipinse familiari, amici, nature morte e numerosi autoritratti. Il suo lavoro si può seguire nei dipinti, nella corrispondenza, nelle esposizioni e nelle aule dove insegnò.",
+      "fonti": [
+        "biografia",
+        "ritratto-doppio"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Nella casa di Coyoacán dove nacque il 6 luglio 1907, Frida Kahlo crebbe con le sorelle Matilde, Adriana e Cristina. La madre, Matilde Calderón, era messicana. Il padre, nato in Germania con il nome di Wilhelm e conosciuto in Messico come Guillermo, lavorava come fotografo. Nel suo studio Frida imparò a colorare a pennello le fotografie. A sei anni aveva avuto la poliomielite, che le lasciò la gamba destra più corta. Quando nel 1922 entrò alla Escuela Nacional Preparatoria voleva studiare medicina. Fra i compagni trovò un gruppo che leggeva e discuteva di politica e che prendeva il nome dal berretto portato dai suoi membri, i Cachuchas. Ne facevano parte l’amica Carmen Jaime e Alejandro Gómez Arias, di cui si innamorò.\n\nIl 17 settembre 1925 Frida e Alejandro viaggiavano insieme sull’autobus che si scontrò con un tram. Lei trascorse un mese all’ospedale della Croce Rossa e altri mesi a letto. Quando tornò a casa, sua madre sistemò uno specchio sopra il letto. Frida chiese i colori al padre e i genitori fecero costruire un cavalletto che poteva usare da sdraiata. Cambiò così la posizione da cui guardava e dipingeva. Nell’Autoritratto con abito di velluto del 1926 il viso si volge verso chi guarda, il collo si allunga sopra una veste scura, una mano attraversa il primo piano. Quel quadro aveva un destinatario preciso. Era un regalo per Alejandro, che avrebbe potuto guardarla anche lontano dalla sua stanza.\n\nFrequentando gli ambienti artistici e comunisti di Città del Messico, Kahlo si avvicinò al pittore Diego Rivera, già celebre per le grandi pitture murali. Si sposarono nel 1929. Gli incarichi di lui li portarono negli Stati Uniti e nel 1931, a San Francisco, lei dipinse il loro doppio ritratto per l’amico e collezionista Albert Bender. Rivera ha scarponi massicci, quattro pennelli e la tavolozza. Kahlo gli posa una mano sulla mano, porta uno scialle rosso e guarda verso chi sta davanti alla tela. Se ci si ferma alle mani, sembra che ci sia un solo artista nella coppia. Basta però alzare lo sguardo verso il nastro portato da un uccello per trovare il nome della donna che ha deciso la posa di entrambi.\n\nNel 1932, a Detroit, Rivera studiava le fabbriche per il ciclo di affreschi dedicato all’industria. Kahlo, dopo la perdita di una gravidanza, dipinse un letto d’ospedale su una piccola lastra di metallo. Sul fianco del letto si legge il nome dell’Henry Ford Hospital. Sullo sfondo si distinguono gli stabilimenti industriali. In primo piano la donna tiene dei fili rossi che arrivano a sei figure sospese, fra cui un feto, un bacino osseo e una lumaca. Al dolore di una persona ricoverata la pittrice diede così un posto nella stessa città di cui altri dipingevano le catene di montaggio. Il supporto richiama gli ex voto messicani, piccoli dipinti con cui si ringraziava per uno scampato pericolo. Qui il letto è circondato dalle tracce di una perdita.\n\nRientrata in Messico, Kahlo continuò a lavorare e fece della casa di famiglia anche un luogo di incontro politico. Nel 1937 vi furono ospitati Lev Trockij e la moglie Natal’ja Sedova, giunti in esilio dall’Europa. L’anno dopo fu Kahlo a partire per New York per la personale che il gallerista Julien Levy le dedicò. André Breton presentò i dipinti come opere surrealiste e diversi trovarono un compratore. Nel 1939 a Parigi alcune sue opere entrarono nella collettiva Mexique. Fra i quadri che presero una nuova strada c’era The Frame. Per quest’autoritratto Kahlo aveva inserito il viso dipinto su alluminio sotto un vetro decorato da artigiani di Juquila. Lo Stato francese acquistò insieme il volto e quella cornice di uccelli e fiori che dà il titolo all’opera.\n\nNello stesso 1939 Kahlo e Rivera divorziarono. L’anno seguente lei dipinse l’Autoritratto con i capelli tagliati. Siede sola, con le gambe divaricate in un completo largo, le forbici in mano e ciocche di capelli sparse fin sotto la sedia. In alto corre uno spartito con le parole di una canzone in cui un uomo dice di avere amato una donna per i suoi capelli. Per leggere la scena occorre tenere presenti anche quelle parole cantate da altri. L’artista ha scelto di metterle davanti a chi osserva la figura che ha già compiuto il gesto. Nel dicembre 1940 si risposò con Rivera a San Francisco. Il dipinto conserva una scena costruita in quell’intervallo della loro storia, anche dopo che il rapporto ebbe preso un’altra direzione.\n\nNel 1943 Kahlo cominciò a insegnare alla scuola pubblica di pittura, scultura e incisione chiamata La Esmeralda. Quando la crescente difficoltà di spostarsi le impedì di raggiungere la scuola, tre allievi e un’allieva continuarono a lavorare con lei nella Casa Azul. Sarebbero stati conosciuti come Los Fridos. In quegli anni anche il pubblico messicano aveva potuto vedere i suoi quadri in esposizioni collettive. Nel 1947, per esempio, il Palacio de Bellas Artes li collocò in una storia del genere che più spesso aveva praticato, accanto agli autoritratti di pittori messicani dei due secoli precedenti. Prima che in patria una galleria riunisse le sue opere da sole, Kahlo aveva già formato altri artisti e aveva esposto in musei americani ed europei.\n\nIl 13 aprile 1953 la fotografa Lola Álvarez Bravo inaugurò nella sua galleria di Città del Messico la prima personale messicana di Kahlo. La pittrice arrivò in ambulanza e accolse i visitatori distesa su un letto. Nello stesso anno subì l’amputazione di parte della gamba destra. Una delle ultime fotografie pubbliche porta la data del 2 luglio 1954. A una manifestazione contro l’intervento degli Stati Uniti in Guatemala, Kahlo è in sedia a rotelle accanto a Rivera, con il pugno sinistro alzato. Morì il 13 luglio a quarantasette anni nella casa di Coyoacán. Quel gesto pubblico, conservato dalla fotografia, appartiene agli stessi ultimi mesi in cui continuava a dipingere.",
+      "fonti": [
+        "cronologia",
+        "biografia",
+        "ritratto-doppio",
+        "detroit",
+        "cornice",
+        "capelli",
+        "abiti"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "cronologia",
+          "biografia"
+        ],
+        [
+          "cronologia",
+          "biografia"
+        ],
+        [
+          "biografia",
+          "ritratto-doppio"
+        ],
+        [
+          "detroit",
+          "cronologia"
+        ],
+        [
+          "cronologia",
+          "biografia",
+          "cornice"
+        ],
+        [
+          "capelli",
+          "cronologia"
+        ],
+        [
+          "biografia",
+          "cornice"
+        ],
+        [
+          "cronologia",
+          "biografia",
+          "abiti"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nella cultura messicana successiva alla rivoluzione del 1910, scuole, musei e pittori discussero quale immagine dare del paese e quali tradizioni valorizzare. Kahlo portò nelle gallerie oggetti e tecniche che gli spettatori potevano avere incontrato in casa, al mercato o in chiesa. Il vetro dipinto di Juquila, scelto per The Frame, normalmente incorniciava specchi o immagini di devozione. E il quadro eseguito a Detroit condivide il piccolo formato e il metallo degli ex voto che l’artista collezionava. Attraverso oggetti trasportabili, un pubblico lontano dai luoghi d’origine incontrava anche il lavoro degli artigiani messicani.",
+      "fonti": [
+        "cornice",
+        "cronologia",
+        "biografia"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Una lettera partita da Parigi il 27 febbraio 1939 è conservata fra le carte del destinatario, il fotografo Nickolas Muray, agli Archives of American Art. Mette sulla mappa un contatto personale mentre l’artista si trovava in Francia per esporre. Un documento amministrativo ricostruisce un altro lato dello stesso viaggio. La registrazione dell’acquisto di The Frame da parte dello Stato francese permette di seguire il quadro anche dopo il ritorno di Kahlo in Messico.",
+      "fonti": [
+        "lettera",
+        "cornice",
+        "biografia"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Dipinsi questi ritratti», scrive Kahlo nel nastro del quadro per Albert Bender (traduzione italiana dal cartiglio spagnolo). Parla in prima persona e al plurale conta anche se stessa tra i soggetti raffigurati. Altrove le parole che l’artista trascrive hanno una provenienza diversa. Nell’Autoritratto con i capelli tagliati ha copiato il verso di una canzone popolare. La voce di chi giudica la donna per la sua capigliatura appartiene al testo cantato. Sua è la decisione di farcelo leggere sopra la sedia e le forbici.",
+      "fonti": [
+        "ritratto-doppio",
+        "capelli"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il nome di una corrente artistica può appartenere anche alla storia di chi ha presentato un quadro. Fu Breton a proporre al pubblico newyorkese la lettura surrealista della pittura di Kahlo. La pittrice prese le distanze da questa definizione e nel 1940 partecipò comunque alla mostra internazionale dei surrealisti in Messico. Un limite analogo riguarda le interpretazioni mediche. Il letto di Henry Ford Hospital rimanda a un ricovero documentato, ma i sei oggetti sospesi sono una composizione della pittrice. Per ricostruire la sua esperienza è importante riconoscere anche il lavoro con cui l’ha trasformata in immagine.",
+      "fonti": [
+        "biografia",
+        "detroit",
+        "cronologia"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il ritratto fotografico d’apertura fu realizzato da Guillermo Kahlo. Il negativo portava la data del 16 ottobre 1932. La scheda d’asta permette di seguire la stampa dal padre a Cristina, sorella di Frida, e distingue questo esemplare da quello illustrato nel volume fotografico della Casa Azul. Non è conosciuto un numero d’inventario museale per la stampa passata sul mercato. Il lotto 148 consente di identificarla e di confrontare il file riutilizzato con la fotografia catalogata.",
+      "fonti": [
+        "stampa",
+        "foto-libera"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nel 1958 la Casa Azul aprì come museo. Gli oggetti di Kahlo divennero a loro volta documenti da studiare. Nella mostra presentata al Palais Galliera di Parigi nel 2022, accanto a fotografie e lettere comparivano abiti, corsetti e protesi conservati nella casa. Guardare insieme un indumento e un autoritratto permette di distinguere come era fatto e portato un vestito da ciò che la pittrice decise di mostrarne sulla tela.",
+      "fonti": [
+        "abiti",
+        "biografia"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Frida Kahlo fotografata dal padre, 16 ottobre 1932",
+    "provenienza": "Guillermo Kahlo, stampa alla gelatina d’argento, 15,2 × 10,8 cm. Da Guillermo a Cristina Kahlo, poi Howard Karno Books e collezione Bijou. Sotheby’s, asta N09152 (2014), lotto 148.",
+    "lettura": "Il catalogo identifica la pittrice e registra la data incisa sul negativo. Il Museo Frida Kahlo ha pubblicato un’altra stampa dello stesso ritratto.",
+    "alt": "Ritratto in bianco e nero a mezzo busto. Frida Kahlo guarda verso l’obiettivo, con i capelli raccolti, orecchini, più fili di collana e uno scialle.",
+    "file": "volto-frida-kahlo.webp",
+    "miniatura": "miniatura-frida-kahlo.webp",
+    "fonte": "stampa",
+    "originale": "https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo.jpg",
+    "credito": "Fotografia di Guillermo Kahlo (1871–1941). Stampa già della collezione Bijou, catalogo Sotheby’s. File digitale da Wikimedia Commons.",
+    "credito_url": "https://www.sothebys.com/en/auctions/ecatalogue/2014/latin-american-art-n09152/lot.148.html",
+    "licenza": "Pubblico dominio. La pagina del file documenta la scadenza dei diritti fotografici e contrassegna la riproduzione digitale con Public Domain Mark 1.0.",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "File originale ridimensionato e convertito in WebP. Miniatura quadrata ritagliata sul volto.",
+    "verificata": "2026-12-20"
+  }
+}
