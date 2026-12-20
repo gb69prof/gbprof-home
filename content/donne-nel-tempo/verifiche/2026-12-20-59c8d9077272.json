@@ -1,0 +1,59 @@
+{
+  "lotto": "2026-12-20",
+  "verificato_il": "2026-12-20T05:14:56+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "d547a013e75bd2bdd2696745b828bf4076b81e4f8a2c28f158de3ed9d0947afc",
+    "indice.json": "7885c44ad077b945ab33a28ac389d34c91b36e9848f5c0311320bee7c752f804",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-frida-kahlo.webp": "e9bcf480e71b469b9bb3eb66fe042bc7fee1466002f190791f715d5a3543d94b",
+    "miniatura-funmilayo-ransome-kuti.webp": "aea3d585c8e4f978b0fdbc123215c96d75749126653013a96773b68ac88e1aaf",
+    "miniatura-hannah-arendt.webp": "f35623b007460bcf7161baea984fff1e4703df4b12e627f240afef6714581066",
+    "miniatura-rachel-carson.webp": "99d49a6d0239272b8c93beef4a1dd59d0b624ddcadf13826762bfbc2621fd934",
+    "miniatura-simone-de-beauvoir.webp": "5d90acda1bab071b8c1ba03095d21e060d72cdf7e289b9cf56757fe468e3e225",
+    "percorsi.html": "b9009ad59078a201ea8ee6e20ed773465bee5fa8243c1bd4cbe300b170b567aa",
+    "repertorio.html": "1c93cd855f426ce56a862275a1e22921744c356fef01fee0f1031f43f27b6420",
+    "schede/frida-kahlo/index.html": "220e19acbae0f2e5edc93a3fb3d0483db5f33a5c5c89a3bbfef0373fee4fa1b6",
+    "schede/funmilayo-ransome-kuti/index.html": "313c1cca89403c37b31cb4aa4fd5ea773df606a74b621e14145f7da6ad75aa52",
+    "schede/hannah-arendt/index.html": "98100d368a907db20a4179462c9db42dc034f897109eaba958154e862988bacd",
+    "schede/rachel-carson/index.html": "4fd014924dbb7bd638050ae89ca72956fd0262ed071c4102605e6c50a0b32920",
+    "schede/simone-de-beauvoir/index.html": "a0be43750aaf4b80abd063e25508864968af223061b6da7fb0c875b7bdb5d084",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-frida-kahlo.webp": "caa549162ade7521c8e087b67a092f8bac611065fec1e8e1d6629ae860ce7656",
+    "volto-funmilayo-ransome-kuti.webp": "5fd14694f5616afe7d025a18e5c1f407f869bbab29fdce3d21fd87034fdef3bf",
+    "volto-hannah-arendt.webp": "753bfc12c818fd7af4b6f868848581543062375a9abfb5ede6d5c99732745850",
+    "volto-rachel-carson.webp": "4163fc0593194922b3ad080dc177ddf0a7963f8fb98bca0abeb983609e7c81f8",
+    "volto-simone-de-beauvoir.webp": "a91092154b54ebe4f65884d090ce1a10f0473c0cdd35e483ffd21e66c6ed1e21"
+  },
+  "commit": "59c8d90772720655392ef6579a417b3b429ceb5d",
+  "commit_collaudato": "712ef02cd5c678e1d5d0c8c30969cb7c62022aa9",
+  "esito": "Deploy riuscito, verificate le pagine, le immagini e la navigazione da Lezioni.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/50579581787",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/50579665399",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/27",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/hannah-arendt/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/frida-kahlo/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/simone-de-beauvoir/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/funmilayo-ransome-kuti/",
+      "paragrafi_verificati": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/rachel-carson/",
+      "paragrafi_verificati": 7
+    }
+  ]
+}
