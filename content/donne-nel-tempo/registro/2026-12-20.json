@@ -1,0 +1,91 @@
+{
+  "data": "2026-12-20",
+  "nuove": [
+    "hannah-arendt",
+    "frida-kahlo",
+    "simone-de-beauvoir",
+    "funmilayo-ransome-kuti",
+    "rachel-carson"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Hannah Arendt — We Refugees (1943) e il colloquio televisivo con Günter Gaus (1964).",
+    "Frida Kahlo — Frieda and Diego Rivera, olio su tela, aprile 1931. Il cartiglio permette di identificare autrice, luogo, data e destinatario. San Francisco Museum of Modern Art, inv. 36.6061.",
+    "Simone de Beauvoir — Simone de Beauvoir, Le Deuxième Sexe (1949), tomo II, L’expérience vécue, capitolo «Enfance». Estratto in lingua originale a cura del MIT.",
+    "Funmilayo Ransome-Kuti — Il ricorso della commerciante Janet Ashabi e l’articolo di Funmilayo Ransome-Kuti per il Daily Worker del 18 agosto 1947.",
+    "Rachel Carson — Rachel Carson, Silent Spring, prima puntata sul New Yorker, 16 giugno 1962, e dichiarazione alla sottocommissione del Senato statunitense, 4 giugno 1963."
+  ],
+  "errori": [
+    "hannah-arendt famiglia HTTP Error 403: Forbidden",
+    "hannah-arendt cronologia HTTP Error 403: Forbidden",
+    "hannah-arendt dibattito HTTP Error 403: Forbidden",
+    "frida-kahlo lettera HTTP Error 403: Forbidden",
+    "funmilayo-ransome-kuti rivolta HTTP Error 403: Forbidden",
+    "funmilayo-ransome-kuti reti HTTP Error 403: Forbidden",
+    "funmilayo-ransome-kuti tavola HTTP Error 503: Service Unavailable",
+    "funmilayo-ransome-kuti onu risposta vuota",
+    "rachel-carson racconto risposta vuota",
+    "rachel-carson undersea HTTP Error 403: Forbidden"
+  ],
+  "verifiche": [
+    "Verificato il passaggio dalla homepage rinnovata e confrontate le 27 risorse del lotto del 19 dicembre con la ricevuta pubblicata.",
+    "Controllati 61 riferimenti bibliografici.",
+    "Aggiornato e riaperto il dossier del Palais Galliera dopo il trasferimento del PDF.",
+    "Controllati i richiami alle fonti di 39 paragrafi biografici, le didascalie e le immagini.",
+    "Aggiornato il test di navigazione al collegamento visibile nel nuovo indice delle Lezioni. Test di ripresa e navigazione a 390, 768 e 1440 pixel e senza JavaScript superati."
+  ],
+  "da_fare": [
+    "Prossime figure: Rita Levi-Montalcini, Chien-Shiung Wu, Rosa Parks, Indira Gandhi, Nilde Iotti.",
+    "Ricontrollare gli indirizzi bibliografici con esito HTTP incompleto.",
+    "Lotto precedente, ancora da ricontrollare: qiu-jin/greene, qiu-jin/fondo, virginia-woolf/archivio, madam-c-j-walker/comunicato, madam-c-j-walker/ritratto.",
+    "Riesame settimanale di Madam C. J. Walker completato il 19 dicembre. Prossima revisione entro il 26.",
+    "Verificare eventuali condizioni di riuso della fotografia di Funmilayo Ransome-Kuti presso la National Library of Nigeria. In apertura è riprodotto il disegno postumo UNESCO."
+  ],
+  "iconografie": [
+    {
+      "id": "hannah-arendt",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Hannah Arendt al primo congresso dei critici della cultura, 1958",
+      "provenienza": "Barbara Niggl Radloff, 1958. Münchner Stadtmuseum, Sammlung Fotografie, Archiv Barbara Niggl Radloff, inv. FM-2019/1.5.9.16.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16.jpg",
+      "licenza": "Creative Commons Attribuzione – Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0), anche per gli adattamenti qui pubblicati.",
+      "diritti": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "frida-kahlo",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Frida Kahlo fotografata dal padre, 16 ottobre 1932",
+      "provenienza": "Guillermo Kahlo, stampa alla gelatina d’argento, 15,2 × 10,8 cm. Da Guillermo a Cristina Kahlo, poi Howard Karno Books e collezione Bijou. Sotheby’s, asta N09152 (2014), lotto 148.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo.jpg",
+      "licenza": "Pubblico dominio. La pagina del file documenta la scadenza dei diritti fotografici e contrassegna la riproduzione digitale con Public Domain Mark 1.0.",
+      "diritti": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "simone-de-beauvoir",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Simone de Beauvoir all’aeroporto di Lod",
+      "provenienza": "Moshe Milner, 14 marzo 1967. National Photo Collection of Israel, Photography Department, Government Press Office. Inventario digitale D804-110.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Simone_De_Beauvoir_(cropped).jpg",
+      "licenza": "Creative Commons Attribuzione – Condividi allo stesso modo 3.0 Unported (CC BY-SA 3.0), applicata anche ai due derivati WebP.",
+      "diritti": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "funmilayo-ransome-kuti",
+      "tipo": "Raffigurazione postuma",
+      "opera": "Funmilayo Ransome-Kuti al mercato, nella tavola disegnata da Alaba Onajin",
+      "provenienza": "Alaba Onajin, disegno per Funmilayo Ransome-Kuti and the Women’s Union of Abeokuta, UNESCO, Parigi, 2014, p. 7. United Nations Digital Library, scheda 830152.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Funmilayo_Ransome-Kuti_thinks.png",
+      "licenza": "CC BY-SA 3.0 IGO, secondo il colophon UNESCO. Il dettaglio e la miniatura sono distribuiti con la stessa licenza.",
+      "diritti": "https://creativecommons.org/licenses/by-sa/3.0/igo/"
+    },
+    {
+      "id": "rachel-carson",
+      "tipo": "Ritratto fotografico coevo",
+      "opera": "Rachel L. Carson, circa 1944",
+      "provenienza": "U.S. Fish and Wildlife Service, U.S. Department of the Interior. Fotografia datata circa 1944 dal catalogo. File digitale 8515.jpg, senza numero d’inventario della stampa indicato.",
+      "originale": "https://www.fws.gov/sites/default/files/images/2005-04/8515.jpg",
+      "licenza": "Pubblico dominio (Public Domain), come indicato dal catalogo USFWS per questa fotografia.",
+      "diritti": "https://www.fws.gov/media/rachel-l-carson"
+    }
+  ]
+}

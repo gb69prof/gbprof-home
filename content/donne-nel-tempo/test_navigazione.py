@@ -17,7 +17,10 @@ with sync_playwright() as p:
         page=ctx.new_page()
         errors=[]
         page.on('pageerror',lambda err:errors.append(str(err)))
-        page.goto(base+'#lezioni');page.get_by_role('link',name='Apri l’archivio Donne nel tempo').click()
+        page.goto(base+'#lezioni')
+        ingresso = page.locator('#lezioni a[href="/Spazi/donne-nel-tempo/"]:visible').first
+        assert 'Donne nel tempo' in ingresso.aria_snapshot()
+        ingresso.click()
         assert page.get_by_role('heading',name='Donne nel tempo').is_visible()
         assert page.locator('.hero img').evaluate('img=>img.complete && img.naturalWidth>0')
         assert page.locator('.row').count()==min(12,len(pub))
