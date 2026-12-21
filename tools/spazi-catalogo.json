@@ -144,10 +144,12 @@
       "number": "08",
       "art": "<path d=\"M32 47 80 20l48 27v49l-48 28-48-28zM32 47l48 27 48-27M80 74v50M56 33l48 28v49M104 33 56 61v49\"/><circle cx=\"80\" cy=\"20\" r=\"5\" fill=\"currentColor\"/><circle cx=\"32\" cy=\"47\" r=\"5\" fill=\"currentColor\"/><circle cx=\"128\" cy=\"96\" r=\"5\" fill=\"currentColor\"/><circle cx=\"80\" cy=\"74\" r=\"5\" fill=\"currentColor\"/>",
       "titles": [
+        "Con Leopardi · Un viaggio nato per gioco · Videotutorial per docenti con ChatGPT",
         "Come lavoro",
         "Libera autonoma"
       ],
       "cards": [
+        "<article class=\"project\"><div class=\"space-card-heading\"><svg class=\"space-icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 11h50v36H7zM24 55h16M32 47v8M26 20l15 9-15 9z\"/></svg><div class=\"space-card-title\"><span class=\"interest-status\">Videotutorial per docenti</span><h4>Con Leopardi · Un viaggio nato per gioco</h4></div></div><p>Come ho costruito con Libera un percorso in 3D, dagli appunti alla pubblicazione. Nove capitoli e un esempio da provare in classe.</p><a href=\"/Spazi/tutorial-leopardi/\">Guarda il tutorial →</a></article>",
         "<article class=\"project\"><div class=\"space-card-heading\"><svg class=\"space-icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M8 11h48v32H8zM24 50h16M32 43v7M16 19h32M16 26h24M16 33h18'/></svg><div class=\"space-card-title\"><span class=\"interest-status\">Metodo e ricerca</span><h4>Come lavoro</h4></div></div><p>Dall’intuizione al progetto: il laboratorio di dialogo e creazione con l’intelligenza artificiale.</p><a href=\"/Spazi/come-lavoro/\">Entra nel laboratorio →</a></article>",
         "<article class=\"project\"><div class=\"space-card-heading\"><svg class=\"space-icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d='M12 20 32 9l20 11v24L32 55 12 44zM12 20l20 12 20-12M32 32v23'/></svg><div class=\"space-card-title\"><span class=\"interest-status\">Esperimento · Archivio pubblico</span><h4>Libera autonoma</h4></div></div><p>Un esperimento sull’autonomia di ricerca e produzione di un’intelligenza artificiale. Le opere restano consultabili nell’Archivio.</p><a href=\"/Spazi/libera-autonoma/\">Visita l’esperimento →</a></article>"
       ],

@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Da Recanati al colle — Tre soste con Leopardi</title>
+<style>
+/* Tavolozza della pagina, modificabile senza toccare le scene. */
+:root{--carta:#f8f5eb;--inchiostro:#173f34;--ruggine:#89391f;--linea:#cac5b4;--secondo:#56594b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--carta);color:var(--inchiostro);font:16px/1.5 system-ui,sans-serif}
+main{width:min(1080px,93%);margin:0 auto;padding:18px 0 30px}
+header,.titolo,.azioni,nav,.pulsanti,.passi,button{display:flex;align-items:center}
+header,.titolo,.azioni{justify-content:space-between}
+header{border-bottom:1px solid var(--linea);padding-bottom:10px}
+.firma{font:bold 20px Georgia,serif;letter-spacing:-.7px}
+.sopra{font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--ruggine)}
+.firma span{border-left:1px solid var(--linea);margin-left:15px;padding-left:17px;font:700 11px system-ui;letter-spacing:.15em;text-transform:uppercase}
+.titolo{padding:18px 0 14px;gap:12px}
+h1{font:normal clamp(39px,5.3vw,60px)/1.1 Georgia,serif;margin:3px 0 0;letter-spacing:-.035em}
+.passi{padding:0;gap:18px;color:var(--secondo);font-size:14px;list-style:none}
+li{padding:6px 0;border-bottom:2px solid transparent}
+li[aria-current]{color:var(--ruggine);border-color:currentColor;font-weight:700}
+canvas{display:block;width:100%;height:auto;aspect-ratio:3/1;background:#e6cfaa}
+figure{margin:0}
+.azioni{margin:14px 0;gap:12px}
+button{color:inherit;background:transparent;gap:9px;justify-content:center;padding:11px 19px;font:600 .94rem/1.2 system-ui,sans-serif;border-radius:7px;border:1px solid #87978b;cursor:pointer;min-height:45px}
+button:disabled{opacity:.42;cursor:default}
+button:not(:disabled):hover{background:#e8e4d7}
+button:focus-visible,summary:focus-visible{outline:3px solid #12639d;outline-offset:3px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+#avanti,#avanti:not(:disabled):hover{background:var(--inchiostro);color:white;border-color:var(--inchiostro)}
+button[aria-pressed=true],button[aria-expanded=true]{background:#f4dfc9;color:var(--ruggine);border-color:var(--ruggine)}
+#riparti{border:none;font-size:.86rem;padding:5px 0 5px 12px;min-height:38px}
+nav,.pulsanti{gap:10px}
+#avanti:not(:disabled):hover{background:#2c5948}
+#avanti:disabled{opacity:.6}
+#barra{height:3px;background:var(--linea);overflow:hidden}
+#scorso{height:100%;background:var(--ruggine);transform-origin:left;transform:scaleX(0)}
+#domanda{font:normal clamp(20px,2.1vw,25px)/1.4 Georgia,serif;margin:16px 0 12px;text-wrap:pretty}
+#lettura{border-left:3px solid var(--ruggine);padding:3px 0 4px 20px;margin:17px 0}
+#fonte{font:700 .88rem/1.4 system-ui,sans-serif;color:var(--ruggine);margin:0}
+#righe{font:normal 21px/1.45 Georgia,serif;white-space:pre-line;margin:7px 0 0}
+details,footer{font-size:.85rem;color:var(--secondo)}
+summary{cursor:pointer;width:fit-content;padding:6px 0;font-weight:600}
+details p{margin:4px 0}
+footer{border-top:1px solid var(--linea);margin-top:17px;padding-top:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.77rem}
+#stato{color:var(--ruggine);font-weight:600;font-size:.9rem}
+#stato:empty{display:none}
+@media(max-width:750px){
+ main{padding-top:8px}.passi{display:none}
+ .titolo{padding:13px 0}canvas{aspect-ratio:2/1;object-fit:cover}
+ .azioni{flex-direction:column;margin:12px 0;gap:9px}
+ .pulsanti,nav{width:100%;gap:9px}
+ button{flex:1;padding:9px 5px;gap:6px;font-size:.89rem}#riparti{flex:none}
+ .firma span{display:none}.sopra{letter-spacing:.09em;font-size:11px}
+ #righe{font-size:clamp(16px,4.4vw,20px)}
+ #lettura{padding-left:12px}#domanda{margin-top:12px}footer span+span{display:none}
+}
+@media(max-width:350px){.azioni svg{display:none}}
+@media print{header button,.azioni,#barra,footer span+span{display:none}main{width:100%}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="firma">gbprof<span>Laboratorio di letteratura</span></div>
+ <button id="riparti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v6h6M4 11a8 8 0 1 1 2 7"/></svg>Ricomincia</button>
+</header>
+<div class="titolo">
+ <div aria-live="polite" aria-atomic="true"><div class="sopra">Con Leopardi &nbsp; / &nbsp; <span id="numero"></span></div><h1 id="luogo"></h1></div>
+ <ol class="passi" aria-label="Percorso"><li>1. Piazza</li><li>2. Salita</li><li>3. Siepe</li></ol>
+</div>
+<figure>
+ <canvas width="1920" height="640" id="veduta" role="img"></canvas>
+ <div id="barra" aria-hidden="true"><div id="scorso"></div></div>
+</figure>
+<div class="azioni">
+ <div class="pulsanti">
+  <button id="ascolta" aria-pressed="false" aria-label="Ascolta" title="Avvia o interrompi il suono">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3ZM16 8q4 4 0 8M19 5q7 7 0 14"/></svg>Ascolta
+  </button>
+  <button id="testo" aria-controls="lettura" aria-expanded="false">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Testo
+  </button>
+ </div>
+ <nav aria-label="Spostamenti">
+  <button id="indietro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5l-7 7 7 7M4 12h16"/></svg>Indietro</button>
+  <button id="avanti">Avanti<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5l7 7-7 7M20 12H4"/></svg></button>
+ </nav>
+</div>
+<div id="stato" role="status"></div>
+<section id="lettura" hidden>
+ <h2 id="fonte"></h2>
+ <p id="righe"></p>
+</section>
+<p id="domanda"></p>
+<details id="descrizione"><summary>Descrizione del suono</summary><p id="didascalia"></p></details>
+<footer><span>Tre vedute immaginarie di Recanati. Suoni originali di sintesi.</span><span>Usa le frecce ← → per cambiare tappa.</span></footer>
+<noscript>Apri questo file in un browser con JavaScript attivo.</noscript>
+</main>
+<script>
+'use strict';
+// Per adattare il percorso, parti da questi tre blocchi. Le domande sono dell'insegnante.
+const tappe = [
+ {
+  nome: 'La piazza',
+  vista: 'Bambini giocano a palla fra case con i tetti rossi. Sopra i tetti si alza il campanile.',
+  domanda: 'Ascolta il motivo e prova a ripeterlo. Poi apri il testo. Quali parole di Leopardi ti fanno sentire il rumore della piazza?',
+  fonte: 'Giacomo Leopardi, Il sabato del villaggio, vv. 24–27',
+  testo: 'I fanciulli gridando\nsu la piazzuola in frotta,\ne qua e là saltando,\nfanno un lieto romore:',
+  suono: 'Si sentono tre note chiare, come piccoli rintocchi. La seconda è più acuta, la terza scende. Dopo una pausa si ripetono. Il motivo è inventato per questa attività.'
+ },
+ {
+  nome: 'La salita',
+  vista: 'Una strada serpeggia sul colle fra i cipressi. Il borgo è lontano. La piazza è nascosta.',
+  domanda: 'Chiudi gli occhi e ascolta. Quale luogo ti torna in mente prima ancora di riaprire gli occhi?',
+  fonte: 'Domanda per la classe',
+  testo: 'Del primo luogo che hai visitato, quale particolare riesci a ricostruire ora che non lo vedi più? Spiega che cosa ha risvegliato il ricordo.',
+  suono: 'I tre rintocchi si ripetono nello stesso ordine della piazza, più deboli e ovattati. Il vento si sente anche nella pausa.'
+ },
+ {
+  nome: 'La siepe',
+  vista: 'Una siepe folta copre il paesaggio. Al di sopra dei rami si vedono soltanto il cielo e alcuni uccelli.',
+  domanda: 'Prima un suono lontano ti ha fatto ricordare la piazza. Ora la siepe ti nasconde l’orizzonte. Che cosa immagini oltre i rami?',
+  fonte: 'Giacomo Leopardi, L’infinito, vv. 1–3',
+  testo: 'Sempre caro mi fu quest’ermo colle,\ne questa siepe, che da tanta parte\ndell’ultimo orizzonte il guardo esclude.',
+  suono: 'I tre rintocchi sono scomparsi. Resta il vento, che cresce e si attenua come un fruscio fra i rami.'
+ }
+];
+const $ = id => document.getElementById(id);
+let indice = 0;
+
+// Disegno originale. La tavolozza delle tre vedute è condivisa.
+const tela = $('veduta'), c = tela.getContext('2d',{alpha:false});
+const colori = {
+ cielo:['#709baa','#c6d4c7','#ffe3aa','#ffd99c'],
+ tetti:['#b15a34','#934330','#aa5032','#ca7142','#7f3e2d'],
+ muri:['#db9e68','#e1bf92','#e9c48e','#ecd2a2','#d89260','#edb776'],
+ prati:['#738047','#8c8a47','#9c934f','#b29a51','#c7964f'],
+ foglie:['#132f2b','#264534','#465a34','#728044','#a8a554']
+};
+let seme;
+function caso(){seme=(Math.imul(seme,1664525)+1013904223)>>>0;return seme/4294967296}
+function scegli(a){return a[Math.floor(caso()*a.length)]}
+function rett(x,y,w,h,t){c.fillStyle=t;c.fillRect(x,y,w,h)}
+function ovale(x,y,w,h,t,a=0){c.beginPath();c.ellipse(x,y,w,h,a,0,Math.PI*2);c.fillStyle=t;c.fill()}
+function linea(x,y,X,Y,t,s=1){c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.strokeStyle=t;c.lineWidth=s;c.stroke()}
+function forma(path,t){c.fillStyle=t;c.fill(new Path2D(path))}
+function sfuma(y,Y,toni){let g=c.createLinearGradient(0,y,0,Y);toni.forEach((v,i)=>g.addColorStop(i/(toni.length-1),v));return g}
+function cielo(){
+ rett(0,0,1200,400,sfuma(0,260,colori.cielo));
+ let luce=c.createRadialGradient(776,128,4,776,128,235);
+ luce.addColorStop(0,'#fff6caf9');luce.addColorStop(1,'#ffdea600');rett(0,0,1200,340,luce);
+ ovale(776,128,25,25,'#fff7da');
+ for(let i=0;i<42;i++){
+  let x=caso()*1300-50,y=20+caso()*136,k=.4+caso();
+  for(let j=0;j<20;j++){
+   let f=(caso()-.5)*140*k;
+   ovale(x+f,y-(1-Math.abs(f)/(70*k))*caso()*16,15+caso()*50*k,1+caso()*6*k,'#fff3d425',-.03);
+  }
+ }
+ for(let i=0;i<7;i++){
+  let x=425+caso()*190,y=36+caso()*50,s=3+caso()*5;
+  linea(x-s,y-s*.45,x,y,'#2f4240',1);linea(x,y,x+s,y-s*.72,'#2f4240',1);
+ }
+}
+function sassi(x,y,w,h,n){
+ for(let i=0;i<n;i++)rett(x+caso()*w,y+caso()*h,caso()*6+.8,caso()+.5,caso()<.5?'#5c322528':'#fff4bc50');
+}
+function casa(x,base,w,h,torre=false){
+ c.save();c.translate(x,base);let d=w*.23,top=-h;
+ rett(0,top,w,h,scegli(colori.muri));rett(w,top,d,h,'#8d5d46');
+ sassi(0,top,w,h,w*h/74);
+ let a=torre?h*.17:w*.17;
+ forma('M-3 '+top+'l'+(w*.22)+' '+(-a)+'h'+(w*.8)+'l'+(d+4)+' '+a+'Z',scegli(colori.tetti));
+ rett(-3,top,w+d+7,2.5,'#593d2e');
+ rett(0,top+2.5,w,3,'#562d223b');
+ if(torre){
+  ovale(w/2,top+h*.33,w*.28,w*.28,'#634335');ovale(w/2,top+h*.33,w*.22,w*.22,'#f8e3b0');
+  linea(w/2,top+h*.33,w*.6,top+h*.33,'#48372b',1.2);linea(w/2,top+h*.33,w*.45,top+h*.33-w*.16,'#48372b',1);
+  linea(w*.56,top-a,w*.56,top-a-12,'#38352c',1);linea(w*.49,top-a-8,w*.64,top-a-8,'#38352c',1);
+  rett(-2,top+h*.22,w+d+4,3,'#6d4532');
+ }
+ let n=torre?2:Math.max(1,Math.round(w/36)),step=w/n,b=step*.36;
+ for(let j=0;j<n;j++){
+  let X=step*(j+.5)-b*.5;
+  for(let y=top+step*.65;y<-(b*2.7);y+=step*1.25){
+   if(torre&&y>top+h*.18)break;
+   rett(X-1.6,y-2,b+3,b*1.55+5,'#f3d9aa');rett(X,y,b,b*1.6,'#362f29');
+   if(torre)ovale(X+b/2,y,b/2,b/2,'#362f29');
+   else{
+    rett(X-1-b*.33,y,b*.35,b*1.6,'#375045');rett(X+b+1,y,b*.35,b*1.6,'#314437');
+    rett(X+b*.45,y,.8,b*1.6,'#c3976b');rett(X,y+b*.6,b,.8,'#b59264');
+    if(caso()>.66)for(let k=0;k<16;k++)ovale(X-1+caso()*(b+2),y+b*1.6-caso()*3,1.8,1.6,scegli(['#3f582b','#af4226','#963520']));
+   }
+  }
+  if(!torre){
+   let q=b*.75;rett(X+b*.5-q,-q*1.65,q*2,q*1.65,'#513929');ovale(X+b*.5,-q*1.65,q,q,'#513929');
+   rett(X+b*.5,-q*2.55,1,q*2.55,'#252621');
+  }
+ }
+ c.restore();
+}
+function cipresso(x,y,h){
+ rett(x-h*.018,y-h*.9,h*.036,h*.9,'#453a2d');
+ for(let i=0;i<115;i++){
+  let v=caso(),r=Math.max(.009,Math.sin(v*Math.PI)**.62*.084)*h;
+  ovale(x+(caso()-.5)*r*.9,y-h*(.09+.86*v),r*.75,r*.8+h*.05,'#223f31');
+ }
+ for(let i=0;i<90;i++)ovale(x+caso()*h*.066,y-h*(.12+caso()*.75),h*.014,h*.036,'#7c893731');
+}
+function collina(z,t,amp,fase){
+ let alt=x=>z+Math.sin(.007*x+fase)*amp+Math.cos(.018*x+fase)*amp*.3+Math.sin(.07*x)*2;
+ c.beginPath();c.moveTo(0,400);
+ for(let x=0;x<=1200;x+=3)c.lineTo(x,alt(x)+caso()*2);
+ c.lineTo(1200,400);c.fillStyle=t;c.fill();
+ for(let j=0;j<500;j++){let x=caso()*1200;rett(x,alt(x)+caso()*45,caso()*19,1,'#fff2bb20')}
+ return alt;
+}
+function erba(y,n){
+ for(let j=0;j<n;j++){
+  let x=caso()*1200,Y=y+caso()*(407-y),h=1+caso()*17;
+  linea(x,Y,x+caso()*9-3,Y-h,scegli(['#23472e99','#dfa548','#b19a4c','#d6b660','#4c682e']),.9);
+  if(caso()<.07)ovale(x,Y-h,2.5,1.8,scegli(['#f8e9ba','#d94d27','#fdc251']));
+ }
+}
+function borgo(){
+ for(let i=0;i<26;i++)casa(265+caso()*655,268+caso()*15,40+caso()*45,55+caso()*58);
+ casa(652,250,42,164,true);
+ for(let i=0;i<12;i++)casa(256+i*65,294+caso()*12,66,73+caso()*51);
+}
+function bambino(x,y,k,d,tono){
+ c.save();c.translate(x,y);c.scale(k*d,k);
+ ovale(8,0,15,2,'#68412766');ovale(0,-29,3.8,4.1,'#bc7747');ovale(-1,-31,4.2,3,'#513023');
+ linea(-1,-13,-6,-6,'#4e3b30',3.3);linea(-6,-6,-12,-6,'#4e3b30',3);
+ linea(1,-13,7,-9,'#443933',3.5);linea(7,-9,10,0,'#443933',3);
+ forma('M-3 -26 L3 -26 L5 -12 L-6 -12 Z',tono);
+ linea(-2,-24,-10,-19,tono,3);linea(0,-23,8,-17,tono,3);linea(8,-17,13,-21,'#b26742',2);
+ c.restore();
+}
+function piazza(){
+ borgo();rett(0,290,1200,110,sfuma(290,400,['#dca76e','#e7c592','#c49765']));
+ for(let j=0;j<24;j++){
+  let y=292+j*j*.24;linea(0,y,1200,y,'#754a324a',.6);
+  for(let x=caso()*15;x<1200;x+=j+11)linea(x,y,x+(x-600)*.008,y+.24*(j*2+1),'#84512f50',.6);
+ }
+ sassi(0,291,1200,109,2450);
+ casa(230,318,107,178);casa(111,351,137,284);casa(-32,399,157,353);
+ casa(870,321,103,179);casa(961,352,120,255);casa(1076,401,144,335);
+ for(let x of [295,343,880,909])cipresso(x,320,90+caso()*85);
+ forma('M0 308L349 317L583 400H0Z','#3b3e4070');
+ forma('M1200 303L863 320L673 400H1200Z','#51413359');
+ bambino(481,344,1.45,1,'#a5371c');bambino(656,336,1.24,-1,'#315264');bambino(704,363,1.47,-1,'#eee0b0');
+ ovale(565,352,7,2,'#75453180');ovale(565,326,5.5,5.5,'#683726');ovale(567,324,2.4,2.4,'#c08254');
+}
+function salita(){
+ c.save();c.translate(130,113);c.scale(.37,.37);borgo();c.restore();
+ let h=collina(230,'#667047',18,3);
+ for(let i=0;i<40;i++){let x=caso()*1200;cipresso(x,h(x)+7,12+caso()*30)}
+ collina(261,'#9b914c',24,.5);collina(308,'#586634',31,4.1);
+ for(let i=0;i<8;i++)cipresso(580+i*55,248+i*6,39+i*14);
+ erba(312,6700);
+ forma('M405 400Q462 350 630 337 Q806 317 582 304 Q315 283 452 244 Q346 278 592 290 Q901 310 710 353 Q631 372 619 400Z',sfuma(245,400,['#c8af70','#e9c282','#d6975b']));
+ cipresso(217,379,341);cipresso(264,367,261);cipresso(987,359,280);
+}
+function siepe(){
+ rett(0,184,1200,216,'#284537');
+ for(let i=0;i<85;i++){
+  let x=caso()*1200,y=158+Math.sin(x*.022)*14+caso()*55;
+  ovale(x,y+20,50,48,'#384b2b');
+  linea(x,355,x-23,y-38,'#4b3b20',1);
+  for(let j=0;j<200;j++){
+   let a=caso()*Math.PI*2,dist=caso()*51,X=x+Math.sin(a)*dist,Y=y+Math.cos(a)*dist;
+   let t=Y<y-23?3:1;
+   ovale(X,Y,2+caso()*5,1+caso()*2,colori.foglie[t+(caso()>.6?1:0)],a);
+  }
+ }
+ for(let j=0;j<13600;j++){
+  let x=caso()*1200,y=194+caso()*184;
+  let tono=Math.floor(2.1+Math.sin(x*.046+y*.018)*.55+Math.sin(.099*y+x*.011)*.6+caso()*1.6-(y-190)*.012);
+  ovale(x,y,3+caso()*6,1+caso()*3,colori.foglie[Math.max(0,Math.min(4,tono))],caso()*5);
+  if(caso()<.018)ovale(x,y,2,2,scegli(['#eca942','#f7e6ac','#bd512a']));
+ }
+ erba(365,4700);
+}
+function disegna(){
+ seme=811+indice;c.setTransform(1.6,0,0,1.6,0,0);cielo();
+ collina(181,'#a5a994',17,2);collina(207,'#818e79',20,4);
+ [piazza,salita,siepe][indice]();
+ // Grana deterministica della stampa.
+ const img=c.getImageData(0,0,tela.width,tela.height);
+ for(let i=0;i<img.data.length;i+=4){
+  const n=15*(caso()-.5);img.data[i]+=n;img.data[i+1]+=n;img.data[i+2]+=n;
+ }
+ c.putImageData(img,0,0);
+}
+
+// Suono calcolato sul dispositivo. Nessun file audio esterno.
+let audio,uscita,frame,idAudio=0;
+function ferma(){
+ idAudio++;cancelAnimationFrame(frame);
+ if(uscita){uscita.disconnect();uscita=null}
+ $('ascolta').setAttribute('aria-pressed','false');
+ $('scorso').style.transform='scaleX(0)';
+ $('stato').textContent='';
+}
+async function ascolta(){
+ if($('ascolta').getAttribute('aria-pressed')==='true'){ferma();return}
+ const richiesta=++idAudio;
+ $('ascolta').setAttribute('aria-pressed','true');
+ try{
+  audio ||= new (window.AudioContext||window.webkitAudioContext)();
+  await audio.resume();if(richiesta!==idAudio)return;
+  uscita=audio.createGain();uscita.connect(audio.destination);
+  let inizio=audio.currentTime+.04,durata=7;
+  if(indice!==2){
+   const filtro=audio.createBiquadFilter();filtro.type='lowpass';filtro.frequency.value=indice?700:5500;filtro.connect(uscita);
+   for(let ritardo of [0,3.3]) [523.25,659.26,392].forEach((nota,i)=>{
+    const attacco=inizio+ritardo+i*.52;
+    [1,2.01,3.05].forEach((fattore,j)=>{
+     let o=audio.createOscillator(),v=audio.createGain();
+     o.frequency.value=nota*fattore;
+     v.gain.setValueAtTime(0,attacco);
+     v.gain.linearRampToValueAtTime((indice?.063:.17)/(1+2*j),attacco+.013);
+     v.gain.exponentialRampToValueAtTime(.0001,attacco+2.23/(1+j*.3));
+     o.connect(v);v.connect(filtro);o.start(attacco);o.stop(attacco+2.3);
+    });
+   });
+  }
+  if(indice>0){
+   const b=audio.createBuffer(1,Math.floor(audio.sampleRate*durata),audio.sampleRate);
+   let valori=b.getChannelData(0);
+   for(let i=0;i<valori.length;i++)valori[i]=Math.random()*2-1;
+   let src=audio.createBufferSource(),f=audio.createBiquadFilter(),v=audio.createGain();
+   src.buffer=b;f.type='lowpass';f.Q.value=.4;
+   [340,780,490,1230,630,900,450].forEach((hz,i)=>f.frequency.linearRampToValueAtTime(hz,inizio+i));
+   [0,.45,.21,.56,.27,.39,.2,0].forEach((a,i)=>v.gain.linearRampToValueAtTime(a*(indice===1?.59:1),inizio+i));
+   src.connect(f);f.connect(v);v.connect(uscita);src.start(inizio);
+  }
+  function aggiorna(){
+   if(richiesta!==idAudio)return;
+   let p=Math.max(0,(audio.currentTime-inizio)/durata);
+   if(p>=1){ferma();return}
+   $('scorso').style.transform='scaleX('+p+')';frame=requestAnimationFrame(aggiorna);
+  }
+  aggiorna();
+ }catch(e){if(richiesta===idAudio){ferma();$('stato').textContent='Audio non disponibile. Apri la descrizione del suono.'}}
+}
+function cambia(n){
+ if(n<0||n>=tappe.length)return;
+ ferma();indice=n;
+ let t=tappe[indice];
+ $('luogo').textContent=t.nome;$('numero').textContent='Tappa '+(indice+1)+' di '+tappe.length;
+ $('domanda').textContent=t.domanda;$('fonte').textContent=t.fonte;
+ $('righe').textContent=t.testo;$('didascalia').textContent=t.suono;
+ $('lettura').hidden=true;$('testo').setAttribute('aria-expanded','false');
+ $('descrizione').open=false;
+ tela.setAttribute('aria-label',t.vista);
+ document.querySelectorAll('.passi li').forEach((el,i)=>{
+  if(i===n)el.setAttribute('aria-current','step');else el.removeAttribute('aria-current');
+ });
+ $('avanti').disabled=n===tappe.length-1;$('indietro').disabled=n===0;
+ disegna();
+}
+$('riparti').onclick=()=>cambia(0);
+$('indietro').onclick=()=>cambia(indice-1);
+$('avanti').onclick=()=>cambia(indice+1);
+$('ascolta').onclick=ascolta;
+$('testo').onclick=()=>{
+ $('lettura').hidden=!$('lettura').hidden;
+ $('testo').setAttribute('aria-expanded',String(!$('lettura').hidden));
+};
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ if(e.key==='ArrowRight')cambia(indice+1);
+ if(e.key==='ArrowLeft')cambia(indice-1);
+ if(e.key==='Escape')ferma();
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)ferma()});
+cambia(0);
+</script>
+</body>
+</html>
