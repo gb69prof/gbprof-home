@@ -1,0 +1,59 @@
+{
+  "lotto": "2026-12-21",
+  "verificato_il": "2026-12-21T05:05:18+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "7b169392023076437e2812039912bde7da84199f62a9832e643e2eb351063b92",
+    "indice.json": "db9028829346aef67c2522e18936a317276bbc9a15754ff55766f1058434c895",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-chien-shiung-wu.webp": "0e7aadffeed5e177da536275aed256e2ec01414c9a6e10d8dacd292c1a61b60a",
+    "miniatura-indira-gandhi.webp": "51ba23503a3f047c531c04c19c25a3b55408a7cffcbf5139d328756f9d26f8b6",
+    "miniatura-nilde-iotti.webp": "539871e70e65863e7b2a5796509fcaac40c3a178af714ec5b6970642ee4a4a22",
+    "miniatura-rita-levi-montalcini.webp": "36da226da95d982b96af04ed7c43a5146fb1b64dc50d677337b3ec95becddb66",
+    "miniatura-rosa-parks.webp": "627322a0625c649604a34e94ac8bcf21a7997a03c37dd0ad1f1adfe64fa18617",
+    "percorsi.html": "eb8d89db97945cfbcc81d8e8349281a31132a07758bc830f7d49832feae813c3",
+    "repertorio.html": "3114d377ddca66947670d56016c37bd7e8b2ad966fc59c3a0a4cb62ad4d04e43",
+    "schede/chien-shiung-wu/index.html": "0a5cb1949e8b05b7a797d5e5a79fe3c45ab56e00ec831a800f10c75015661f91",
+    "schede/indira-gandhi/index.html": "5e22025e714576c3317f0681ee170ed5aba23da3ebccfbafb21f70122bd4bcbe",
+    "schede/nilde-iotti/index.html": "ed0a437ccdc78ac9a6cc5634ae773bf03c145d7797beba0f4f2552fcc2c58c80",
+    "schede/rita-levi-montalcini/index.html": "c375696e2cb2a1799faea290b969885a42a305187bd8ebf397ace9d432299f2b",
+    "schede/rosa-parks/index.html": "577d791e8c130d5451571b417487d8f0d7e0091fa8777ae28502c3d19821f300",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-chien-shiung-wu.webp": "5343aab1744bd5184d6ed8e03b6b8e4f20968c981a463c3685fa219535b3250e",
+    "volto-indira-gandhi.webp": "f8cd23895c2e1c74fa3077a437c1efb5eb440740a963856864ed5649a97825ee",
+    "volto-nilde-iotti.webp": "4932c4b86d56bac223bb7f02c4c9feaedf711c88afffaa8a8ae1bbfd761ffc5d",
+    "volto-rita-levi-montalcini.webp": "a625bb93a75bf4744f02a23437b7ac836f1f7eb0e4d3eb1f5f963fa479a765b8",
+    "volto-rosa-parks.webp": "a0117b91c56f600ea38f2cf57990e49bd3505d0e8f2cc831f6b7a079db48a4fc"
+  },
+  "commit": "00bd63d767d0368fd226860eb33235547f507138",
+  "commit_collaudato": "c4ef9cb867d3fe533b4d36d54413ca673d3c271d",
+  "esito": "Deploy riuscito, verificate pagine, immagini e accesso da Lezioni.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/50725322180",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/50725439265",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/28",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/rita-levi-montalcini/",
+      "paragrafi": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/chien-shiung-wu/",
+      "paragrafi": 9
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/rosa-parks/",
+      "paragrafi": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/indira-gandhi/",
+      "paragrafi": 9
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/nilde-iotti/",
+      "paragrafi": 9
+    }
+  ]
+}
