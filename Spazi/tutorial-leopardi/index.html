@@ -8,7 +8,7 @@
 <meta name="description" content="Gianfranco e Libera raccontano ai docenti come è nato il viaggio interattivo con Leopardi. Videotutorial in nove capitoli, trascrizione ed esempi da provare in classe.">
 <link rel="preload" href="CormorantGaramond_400Regular_Italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="Manrope_700Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="lettura.css">
+<link rel="stylesheet" href="lettura.css?v=2">
 </head>
 <body>
 <a class="skip" href="#film">Vai al video</a>
@@ -27,7 +27,7 @@
 <main>
 <section class="wrap cinema" id="film" aria-label="Con Leopardi · Un viaggio nato per gioco">
 <div class="movie">
-<video preload="none" playsinline controls poster="copertina.webp" aria-label="Con Leopardi, un viaggio nato per gioco. Videotutorial per i docenti">
+<video src="Con-Leopardi.mp4" preload="metadata" playsinline controls poster="copertina.webp" aria-label="Con Leopardi, un viaggio nato per gioco. Videotutorial per i docenti">
 <track kind="subtitles" label="Italiano" srclang="it" src="Italiano.vtt">
 <a href="#trascrizione">Leggi la trascrizione</a>
 </video>
@@ -38,14 +38,18 @@
 <p class="sub">Un viaggio nato per gioco</p>
 <button type="button" class="start"><span class="circle"><svg aria-hidden="true"><use href="#play"/></svg></span><span>Guarda il video</span><time></time></button>
 </div></div>
-<noscript>Per riprodurre il video attiva JavaScript. Puoi leggere la trascrizione e consultare i materiali qui sotto.<h1>Con Leopardi · Un viaggio nato per gioco</h1></noscript>
+
+</div>
+<div class="formats">
+<a class="direct" href="Con-Leopardi.mp4">Apri MP4 <svg aria-hidden="true"><use href="#arr"/></svg></a>
+<button class="quality" type="button" aria-pressed="false" hidden>Alta definizione <span>720p</span></button>
 </div>
 <aside aria-label="Capitoli del video" class="toc"><div class="indexHead"><h2>Capitoli</h2><span class="caps" id="count" aria-hidden="true">01 / 09</span></div><ol><li><button type="button" class="chapter" data-ch="0" aria-label="Riproduci capitolo 1. Da Foscolo a Leopardi"><span class="num">01</span><span>Da Foscolo a Leopardi</span><time></time></button></li><li><button type="button" class="chapter" data-ch="1" aria-label="Riproduci capitolo 2. I materiali di partenza"><span class="num">02</span><span>I materiali di partenza</span><time></time></button></li><li><button type="button" class="chapter" data-ch="2" aria-label="Riproduci capitolo 3. La mia chat e gli strumenti"><span class="num">03</span><span>La mia chat e gli strumenti</span><time></time></button></li><li><button type="button" class="chapter" data-ch="3" aria-label="Riproduci capitolo 4. Dal dialogo alla scena"><span class="num">04</span><span>Dal dialogo alla scena</span><time></time></button></li><li><button type="button" class="chapter" data-ch="4" aria-label="Riproduci capitolo 5. Gli strumenti di Libera"><span class="num">05</span><span>Gli strumenti di Libera</span><time></time></button></li><li><button type="button" class="chapter" data-ch="5" aria-label="Riproduci capitolo 6. Lavorare dal tablet"><span class="num">06</span><span>Lavorare dal tablet</span><time></time></button></li><li><button type="button" class="chapter" data-ch="6" aria-label="Riproduci capitolo 7. Ripensamenti e revisioni"><span class="num">07</span><span>Ripensamenti e revisioni</span><time></time></button></li><li><button type="button" class="chapter" data-ch="7" aria-label="Riproduci capitolo 8. La pubblicazione sul sito"><span class="num">08</span><span>La pubblicazione sul sito</span><time></time></button></li><li><button type="button" class="chapter" data-ch="8" aria-label="Riproduci capitolo 9. Ricominciare da tre scene"><span class="num">09</span><span>Ricominciare da tre scene</span><time></time></button></li></ol></aside>
 <div class="under">
 <div class="by"><p>Gianfranco <i>e</i> Libera</p><p class="note">Voci sintetiche HeyGen. Replica autorizzata della voce di Gianfranco e voce di Francesca per Libera, assistente IA.</p></div>
 <nav aria-label="In questa pagina" class="links"><a href="#trascrizione">Trascrizione<svg aria-hidden="true"><use href="#down"/></svg></a><a href="#materiali">Materiali<svg aria-hidden="true"><use href="#down"/></svg></a></nav>
 </div>
-<p class="problem" role="status" hidden>Il video non si è avviato. Puoi usare i comandi del lettore, <button class="fallback" type="button" style="text-decoration:underline">caricare tutto il video</button> o <a href="#trascrizione">leggere il testo</a>.</p>
+<p class="problem" role="status" hidden><span>Il video tarda a partire.</span> <a href="Con-Leopardi.mp4">Apri direttamente il video</a> oppure <a href="#trascrizione">leggi il testo</a>.</p>
 </section>
 <div class="paper">
 <div class="wrap">
@@ -69,5 +73,5 @@
 </div></div>
 </main>
 <footer class="wrap" data-gbprof-compliance-footer aria-label="Informazioni sui materiali didattici"><a href="/" class="brand">gbprof</a><a href="/privacy.html">Privacy dei materiali</a><a href="/accessibilita.html">Accessibilità</a><a href="mailto:gb.prof.69@gmail.com">Contatti</a></footer>
-<script src="tempi.js"></script><script src="hls.light.min.js"></script><script src="lettore.js"></script>
+<script src="tempi.js"></script><script src="lettore.js?v=2"></script><script async src="hls.light.min.js"></script>
 </body></html>

@@ -17,68 +17,94 @@ function mark(i){
  q('#count').textContent=String(i+1).padStart(2,'0')+' / 09';
 }
 function sync(){
+ if(pendingSeek!==null)return;
  const t=video.currentTime+.04;
  let i=0;
  while(i+1<times.length&&t>=times[i+1])i++;
  mark(i);
 }
-const reveal=()=>{cover.hidden=true};
-let prepared=false,hls=null;
-const url='v/Film.m3u8';
-function prepare(target){
- if(prepared)return;
- prepared=true;
- if(video.canPlayType('application/vnd.apple.mpegurl') && (!window.Hls || !Hls.isSupported() || /^((?!chrome|android|crios|edg).)*safari/i.test(navigator.userAgent))){
-  video.src=url;
- }else if(window.Hls && Hls.isSupported()){
-  hls=new Hls({startPosition:target,maxBufferLength:38,maxMaxBufferLength:82,maxBufferSize:8500000,backBufferLength:40,capLevelToPlayerSize:true});
-  hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal){problem.hidden=false}});
-  hls.loadSource(url);hls.attachMedia(video)
- }else{loadFull(target)}
+const quality=q('.quality');
+const mp4=video.getAttribute('src'),hdUrl='v/Film.m3u8';
+const nativeHD=video.canPlayType('application/vnd.apple.mpegurl');
+let hd=false,hls=null,waitTimer=0,loadId=0;
+function showQuality(){
+ if(nativeHD || (window.Hls && Hls.isSupported()))quality.hidden=false;
 }
-let whole;
-async function loadFull(target){
- const el=q('.fallback');el.disabled=true; problem.hidden=false;
- try{
-  if(hls){hls.destroy();hls=null}
-  if(!whole){
-   const parts=['init.mp4',...Array.from({length:35},(_,i)=>'p'+String(i).padStart(2,'0')+'.m4s')],data=[];
-   for(let i=0;i<parts.length;i+=4){
-    el.textContent='Caricamento '+Math.round(i/parts.length*100)+'%';
-    data.push(...await Promise.all(parts.slice(i,i+4).map(async p=>{let f=await fetch('v/'+p);if(!f.ok)throw Error();return f.blob()})))
-   }
-   whole=URL.createObjectURL(new Blob(data,{type:'video/mp4'}))
-  }
-  video.src=whole;pendingSeek=target;problem.hidden=true;video.play().catch(()=>{});
- }catch{problem.hidden=false}
- finally{el.disabled=false;el.textContent='caricare tutto il video'}
+showQuality();
+window.addEventListener('load',showQuality,{once:true});
+function clearWait(){
+ clearTimeout(waitTimer);
+ waitTimer=0;
+ problem.hidden=true;
 }
-q('.fallback').addEventListener('click',()=>loadFull(video.currentTime||times[Math.max(active,0)]));
-function launch(i,jump){
- prepare(times[i]||0);
-
- reveal();problem.hidden=true;
- if(i!==null){
-   mark(i);
-   const target=times[i];
-   if(video.readyState>=1)video.currentTime=target;
-   else pendingSeek=target;
+function alertUser(error){
+ clearWait();
+ q('.problem span').textContent=error?'La riproduzione si è interrotta.':'Il video tarda a partire.';
+ problem.hidden=false;
+}
+function watch(){
+ if(waitTimer || video.ended)return;
+ waitTimer=setTimeout(()=>alertUser(false),8000);
+}
+function seek(t){
+ pendingSeek=t;
+ if(video.readyState>=1){
+   pendingSeek=null;
+   if(Math.abs(video.currentTime-t)>.015)video.currentTime=t;
  }
+}
+function play(){
+ const id=loadId;
+ cover.hidden=true;
+ clearWait();
+ watch();
  const p=video.play();
- if(p)p.catch(e=>{if(e.name!=='AbortError')problem.hidden=false});
+ if(p)p.catch(e=>{if(id===loadId && e.name!=='AbortError')alertUser(true)});
+}
+function changeQuality(){
+ const t=video.ended?0:(pendingSeek??video.currentTime);
+ loadId++;
+ if(hls){hls.destroy();hls=null}
+ hd=!hd;
+ quality.setAttribute('aria-pressed',String(hd));
+ quality.innerHTML=hd?'Torna alla versione leggera <span>MP4</span>':'Alta definizione <span>720p</span>';
+ pendingSeek=t;
+ if(!hd || nativeHD){
+  video.src=hd?hdUrl:mp4;
+ }else{
+  hls=new Hls({startPosition:t,maxBufferLength:38,maxMaxBufferLength:82,maxBufferSize:8500000,backBufferLength:40});
+  hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)alertUser(true)});
+  hls.loadSource(hdUrl);
+  hls.attachMedia(video);
+ }
+ play();
+}
+quality.addEventListener('click',changeQuality);
+function launch(i,jump){
+ if(video.error){
+  if(hd){pendingSeek=times[i];changeQuality();return}
+  video.load();
+ }
+ mark(i);
+ seek(times[i]);
+ play();
  video.focus({preventScroll:true});
  if(jump||video.getBoundingClientRect().top<-10)
   q('#film').scrollIntoView({block:'start'});
 }
 video.addEventListener('loadedmetadata',()=>{
- if(pendingSeek!==null){video.currentTime=pendingSeek;pendingSeek=null}
- time(q('.start time'),video.duration)
+ if(pendingSeek!==null)seek(pendingSeek);
+ time(q('.start time'),video.duration);
 });
 video.addEventListener('timeupdate',sync);
-video.addEventListener('seeking',sync);
-video.addEventListener('play',reveal);
-video.addEventListener('playing',()=>{problem.hidden=true});
-video.addEventListener('error',()=>{problem.hidden=false});
+video.addEventListener('seeking',()=>{sync();if(!video.paused)watch()});
+video.addEventListener('seeked',()=>{if(video.readyState>=3)clearWait()});
+video.addEventListener('play',()=>{cover.hidden=true;watch()});
+video.addEventListener('waiting',()=>{if(!video.paused)watch()});
+video.addEventListener('playing',clearWait);
+video.addEventListener('pause',()=>{if(!video.error)clearWait()});
+video.addEventListener('ended',clearWait);
+video.addEventListener('error',()=>alertUser(true));
 time(q('.start time'),window.durata);
 mark(0);
 cover.hidden=false;
