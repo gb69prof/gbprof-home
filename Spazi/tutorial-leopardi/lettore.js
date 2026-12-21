@@ -26,7 +26,7 @@ function sync(){
 const quality=q('.quality');
 const mp4=video.getAttribute('src'),hdUrl='v/Film.m3u8';
 const nativeHD=video.canPlayType('application/vnd.apple.mpegurl');
-let hd=false,hls=null,waitTimer=0,loadId=0;
+let hd=false,hls=null,waitTimer=0,loadId=0,lastPosition=0;
 function showQuality(){
  if(nativeHD || (window.Hls && Hls.isSupported()))quality.hidden=false;
 }
@@ -44,6 +44,7 @@ function alertUser(error){
 }
 function watch(){
  if(waitTimer || video.ended)return;
+ lastPosition=video.currentTime;
  waitTimer=setTimeout(()=>alertUser(false),8000);
 }
 function seek(t){
@@ -96,9 +97,14 @@ video.addEventListener('loadedmetadata',()=>{
  if(pendingSeek!==null)seek(pendingSeek);
  time(q('.start time'),video.duration);
 });
-video.addEventListener('timeupdate',sync);
+video.addEventListener('timeupdate',()=>{
+ sync();
+ if(video.paused || video.seeking || video.error || pendingSeek!==null)return;
+ if(video.currentTime>lastPosition+.1)clearWait();
+ lastPosition=video.currentTime;
+});
 video.addEventListener('seeking',()=>{sync();if(!video.paused)watch()});
-video.addEventListener('seeked',()=>{if(video.readyState>=3)clearWait()});
+video.addEventListener('seeked',()=>{lastPosition=video.currentTime;if(video.readyState>=3)clearWait()});
 video.addEventListener('play',()=>{cover.hidden=true;watch()});
 video.addEventListener('waiting',()=>{if(!video.paused)watch()});
 video.addEventListener('playing',clearWait);
