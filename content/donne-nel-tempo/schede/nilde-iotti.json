@@ -1,0 +1,256 @@
+{
+  "id": "nilde-iotti",
+  "varianti": [
+    "Leonilde Iotti",
+    "Nilde Jotti"
+  ],
+  "anno_ordinamento": 1920,
+  "ambito": "Storia costituzionale, diritti civili e rappresentanza parlamentare",
+  "cronologia": "Reggio Emilia, 10 aprile 1920 – Poli (Roma), 4 dicembre 1999.",
+  "luogo": "Reggio Emilia, Milano, Roma e Parlamento europeo.",
+  "sommario": "Chi decide dove deve vivere una famiglia? E chi decide quando un’assemblea ha discusso abbastanza per votare? Dalla Costituente alla presidenza della Camera, Nilde Iotti affrontò entrambe le domande.",
+  "documento": "Camera dei deputati, seduta del 20 giugno 1979. Primo discorso di Nilde Iotti alla presidenza di Montecitorio.",
+  "domanda": "Nel discorso del 1979, perché Iotti evoca il pericolo che il Parlamento diventi un «fortilizio»? Individua l’episodio a cui risponde e spiega quale rapporto vuole conservare con i cittadini.",
+  "revisione": "2026-12-21",
+  "fonti": [
+    {
+      "id": "sircana",
+      "tipo": "Studio",
+      "riferimento": "Giuseppe Sircana, «Iotti, Leonilde», Dizionario biografico degli italiani, vol. 62, 2004.",
+      "url": "https://www.treccani.it/enciclopedia/leonilde-iotti_(Dizionario-Biografico)/",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "camera",
+      "tipo": "Studio",
+      "riferimento": "Camera dei deputati, Portale storico, Presidenti. Nilde Iotti, biografia parlamentare.",
+      "url": "https://storia.camera.it/presidenti/iotti-nilde/biografia",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "discorsi",
+      "tipo": "Documentaria",
+      "riferimento": "Nilde Iotti, Discorsi parlamentari, vol. I, Camera dei deputati. Relazione sulla famiglia e dibattiti nella I Sottocommissione, 30 ottobre, 6 e 7 novembre 1946, pp. 5 e seguenti.",
+      "url": "https://biblioteca.camera.it/application/xmanager/projects/biblioteca/file/Discorsi_parlamentari_On_Iotti/volume_01.pdf",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "costituzione",
+      "tipo": "Documentaria",
+      "riferimento": "Costituzione della Repubblica italiana, parte I, titolo II, artt. 29 e 30. Edizione del Senato.",
+      "url": "https://www.senato.it/istituzione/la-costituzione/parte-i/titolo-ii",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "malagoli",
+      "tipo": "Studio",
+      "riferimento": "Provincia di Arezzo, Le madri costituenti, Nilde Iotti. Notizie sull’affidamento di Marisa Malagoli.",
+      "url": "https://provincia.arezzo.it/documenti-e-dati/progetti/le-madri-costituenti/nilde-iotti/",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "divorzio",
+      "tipo": "Documentaria",
+      "riferimento": "Camera dei deputati, V legislatura, seduta del 25 novembre 1969. Resoconto stenografico con l’intervento di Iotti. Copia della Fondazione Nilde Iotti.",
+      "url": "https://www.fondazionenildeiotti.it/docs/documento4177461.pdf",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "riforma",
+      "tipo": "Documentaria",
+      "riferimento": "Legge 19 maggio 1975, n. 151, Riforma del diritto di famiglia, artt. 24–26. Testo originario, Normattiva.",
+      "url": "https://www.normattiva.it/eli/id/1975/05/23/075U0151/ORIGINAL",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "europa",
+      "tipo": "Studio",
+      "riferimento": "Unione europea, I pionieri dell’UE, profilo di Nilde Iotti. Deputazione italiana, elezioni dirette e memoria europea.",
+      "url": "https://european-union.europa.eu/system/files/2021-06/eu-pioneers-nilde-iotti_it.pdf",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "insediamento",
+      "tipo": "Documentaria",
+      "riferimento": "Nilde Iotti, Discorso di insediamento, 20 giugno 1979, VIII legislatura. Trascrizione del resoconto, Portale storico della Camera.",
+      "url": "https://storia.camera.it/presidenti/iotti-nilde/viii-legislatura-della-repubblica-italiana/discorso:0",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "ciampi",
+      "tipo": "Documentaria",
+      "riferimento": "Carlo Azeglio Ciampi, lettera a Iotti in occasione delle sue dimissioni, comunicato della Presidenza della Repubblica, 18 novembre 1999.",
+      "url": "https://presidenti.quirinale.it/elementi/183863",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "poli",
+      "tipo": "Documentaria",
+      "riferimento": "Comune di Poli, presentazione del libro Amore e politica nella vita di Nilde Iotti. Indicazione del luogo di morte a Villa Luana.",
+      "url": "https://www.comune.poli.rm.it/c058078/po/mostra_news.php?area=H&id=635",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "diario",
+      "tipo": "Documentaria",
+      "riferimento": "Presidenza della Repubblica, Diario storico di Carlo Azeglio Ciampi, 4 dicembre 1999, ore 13, omaggio a Nilde Iotti a Poli.",
+      "url": "https://archivio.quirinale.it/aspr/diari/EVENT-002-013597/presidente/carlo-azeglio-ciampi",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Archivio fotografico della Camera dei deputati, VIII legislatura, Visita del ministro Stammati, 29 ottobre 1979, stampa 18 × 24 cm, primo scatto del servizio.",
+      "url": "https://storia.camera.it/foto/19791029-visita-ministro-stammati",
+      "consultata": "2026-12-21"
+    },
+    {
+      "id": "commons",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Iotti Stammati.jpg. Riproduzione dello stesso scatto, accreditata a dati.camera.it e contrassegnata CC BY-SA 4.0.",
+      "url": "https://commons.wikimedia.org/wiki/File:Iotti_Stammati.jpg",
+      "consultata": "2026-12-21"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Negli atti parlamentari si incontrano Leonilde e Nilde Iotti, e nelle pubblicazioni dell’epoca anche la grafia Jotti. L’insegnante reggiana eletta nel 1946 all’Assemblea costituente e la presidente della Camera del 1979 sono la stessa persona.",
+      "fonti": [
+        "sircana",
+        "camera"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Quando le Ferrovie licenziarono per motivi politici Egidio Iotti, sua figlia aveva tre anni. Egidio era un ferroviere socialista, la madre Alberta Vezzani una cattolica praticante. Dopo la morte del padre nel 1934, continuare a studiare richiedeva denaro che in casa scarseggiava. Nilde, nata a Reggio Emilia il 10 aprile 1920, frequentò una scuola cattolica e ottenne una borsa di studio per l’Università Cattolica di Milano. Nell’autunno del 1942 si laureò in lettere. Tornata a Reggio, andò a insegnare negli istituti tecnici. Quando cominciò a organizzare le donne della sua città, alle spalle aveva dunque sia l’esperienza della persecuzione politica in famiglia sia una formazione ricevuta in ambienti cattolici.\n\nGli anni dell’occupazione le portarono accanto donne che avevano parenti in carcere o deportati e altre che sostenevano gli scioperi nelle fabbriche. I Gruppi di difesa della donna, ai quali partecipò, riunivano persone di convinzioni diverse per organizzare aiuti e sostenere la Resistenza. Dopo la Liberazione, Iotti passò all’Unione donne italiane. Nell’autunno del 1945 dirigeva la sua organizzazione provinciale. Nella primavera del 1946, quando le elettrici reggiane poterono scegliere per la prima volta i loro consiglieri comunali, Iotti risultò eletta come indipendente nelle liste comuniste. Pochi mesi dopo, il 2 giugno, gli elettori della circoscrizione emiliana la mandarono a Roma. Aveva ventisei anni e si trovava fra le ventuno donne incaricate, insieme ai colleghi uomini, di dare una Costituzione alla Repubblica.\n\nNella Commissione dei Settantacinque le affidarono un tema sul quale il futuro ordinamento doveva pronunciarsi fin dentro le case. Chi decide per marito, moglie e figli? Iotti e il democristiano Camillo Corsanego presentarono le rispettive posizioni sulla famiglia alla prima sottocommissione. Iotti chiedeva pari dignità per i coniugi e protezione per i figli nati fuori dal matrimonio. Si oppose a rendere indissolubile il vincolo matrimoniale nella Costituzione. Il risultato dei lavori si può leggere negli articoli 29 e 30: il primo afferma l’eguaglianza dei coniugi e consente al legislatore di fissare limiti a tutela dell’unità familiare, il secondo impone ai genitori obblighi verso tutti i figli. La parola «indissolubile» restò fuori. Anni dopo, il Parlamento avrebbe così potuto discutere il divorzio senza dover prima cambiare la Costituzione.\n\nNegli stessi corridoi Iotti conobbe Palmiro Togliatti, segretario del Partito comunista italiano, al quale lei stessa aveva aderito. Togliatti era sposato con Rita Montagnana, a sua volta eletta alla Costituente. La relazione con Iotti suscitò ostilità anche nel gruppo dirigente comunista e divenne di dominio pubblico quando, nel luglio 1948, Togliatti fu ferito in un attentato. Due anni dopo la loro vita familiare si intrecciò con una vicenda operaia. A Modena la polizia aveva ucciso sei lavoratori durante una manifestazione. La coppia accolse in affidamento Marisa Malagoli, sorella minore di una delle vittime. Iotti e Togliatti rimasero insieme fino alla morte di lui nel 1964. Lei era intanto deputata dal 1948, entrò nel comitato centrale comunista nel 1956 e nella direzione nazionale nel 1962.\n\nIl 25 novembre 1969 tornò a parlare della famiglia in un’aula ormai divisa su una proposta precisa: consentire ai coniugi, a determinate condizioni, di ottenere lo scioglimento civile del matrimonio. Si rivolse ai deputati democristiani anche come testimone dei lavori della Costituente. Spiegò perché persone che attribuivano al matrimonio significati religiosi diversi avessero potuto approvare insieme una Carta comune. E chiese ai colleghi di guardare alle coppie già separate: quale legame conservava lo Stato lasciandole unite solo sulla carta? La legge sul divorzio passò nel 1970. Iotti si impegnò per conservarla e nel referendum del 1974 prevalse il voto contrario all’abrogazione. Un’altra riforma, alla quale aveva lavorato, cambiò nel 1975 le regole della vita quotidiana: marito e moglie avrebbero dovuto scegliere d’accordo la residenza della famiglia, tenendo conto delle esigenze di entrambi.\n\nMentre interveniva a Montecitorio, Iotti aveva cominciato a portare la discussione su chi avesse diritto di decidere anche in un’altra assemblea. Nel 1969 entrò con la delegazione italiana nel Parlamento europeo. Allora i singoli parlamenti nazionali vi mandavano propri rappresentanti. Iotti sosteneva che, per poter parlare a nome degli europei e chiedere poteri maggiori, i deputati dovessero ricevere il mandato direttamente dagli elettori. Il suo decennio da parlamentare europea terminò proprio nel 1979, l’anno delle prime elezioni dirette. In Italia, nel frattempo, era stata vicepresidente della Camera e aveva presieduto la Commissione affari costituzionali.\n\nIl 20 giugno di quello stesso anno salì al seggio più alto di Montecitorio. Era la prima donna a presiedere la Camera. Veniva dal maggiore partito di opposizione e da quel seggio doveva garantire anche i gruppi che avevano votato contro di lei. Nel discorso inaugurale tenne insieme due diritti: le minoranze dovevano potersi esprimere, la maggioranza doveva poter arrivare a una decisione. Quanto potesse costare applicare questo principio divenne evidente nel 1984. Il governo era intervenuto sulla scala mobile, il meccanismo che collegava i salari all’aumento dei prezzi. I deputati comunisti cercavano di rallentare l’approvazione del provvedimento. Iotti applicò il regolamento e ricevette critiche dal suo stesso partito. Fu riconfermata alla presidenza nel 1983 e nel 1987 e vi restò fino al 1992.\n\nNella primavera del 1987 Francesco Cossiga le aveva affidato un mandato esplorativo. Doveva incontrare i partiti per accertare se in Parlamento ci fossero ancora i voti per sostenere un governo. Le consultazioni diedero esito negativo e si andò alle elezioni anticipate. Una volta lasciata la presidenza della Camera, Iotti tornò a occuparsi della struttura delle istituzioni. Succedette a Ciriaco De Mita alla guida della commissione bicamerale per le riforme. Nel gennaio del 1994 la commissione approvò un progetto, ma lo scioglimento delle Camere ne interruppe il cammino. Fra gli ultimi impegni di Iotti vi furono la legge contro la violenza sessuale e la guida della delegazione italiana all’Assemblea del Consiglio d’Europa.\n\nOrmai malata, chiese di lasciare il seggio perché le sue condizioni le impedivano di lavorare in aula. Il 18 novembre 1999 i deputati accolsero le dimissioni per alzata di mano. Erano trascorsi cinquantatré anni dall’elezione alla Costituente. Quel giorno il presidente della Repubblica Carlo Azeglio Ciampi le scrisse una lettera in cui volle ricordare soprattutto come aveva diretto la Camera negli anni di più forte tensione. Iotti morì il 4 dicembre a Villa Luana, a Poli, vicino a Roma. Nel diario del Quirinale, alla data di quel sabato, si trova ancora un’annotazione puntuale: alle tredici Ciampi era a Poli per renderle omaggio.",
+      "fonti": [
+        "sircana",
+        "camera",
+        "malagoli",
+        "discorsi",
+        "costituzione",
+        "divorzio",
+        "riforma",
+        "europa",
+        "insediamento",
+        "ciampi",
+        "poli",
+        "diario"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "sircana",
+          "camera"
+        ],
+        [
+          "camera",
+          "sircana",
+          "malagoli"
+        ],
+        [
+          "discorsi",
+          "costituzione",
+          "camera",
+          "divorzio"
+        ],
+        [
+          "sircana",
+          "malagoli"
+        ],
+        [
+          "divorzio",
+          "camera",
+          "riforma"
+        ],
+        [
+          "europa",
+          "camera"
+        ],
+        [
+          "insediamento",
+          "sircana",
+          "camera"
+        ],
+        [
+          "camera",
+          "sircana"
+        ],
+        [
+          "camera",
+          "ciampi",
+          "poli",
+          "diario"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Per capire la distanza tra un principio e la sua applicazione, si può affiancare l’articolo 29 della Costituzione alla legge sul diritto di famiglia. La Carta entrata in vigore nel 1948 fissò il principio di eguaglianza. La riforma del 1975 riscrisse le disposizioni del codice civile con cui dovevano fare i conti due persone sposate, compresa quella sulla scelta della residenza.",
+      "fonti": [
+        "costituzione",
+        "riforma"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La relazione consegnata alla Costituente documenta una proposta individuale. Gli articoli approvati registrano l’esito di votazioni e mediazioni collettive. Nel dibattito sul divorzio del 1969 Iotti ricostruisce a sua volta quella stagione: il ricordo di una protagonista interveniva allora in una nuova battaglia politica.",
+      "fonti": [
+        "discorsi",
+        "costituzione",
+        "divorzio"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Il resoconto della Camera registra le parole di Iotti in italiano, pronunciate in piedi il 20 giugno 1979. Il significato della sua elezione, disse, «supera la mia persona e investe milioni di donne». La frase allarga il discorso dalle deputate alle donne che avevano lottato per entrare nella vita pubblica. Le annotazioni sugli applausi appartengono invece al resoconto. La lettera del 1999, che elogia il suo equilibrio, conserva il giudizio di Ciampi rivolto a lei.",
+      "fonti": [
+        "insediamento",
+        "ciampi"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "I profili biografici indicano talvolta Roma come luogo di morte. Il Comune di Poli precisa la clinica e il comune, mentre il diario presidenziale attesta la presenza di Ciampi accanto alla salma a Poli già il 4 dicembre. Per la vita familiare occorre un’altra precisione: la fonte sull’ingresso di Marisa Malagoli nella casa di Iotti e Togliatti parla di affidamento.",
+      "fonti": [
+        "poli",
+        "diario",
+        "camera",
+        "malagoli"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nella fotografia della visita del ministro Gaetano Stammati, Iotti siede a destra. Il catalogo della Camera identifica entrambi, data il servizio e conserva anche gli altri scatti dell’incontro. La riproduzione intera permette di vedere le due persone sedute allo stesso tavolo; la miniatura isola il volto della presidente.",
+      "fonti": [
+        "foto",
+        "commons"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "L’Unione europea ha incluso Iotti fra i suoi pionieri. La scelta mette in luce un capitolo che si perde facilmente leggendo la sua vita solo attraverso il primato a Montecitorio: il passaggio da un’assemblea di delegati a un Parlamento scelto dai cittadini. I resoconti italiani permettono poi di misurare le sue scelte anche nei giorni di dissenso, come durante il conflitto sulla scala mobile.",
+      "fonti": [
+        "europa",
+        "sircana"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Nilde Iotti riceve il ministro Gaetano Stammati",
+    "provenienza": "Camera dei deputati, Archivio fotografico, VIII legislatura, 29 ottobre 1979. Stampa 18 × 24 cm. Identificativo digitale 19791029-visita-ministro-stammati, primo scatto del servizio. Il catalogo non espone un numero d’inventario distinto.",
+    "lettura": "Nilde Iotti, a destra, è ritratta durante un incontro istituzionale quattro mesi dopo la sua prima elezione alla presidenza della Camera. Il catalogo identifica la presidente e il ministro.",
+    "alt": "Fotografia in bianco e nero. Iotti, seduta a destra in una camicia chiara, guarda Stammati, seduto dall’altra parte del tavolo.",
+    "file": "volto-nilde-iotti.webp",
+    "miniatura": "miniatura-nilde-iotti.webp",
+    "fonte": "foto",
+    "originale": "https://storia.camera.it/img-repo/low/foto/rep8/19791029-visita-ministro-stammati.jpg",
+    "credito": "Camera dei deputati, Archivio fotografico (dati.camera.it). Il catalogo non indica il nome del fotografo.",
+    "credito_url": "https://storia.camera.it/foto/19791029-visita-ministro-stammati",
+    "licenza": "Riproduzioni WebP distribuite con attribuzione e condivisione allo stesso modo, CC BY-SA 4.0, come la versione dello scatto su Wikimedia Commons. Il catalogo della Camera collega la CC BY 4.0.",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifiche": "Fotografia intera convertita in WebP. Miniatura quadrata ritagliata sul volto di Iotti, a destra.",
+    "verificata": "2026-12-21"
+  }
+}
