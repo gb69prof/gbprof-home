@@ -1,0 +1,88 @@
+{
+  "data": "2026-12-22",
+  "nuove": [
+    "rosalind-franklin",
+    "anne-frank",
+    "miriam-makeba",
+    "valentina-tereskova",
+    "franca-viola"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Rosalind Franklin — La fotografia di diffrazione 51, maggio 1952, e l’articolo di Rosalind Franklin e Raymond Gosling su Nature del 25 aprile 1953.",
+    "Anne Frank — Diario di Anne Frank, versione A, 29 marzo e 20 maggio 1944, e fogli sciolti di Het Achterhuis, versione B.",
+    "Miriam Makeba — Nazioni Unite, dichiarazione di Miriam Makeba al Comitato speciale sull’apartheid, 9 marzo 1964, allegata al verbale A/AC.115/SR.26.",
+    "Valentina Tereškova — Comunicazioni fra Vostok 6, Vostok 5 e controllo a terra nel giugno 1963, trascritte e commentate dallo storico Asif A. Siddiqi in Spaceflight.",
+    "Franca Viola — Archivio centrale dello Stato, carte del Gabinetto del Ministero dell’Interno sulla famiglia Viola, 1966–1969, e intervista di Franca Viola a Tano Gullo, 22 aprile 2002."
+  ],
+  "errori": [
+    "rosalind-franklin vita HTTP Error 403: Forbidden",
+    "rosalind-franklin klug 203",
+    "rosalind-franklin iucr HTTP Error 403: Forbidden",
+    "rosalind-franklin ritratto HTTP Error 403: Forbidden",
+    "miriam-makeba guinea HTTP Error 403: Forbidden",
+    "valentina-tereskova duma HTTP Error 403: Forbidden",
+    "valentina-tereskova europa risposta vuota",
+    "franca-viola carte The read operation timed out"
+  ],
+  "verifiche": [
+    "Verificate la ricevuta precedente, le 24 risorse pubblicate del 21 dicembre e la voce nella sezione Lezioni.",
+    "41 paragrafi biografici con riferimenti puntuali. Controllati gli indirizzi di 81 fonti e i file locali di ritratti e miniature.",
+    "Per cinque risposte incomplete del lettore HTTP è stato aperto lo stesso riferimento tramite consultazione alternativa: Franklin (IUCr e ritratto), Tereškova (Duma e Unione europea), Viola (Archivio centrale dello Stato).",
+    "Confrontate le schede delle collezioni con le cinque fotografie e con i crediti. Per Franca Viola scelto lo scatto ufficiale scaricabile del Quirinale.",
+    "Il primo controllo ha segnalato categorie bibliografiche estranee al vocabolario del progetto. Ricondotte fotografie, documenti e articoli primari di Franklin e Viola alla categoria Documentaria e ripetuta la validazione."
+  ],
+  "da_fare": [
+    "Prossime figure: Tu Youyou, Wangari Maathai, Shirin Ebadi, Rigoberta Menchú, Katalin Karikó.",
+    "Riesame settimanale entro il 26 dicembre. Rimane aperta la verifica dei diritti del ritratto fotografico nigeriano di Funmilayo Ransome-Kuti.",
+    "Ricontrollare gli indirizzi per i quali il test automatico non ha letto la pagina. Rinvii tecnici del lotto precedente: rita-levi-montalcini/colture, rita-levi-montalcini/senato, chien-shiung-wu/unesco, chien-shiung-wu/xenon, chien-shiung-wu/smith, chien-shiung-wu/fisica, chien-shiung-wu/articolo, chien-shiung-wu/medaglia, rosa-parks/storia, rosa-parks/processo, rosa-parks/parole, rosa-parks/detroit, rosa-parks/mississippi, rosa-parks/medaglia, rosa-parks/impronte, indira-gandhi/lettere, indira-gandhi/profughi, nilde-iotti/costituzione, nilde-iotti/poli.",
+    "Confermare l’accesso diretto alle voci bibliografiche Franklin/vita, Franklin/klug e Makeba/guinea."
+  ],
+  "iconografie": [
+    {
+      "id": "rosalind-franklin",
+      "tipo": "Ritratto fotografico coevo",
+      "titolo": "Rosalind Franklin al microscopio, 1954",
+      "provenienza": "London Museum, Henry Grant Collection, negativo in acetato di cellulosa HG1585/18. Autore Henry Grant. Datazione del catalogo: 1954.",
+      "originale": "https://collections.londonmuseum.net/download/589/524/download_2018_08_08_12_26_0001.jpg",
+      "licenza": "Creative Commons Attribuzione – Non commerciale 4.0 Internazionale (CC BY-NC 4.0), come indicato dal London Museum per la riproduzione. Stesse condizioni per i derivati.",
+      "licenza_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "anne-frank",
+      "tipo": "Ritratto fotografico coevo",
+      "titolo": "Anne Frank di profilo, maggio 1941",
+      "provenienza": "Photo Collection Anne Frank House, Amsterdam. Fototessera del maggio 1941, pubblicata dall’istituzione il 3 gennaio 2017 su Flickr, ID 31265406983. Fotografo e ulteriore segnatura non indicati.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Anne_Frank,_1941.jpg",
+      "licenza": "Pubblico dominio, come dichiarato dalla collezione per la fotografia e la riproduzione digitale (Public Domain Mark 1.0).",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "miriam-makeba",
+      "tipo": "Ritratto fotografico coevo",
+      "titolo": "Miriam Makeba al Grand Gala du Disque Populaire",
+      "provenienza": "Nationaal Archief, L’Aia, Fotocollectie Anefo, fondo 2.24.01.05, negativo in bianco e nero 922-1835. Fotografia di Rob Mieremet, 7 marzo 1969.",
+      "originale": "https://service.archief.nl/gaf/api/file/v1/original/75f4198d-2602-49ef-b11c-ef255cca1b27",
+      "licenza": "CC0 1.0 Universal. Il catalogo indica Nationaal Archief, CC0 nel campo dei diritti della riproduzione.",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "valentina-tereskova",
+      "tipo": "Ritratto fotografico coevo",
+      "titolo": "Valentina Tereškova a Mosca, 1º marzo 1965",
+      "provenienza": "RIA Novosti, immagine 69372, negativo da 35 mm. Mosca, 1º marzo 1965. Fotografo Alexander Mokletsov. Riproduzione distribuita dall’agenzia tramite Wikimedia Commons.",
+      "originale": "https://commons.wikimedia.org/wiki/File:RIAN_archive_69372_Cosmonaut_Valentina_Tereshkova.jpg",
+      "licenza": "Creative Commons Attribuzione – Condividi allo stesso modo 3.0 Unported (CC BY-SA 3.0), anche per i due derivati WebP.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "franca-viola",
+      "tipo": "Ritratto fotografico coevo",
+      "titolo": "Franca Viola riceve l’onorificenza di Grande Ufficiale, 8 marzo 2014",
+      "provenienza": "Roma, Palazzo del Quirinale. Archivio storico della Presidenza della Repubblica, fondo fotografico della Presidenza Giorgio Napolitano, PHOTO-003-001692. Riproduzione scaricabile nella galleria ufficiale, immagine 95726.",
+      "originale": "https://presidenti.quirinale.it/ExPdrAPI/api/media/95726",
+      "licenza": "Creative Commons Attribuzione – Non commerciale 2.5 Italia (CC BY-NC 2.5 IT), come da scheda e note legali del Portale storico. Il servizio fotografico consente espressamente il download dello scatto. Stesse condizioni per i derivati.",
+      "licenza_url": "https://creativecommons.org/licenses/by-nc/2.5/it/"
+    }
+  ]
+}
