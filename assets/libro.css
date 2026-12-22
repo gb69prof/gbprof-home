@@ -468,3 +468,6 @@ html{scroll-padding-top:0;scroll-behavior:auto}
 #libro .book-3{--ratio:261/288;--cover:#153650;--size:588.50575% 355.55556%;--position:50.66667% 48.09783%;}
 #libro .book-4{--ratio:266/288;--cover:#6c4424;--size:577.44361% 355.55556%;--position:72.51969% 48.09783%;}
 #libro .book-5{--ratio:262/288;--cover:#33233e;--size:586.25954% 355.55556%;--position:94.19152% 48.09783%;}
+#libro .home-illustrata{overflow-x:clip}
+#libro .gb-intro{padding-inline:.2vw}
+@media(max-width:800px){#libro .gb-intro{padding-inline:.8rem}}
