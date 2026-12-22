@@ -1,0 +1,59 @@
+{
+  "lotto": "2026-12-22",
+  "verificato_il": "2026-12-22T05:08:00+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "26e7c42397d6ee05ca282d197b50810d18aa572afcd230d87f2763ac7e4f531a",
+    "indice.json": "ae94912ed2e7c27b569577ccbf4345088bc8e1b40a803e1552d62f0d3cd84880",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-anne-frank.webp": "b2d041276ca276a8c1acd05a1352a97a8d1c5742ff2fdcb9aeec2b5b2f871c21",
+    "miniatura-franca-viola.webp": "37225894fb37c4567553c12147057d600f13a15199d4f3a2f009d8589a75c941",
+    "miniatura-miriam-makeba.webp": "b89754c7c3e07d304b3c95b6367bd69a894432be35f747992226df62561e94dd",
+    "miniatura-rosalind-franklin.webp": "51dca737925e377d3156c31999dbc175d6ae3b94a9130517280569d8e0cf6fbe",
+    "miniatura-valentina-tereskova.webp": "5d7e57ebc2e5baf48ada60911c3f41a56c1e598d2bfde57581319aef725e78b9",
+    "percorsi.html": "94c5753f11baff76a226b31a4d9a04b66814824a3b19228d48b27481ab64e651",
+    "repertorio.html": "2c7de708f178269071909dcfb1d5e5d2ba24b50e87b1e890d8f6d7d4880bdbdb",
+    "schede/anne-frank/index.html": "787d8e229fa0324958f0b24b1e39aa182a06961da94a43d490bb547451c66a99",
+    "schede/franca-viola/index.html": "8fce21a1b36e799c3040250ed88e0ee3ae6eeb1344b554d1566b54d8ccfd9288",
+    "schede/miriam-makeba/index.html": "611ff43c8dbc41f9763c263aec53ad579f9883ae61b229cbc0a9d5f5dd4dec25",
+    "schede/rosalind-franklin/index.html": "05d6902dd9818a21493cb744e9462e4336fb80af98cdd8a7f9687e58544c587f",
+    "schede/valentina-tereskova/index.html": "156c4e54d271dafab5c266e32fef48ea356ced66e6cdb9d7176fc5dbb0096d1e",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-anne-frank.webp": "6f6481c5120bdbb5196a0d1b0227a205089ce0c9e53d756954c64c9a7cc2ef49",
+    "volto-franca-viola.webp": "cea89df0e42fc4b9484ae0cb8a3263e227caa48d484aeea13cf1d2852e8bebda",
+    "volto-miriam-makeba.webp": "90d53d79b3c04f6ac9b98cee9f1a6f6e96634d8cdc696a93840e65479464bb04",
+    "volto-rosalind-franklin.webp": "ec2b1e1ea4f3b5e6214d746197356d2bbdb07537456b1e5755445cea64427547",
+    "volto-valentina-tereskova.webp": "668a8fb13647487d5380839b3e28d8485231e3bcf163c51366cb84848e08d482"
+  },
+  "commit": "2cbd68d0370002e24d4d0fc3d1e6653c994e0d51",
+  "commit_collaudato": "2e196705ac0eef7b22a388c93e35d37d68d0fdcd",
+  "esito": "Deploy riuscito, verificate pagine, immagini e accesso da Lezioni.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/50968954377",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/50969119245",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/29",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/rosalind-franklin/",
+      "paragrafi": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/anne-frank/",
+      "paragrafi": 9
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/miriam-makeba/",
+      "paragrafi": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/valentina-tereskova/",
+      "paragrafi": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/franca-viola/",
+      "paragrafi": 8
+    }
+  ]
+}
