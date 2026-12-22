@@ -1,6 +1,6 @@
 """Rigenera le nove vetrine statiche dal catalogo, senza dipendenze."""
 import json, re
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 root = Path(__file__).resolve().parents[1]
 tools = root / "tools"
@@ -13,19 +13,20 @@ def href(c):
 def fill(t, m):
     return re.sub(r'%%([A-Z]+)%%', lambda x: m[x[1]], t)
 def tile(c):
-    search = esc(' '.join([c['name'], c['tagline'], c['intro'], *c['titles']]))
+    # Indicizza anche le descrizioni dei progetti, per es. "DNA" e "Verga".
+    descriptions = []
+    for card in c['cards']:
+        for paragraph in re.findall(r'<p\b[^>]*>(.*?)</p>', card, re.S|re.I):
+            descriptions.append(unescape(re.sub(r'<[^>]*>', ' ', paragraph)))
+    search = esc(' '.join(' '.join([c['name'], c['tagline'], c['intro'], *c['titles'], *descriptions]).split()))
     count = str(len(c['titles'])) + (' progetto' if len(c['titles']) == 1 else ' progetti')
     return f'<a class="area-card" style="--tone:{c["accent"]}" href="{href(c)}" data-search="{search}"><div class="area-art"><span class="area-number">{c["number"]} /</span><img class="area-photo" src="/Spazi/sezioni/foto/{c["slug"]}.webp" width="400" height="304" alt="" loading="lazy" decoding="async"></div><div class="area-copy"><h3>{esc(c["name"])}</h3><p>{esc(c["tagline"])}</p><span class="area-end"><span>{count}</span><span aria-hidden="true">↗</span></span></div></a>'
-def entry(c):
-    search = esc(' '.join([c['name'], c['tagline'], c['intro'], *c['titles']]))
-    roman = ('I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII')[int(c['number']) - 1]
-    return f'<a class="entry area-card" href="{href(c)}" data-search="{search}"><span class="entry-line"><b>{esc(c["name"])}</b><i></i><em aria-hidden="true">{roman}</em></span><span class="desc">{esc(c["tagline"])}</span></a>'
 def write(path, html):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(html, encoding='utf-8')
 hub = (tools / 'spazi-hub.template.html').read_text(encoding='utf-8')
 section = (tools / 'spazi-section.template.html').read_text(encoding='utf-8')
-write(root / 'Spazi/index.html', fill(hub, {'INDEX':'\n'.join(entry(c) for c in cats), 'CARDS': '\n'.join(tile(c) for c in cats)}))
+write(root / 'Spazi/index.html', fill(hub, {'CARDS': '\n'.join(tile(c) for c in cats)}))
 for c in cats:
     nav = ''.join(f'<li><a href="{href(x)}">{esc(x["name"])}</a></li>' for x in cats if x['slug'] != c['slug'])
     note = '<p class="planned">' + esc(data['planned']) + '</p>' if c['slug'] == 'sperimentazione' else ''
