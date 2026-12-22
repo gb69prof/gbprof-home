@@ -1,0 +1,271 @@
+{
+  "id": "rosalind-franklin",
+  "varianti": [
+    "Rosalind Elsie Franklin",
+    "R. E. Franklin"
+  ],
+  "anno_ordinamento": 1920,
+  "ambito": "Chimica fisica, cristallografia e storia della biologia molecolare",
+  "cronologia": "Londra, 25 luglio 1920 – Londra, 16 aprile 1958.",
+  "luogo": "Londra, Cambridge e Parigi.",
+  "sommario": "Prima che una croce su una lastra fotografica entrasse nella storia della biologia, Rosalind Franklin aveva studiato per anni i pori del carbone. A Londra portò con sé una domanda imparata studiando i materiali: che cosa si può davvero dedurre sulla struttura invisibile di un campione dai segni che lascia?",
+  "documento": "La fotografia di diffrazione 51, maggio 1952, e l’articolo di Rosalind Franklin e Raymond Gosling su Nature del 25 aprile 1953.",
+  "domanda": "Confronta le fotografie 49 e 51 nella pagina del King’s College e leggi il primo paragrafo dell’articolo del 1953. Quale domanda potevano già affrontare Franklin e Gosling con la prima lastra? Per quale conclusione la croce, da sola, era ancora insufficiente?",
+  "revisione": "2026-12-22",
+  "fonti": [
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "Aaron Klug, Franklin, Rosalind Elsie (1920–1958), Oxford Dictionary of National Biography, 2004. Origini familiari e formazione.",
+      "url": "https://doi.org/10.1093/ref:odnb/37431",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "fara",
+      "tipo": "Studio",
+      "riferimento": "Patricia Fara, Rosalind Elsie Franklin (1920–58), Rosalind Franklin Institute. Dalla chimica del carbone ai gruppi londinesi.",
+      "url": "https://www.rfi.ac.uk/discover-learn/rosalind-franklins-life/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "shi",
+      "tipo": "Studio",
+      "riferimento": "Science History Institute, Francis Crick, Rosalind Franklin, James Watson, and Maurice Wilkins. Biografia comparata e frontespizio della tesi del 1945.",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/francis-crick-rosalind-franklin-james-watson-and-maurice-wilkins/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "carbonio",
+      "tipo": "Documentaria",
+      "riferimento": "R. E. Franklin, Crystallite growth in graphitizing and non-graphitizing carbons, Proceedings of the Royal Society A 209 (1951), pp. 196–218. Copia della U.S. National Library of Medicine.",
+      "url": "https://digirepo.nlm.nih.gov/ext/document/101584586X81/PDF/101584586X81.pdf",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "kings",
+      "tipo": "Studio",
+      "riferimento": "King’s College London, King’s and DNA. Organizzazione del laboratorio e circolazione del rapporto MRC.",
+      "url": "https://www.kcl.ac.uk/lsm/about/kings-and-dna",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "nota",
+      "tipo": "Studio",
+      "riferimento": "King’s College London, The story behind Photograph 51. Quaderno di laboratorio e date della ripresa.",
+      "url": "https://www.kcl.ac.uk/the-story-behind-photograph-51",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "confronto",
+      "tipo": "Studio",
+      "riferimento": "King’s College London, 9 ottobre 2026. Confronto di Alistair Sponsel e Brian Sutton fra le lastre 49 e 51, i quaderni e lo strumento originale.",
+      "url": "https://www.kcl.ac.uk/news/rosalind-franklin-deliberately-created-photo-51-after-earlier-photograph-revealed-dnas-structure",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "stampa",
+      "tipo": "Documentaria",
+      "riferimento": "Science History Institute, DNA X-ray diffraction image known as Photo 51, annotated by Rosalind Franklin and Aaron Klug, digitale skau3rn.",
+      "url": "https://digital.sciencehistory.org/works/skau3rn",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "articolo",
+      "tipo": "Documentaria",
+      "riferimento": "R. E. Franklin e R. G. Gosling, Molecular Configuration in Sodium Thymonucleate, Nature 171, 25 aprile 1953, pp. 740–741.",
+      "url": "https://www.nature.com/articles/171740a0",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "pdf",
+      "tipo": "Documentaria",
+      "riferimento": "Franklin e Gosling, facsimile delle pagine di Nature, University of Wisconsin–Eau Claire.",
+      "url": "https://www.chem.uwec.edu/Chem352_F18/pages/readings/media/Franklin_%26_Gosling_1953.pdf",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "cobb",
+      "tipo": "Studio",
+      "riferimento": "Matthew Cobb e Nathaniel Comfort, What Rosalind Franklin truly contributed to the discovery of DNA’s structure, Nature 616 (2023), pp. 657–660.",
+      "url": "https://www.nature.com/articles/d41586-023-01313-5",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "klug",
+      "tipo": "Studio",
+      "riferimento": "Angela N. H. Creager e Gregory J. Morgan, After the double helix: Rosalind Franklin’s research on Tobacco mosaic virus, Isis 99 (2008), pp. 239–272.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18702397/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "bruxelles",
+      "tipo": "Studio",
+      "riferimento": "Embryo Project Encyclopedia, Arizona State University, Rosalind Elsie Franklin (1920–1958). Ultimi anni e preparazione dei modelli per Bruxelles.",
+      "url": "https://embryo.asu.edu/pages/rosalind-elsie-franklin-1920-1958",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "iucr",
+      "tipo": "Studio",
+      "riferimento": "Rosalind Franklin 1920–1958, Acta Crystallographica Section D (2020). La tesi, il rapporto del 1952 e il contributo dei cristallografi.",
+      "url": "https://journals.iucr.org/d/issues/2020/07/00/me6088/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "London Museum, Henry Grant Collection, negativo HG1585/18, 1954. Identificazione e condizioni CC BY-NC 4.0 indicate dal museo.",
+      "url": "https://www.londonmuseum.org.uk/collections/v/object-755933/negative/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "busto",
+      "tipo": "Documentaria",
+      "riferimento": "Newnham College, Displaying and conserving the bust of Rosalind Franklin. Commissione del 1961 e dono al college nel 1994.",
+      "url": "https://newn.cam.ac.uk/displaying-and-conserving-bust-rosalind-franklin",
+      "consultata": "2026-12-22"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Rosalind Elsie Franklin fu una chimica fisica britannica. Fra gli studi sul carbone e quelli sulle molecole biologiche c’è continuità: in entrambi i campi cercò di risalire dall’effetto osservabile alla disposizione della materia che lo produceva.",
+      "fonti": [
+        "vita",
+        "carbonio",
+        "articolo"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "A Londra, da ragazza, Rosalind aiutò il padre nelle campagne a sostegno del Working Men’s College, dove si tenevano corsi serali per chi di giorno lavorava. Le sue possibilità di studio erano ben diverse da quelle degli allievi del college. Seconda dei cinque figli di Ellis Franklin e Muriel Waley, era nata il 25 luglio 1920 in una famiglia ebraica londinese che poteva sostenerne gli studi. Dal 1932 frequentò la St Paul’s Girls’ School. Nel 1938 entrò al Newnham College di Cambridge per studiare scienze naturali. Quando nel 1941 completò gli esami di chimica, l’università ancora distingueva fra uomini e donne nel conferimento dei titoli. Intanto la guerra aveva cambiato anche la domanda che si poneva una giovane scienziata: quale ricerca, in quel momento, sarebbe servita al paese?\n\nNel 1942 Franklin entrò nella British Coal Utilisation Research Association. In un paese che affidava al carbone il riscaldamento, i trasporti e gran parte del lavoro industriale, occorreva capire perché carboni apparentemente simili si comportassero in modo diverso. Un pezzo compatto, osservato su una scala più piccola, risultava attraversato da cavità. Franklin studiò quali molecole riuscissero a penetrarvi. Un poro abbastanza largo per lasciarne passare una poteva arrestarne un’altra: il carbone agiva come un setaccio su una scala invisibile all’occhio. Con queste ricerche preparò la tesi che nel 1945 le valse il dottorato di Cambridge. Era già una specialista dei materiali quando cominciò a lavorare con i raggi X.\n\nNel dopoguerra Adrienne Weill, una scienziata francese che aveva conosciuto a Cambridge, la aiutò a trovare una posizione a Parigi. Dal 1947 lavorò con Jacques Mering al Laboratoire central des services chimiques de l’État. Mering studiava materiali nei quali gli atomi presentano un ordine soltanto parziale. Franklin imparò a ricavare informazioni proprio dai segni diffusi che quei materiali lasciavano sulle lastre attraversate dai raggi X. Seguì così il diverso destino di materiali carboniosi sottoposti a riscaldamento: alcuni acquistavano la struttura ordinata della grafite, altri conservavano regioni orientate in direzioni diverse. Nel lavoro uscito nel 1951 spiegò perché la struttura di partenza limitasse le trasformazioni possibili. Il suo nome compare da solo in testa a quelle pagine.\n\nAl principio del 1951 entrò al King’s College London. John Randall, direttore dell’unità di biofisica, le affidò lo studio delle fibre di DNA. Trovò un laboratorio che aveva già una storia. Maurice Wilkins e il dottorando Raymond Gosling avevano ottenuto buoni risultati grazie a un campione particolarmente puro. A Franklin passò la supervisione di Gosling. Randall aveva modificato incarichi e responsabilità lasciando incertezze fra i ricercatori, e i rapporti con Wilkins furono difficili. Una prima distinzione sperimentale offrì a Franklin e Gosling una strada precisa: al variare dell’umidità la stessa fibra dava due figure diverse, che chiamarono A e B. Metterle nella stessa serie senza distinguerle avrebbe significato assegnare alla molecola un miscuglio di proprietà osservate in condizioni differenti.\n\nVenerdì 2 maggio 1952 Franklin e Gosling iniziarono la ripresa che sarebbe diventata la fotografia 51. Nel quaderno Franklin registrò sessantadue ore di esposizione. La lastra fu sviluppata il martedì seguente. Al centro della figura spiccava una croce scura: sulla pellicola si erano impressi i raggi deviati dalla fibra, e la loro disposizione dava indizi sulla ripetizione regolare della struttura nello spazio. Il numero 51 conserva una parte essenziale della storia. Nella fotografia 49 un pezzo dell’apparecchio si era spostato, coprendo parte dell’immagine. Confrontando lastre e quaderni, Alistair Sponsel e Brian Sutton hanno ricostruito come Franklin avesse già ricavato misure dalla prima prova e volesse ripeterla con maggiore nitidezza. La nuova immagine rafforzava l’ipotesi di una struttura avvolta a elica. Restava da stabilire quanti filamenti la componessero.\n\nAll’inizio del 1953 Wilkins mostrò la fotografia a James Watson, che a Cambridge costruiva modelli con Francis Crick. Per un’altra via arrivarono a Cambridge anche i risultati raccolti per una visita del Medical Research Council. Tra questi c’erano le misure e le simmetrie individuate da Franklin nella forma A. Per Crick erano vincoli concreti: un modello compatibile con quelle misure doveva rispettarli. A marzo i ricercatori di Cambridge avevano costruito una doppia elica in cui le due catene correvano in direzioni opposte. Il 25 aprile Nature aprì una serie di tre contributi con il loro modello. Seguivano il lavoro di Wilkins e colleghi e quello di Franklin e Gosling. Un lettore che procedesse in ordine di pagina incontrava dunque la soluzione prima delle misure che avevano contribuito a renderla possibile.\n\nPrima che uscisse quel fascicolo, Franklin aveva già cambiato laboratorio. Nel marzo 1953 passò al Birkbeck College, dove John Desmond Bernal le diede spazio per guidare un gruppo. Qui avviò con Aaron Klug un sodalizio scientifico che sarebbe durato fino alla morte. Sul mosaico del tabacco, una malattia delle piante, si erano accumulate osservazioni contrastanti. Franklin mise a confronto i dati disponibili sulle particelle responsabili della malattia e contribuì a chiarirne le dimensioni e la struttura. Fra i giovani che lavorarono con lei c’erano Kenneth Holmes e John Finch. Anche i contatti con Watson e Crick continuarono: le lettere scambiate quando si occupavano di problemi affini restituiscono rapporti professionali che andarono ben oltre il confronto sul DNA.\n\nNel 1956, dopo un viaggio di lavoro negli Stati Uniti, le fu diagnosticato un tumore ovarico. Fra interventi e cure tornò al laboratorio quando la salute lo permise. Ottenne nuovi finanziamenti per il gruppo e si occupò anche di come rendere visibile il suo lavoro fuori dall’università. Le chiesero modelli per l’Esposizione universale di Bruxelles del 1958: ciò che anni di osservazioni e calcoli avevano permesso di ricostruire doveva diventare un oggetto comprensibile ai visitatori. Franklin morì a Londra il 16 aprile 1958, a trentasette anni, prima di poter vedere l’esposizione. Restavano gli articoli firmati, i quaderni e un gruppo capace di proseguire le ricerche.",
+      "fonti": [
+        "vita",
+        "shi",
+        "fara",
+        "iucr",
+        "carbonio",
+        "kings",
+        "nota",
+        "confronto",
+        "stampa",
+        "cobb",
+        "articolo",
+        "klug",
+        "bruxelles"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "vita",
+          "shi"
+        ],
+        [
+          "fara",
+          "iucr",
+          "shi"
+        ],
+        [
+          "fara",
+          "carbonio",
+          "iucr"
+        ],
+        [
+          "kings",
+          "shi",
+          "fara"
+        ],
+        [
+          "nota",
+          "confronto",
+          "stampa"
+        ],
+        [
+          "kings",
+          "iucr",
+          "cobb",
+          "articolo"
+        ],
+        [
+          "klug",
+          "fara",
+          "bruxelles"
+        ],
+        [
+          "bruxelles",
+          "fara",
+          "klug"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nel dopoguerra i fisici del King’s College e del Cavendish Laboratory di Cambridge incontrarono un problema che richiedeva conoscenze distribuite fra laboratori. C’erano fibre preparate da chimici, figure di diffrazione interpretate da cristallografi e modelli tridimensionali da confrontare con le misure. La possibilità di consultare una relazione interna contava quasi quanto la lettura di un articolo già stampato.",
+      "fonti": [
+        "kings",
+        "shi",
+        "iucr"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Lo Science History Institute conserva una stampa della fotografia 51 con annotazioni attribuite a Franklin e a Klug. Il catalogo distingue gli autori del diagramma, Franklin e Gosling, dalle persone intervenute sulla copia. Il facsimile dell’articolo del 1953 consente poi di vedere come il diagramma fu presentato ai lettori contemporanei, con le misure e il testo che ne guidavano l’interpretazione.",
+      "fonti": [
+        "stampa",
+        "articolo",
+        "pdf"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Nell’articolo del 1951 sul carbonio Franklin scrisse di avere individuato «two distinct and well-defined classes», ossia «due classi distinte e ben definite» (traduzione della redazione). È una conclusione pubblicata a sua sola firma. Due anni dopo si legge invece «If we adopt the hypothesis of a helical structure», «se adottiamo l’ipotesi di una struttura elicoidale» (traduzione della redazione). Quel «noi» appartiene al testo firmato da Franklin e Gosling. La frase introduce ciò che si può dedurre dal diagramma assumendo un’elica. Il racconto che Watson pubblicò nel 1968, dieci anni dopo la morte di Franklin, ci dà invece la prospettiva di Watson su di lei.",
+      "fonti": [
+        "carbonio",
+        "articolo",
+        "pdf",
+        "shi"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Nel 2023 Matthew Cobb e Nathaniel Comfort hanno riletto una lettera indirizzata a Crick e la bozza di un articolo giornalistico rimasto inedito. I documenti aiutano a ricostruire come alcuni contemporanei intendevano la collaborazione. Non registrano un’autorizzazione di Franklin a mostrare la fotografia a Watson. Un’altra domanda ammette una risposta più precisa: che cosa aveva capito davanti alla lastra? Per questo contano le annotazioni sulle misure e il confronto con la fotografia 49.",
+      "fonti": [
+        "cobb",
+        "confronto",
+        "nota"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nel negativo HG1585/18 del London Museum, datato 1954, Henry Grant riprese Franklin di profilo mentre si china sull’oculare di un microscopio. La data colloca la fotografia negli anni del Birkbeck College, quando lo studio del DNA al King’s era già terminato. La fotografia in apertura documenta un gesto di laboratorio. La fotografia 51, conservata e catalogata separatamente, documenta la risposta di una fibra ai raggi X.",
+      "fonti": [
+        "ritratto",
+        "stampa"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nel 1962 il Nobel per la fisiologia o la medicina fu assegnato a Watson, Crick e Wilkins. Per ricostruire la parte di Franklin disponiamo anche di una storia materiale della sua memoria. Un busto commissionato nel 1961 fu donato nel 1994 al Newnham College, dove lei aveva studiato. Nel 2022 venne ricollocato nel giardino del college, visibile dalla strada. Le carte dei laboratori hanno continuato a restituire elementi nuovi anche dopo quel riconoscimento pubblico.",
+      "fonti": [
+        "bruxelles",
+        "busto",
+        "confronto"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Rosalind Franklin al microscopio, 1954",
+    "provenienza": "London Museum, Henry Grant Collection, negativo in acetato di cellulosa HG1585/18. Autore Henry Grant. Datazione del catalogo: 1954.",
+    "lettura": "Il London Museum identifica Rosalind Franklin in laboratorio. Lo scatto risale agli anni del Birkbeck College.",
+    "alt": "Fotografia in bianco e nero. Franklin, di profilo, si china sul microscopio con la mano accanto al sostegno dello strumento.",
+    "file": "volto-rosalind-franklin.webp",
+    "miniatura": "miniatura-rosalind-franklin.webp",
+    "fonte": "ritratto",
+    "originale": "https://collections.londonmuseum.net/download/589/524/download_2018_08_08_12_26_0001.jpg",
+    "credito": "© Henry Grant Collection/London Museum. Fotografia di Henry Grant.",
+    "licenza": "Creative Commons Attribuzione – Non commerciale 4.0 Internazionale (CC BY-NC 4.0), come indicato dal London Museum per la riproduzione. Stesse condizioni per i derivati.",
+    "licenza_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "modifiche": "Fotografia intera ridimensionata e convertita in WebP. Miniatura ritagliata sul volto.",
+    "verificata": "2026-12-22"
+  }
+}

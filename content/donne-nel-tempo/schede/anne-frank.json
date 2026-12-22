@@ -1,0 +1,284 @@
+{
+  "id": "anne-frank",
+  "varianti": [
+    "Annelies Marie Frank",
+    "Anna Frank"
+  ],
+  "anno_ordinamento": 1929,
+  "ambito": "Scrittura autobiografica, persecuzione antiebraica e Shoah",
+  "cronologia": "Francoforte sul Meno, 12 giugno 1929 – Bergen-Belsen, probabilmente febbraio 1945.",
+  "luogo": "Francoforte, Aquisgrana, Amsterdam, Westerbork, Auschwitz-Birkenau e Bergen-Belsen.",
+  "sommario": "In un rifugio di Amsterdam una ragazza riceve per radio un invito a conservare le tracce dell’occupazione. Riapre i suoi quaderni e si mette a scrivere per persone che un giorno potranno leggere la storia di quegli anni.",
+  "documento": "Diario di Anne Frank, versione A, 29 marzo e 20 maggio 1944, e fogli sciolti di Het Achterhuis, versione B.",
+  "domanda": "Nella pagina del 20 maggio 1944, quale differenza vede Anne tra il libro che ha in mente e il lavoro che le resta da fare? Osserva i materiali delle due stesure: da che cosa riconosci il passaggio dalla diarista all’autrice che prepara un libro?",
+  "revisione": "2026-12-22",
+  "fonti": [
+    {
+      "id": "vita",
+      "tipo": "Studio",
+      "riferimento": "United States Holocaust Memorial Museum, Holocaust Encyclopedia, Anne Frank Biography. Cronologia familiare, occupazione, arresto e itinerario dei trasporti.",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/anne-frank-biography",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "famiglia",
+      "tipo": "Studio",
+      "riferimento": "Anne Frank House, Anne Frank emigrates to Amsterdam. Ricostruzione del trasferimento familiare, 1933–1934, e memoria di Otto Frank.",
+      "url": "https://www.annefrank.org/en/timeline/12/anne-frank-emigrates-to-amsterdam-a-new-life-in-a-new-city/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "ricordi",
+      "tipo": "Documentaria",
+      "riferimento": "Anne Frank House, Anne Frank. Lettera di Edith del novembre 1937, ricordi della maestra e brani del diario, tra cui la versione A del 6 gennaio 1944.",
+      "url": "https://www.annefrank.org/en/anne-frank/main-characters/anne-frank/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "occupazione",
+      "tipo": "Studio",
+      "riferimento": "Anne Frank House, Who was Anne Frank? Attività di Otto Frank, misure antiebraiche, convocazione di Margot e arresto.",
+      "url": "https://www.annefrank.org/en/anne-frank/who-was-anne-frank/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "liceo",
+      "tipo": "Documentaria",
+      "riferimento": "Anne Frank House, Anne Frank at the Joods Lyceum. Registro assenze, NIOD, Archief 181e (W.S.H. Elte), inv. 2f. Diari e racconto sul primo giorno al liceo.",
+      "url": "https://research.annefrank.org/en/gebeurtenissen/29a57583-5617-4185-8ee0-9c51c193ef60/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "giornata",
+      "tipo": "Studio",
+      "riferimento": "Anne Frank House, A typical day in the Secret Annex. Ricostruzione degli orari sulla base dei racconti e del diario.",
+      "url": "https://www.annefrank.org/en/anne-frank/go-in-depth/typical-day-secret-annex/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "albero",
+      "tipo": "Letteraria",
+      "riferimento": "Anne Frank House, The chestnut tree. Estratti dalle pagine sul castagno, tra cui la lettera del 23 febbraio 1944.",
+      "url": "https://www.annefrank.org/en/anne-frank/front-section/chestnut-tree/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "quaderni",
+      "tipo": "Documentaria",
+      "riferimento": "Anne Frank House, The complete works of Anne Frank. Quaderni superstiti, racconti, trascrizioni di letture, redazione su fogli sciolti.",
+      "url": "https://www.annefrank.org/en/anne-frank/diary/complete-works-anne-frank/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "kitty",
+      "tipo": "Studio",
+      "riferimento": "Anne Frank House, Kitty and the other friends in the diary. Le destinatarie delle lettere nel settembre 1942 e il personaggio letterario di Kitty.",
+      "url": "https://www.annefrank.org/en/timeline/73/kitty-and-the-other-friends-in-the-diary/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "riscrittura",
+      "tipo": "Letteraria",
+      "riferimento": "Anne Frank, Diario, versione A, 29 marzo e 20 maggio 1944. Passi in traduzione inglese di Susan Massotty, The Collected Works, 2019, riprodotti in Anne Frank House, Anne Frank rewrites her diary.",
+      "url": "https://research.annefrank.org/en/gebeurtenissen/b0725097-67d8-4df2-886e-9df866faec66/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "trasporto",
+      "tipo": "Documentaria",
+      "riferimento": "Arolsen Archives, e-Guide, Index card from the Jewish Council card file in Amsterdam. Scheda nominativa di Annelies Frank e note sul trasporto del 3 settembre 1944.",
+      "url": "https://eguide.arolsen-archives.org/en/archive/details/index-card-from-the-jewish-council-card-file-in-amsterdam-3",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "lista",
+      "tipo": "Documentaria",
+      "riferimento": "Anne Frank House, Deportation to Auschwitz-Birkenau. Lista del convoglio da Westerbork, 3 settembre 1944, posizione 309.",
+      "url": "https://research.annefrank.org/en/gebeurtenissen/793585a8-a98b-4838-9ccc-c89cee9d09d0/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "ultimi",
+      "tipo": "Studio",
+      "riferimento": "Anne Frank House, Anne Frank’s last months, 31 marzo 2015. Ricerca su testimonianze, archivi della Croce Rossa, Bad Arolsen e memoriale di Bergen-Belsen.",
+      "url": "https://www.annefrank.org/en/about-us/news-and-press/news/2015/3/31/anne-franks-last-months/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "incontri",
+      "tipo": "Documentaria",
+      "riferimento": "Anne Frank House, Anne and Margot die exhausted in the Bergen-Belsen concentration camp. Gli incontri con Nanette Blitz e Hanneli Goslar.",
+      "url": "https://www.annefrank.org/en/timeline/17/anne-and-margot-die-exhausted-in-the-bergen-belsen-concentration-camp/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "edizione",
+      "tipo": "Studio",
+      "riferimento": "Anne Frank House, The publication of the diary. La lettera di Otto Frank del 26 settembre 1945 e l’edizione Contact del 1947.",
+      "url": "https://www.annefrank.org/en/anne-frank/diary/publication-diary/",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Photo Collection Anne Frank House, Amsterdam, Anne Frank, 1941. Fototessera, maggio 1941, identificativo Flickr 31265406983. Scheda e dichiarazione Public Domain Work.",
+      "url": "https://www.flickr.com/photos/collection_annefrankhouse/31265406983",
+      "consultata": "2026-12-22"
+    },
+    {
+      "id": "copia",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Anne Frank, 1941.jpg. Copia dalla collezione fotografica della Anne Frank House e verifica del Public Domain Mark.",
+      "url": "https://commons.wikimedia.org/wiki/File:Anne_Frank,_1941.jpg",
+      "consultata": "2026-12-22"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Annelies Marie Frank, chiamata Anne, nacque in una famiglia ebrea tedesca e fu educata ad Amsterdam. Scrisse il diario in olandese. La grafia italiana Anna Frank indica la stessa persona.",
+      "fonti": [
+        "vita",
+        "famiglia"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Nel febbraio 1934 Anne arrivò ad Amsterdam per ultima. Aveva quattro anni. Era nata il 12 giugno 1929 a Francoforte sul Meno, dove viveva con i genitori, Otto ed Edith Frank, e con la sorella Margot, di tre anni più grande. Dopo l’avvento di Hitler al potere, per una famiglia ebrea anche la scelta di dove lavorare e crescere i figli era diventata urgente. Il trasferimento richiese mesi. A luglio Otto era partito per avviare nei Paesi Bassi la Opekta, un’impresa che vendeva la pectina usata per preparare le marmellate. Edith lo aveva seguito per cercare un appartamento. Nel frattempo le bambine erano rimaste ad Aquisgrana dalla nonna. Margot raggiunse i genitori in dicembre. Quando arrivò Anne, la sorella aveva già cominciato la scuola nella nuova città.\n\nAd Amsterdam Anne imparò l’olandese, la lingua in cui avrebbe scritto. Per questi primi anni disponiamo di voci diverse. In una lettera a una vecchia vicina di Francoforte, nel novembre 1937, Edith raccontava che la bambina qualche volta tornava a casa per dormire il pomeriggio. La maestra della scuola Montessori la ricordava invece sulla scena. Quando i bambini preparavano da soli le recite, Anne proponeva idee e si prendeva volentieri la parte della regina o della principessa. L’una vedeva la figlia nelle ore in cui aveva bisogno di riposo, l’altra la scolara alle prese con i personaggi. Questi frammenti precedono di anni il quaderno che avrebbe permesso ad Anne di scegliere da sola come presentarsi.\n\nCon l’invasione tedesca dei Paesi Bassi, il 10 maggio 1940, la persecuzione raggiunse anche il paese dove i Frank si erano rifugiati. I divieti sottrassero ad Anne luoghi ordinari, dal cinema al parco. Nell’anno scolastico 1941–1942 gli alunni ebrei vennero separati dagli altri. Anne avrebbe dovuto frequentare un altro anno alla Montessori. Dopo discussioni sull’ammissione, entrò invece con l’amica Hanneli Goslar al liceo ebraico. Il registro di classe permette di ritrovarla accanto agli altri alunni. Qualche tempo dopo avrebbe dedicato un racconto al primo giorno di lezione. La scuola che le era stata imposta era diventata anche un luogo suo, popolato di compagni e professori che avrebbe continuato a descrivere quando le fu impossibile tornarci.\n\nIl 12 giugno 1942, per i tredici anni, ricevette un diario dalla copertina a quadretti. Le prime pagine riguardano ancora compleanni, amici e scuola. Tre settimane dopo, il 5 luglio, Margot ricevette una convocazione per presentarsi al lavoro in Germania. Otto aveva già preparato con i collaboratori alcune stanze sul retro della sede dell’impresa, al numero 263 di Prinsengracht. La mattina successiva vi entrò con Edith e le figlie. Si aggiunsero Hermann e Auguste van Pels con il figlio Peter e poi il dentista Fritz Pfeffer. Erano otto persone. Le ragazze avevano portato con sé il necessario per studiare. Anne poteva ancora scrivere il diario, ma ormai gli amici e gli insegnanti che ne avevano riempito le prime pagine erano tutti fuori dalla sua portata.\n\nNel rifugio perfino l’ora in cui si poteva camminare dipendeva dal lavoro altrui. Quando gli operai del magazzino arrivavano, il rumore di un passo sopra la loro testa poteva rivelare la presenza degli otto. La pausa di mezzogiorno offriva un po’ di libertà. I collaboratori che conoscevano il segreto salivano a portare notizie e si ascoltava la radio. Anne divideva una stanza con Pfeffer e approfittava del riposo pomeridiano per studiare e scrivere. Nel febbraio 1944 raccontò una mattina trascorsa con Peter in soffitta. Da una finestra potevano vedere il cielo, gli uccelli e i rami di un ippocastano. Di quel mattino sappiamo che cosa colpì Anne perché fu lei a scegliere proprio quei dettagli per una pagina rivolta a Kitty, la sua corrispondente immaginaria.\n\nNello stesso spazio Anne lavorava già a più libri. In un quaderno raccolse racconti, alcuni sulla scuola, altri di invenzione. In un altro copiò passi degli scrittori che le piacevano. Avviò perfino un romanzo intorno a un personaggio chiamato Cady, poi lo lasciò dopo pochi capitoli. Il 28 marzo 1944 la radio trasmise da Londra un appello del ministro olandese Gerrit Bolkestein a conservare lettere e diari per documentare l’occupazione. Il giorno dopo Anne annotò un’idea precisa. Avrebbe potuto dare alle esperienze di quelle stanze la forma di un libro. Il titolo che aveva in mente era Het Achterhuis, la casa sul retro. Per raggiungere lettori che non avevano conosciuto né gli abitanti né l’edificio doveva decidere quali episodi spiegare e quali lasciare cadere.\n\nIl 20 maggio scrisse di aver cominciato. Rileggeva i suoi quaderni e stendeva il nuovo testo su fogli sciolti, mentre proseguiva il diario corrente. Le due scritture hanno quindi calendari diversi. Poteva ritornare, nella stessa giornata di lavoro, sulla tredicenne appena entrata nel rifugio e sulle preoccupazioni che aveva ormai a quasi quindici anni. Della stesura quotidiana è andata perduta una parte. Per diversi mesi del 1943 possiamo leggere gli eventi soltanto nella forma che Anne diede loro nel 1944. La riscrittura si ferma alla pagina datata 29 marzo 1944, mentre l’ultima lettera conservata del diario corrente porta la data del 1º agosto. Tre giorni dopo la polizia entrò nell’edificio e arrestò gli otto. Le circostanze che condussero alla perquisizione restano incerte.\n\nDa quel momento cambia anche la voce che permette di seguirla. Sulla lista del convoglio che il 3 settembre 1944 lasciò il campo di transito di Westerbork per Auschwitz-Birkenau, Anne è la persona registrata al numero 309. A Birkenau gli uomini furono separati dalle donne. Anne e Margot rimasero dapprima con Edith, poi furono trasferite a Bergen-Belsen. Edith morì ad Auschwitz nel gennaio 1945. A Bergen-Belsen alcune compagne di scuola, fra cui Nanette Blitz e Hanneli Goslar, riuscirono ancora a incontrare Anne. I loro ricordi figurano tra le ultime testimonianze sulla sua vita. Nel campo, dove imperversava il tifo esantematico, morirono entrambe le sorelle. Per Anne, che aveva quindici anni, la ricerca indica come più probabile il febbraio 1945. Il giorno resta sconosciuto.\n\nLa storia delle carte prese un’altra strada. Dopo l’arresto Miep Gies e Bep Voskuijl recuperarono fogli e quaderni rimasti nel rifugio. Miep li conservò e li consegnò a Otto quando si seppe che le figlie erano morte. Otto fu il solo degli otto a sopravvivere. Il 26 settembre 1945 scrisse alla sorella di come lo avesse preso la lettura degli scritti di Anne. Nel preparare il testo per la stampa poté seguire la scelta di episodi già fatta dalla figlia e ricorrere ai quaderni per i mesi successivi. Il 25 giugno 1947 uscì ad Amsterdam il libro con il titolo ideato da Anne. I lettori conobbero prima questa edizione, nata dall’incontro fra il lavoro dell’autrice e quello di suo padre. Il confronto fra i manoscritti consente oggi di tornare a distinguerli.",
+      "fonti": [
+        "famiglia",
+        "vita",
+        "occupazione",
+        "ricordi",
+        "liceo",
+        "quaderni",
+        "giornata",
+        "albero",
+        "kitty",
+        "riscrittura",
+        "lista",
+        "trasporto",
+        "incontri",
+        "ultimi",
+        "edizione"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "famiglia",
+          "vita",
+          "occupazione"
+        ],
+        [
+          "ricordi",
+          "famiglia"
+        ],
+        [
+          "occupazione",
+          "liceo"
+        ],
+        [
+          "vita",
+          "occupazione",
+          "quaderni",
+          "liceo"
+        ],
+        [
+          "giornata",
+          "albero",
+          "kitty"
+        ],
+        [
+          "quaderni",
+          "riscrittura"
+        ],
+        [
+          "riscrittura",
+          "quaderni",
+          "occupazione"
+        ],
+        [
+          "lista",
+          "trasporto",
+          "vita",
+          "incontri",
+          "ultimi"
+        ],
+        [
+          "edizione",
+          "quaderni",
+          "occupazione"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nei Paesi Bassi occupati le autorità tedesche imposero la separazione degli scolari ebrei, limitarono le attività economiche e organizzarono le deportazioni. Westerbork funzionava come campo di transito. Da lì partivano treni diretti verso i campi nell’Europa occupata. Il percorso di Anne attraversa queste diverse istituzioni, ciascuna riconoscibile nelle carte che produsse.",
+      "fonti": [
+        "occupazione",
+        "liceo",
+        "trasporto",
+        "lista"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il registro delle assenze del liceo, conservato al NIOD di Amsterdam, colloca Anne in una classe precisa. La scheda nominativa riprodotta dagli Arolsen Archives permette di seguirne la deportazione. Nel passaggio da un documento all’altro il nome ricompare per ragioni molto diverse. Nessuna delle due amministrazioni registrava che cosa Anne pensasse del luogo in cui era costretta a trovarsi.",
+      "fonti": [
+        "liceo",
+        "trasporto"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Se mai riuscirò a finirlo»: così Anne, scrivendo a Kitty il 20 maggio 1944, introduce un dubbio sul libro appena cominciato. Traduzione redazionale del breve inciso dalla versione inglese di Susan Massotty, condotta sull’originale olandese. La data appartiene al diario corrente. Kitty è l’interlocutrice letteraria a cui Anne dà un nome preso dalle letture di Cissy van Marxveldt. Il libro ancora da finire è la riscrittura destinata alla pubblicazione. Le parole che Otto userà nel 1945 per descrivere la propria lettura appartengono invece a una sua lettera privata.",
+      "fonti": [
+        "riscrittura",
+        "kitty",
+        "edizione"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Per anni le autorità olandesi indicarono il 31 marzo 1945 come data ufficiale della morte delle sorelle. Era l’ultimo giorno di un intervallo ricostruito dalla Croce Rossa. Nel 2015 la Anne Frank House ha confrontato deposizioni di sopravvissute, tempi della malattia e documentazione dei campi, giudicando più probabile una morte in febbraio. Rimane impossibile assegnarle un giorno preciso.",
+      "fonti": [
+        "ultimi",
+        "incontri",
+        "vita"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nel maggio 1941 Anne posò per una fototessera, più di un anno prima dell’ingresso nel rifugio. La collezione fotografica della Anne Frank House identifica la ragazza, data la posa e rende disponibile la riproduzione contrassegnandola come opera in pubblico dominio.",
+      "fonti": [
+        "foto",
+        "copia"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Le traduzioni, il teatro e il cinema diffusero la storia dopo la guerra. Il 3 maggio 1960 la casa di Prinsengracht aprì al pubblico come museo. Accanto all’edificio si possono oggi studiare anche i manoscritti. Un lettore che conosce Anne attraverso un adattamento può così risalire alle frasi da lei corrette o aggiunte mentre si immaginava già autrice di un libro.",
+      "fonti": [
+        "occupazione",
+        "edizione",
+        "quaderni"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Anne Frank di profilo, maggio 1941",
+    "provenienza": "Photo Collection Anne Frank House, Amsterdam. Fototessera del maggio 1941, pubblicata dall’istituzione il 3 gennaio 2017 su Flickr, ID 31265406983. Fotografo e ulteriore segnatura non indicati.",
+    "lettura": "La collezione identifica Anne Frank, undicenne al momento dello scatto. La fotografia riguarda gli anni di scuola ad Amsterdam, prima del passaggio al liceo ebraico.",
+    "alt": "Fototessera in bianco e nero di Anne Frank con i capelli scuri sciolti e il colletto chiaro, rivolta verso sinistra.",
+    "file": "volto-anne-frank.webp",
+    "miniatura": "miniatura-anne-frank.webp",
+    "fonte": "foto",
+    "originale": "https://commons.wikimedia.org/wiki/File:Anne_Frank,_1941.jpg",
+    "credito": "Photo Collection Anne Frank House, Amsterdam. Fotografo non identificato.",
+    "credito_url": "https://www.flickr.com/photos/collection_annefrankhouse/31265406983",
+    "licenza": "Pubblico dominio, come dichiarato dalla collezione per la fotografia e la riproduzione digitale (Public Domain Mark 1.0).",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Riproduzione intera ridimensionata e convertita in WebP. Per la miniatura è stato applicato un lieve ritaglio quadrato centrale.",
+    "verificata": "2026-12-22"
+  }
+}
