@@ -1,0 +1,224 @@
+{
+  "id": "katalin-kariko",
+  "varianti": [
+    "Karikó Katalin",
+    "Katalin Kariko"
+  ],
+  "anno_ordinamento": 1955,
+  "ambito": "Biochimica, ricerca medica e storia della scienza",
+  "cronologia": "Szolnok, 17 gennaio 1955.",
+  "luogo": "Kisújszállás e Szeged, Philadelphia, Bethesda, Magonza.",
+  "sommario": "Quando lasciò l’Ungheria, Karikó portava con sé anni di lavoro sull’RNA e un’offerta per un laboratorio americano. Il filo che unisce Szeged, Philadelphia e Magonza si può seguire attraverso le persone con cui lavorò e le domande a cui ciascun incontro diede forma.",
+  "documento": "La prima pagina dell’articolo pubblicato su Immunity nel 2005 e la motivazione del premio Nobel del 2023.",
+  "domanda": "Leggi le firme e l’abstract dell’articolo del 2005, poi la motivazione del Nobel. Quale risultato potevano già sostenere gli autori? Quale conseguenza divenne visibile soltanto anni dopo?",
+  "revisione": "2026-12-23",
+  "fonti": [
+    {
+      "id": "infanzia",
+      "tipo": "Documentaria",
+      "riferimento": "University of Szeged, Childhood at Kisújszállás, profilo e materiali sull’attività scolastica.",
+      "url": "https://u-szeged.hu/karikokatalin/eletszakaszok-210924/eletszakasz-1",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "voce",
+      "tipo": "Documentaria",
+      "riferimento": "Prashant Nair, QnAs with Katalin Karikó, Proceedings of the National Academy of Sciences, 2021. Intervista.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8713962/",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "greengard",
+      "tipo": "Studio",
+      "riferimento": "Rockefeller University, Katalin Karikó, ritratto per il Pearl Meister Greengard Prize. Percorso ungherese, incarichi a Philadelphia, gruppi di lavoro e finanziamenti.",
+      "url": "https://www.rockefeller.edu/greengard-prize/recipients/katalin-kariko/",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "ricerca",
+      "tipo": "Documentaria",
+      "riferimento": "Katalin Karikó, Michael Buckstein, Houping Ni e Drew Weissman, studio sul riconoscimento dell’RNA da parte del sistema immunitario, Immunity 23 (2005), pp. 165–175, DOI 10.1016/j.immuni.2005.06.008.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16111635/",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "nobel",
+      "tipo": "Documentaria",
+      "riferimento": "Assemblea Nobel del Karolinska Institutet, annuncio e motivazione del Nobel 2023 per la fisiologia o la medicina, 2 ottobre 2023.",
+      "url": "https://www.nobelprizemedicine.org/wp-content/uploads/2023/10/PM_ENG_2023.pdf",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "sfondo",
+      "tipo": "Studio",
+      "riferimento": "Comitato Nobel, Scientific Background, 2023. Cronologia scientifica, contributi precedenti e successivi al 2005.",
+      "url": "https://www.nobelprize.org/uploads/2023/10/advanced-medicinprize2023-3.pdf",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "telefonata",
+      "tipo": "Documentaria",
+      "riferimento": "Nobel Prize Outreach, First reactions, intervista telefonica di Adam Smith a Katalin Karikó, 2 ottobre 2023, registrazione in inglese.",
+      "url": "https://www.youtube.com/watch?v=514nzDeT7WM",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "libro",
+      "tipo": "Studio",
+      "riferimento": "Emerging Infectious Diseases, recensione di Breaking Through: My Life in Science, autobiografia di Katalin Karikó pubblicata da Crown nel 2023, aprile 2024.",
+      "url": "https://wwwnc.cdc.gov/eid/article/30/4/23-1656_article",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "univ",
+      "tipo": "Documentaria",
+      "riferimento": "University of Szeged, Katalin Karikó Inspires the Next Generation of Researchers at International Conference in Szeged, 17 dicembre 2026.",
+      "url": "https://u-szeged.hu/news-and-events/2026/katalin-kariko-inspires?objectParentFolderId=26349",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "U.S. Embassy Sweden, fotografia del ricevimento in onore dei Nobel 2023, identificativo Flickr 53397837740.",
+      "url": "https://www.flickr.com/photos/usembsweden/53397837740/",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "attribuzione",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Katalin Karikó1 (cropped). Scheda di identificazione del soggetto, data, rinvio alla fotografia di gruppo dell’ambasciata e CC BY 2.0.",
+      "url": "https://commons.wikimedia.org/wiki/File:Katalin_Karik%C3%B31_(cropped).jpg",
+      "consultata": "2026-12-23"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Biochimica nata in Ungheria, attiva in Ungheria, negli Stati Uniti e in Germania. Karikó è il cognome. Nella forma ungherese precede il nome Katalin. Il Nobel del 2023 a lei e a Drew Weissman riguarda scoperte sull’RNA che permisero lo sviluppo di vaccini efficaci contro la COVID-19.",
+      "fonti": [
+        "infanzia",
+        "nobel"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Katalin Karikó nacque il 17 gennaio 1955 a Szolnok e crebbe a Kisújszállás, cittadina della pianura ungherese. Il padre era macellaio. Il percorso che la condusse in laboratorio passò per le aule di una scuola lontana dai grandi centri universitari. In terza media, al termine di una gara nazionale di biologia, arrivò terza. Albert Tóth, insegnante al liceo locale, la invitò alle riunioni del suo gruppo di studio. I ragazzi leggevano anche Hans Selye, che aveva studiato le risposte dell’organismo allo stress. Il gruppo scriveva agli scienziati, fra i quali lo stesso Selye e il premio Nobel Albert Szent-Györgyi. Per una studentessa di provincia fu un primo modo di entrare in conversazione con una comunità più vasta della propria classe.\n\nScelse l’Università di Szeged. Ancora studentessa frequentò il Centro di ricerca biologica dell’Accademia ungherese delle scienze, dove imparò a lavorare accanto a ricercatori di mestiere. Dal 1978 fece parte di un gruppo di chimica organica. Il suo oggetto di studio era l’RNA, una famiglia di molecole presenti nelle cellule. Ben prima di trovarsi in un ospedale si interessò a un problema che avrebbe attraversato la sua carriera. Se una molecola poteva avere un effetto interessante, come accertare che raggiungesse davvero la cellula nella quale avrebbe dovuto agire? Nel 1982 conseguì il dottorato. Rimase al centro di Szeged, ma i finanziamenti per continuare il lavoro si esaurirono. Cominciò a spedire lettere a laboratori europei e americani.\n\nRobert Suhadolnik, che lavorava alla Temple University di Philadelphia, le rispose offrendole un posto. Nel 1985 Karikó lasciò l’Ungheria con il marito Béla Francia e la figlia Susan, che aveva due anni e mezzo. In un’intervista del 2021 raccontò di aver nascosto nell’orsacchiotto della bambina i risparmi ricavati dalla vendita dell’automobile. Le regole ungheresi limitavano la valuta esportabile. Più tardi li raggiunse sua madre. Il bilancio della famiglia dipendeva inizialmente dallo stipendio della ricercatrice. Karikó disse anche che in Ungheria era stata felice. La ricerca di un nuovo laboratorio, nella sua testimonianza, ebbe una ragione concreta: mancavano i mezzi per restare in quello in cui si era formata.\n\nDopo tre anni alla Temple University passò per un centro universitario di Bethesda, nel Maryland. Nel 1989 entrò all’Università della Pennsylvania a Philadelphia. Il cardiologo Elliot Barnathan le offrì l’occasione di lavorare su un’idea che interessava entrambi. L’RNA messaggero porta le istruzioni temporanee con cui una cellula produce una proteina. Era possibile pensarlo come uno strumento per aiutare cellule o tessuti che avevano bisogno di una determinata proteina? Per indagare su quella possibilità servivano un dipartimento disposto a ospitarla e fondi con cui pagare esperimenti e stipendi. Le richieste di finanziamento continuarono a essere respinte. Nel 1995, scaduto il tempo previsto per ottenere una promozione, dovette scegliere se lasciare o accettare un posto di livello inferiore. Rimase.\n\nA Philadelphia incontrò Drew Weissman, un medico con formazione in immunologia arrivato all’università nel 1997. I due si conobbero alla fotocopiatrice usata per riprodurre gli articoli scientifici. Weissman cercava nuove strade per la ricerca sui vaccini. Karikó portava anni di lavoro sulla biochimica dell’RNA. Le loro domande coincisero davanti a un ostacolo inatteso. In laboratorio, cellule del sistema immunitario reagivano intensamente ad alcune molecole di RNA preparate per lo studio. Per chi sperava di usare l’RNA messaggero in medicina era un problema considerevole. Prima di immaginare un’applicazione volevano capire perché le cellule rispondessero in maniera così diversa a molecole apparentemente simili.\n\nL’articolo pubblicato su Immunity nell’agosto 2005 porta quattro firme. Karikó figura per prima, seguita da Michael Buckstein, Houping Ni e Weissman. Il gruppo aveva dimostrato che alcune differenze chimiche fra le molecole di RNA cambiavano il modo in cui determinate cellule immunitarie le riconoscevano. La distinzione aveva una conseguenza pratica per la ricerca medica. Una risposta infiammatoria che fino ad allora appariva un ostacolo inevitabile poteva essere studiata e, in certe condizioni, ridotta. Il lavoro non conteneva un vaccino pronto per i pazienti. Nel 2008 il gruppo documentò un secondo risultato importante per chi avrebbe proseguito la ricerca, relativo alla quantità di proteina prodotta dalle cellule. Intanto altri laboratori cominciavano a esplorare possibili impieghi medici dell’RNA.\n\nNel 2013 iniziò una nuova fase della sua attività a Magonza, in Germania, presso BioNTech. Il passaggio dall’università a un’impresa le permise di continuare a seguire lo sviluppo medico dell’RNA. Quando nel 2020 emerse il nuovo coronavirus, gli studiosi disponevano già di una lunga serie di risultati su questa famiglia di molecole. Le scoperte del gruppo di Philadelphia furono una delle condizioni che resero possibili i vaccini a RNA messaggero contro la COVID-19. Servivano però anche altri contributi, dai sistemi per trasportare il messaggio alle sperimentazioni cliniche. Appartenevano a gruppi e istituzioni diversi. Fra l’articolo del 2005 e l’impiego dei primi vaccini erano passati quindici anni.\n\nIl 2 ottobre 2023 Karikó e Weissman ricevettero la notizia del Nobel per la fisiologia o la medicina. Intervistata al telefono quel giorno, Karikó ricordò che dieci anni prima, proprio in ottobre, si era conclusa la fase più difficile della sua carriera a Philadelphia. Nello stesso anno uscì il suo libro di memorie, Breaking Through: My Life in Science. Il rapporto con la città universitaria dove aveva cominciato continuò anche dopo il premio. Durante un convegno svoltosi a Szeged dal 24 al 26 novembre 2026 intervenne da remoto davanti a studenti provenienti da sette paesi. L’università pubblicò il resoconto il 17 dicembre. In quella circostanza, al centro del racconto erano ancora una volta gli studenti che si affacciano alla ricerca e l’occasione di incontrare qualcuno disposto ad ascoltare le loro domande.",
+      "fonti": [
+        "infanzia",
+        "voce",
+        "greengard",
+        "nobel",
+        "sfondo",
+        "ricerca",
+        "telefonata",
+        "libro",
+        "univ"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "infanzia",
+          "voce",
+          "greengard"
+        ],
+        [
+          "voce",
+          "nobel"
+        ],
+        [
+          "voce",
+          "greengard"
+        ],
+        [
+          "nobel",
+          "greengard"
+        ],
+        [
+          "greengard",
+          "sfondo"
+        ],
+        [
+          "ricerca",
+          "sfondo",
+          "greengard"
+        ],
+        [
+          "nobel",
+          "sfondo"
+        ],
+        [
+          "telefonata",
+          "libro",
+          "univ"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Fra i laboratori ungheresi degli anni settanta e i dipartimenti americani di fine Novecento cambiavano le possibilità di ottenere un posto, di scegliere un collaboratore e di far durare un progetto. A Szeged l’esaurimento dei fondi interruppe una linea di lavoro. A Philadelphia il sostegno di singoli colleghi le permise di proseguirne una che le commissioni chiamate ad assegnare i finanziamenti giudicavano poco promettente.",
+      "fonti": [
+        "voce",
+        "greengard"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Per leggere l’articolo del 2005 basta cominciare dalla prima pagina. L’ordine delle firme conserva i nomi di quattro ricercatori. La motivazione del Nobel pronunciata diciotto anni dopo ne nomina due e richiama una conseguenza clinica che nel 2005 apparteneva ancora al futuro. Il profilo della Rockefeller University aggiunge persone che non compaiono su quella prima pagina, fra cui il cardiologo che aveva sostenuto il posto di lavoro di Karikó.",
+      "fonti": [
+        "ricerca",
+        "nobel",
+        "greengard"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«You have to focus on the things you can change» dice ad Adam Smith nella telefonata del giorno del Nobel. In traduzione, «Devi concentrarti sulle cose che puoi cambiare». È un giudizio di Karikó sul modo in cui affrontò difficoltà professionali ricordate a distanza. Nell’intervista del 2021 racconta in prima persona la partenza per gli Stati Uniti e il sostegno della famiglia. Il titolo del premio e il suo significato scientifico sono invece formulati dall’Assemblea Nobel.",
+      "fonti": [
+        "telefonata",
+        "voce",
+        "nobel"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Leggere la carriera a ritroso dal 2020 può far sembrare che tutti gli esperimenti precedenti mirassero a quel vaccino. Per anni Karikó cercò soprattutto modi di far produrre a una cellula una proteina di interesse terapeutico. Fu l’incontro con un immunologo ad aprire un diverso ordine di domande. Per collocare il suo contributo servono la cronologia delle ricerche, gli altri autori degli studi e il lavoro successivo di chi rese un risultato sperimentale utilizzabile in clinica.",
+      "fonti": [
+        "greengard",
+        "sfondo",
+        "ricerca"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il ritratto di apertura è un particolare di una fotografia di gruppo pubblicata dall’ambasciata degli Stati Uniti in Svezia. Il ritaglio si concentra sulla donna con gli occhiali e la sciarpa rossa. L’immagine integrale, raggiungibile dalla scheda dell’ambasciata, conserva l’ambiente e le altre persone presenti al ricevimento.",
+      "fonti": [
+        "ritratto",
+        "attribuzione"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Il premio del 2023 rese visibile a un pubblico mondiale il lungo lavoro sull’RNA. Accanto all’impiego medico di quelle ricerche si può già documentare una forma di trasmissione fra generazioni. A Szeged, nel 2026, Karikó partecipò alla formazione di giovani che presentavano per la prima volta risultati propri davanti a colleghi di altre università.",
+      "fonti": [
+        "nobel",
+        "univ"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Katalin Karikó al ricevimento dell’ambasciata degli Stati Uniti in Svezia, dicembre 2023",
+    "provenienza": "Fotografia di gruppo della U.S. Embassy Sweden, identificativo Flickr 53397837740. L’archivio Commons data lo scatto al 14 dicembre 2023 e identifica Karikó nel particolare confrontato.",
+    "lettura": "Il ritaglio mostra Katalin Karikó, al centro verso sinistra nell’originale, durante il ricevimento per i premi Nobel del 2023.",
+    "alt": "Katalin Karikó, capelli corti, occhiali e sciarpa rossa a disegni, guarda verso chi la fotografa.",
+    "fonte": "ritratto",
+    "originale": "https://live.staticflickr.com/65535/53397837740_4a65dc829d_b.jpg",
+    "credito": "U.S. Embassy Sweden. Fotografia del ricevimento per i Nobel 2023.",
+    "credito_url": "https://www.flickr.com/photos/usembsweden/53397837740/",
+    "licenza": "Creative Commons Attribuzione 2.0 Generico (CC BY 2.0).",
+    "licenza_url": "https://creativecommons.org/licenses/by/2.0/",
+    "modifiche": "Ritaglio verticale dalla fotografia di gruppo e conversione in WebP. Per la miniatura è stato isolato un particolare quadrato del volto.",
+    "file": "volto-katalin-kariko.webp",
+    "miniatura": "miniatura-katalin-kariko.webp",
+    "verificata": "2026-12-23"
+  }
+}

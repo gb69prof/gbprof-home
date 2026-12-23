@@ -1,0 +1,294 @@
+{
+  "id": "wangari-maathai",
+  "varianti": [
+    "Wangari Muta Maathai",
+    "Wangarĩ Maathai"
+  ],
+  "anno_ordinamento": 1940,
+  "ambito": "Storia dell’ambiente, ricerca scientifica e diritti politici",
+  "cronologia": "Ihithe, distretto di Nyeri, 1940 – Nairobi, 25 settembre 2011.",
+  "luogo": "Altipiani del Kenya centrale, Atchison (Kansas), Pittsburgh, Germania e Nairobi.",
+  "sommario": "Chi decide se un albero resta in piedi? Le risposte portarono una biologa keniota dai vivai coltivati dalle donne alla difesa di un parco pubblico, dalla protesta per i detenuti politici al Parlamento.",
+  "documento": "La lezione di Wangari Maathai per il Nobel per la pace, Oslo, 10 dicembre 2004, e la sua testimonianza sulla veglia delle madri a Nairobi.",
+  "domanda": "Alla fine della lezione di Oslo, quali differenze osserva Maathai fra il ruscello di quando era bambina e quello ritrovato da adulta? Spiega a chi toccherebbe, nel suo racconto, la fatica di trovare l’acqua.",
+  "revisione": "2026-12-23",
+  "fonti": [
+    {
+      "id": "scuola",
+      "tipo": "Studio",
+      "riferimento": "Smithsonian Science Education Center, Stories of Women in STEM: Climate Health, profilo di Wangari Maathai, pp. 22 e seguenti.",
+      "url": "https://ssec.si.edu/sites/default/files/other/Stories%20of%20Women%20in%20STEM%20Climate%20Health.pdf",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "fiume",
+      "tipo": "Documentaria",
+      "riferimento": "Wangari Maathai, intervista di Steve Curwood, Living on Earth, 7 settembre 2007. Trascrizione della conversazione su Unbowed.",
+      "url": "https://loe.org/shows/shows.html?programID=07-P13-00036",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "kansas",
+      "tipo": "Documentaria",
+      "riferimento": "Benedictine College, Wangari Maathai, archivio delle ex allieve del Mount St. Scholastica College.",
+      "url": "https://www.benedictine.edu/about/notable-alumni/wangari-maathai",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "nairobi",
+      "tipo": "Studio",
+      "riferimento": "University of Nairobi, Wangari Maathai Institute for Peace and Environmental Studies, About Prof. Wangari Maathai. Formazione, dottorato e carriera universitaria.",
+      "url": "https://wmi.uonbi.ac.ke/node/242",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "storia",
+      "tipo": "Studio",
+      "riferimento": "Kabiru Kinyanjui, «Maathai, Wangari Muta», Oxford Research Encyclopedia of African History, 2021.",
+      "url": "https://doi.org/10.1093/acrefore/9780190277734.013.480",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "movimento",
+      "tipo": "Documentaria",
+      "riferimento": "Green Belt Movement, Our History. Il movimento ricostruisce la nascita dei vivai e dell’educazione civica.",
+      "url": "https://www.greenbeltmovement.org/history/",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "piante",
+      "tipo": "Documentaria",
+      "riferimento": "Hobart and William Smith Colleges, discorso di Wangari Maathai in occasione dell’Elizabeth Blackwell Award, 2008, trascrizione.",
+      "url": "https://www2.hws.edu/news/transcripts/08/08blackwell_maathai.aspx",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "vivai",
+      "tipo": "Studio",
+      "riferimento": "YES! Magazine, The Green Belt Movement, and the Story of Wangari Maathai, 2005. Compensi, verifica delle piante e finanziamento UNIFEM.",
+      "url": "https://www.yesmagazine.org/issue/media/2005/03/26/the-green-belt-movement-the-story-of-wangari-maathai",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "elezioni",
+      "tipo": "Studio",
+      "riferimento": "Heinrich Böll Stiftung, Where Women Are: Gender and the 2017 Kenyan Elections, capitolo sulla rappresentanza politica, con passi di Unbowed.",
+      "url": "https://ke.boell.org/sites/default/files/where_women_are_gender_the_2017_elections.pdf",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "parco",
+      "tipo": "Documentaria",
+      "riferimento": "Wangari Maathai, testimonianza sulle proteste per Uhuru Park e sui prigionieri politici, raccolta della Fundação Calouste Gulbenkian.",
+      "url": "https://gulbenkian.pt/wp-content/uploads/2016/05/Wangari_Maathai_EN-1.pdf",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "unesco",
+      "tipo": "Studio",
+      "riferimento": "UNESCO, Wangari Maathai and the Green Belt Movement, Women in African History, 2014. Dossier pedagogico sulle campagne.",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000230122",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "karura",
+      "tipo": "Documentaria",
+      "riferimento": "Amnesty International, Kenya: Ill-treatment/Fear for safety: Wangari Maathai, gennaio 1999, AFR 32/002/1999.",
+      "url": "https://www.amnesty.org/en/documents/AFR32/002/1999/en/",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "politica",
+      "tipo": "Studio",
+      "riferimento": "South African History Online, Wangari Maathai, profilo storico e bibliografia.",
+      "url": "https://sahistory.org.za/people/wangari-maathai",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "oslo",
+      "tipo": "Documentaria",
+      "riferimento": "Wangari Maathai, Nobel Lecture, Oslo, 10 dicembre 2004. Testo inglese conservato anche da George Mason University.",
+      "url": "https://mason.gmu.edu/~progers2/reading4maathai.pdf",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "onu",
+      "tipo": "Documentaria",
+      "riferimento": "Nazioni Unite, Africa Renewal, «Wangari Maathai, the woman of trees, dies», con testimonianza della sua attività nel 2011.",
+      "url": "https://africarenewal.un.org/en/magazine/wangari-maathai-woman-trees-dies",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "congo",
+      "tipo": "Documentaria",
+      "riferimento": "Presidente dell’Assemblea generale ONU, dichiarazione per la morte di Wangari Maathai, 27 settembre 2011.",
+      "url": "https://static.un.org/en/ga/president/66/pdf/media/20110927-passingmaathai.pdf",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "esequie",
+      "tipo": "Documentaria",
+      "riferimento": "Mail & Guardian, «Kenya bids farewell to “green Nobel” Maathai», cronaca delle esequie, 8 ottobre 2011.",
+      "url": "https://mg.co.za/news/south-africa/2011-10-08-kenya-bids-farewell-to-green-nobel-maathai/",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "U.S. Fish and Wildlife Service, Wangari Maathai, ritratto di Martin Rowe, 20 ottobre 2008. Catalogo con credito e diritti della fotografia.",
+      "url": "https://www.fws.gov/media/wangari-maathai",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "oregon",
+      "tipo": "Documentaria",
+      "riferimento": "Oregon State University, «Wangari Maathai», fotografia di Martin Rowe nella collezione dell’università, Flickr 6673976497.",
+      "url": "https://www.flickr.com/photos/oregonstateuniversity/6673976497",
+      "consultata": "2026-12-23"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Biologa e docente keniota, fondò il Green Belt Movement e rappresentò il collegio di Tetu nel Parlamento nazionale. Il cognome Maathai compare con il nome Wangari Muta sia negli archivi universitari sia nei documenti del movimento.",
+      "fonti": [
+        "nairobi",
+        "movimento",
+        "politica"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Wangari Muta nacque nel 1940 a Ihithe, sugli altipiani del Kenya centrale, quando il paese era una colonia britannica. Il padre trovò lavoro in una grande fattoria e la famiglia si trasferì. Quando venne il momento della scuola, la madre tornò con lei al villaggio. Vi crescevano alberi che si potevano usare come legna e altri che bisognava lasciare in piedi. Molti anni dopo Wangari raccontò alla radio che sua madre le aveva insegnato a risparmiare un grande fico. Poco distante scorreva il ruscello dove andava a prendere l’acqua. Ricordava le uova delle rane, che le parevano collane di perline impossibili da afferrare. La donna che raccontava quei giochi era ormai una biologa e sapeva che quel ruscello si era prosciugato.\n\nWangari frequentò scuole di missione e proseguì gli studi alla Loreto High School di Limuru. Nel 1960 un programma di borse per studenti africani le permise di partire per gli Stati Uniti. Studiò biologia al Mount St. Scholastica College, in Kansas, dove si laureò nel 1964. Aveva lasciato un paese coloniale e, mentre lei studiava, il Kenya era diventato indipendente. Conseguì un master all’Università di Pittsburgh nel 1966 e rientrò in patria. Entrò nell’ambiente della medicina veterinaria a Nairobi. Una borsa la portò poi in Germania grazie ai rapporti fra la sua università e quella di Giessen. Il dottorato, ottenuto a Nairobi nel 1971, riguardava lo sviluppo degli organi riproduttivi nei bovini. Nel 1976 assunse la guida del dipartimento di anatomia veterinaria.\n\nDall’università passava alle riunioni del Consiglio nazionale delle donne del Kenya. Qui incontrava famiglie per cui una giornata cominciava andando a cercare acqua e legna. In alcuni villaggi bisognava camminare sempre più lontano per procurarsele. Anche il raccolto dava meno sicurezza. Il terreno che le radici degli alberi avevano trattenuto finiva nei corsi d’acqua dopo le piogge. Nel 1977 Maathai avviò, nell’ambito del Consiglio, l’iniziativa che prese il nome di Green Belt Movement. Un albero poteva fornire legna per cucinare, contribuire a trattenere la terra e, a seconda della specie, dare frutti o foraggio. Si poteva cominciare in un villaggio con i semi disponibili sul posto, senza aspettare che un ministero risolvesse tutti quei problemi insieme.\n\nOccorreva però capire chi avrebbe saputo allevare gli alberi. Maathai raccontò che gli esperti forestali avevano mostrato alle donne tecniche per le quali sembravano indispensabili un’attrezzatura e un diploma. Propose di partire da ciò che le coltivatrici già sapevano fare con i semi. Le donne misero in piedi piccoli vivai e ricevettero un compenso per le piantine che avevano attecchito. La verifica cambiava il significato del lavoro: per ottenere il pagamento bisognava tornare sul terreno, badare alla pianta e constatare che fosse ancora viva. Nel 1981 arrivò un finanziamento del Fondo delle Nazioni Unite per lo sviluppo delle donne. Permise di sostenere più vivai e di collegare gruppi che fino ad allora potevano contare soprattutto sulle risorse dei villaggi.\n\nLa sua posizione personale era intanto diventata più precaria. Dopo il divorzio Maathai aveva la responsabilità di tre figli. Nel 1982 volle candidarsi alle elezioni. Per farlo dovette lasciare il proprio posto all’università. Al momento di presentare i documenti scoprì che la sua iscrizione nelle liste elettorali era contestata. La candidatura sfumò e con il lavoro era venuto meno anche il diritto all’alloggio universitario. Nel movimento, che continuò a dirigere, l’educazione civica acquistò sempre più spazio. Piantare in un terreno serviva a poco se chi lo usava poteva perderlo da un giorno all’altro. Le riunioni divennero anche luoghi in cui discutere chi prendeva le decisioni sulla terra e a chi si poteva chiederne conto.\n\nNel 1989 il destino di un terreno divenne una questione nazionale. Nell’Uhuru Park di Nairobi si progettava un grande complesso edilizio con una torre. Maathai scrisse alle autorità e a chi avrebbe potuto finanziare la costruzione. Il progetto fu abbandonato. Tre anni dopo tornò nello stesso parco con alcune madri che chiedevano la liberazione dei figli incarcerati per motivi politici. Si accamparono in un punto che prese il nome di Freedom Corner. La polizia intervenne e Maathai dovette essere ricoverata. Le donne trovarono riparo nella vicina cattedrale anglicana di All Saints. Quella che doveva essere una sistemazione per pochi giorni diventò una lunga veglia, protratta fino al rilascio dei detenuti nel 1993. Furono le madri a far durare la protesta anche nei giorni in cui la sua portavoce era lontana.\n\nL’8 gennaio 1999 Maathai tornò a manifestare, questa volta nella foresta di Karura, a nord di Nairobi, dove alcune aree di terreno pubblico stavano passando a costruttori privati. Il gruppo, con giornalisti e parlamentari, portava piantine da mettere a dimora sui terreni disboscati. Le guardie aggredirono i manifestanti. Amnesty International diffuse nei giorni immediatamente successivi un appello per la loro incolumità. Tre anni dopo gli elettori di Tetu mandarono Maathai in Parlamento con una larghissima maggioranza. Entrò nel nuovo governo come viceministra con responsabilità per l’ambiente e le risorse naturali. Per una legislatura, fino al 2007, ebbe così il compito di agire dall’interno delle istituzioni alle quali per anni aveva scritto come cittadina.\n\nNel 2004 fu la prima donna africana a ricevere il Nobel per la pace. A Oslo illustrò il percorso che l’aveva portata dalle necessità delle donne dei villaggi alla difesa delle libertà politiche. Negli anni seguenti portò questo argomento oltre i confini del Kenya, sostenendo la protezione delle foreste del bacino del Congo. Ancora nel 2011 parlò alla sede delle Nazioni Unite per l’Anno internazionale delle foreste. Morì a Nairobi il 25 settembre dello stesso anno, a settantuno anni. L’8 ottobre il corteo funebre raggiunse proprio l’Uhuru Park: lo spazio che aveva contribuito a mantenere pubblico poté accogliere le persone venute a salutarla. La bara era stata realizzata con fibre di giacinto e una struttura di bambù, in accordo con la sua volontà di evitare che per le esequie si abbattesse un albero.",
+      "fonti": [
+        "scuola",
+        "fiume",
+        "oslo",
+        "kansas",
+        "nairobi",
+        "storia",
+        "movimento",
+        "piante",
+        "vivai",
+        "elezioni",
+        "politica",
+        "parco",
+        "unesco",
+        "karura",
+        "congo",
+        "onu",
+        "esequie"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "scuola",
+          "fiume",
+          "oslo"
+        ],
+        [
+          "scuola",
+          "kansas",
+          "nairobi",
+          "storia"
+        ],
+        [
+          "movimento",
+          "storia",
+          "piante"
+        ],
+        [
+          "piante",
+          "vivai",
+          "movimento"
+        ],
+        [
+          "elezioni",
+          "politica",
+          "movimento"
+        ],
+        [
+          "parco",
+          "unesco"
+        ],
+        [
+          "karura",
+          "politica"
+        ],
+        [
+          "oslo",
+          "congo",
+          "onu",
+          "esequie"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Gli altipiani in cui crebbe Maathai avevano conosciuto l’appropriazione coloniale della terra e l’espansione delle colture commerciali. Anche dopo l’indipendenza del 1963 l’uso dei boschi dipendeva da decisioni prese lontano dai villaggi. Nell’epoca del presidente Daniel arap Moi, contestare la cessione di un terreno pubblico poteva esporre un’associazione alle pressioni del partito al potere e alla repressione della polizia.",
+      "fonti": [
+        "storia",
+        "unesco",
+        "karura"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Per la campagna di Karura si può accostare il racconto successivo di una vittoria ambientalista all’appello urgente diffuso da Amnesty nel gennaio 1999. Chi scriveva allora conosceva le violenze appena avvenute e temeva che si ripetessero. La ricostruzione UNESCO permette di seguire anche ciò che i firmatari dell’appello non potevano ancora sapere.",
+      "fonti": [
+        "karura",
+        "unesco"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«This is the world I inherited from my parents»: «È questo il mondo che ho ereditato dai miei genitori» (traduzione redazionale). Alla fine della lezione di Oslo è Maathai a parlare in inglese. «Questo» rimanda alle acque limpide e ai girini dell’infanzia. Nell’intervista radiofonica del 2007 il giornalista Steve Curwood le chiede di tornare sul fico: le domande sono di Curwood, le memorie della madre e del ruscello sono le sue.",
+      "fonti": [
+        "oslo",
+        "fiume"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il numero di alberi piantati varia secondo l’anno a cui la fonte si riferisce. Piantine distribuite, fusti messi a dimora e alberi sopravvissuti misurano fasi diverse. Anche i racconti personali e le ricostruzioni del movimento hanno funzioni differenti: un ricordo permette di capire il significato che Maathai attribuiva a un luogo, mentre i rapporti sui vivai descrivono un’attività collettiva.",
+      "fonti": [
+        "vivai",
+        "movimento",
+        "storia"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il catalogo statunitense e l’archivio fotografico dell’Oregon State University concordano nell’identificare Maathai e il fotografo Martin Rowe. La data dello scatto precede la messa in rete universitaria. Il catalogo non precisa il luogo in cui fu realizzato.",
+      "fonti": [
+        "foto",
+        "oregon"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Dopo la sua morte, il Green Belt Movement ha continuato a intrecciare cura degli alberi e formazione civica. Il racconto storico dell’Uhuru Park conserva anche le figure delle madri dei detenuti: furono le loro relazioni, insieme alle reti delle coltivatrici e delle associazioni, a rendere possibili azioni che una singola biologa non avrebbe potuto sostenere.",
+      "fonti": [
+        "movimento",
+        "unesco",
+        "storia"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Wangari Maathai, fotografia di Martin Rowe",
+    "provenienza": "U.S. Fish and Wildlife Service. Scatto del 20 ottobre 2008, presente nella collezione Oregon State University con identificativo Flickr 6673976497. Il catalogo federale non espone un ulteriore numero d’inventario.",
+    "lettura": "Il catalogo identifica la persona e accredita Rowe e l’università. Il ritratto documenta gli anni dell’impegno internazionale successivo al Nobel.",
+    "alt": "Wangari Maathai sorride, con un copricapo azzurro e viola e un abito coordinato.",
+    "file": "volto-wangari-maathai.webp",
+    "miniatura": "miniatura-wangari-maathai.webp",
+    "fonte": "foto",
+    "originale": "https://www.fws.gov/sites/default/files/images/2024-03/wangari-maathai.jpg",
+    "credito": "Martin Rowe / Oregon State University, fonte U.S. Fish and Wildlife Service",
+    "credito_url": "https://www.flickr.com/photos/oregonstateuniversity/6673976497",
+    "licenza": "CC BY-SA 2.0 Generica, indicata dal catalogo per questa fotografia. Stessa licenza per i due derivati.",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "modifiche": "Intero ritratto ridimensionato e convertito in WebP. Miniatura quadrata centrata sul volto.",
+    "verificata": "2026-12-23"
+  }
+}
