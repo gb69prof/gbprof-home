@@ -1,0 +1,72 @@
+{
+  "lotto": "2026-12-23",
+  "verificato_il": "2026-12-23T05:09:34+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "cecbce0dc97fa1095995dc8ccc21528ff818c4afe84bba3f53a4baa45cd8bdf8",
+    "indice.json": "d2885d3d4565d381741597652d231bd095ccc35ccba68ec2e2969203656e115e",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-funmilayo-ransome-kuti.webp": "aea3d585c8e4f978b0fdbc123215c96d75749126653013a96773b68ac88e1aaf",
+    "miniatura-katalin-kariko.webp": "e012410cda7c82e1bb439da67b200a4a16bceafa90f11effcfbf8b031e7ec71c",
+    "miniatura-rigoberta-menchu.webp": "730fb611ad5a737e143fd7734ad298b212e56355a0d3314cd5329b9cfaa47bec",
+    "miniatura-shirin-ebadi.webp": "dea2dbd4ed33d1776d912e41a8acd831feed30ac5e96288c263c5c73feea19a4",
+    "miniatura-tu-youyou.webp": "fb425ff0306035e5fa69a5ba397542ecc66a4defd0f18d893896566e1ebdef69",
+    "miniatura-wangari-maathai.webp": "b1a096868c80224c004348e8da06aeb91342a9fae43380c79099d2479271ab71",
+    "percorsi.html": "6e3674c7c3aa1d7c357436970f1b8f224e435a6d3c93a4b4ab4199ade2279d3f",
+    "repertorio.html": "6a14c9237f8878fbdfbdc0a8d31567b73f025c3069af4a23ae23496de749bccc",
+    "schede/funmilayo-ransome-kuti/index.html": "1cb66f972ee59dfeb9fe32e8e2ad6abe8a7955687651407f2117bf35999ef9ed",
+    "schede/katalin-kariko/index.html": "6bd59a84b8f33ad9a57b1ddee1072e0c92295f20e70b4aa0344b99d14511a7e7",
+    "schede/rigoberta-menchu/index.html": "f292d28b56fbf9ca7cc2502a3508b55364eb8cb5d15d20d8ff13a920509185cb",
+    "schede/shirin-ebadi/index.html": "4bb497a0d4ae2bca95061cf66a2d5ee19aa7a29822209c85a4276ff3981f938b",
+    "schede/tu-youyou/index.html": "9149c2575240e307065a34a25f39640280d4b796cc6c4dd08976e10d7b1e5709",
+    "schede/wangari-maathai/index.html": "f45b33c46948ab5ba452ae820eeb64e8f8e6509bded1d4a903c5003e4902067c",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-funmilayo-ransome-kuti.webp": "5fd14694f5616afe7d025a18e5c1f407f869bbab29fdce3d21fd87034fdef3bf",
+    "volto-katalin-kariko.webp": "1d1d83396814ed2093e11f70dea03f5f8e2ce352d1d4b0d5983c8076b8d45eb4",
+    "volto-rigoberta-menchu.webp": "3fe69fa98e8b70b971e8b0a7107d1a1a9907ee11ab5a7114e40dd180bdaffbdb",
+    "volto-shirin-ebadi.webp": "d6b97e5fe6cf8abc21b332021cc2c264b4b3be0d395898f8070c59942336d5d2",
+    "volto-tu-youyou.webp": "2608fac605f87076abfbb06833594937114d8afd3cb29ae0b6e28d1cd769e1e7",
+    "volto-wangari-maathai.webp": "2b8898ad9c911d3283c04b90869eef000bdfbb8b8d9b95d98910c68b81397f19"
+  },
+  "commit": "4c58deb9ba512c5c111d4efaef1086ce2effd1e8",
+  "commit_collaudato": "03e431da5500f9c5ce45beaa74f08a60728ed4cb",
+  "esito": "Deploy riuscito. Pagine, immagini e accesso da Lezioni verificati.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/51243866211",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/51244141008",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/30",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/tu-youyou/",
+      "paragrafi": 8,
+      "tipo": "nuova"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/wangari-maathai/",
+      "paragrafi": 8,
+      "tipo": "nuova"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/shirin-ebadi/",
+      "paragrafi": 9,
+      "tipo": "nuova"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/rigoberta-menchu/",
+      "paragrafi": 8,
+      "tipo": "nuova"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/katalin-kariko/",
+      "paragrafi": 8,
+      "tipo": "nuova"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/funmilayo-ransome-kuti/",
+      "paragrafi": 8,
+      "tipo": "revisione"
+    }
+  ]
+}
