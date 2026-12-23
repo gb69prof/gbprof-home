@@ -1,0 +1,223 @@
+{
+  "id": "tu-youyou",
+  "varianti": [
+    "屠呦呦",
+    "Youyou Tu"
+  ],
+  "anno_ordinamento": 1930,
+  "ambito": "Farmacologia, botanica e storia della medicina",
+  "cronologia": "Ningbo, 30 dicembre 1930.",
+  "luogo": "Ningbo, Pechino, isola di Hainan, Stoccolma.",
+  "sommario": "Un testo medico del IV secolo tornò sul tavolo di un laboratorio di Pechino. Tu Youyou seppe formulare una domanda nuova a partire da un suo dettaglio. La risposta avrebbe richiesto anni di prove e il lavoro di ricercatori in molte province della Cina.",
+  "documento": "La lezione Nobel del 2015, con le lettere inviate da altri istituti al gruppo di Tu durante il Progetto 523.",
+  "domanda": "Scegli nella lezione Nobel una delle lettere riprodotte. Quale passaggio del lavoro permette di ricostruire? Quale elemento della storia familiare di Tu puoi conoscere soltanto ricorrendo alla sua autobiografia?",
+  "revisione": "2026-12-23",
+  "fonti": [
+    {
+      "id": "memoria",
+      "tipo": "Documentaria",
+      "riferimento": "Tu Youyou, autobiografia per il Nobel 2015. Ricordi, fotografie familiari e storia del laboratorio.",
+      "url": "https://www.nobelprize.org/prizes/medicine/2015/tu/biographical/",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "lezione",
+      "tipo": "Documentaria",
+      "riferimento": "Tu Youyou, Artemisinin – A Gift from Traditional Chinese Medicine to the World, lezione Nobel, Stoccolma, 7 dicembre 2015. Testo inglese con figure e lettere.",
+      "url": "https://www.nobelprize.org/uploads/2018/06/tu-lecture.pdf",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "lasker",
+      "tipo": "Studio",
+      "riferimento": "Lasker Foundation, Artemisinin therapy for malaria, dossier storico per il premio Lasker–DeBakey 2011.",
+      "url": "https://laskerfoundation.org/winners/artemisinin-therapy-for-malaria/",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "miller",
+      "tipo": "Studio",
+      "riferimento": "Louis H. Miller e Xinzhuan Su, Artemisinin: Discovery from the Chinese Herbal Garden, Cell 146 (2011), pp. 855–858.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21907397/",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "hsu",
+      "tipo": "Studio",
+      "riferimento": "Elisabeth Hsu, The history of qing hao in the Chinese materia medica, Transactions of the Royal Society of Tropical Medicine and Hygiene 100 (2006), pp. 505–508.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16566952/",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "nobel",
+      "tipo": "Studio",
+      "riferimento": "Assemblea Nobel del Karolinska Institutet, Scientific Background, Nobel per la fisiologia o la medicina 2015.",
+      "url": "https://www.nobelprize.org/uploads/2018/07/advanced-medicineprize2015.pdf",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "accademia",
+      "tipo": "Documentaria",
+      "riferimento": "Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, profilo istituzionale di Tu Youyou, 21 febbraio 2024, in cinese.",
+      "url": "https://www.icmm.ac.cn/zjjj/zsyjy/content_6.html",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "stato",
+      "tipo": "Documentaria",
+      "riferimento": "National Office for Science and Technology Awards, State Preeminent Science and Technology Award of 2016: Tu Youyou.",
+      "url": "https://www.nosta.gov.cn/pc/en/awards/awardees1/1456.shtml",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "Bengt Nyman, Tu Youyou 5012-1-2015, fotografia depositata dall’autore su Wikimedia Commons. Data, identificazione e CC BY-SA 4.0.",
+      "url": "https://commons.wikimedia.org/wiki/File:Tu_Youyou_5012-1-2015.jpg",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "beloit",
+      "tipo": "Documentaria",
+      "riferimento": "Beloit College, Chemists: Their Work and Lives. Esemplare digitale 6951, con attribuzione al fotografo e collegamento alla licenza.",
+      "url": "https://www.beloit.edu/live/news/2231-chemists-their-work-and-lives",
+      "consultata": "2026-12-23"
+    },
+    {
+      "id": "messaggio",
+      "tipo": "Documentaria",
+      "riferimento": "Jingbao (Beijing Daily), intervento di Tu Youyou sulle giovani generazioni di ricercatori, pubblicato il 14 ottobre 2025, in cinese.",
+      "url": "https://news.bjd.com.cn/2025/10/14/11350412.shtml",
+      "consultata": "2026-12-23"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Farmacologa cinese specializzata nello studio delle sostanze medicinali ricavate dalle piante. Tu è il cognome, Youyou il nome. Nelle pubblicazioni internazionali si incontra anche la forma Youyou Tu. Diresse a Pechino uno dei gruppi impegnati nella ricerca da cui nacque l’artemisinina.",
+      "fonti": [
+        "memoria",
+        "nobel"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Tu Youyou nacque il 30 dicembre 1930 a Ningbo, un porto della Cina orientale. Suo padre lavorava in banca, sua madre si occupava dei cinque figli. Era l’unica bambina e, come i suoi quattro fratelli, poté andare a scuola. A sedici anni si ammalò di tubercolosi. Dovette lasciare la classe e impiegò due anni prima di poter riprendere gli studi. Nell’autobiografia scritta per il Nobel mise in rapporto quella lunga interruzione con una scelta successiva. Aveva sperimentato che cosa significava aspettare una cura. Quando si presentò l’occasione di studiare all’università, volle imparare come si trovano i medicinali. È lei stessa, ormai anziana, a dare questo significato alla malattia della sua adolescenza.\n\nNel 1951 entrò alla facoltà di medicina dell’Università di Pechino e scelse farmacia. Per riconoscere una droga vegetale occorreva sapere da quale pianta provenisse, anche quando al laboratorio arrivavano soltanto foglie secche o radici. Con Lou Zhicen imparò a distinguere le specie, con Lin Qishou studiò i loro componenti chimici. Alla fine del corso, nel 1955, fu assegnata a un istituto di medicina cinese appena fondato a Pechino. Uno dei primi lavori riguardò la Lobelia chinensis. Le osservazioni botaniche che pubblicò con Lou nel 1958 appartengono a una fase spesso dimenticata della sua vita. Per anni il suo lavoro consistette nel rendere riconoscibili e confrontabili i materiali sui quali altri avrebbero potuto compiere verifiche.\n\nFra il 1959 e il 1962 frequentò a tempo pieno un corso destinato a ricercatori formati nella medicina moderna. Vi studiò la medicina cinese anche attraverso la pratica clinica. Imparò a leggere i ricettari tenendo conto di come un medico riconosceva una malattia, di quale parte della pianta utilizzava e di quale preparazione aveva in mente. Una stessa denominazione poteva essere passata per secoli da un testo all’altro senza conservare esattamente il medesimo significato. Quando, anni dopo, fu chiamata a cercare un rimedio contro la malaria, poteva fare domande ai testi che la sola formazione chimica difficilmente le avrebbe suggerito.\n\nAll’inizio del 1969 i dirigenti del Progetto 523 arrivarono al suo istituto. Dal 23 maggio 1967 era in corso un programma nazionale riservato per trovare nuovi antimalarici. Alcuni parassiti erano diventati resistenti ai farmaci allora in uso e durante la guerra in Vietnam la malattia colpiva duramente i combattenti. Tu ricevette la direzione della squadra del proprio istituto. In piena Rivoluzione culturale i laboratori lavoravano con mezzi scarsi e le trasferte avevano un costo familiare. Suo marito era lontano per un periodo di formazione. La figlia maggiore, di quattro anni, fu affidata a un asilo con convitto, la più piccola ai nonni di Ningbo. Nella memoria di Tu rimase un episodio del ritorno. La bambina più grande, vedendola arrivare, si nascose dietro la maestra.\n\nLa squadra raccolse testimonianze di medici e farmacisti e passò in rassegna testi di epoche diverse. Fra i rimedi per accessi di febbre compariva il qinghao. I primi risultati furono incostanti e la pista rischiava di perdersi fra molte altre. Tu tornò su un passo attribuito al medico Ge Hong, vissuto nel IV secolo. Il particolare che attirò la sua attenzione riguardava il modo in cui l’autore descriveva il trattamento della pianta. Si chiese se una scelta fatta in laboratorio potesse averne alterato la sostanza attiva. Quella lettura cambiò la domanda sperimentale. Nell’autunno del 1971 il gruppo ottenne un risultato convincente in un modello animale. Il campione aveva il numero 191. Fra il libro antico e quel numero c’erano esperimenti falliti, confronti e una scelta di cui si potevano finalmente misurare gli effetti.\n\nNel 1972 rimaneva da stabilire se il risultato valesse anche per i malati. Tu raccontò di essersi offerta con alcuni colleghi per una prima verifica su volontari. A Hainan seguì poi un gruppo di ventuno persone con la malaria. I ricercatori registrarono il decorso della febbre e i cambiamenti osservabili nel sangue. Un numero così piccolo consentiva di riconoscere un risultato promettente, mentre efficacia e sicurezza su scala più ampia richiedevano altre prove. Il gruppo riuscì anche a isolare una sostanza cristallina, chiamata qinghaosu e poi conosciuta nel mondo come artemisinina. Separarla era un passaggio decisivo. Laboratori lontani potevano ora confrontare osservazioni riferite allo stesso composto.\n\nIl lavoro si allargò a istituti di diverse province. Ricercatori con competenze e strumenti differenti contribuirono all’approvvigionamento delle piante, alla determinazione della struttura della sostanza e alle prove cliniche. Alcune pubblicazioni uscirono con una firma collettiva. Nella sua lezione Nobel Tu riprodusse lettere che colleghi dello Shandong e dello Yunnan avevano inviato al suo gruppo. Cercavano informazioni per proseguire la ricerca. Quei fogli rendono visibile un passaggio che la firma collettiva lascia in ombra. La circolazione dei risultati all’interno della Cina precedette la loro piena conoscenza all’estero. Nel 1981, a una riunione internazionale di Pechino dedicata alla malaria, Tu poté presentare il lavoro a interlocutori arrivati da altri paesi.\n\nLa medicina impiegò tempo a trasformare quelle ricerche in trattamenti disponibili su vasta scala. Furono sviluppati derivati dell’artemisinina e terapie che li associavano ad altri antimalarici. Nel 2011 Tu ricevette il premio Lasker–DeBakey per la ricerca clinica. Nel 2015 le fu assegnata metà del Nobel per la fisiologia o la medicina. L’altra metà andò a William Campbell e Satoshi Ōmura per ricerche su altre malattie parassitarie. Tornata a parlare in pubblico del proprio percorso, Tu insistette sui colleghi e sui problemi ancora aperti, fra cui le resistenze ai farmaci. La Cina le conferì il massimo premio scientifico nazionale per il 2016. Nel febbraio 2024 il suo istituto la indicava ancora come direttrice del centro di ricerca sull’artemisinina. È una traccia istituzionale precisa della sua lunga appartenenza all’accademia in cui era entrata da neolaureata. Il 14 ottobre 2025 la stampa di Pechino pubblicò un suo messaggio ai giovani ricercatori. Chiedeva loro di tenere insieme la curiosità personale e i bisogni delle persone a cui le scoperte possono servire. La fonte dà la data di pubblicazione, senza precisare il giorno in cui Tu pronunciò quelle parole.",
+      "fonti": [
+        "memoria",
+        "hsu",
+        "lasker",
+        "nobel",
+        "lezione",
+        "miller",
+        "stato",
+        "accademia",
+        "messaggio"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "memoria"
+        ],
+        [
+          "memoria"
+        ],
+        [
+          "memoria",
+          "hsu"
+        ],
+        [
+          "memoria",
+          "lasker"
+        ],
+        [
+          "memoria",
+          "lasker",
+          "hsu"
+        ],
+        [
+          "memoria",
+          "lasker",
+          "nobel"
+        ],
+        [
+          "lezione",
+          "memoria",
+          "miller"
+        ],
+        [
+          "lezione",
+          "nobel",
+          "stato",
+          "accademia",
+          "messaggio"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Negli anni sessanta la ricerca antimalarica interessava ospedali, eserciti e comunità rurali. In alcune zone la clorochina stava perdendo efficacia. Il Progetto 523 riunì militari e civili, esperti di chimica e conoscitori della medicina cinese. Il carattere riservato del programma e gli sconvolgimenti politici della Rivoluzione culturale influirono sul modo in cui si comunicavano i risultati e si conservavano i nomi dei ricercatori.",
+      "fonti": [
+        "lasker",
+        "miller"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il dossier Lasker del 2011 ricostruisce a distanza di decenni la successione degli esperimenti. Per avvicinarsi ai rapporti di lavoro degli anni settanta si possono leggere anche le immagini delle lettere al gruppo di Pechino riprodotte nella lezione Nobel. Una richiesta di informazioni da un altro istituto indica chi veniva considerato in grado di rispondere, anche quando una firma collettiva rende difficile ricostruire le responsabilità personali.",
+      "fonti": [
+        "lasker",
+        "lezione"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "La lezione del 7 dicembre 2015 porta il titolo Artemisinin – A Gift from Traditional Chinese Medicine to the World, in traduzione «L’artemisinina, un dono della medicina tradizionale cinese al mondo». È la formulazione scelta da Tu. Nel racconto accosta il proprio incontro con il testo di Ge Hong al lavoro di chi esaminò i pazienti e ricostruì la struttura del composto. I ricordi delle figlie vengono invece dall’autobiografia. Le motivazioni del premio, redatte dall’Assemblea Nobel, esprimono il giudizio dell’istituzione.",
+      "fonti": [
+        "lezione",
+        "memoria",
+        "nobel"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Lo storico incontra due difficoltà diverse. La parola qinghao compare in testi lontani fra loro e poteva indicare specie diverse. Anche una descrizione di febbre intermittente non stabilisce da sola quale malattia avesse un paziente vissuto secoli fa. Per il Novecento la difficoltà è attribuire contributi individuali entro un programma collettivo e inizialmente riservato. La storia botanica ricostruita da Elisabeth Hsu e l’indagine di Miller e Su sulle testimonianze dei ricercatori rispondono a domande diverse.",
+      "fonti": [
+        "hsu",
+        "miller"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il fotografo Bengt Nyman identifica la donna nell’immagine come Tu Youyou a Stoccolma. Il Beloit College ha riprodotto lo stesso scatto nella sua rassegna sui chimici, indicando il nome del fotografo e la licenza. Gli occhiali e il foulard giallo e viola appartengono al momento pubblico del Nobel, più di quarant’anni dopo i primi studi a Hainan.",
+      "fonti": [
+        "ritratto",
+        "beloit"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Le terapie di combinazione basate su derivati dell’artemisinina sono una delle conseguenze del lavoro avviato in Cina. Per ricostruirne la storia occorrono anche gli studi clinici, le organizzazioni sanitarie e chi rese i farmaci disponibili nei paesi colpiti. Nel racconto che Tu fece a Stoccolma il successo raggiunto lasciava aperta una domanda per la generazione successiva, quella della resistenza del parassita.",
+      "fonti": [
+        "nobel",
+        "lezione"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Tu Youyou a Stoccolma, 6 dicembre 2015",
+    "provenienza": "Fotografia di Bengt Nyman, pubblicata dall’autore come Tu Youyou 5012-1-2015. Esemplare conservato online dal Beloit College con identificativo 6951.",
+    "lettura": "L’autore identifica personalmente Tu Youyou. La fotografia risale alla settimana del Nobel 2015.",
+    "alt": "Tu Youyou, con occhiali e un foulard giallo e viola annodato al collo, è seduta di tre quarti.",
+    "fonte": "ritratto",
+    "originale": "https://www.beloit.edu/live/image/gid/110/width/500/height/500/6951_Tu_Youyou_5012-1-2015.rev.1605301902.jpg",
+    "credito": "Bengt Nyman, via Wikimedia Commons e Beloit College.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Tu_Youyou_5012-1-2015.jpg",
+    "licenza": "Creative Commons Attribuzione – Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0). I due derivati mantengono la stessa licenza.",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifiche": "Conversione in WebP della riproduzione quadrata del Beloit College. Miniatura ridimensionata.",
+    "file": "volto-tu-youyou.webp",
+    "miniatura": "miniatura-tu-youyou.webp",
+    "verificata": "2026-12-23"
+  }
+}

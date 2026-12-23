@@ -1,0 +1,106 @@
+{
+  "data": "2026-12-23",
+  "nuove": [
+    "tu-youyou",
+    "wangari-maathai",
+    "shirin-ebadi",
+    "rigoberta-menchu",
+    "katalin-kariko"
+  ],
+  "revisioni": [
+    "funmilayo-ransome-kuti"
+  ],
+  "attivita": [
+    "Tu Youyou — La lezione Nobel del 2015, con le lettere inviate da altri istituti al gruppo di Tu durante il Progetto 523.",
+    "Wangari Maathai — La lezione di Wangari Maathai per il Nobel per la pace, Oslo, 10 dicembre 2004, e la sua testimonianza sulla veglia delle madri a Nairobi.",
+    "Shirin Ebadi — Democracy and its Characteristics. Trascrizione dell’incontro di Chatham House a Londra, 15 novembre 2011, in particolare pp. 2–3.",
+    "Rigoberta Menchú — I colloqui registrati da Elisabeth Burgos nel 1982, divenuti un libro nel 1983, e la sentenza spagnola 237/2005 sulla denuncia presentata da Menchú.",
+    "Katalin Karikó — La prima pagina dell’articolo pubblicato su Immunity nel 2005 e la motivazione del premio Nobel del 2023.",
+    "Funmilayo Ransome-Kuti — Riesame settimanale. Integrati il cinegiornale British Pathé del 1947, il confronto con l’articolo firmato a Londra e il facsimile del volume UNESCO."
+  ],
+  "errori": [
+    "funmilayo-ransome-kuti rivolta HTTP Error 403: Forbidden",
+    "funmilayo-ransome-kuti reti HTTP Error 403: Forbidden",
+    "funmilayo-ransome-kuti onu risposta vuota",
+    "katalin-kariko voce 203",
+    "katalin-kariko ricerca 203",
+    "rigoberta-menchu osa HTTP Error 403: Forbidden",
+    "rigoberta-menchu ambasciata HTTP Error 503: Service Unavailable",
+    "rigoberta-menchu controversia HTTP Error 403: Forbidden",
+    "tu-youyou miller 203",
+    "tu-youyou hsu 203",
+    "wangari-maathai nairobi HTTP Error 503: Service Unavailable",
+    "wangari-maathai storia HTTP Error 403: Forbidden",
+    "wangari-maathai vivai HTTP Error 403: Forbidden",
+    "wangari-maathai karura HTTP Error 403: Forbidden",
+    "wangari-maathai onu HTTP Error 503: Service Unavailable"
+  ],
+  "verifiche": [
+    "Confrontate con la ricevuta le 24 risorse del 22 dicembre. Collegamento da Lezioni controllato.",
+    "41 paragrafi biografici nelle cinque nuove schede. Controllati gli URL di 92 riferimenti fra nuove schede e revisione.",
+    "Confrontate le cinque miniature con i ritratti identificati. Verificati i riferimenti di ciascun paragrafo, i crediti e i collegamenti alle licenze nelle sei pagine.",
+    "Test di ripresa superati. Verificate navigazione, ricerca e paginazione a 390, 768 e 1440 pixel, e accesso senza JavaScript.",
+    "Per le risposte automatiche incomplete sono stati riscontrati i cataloghi, le copie indicizzate o le schede bibliografiche. Fra i riscontri alternativi: OAS Peace Fund, abstract editoriale di Julia Hartviksen, PubMed 21907397, Oxford Research Encyclopedia, indice PNAS 118 (51) e scheda 830152 della Biblioteca digitale ONU."
+  ],
+  "da_fare": [
+    "Prossime figure: Maria Ressa, Narges Mohammadi, Samantha Cristoforetti, Nadia Murad, Malala Yousafzai.",
+    "Funmilayo Ransome-Kuti: il catalogo della National Library of Nigeria non indica i diritti della fotografia. Resta la tavola postuma UNESCO in apertura; aggiunto il collegamento al filmato coevo. Prossima revisione settimanale entro il 30 dicembre.",
+    "Ricontrollare gli indirizzi con risposta automatica incompleta, tenendo conto degli accessi alternativi. Dal controllo del lotto precedente: rosalind-franklin/vita, rosalind-franklin/klug, rosalind-franklin/iucr, rosalind-franklin/ritratto, miriam-makeba/guinea, valentina-tereskova/duma, valentina-tereskova/europa."
+  ],
+  "iconografie": [
+    {
+      "id": "tu-youyou",
+      "tipo": "Ritratto fotografico coevo",
+      "titolo": "Tu Youyou a Stoccolma, 6 dicembre 2015",
+      "provenienza": "Fotografia di Bengt Nyman, pubblicata dall’autore come Tu Youyou 5012-1-2015. Esemplare conservato online dal Beloit College con identificativo 6951.",
+      "originale": "https://www.beloit.edu/live/image/gid/110/width/500/height/500/6951_Tu_Youyou_5012-1-2015.rev.1605301902.jpg",
+      "licenza": "Creative Commons Attribuzione – Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0). I due derivati mantengono la stessa licenza.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "wangari-maathai",
+      "tipo": "Ritratto fotografico coevo",
+      "titolo": "Wangari Maathai, fotografia di Martin Rowe",
+      "provenienza": "U.S. Fish and Wildlife Service. Scatto del 20 ottobre 2008, presente nella collezione Oregon State University con identificativo Flickr 6673976497. Il catalogo federale non espone un ulteriore numero d’inventario.",
+      "originale": "https://www.fws.gov/sites/default/files/images/2024-03/wangari-maathai.jpg",
+      "licenza": "CC BY-SA 2.0 Generica, indicata dal catalogo per questa fotografia. Stessa licenza per i due derivati.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "shirin-ebadi",
+      "tipo": "Ritratto fotografico coevo",
+      "titolo": "Shirin Ebadi durante il suo intervento a Chatham House",
+      "provenienza": "Londra, Chatham House, 15 novembre 2011. Fotografia della collezione Flickr di Chatham House, identificativo 6357735425, pubblicata il 18 novembre 2011. Il fotografo individuale non è indicato.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Shirin_Ebadi_(6357735425).jpg",
+      "licenza": "Creative Commons Attribution 2.0 Generic (CC BY 2.0), assegnata da Chatham House alla fotografia.",
+      "licenza_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "rigoberta-menchu",
+      "tipo": "Ritratto fotografico coevo",
+      "titolo": "Rigoberta Menchú Tum durante l’incontro con la presidenza del Guatemala, 20 giugno 2024",
+      "provenienza": "Gobierno de Guatemala, Secretaría de Comunicación Social de la Presidencia. Collezione ufficiale su Flickr, foto 53806610983, fotogramma 040. Ritaglio nominativo su Wikimedia Commons.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/b/be/Rigoberta_Menchu_2024_(cropped).jpg",
+      "licenza": "Pubblico dominio. Il Governo del Guatemala ha contrassegnato la fotografia con il Public Domain Mark 1.0.",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "katalin-kariko",
+      "tipo": "Ritratto fotografico coevo",
+      "titolo": "Katalin Karikó al ricevimento dell’ambasciata degli Stati Uniti in Svezia, dicembre 2023",
+      "provenienza": "Fotografia di gruppo della U.S. Embassy Sweden, identificativo Flickr 53397837740. L’archivio Commons data lo scatto al 14 dicembre 2023 e identifica Karikó nel particolare confrontato.",
+      "originale": "https://live.staticflickr.com/65535/53397837740_4a65dc829d_b.jpg",
+      "licenza": "Creative Commons Attribuzione 2.0 Generico (CC BY 2.0).",
+      "licenza_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "funmilayo-ransome-kuti",
+      "tipo": "Raffigurazione postuma",
+      "titolo": "Funmilayo Ransome-Kuti al mercato, nella tavola disegnata da Alaba Onajin",
+      "provenienza": "Alaba Onajin, disegno per Funmilayo Ransome-Kuti and the Women’s Union of Abeokuta, UNESCO, Parigi, 2014, p. 7. L’edizione UNESCO/Collins del 2015 è catalogata dalla United Nations Digital Library, scheda 830152.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Funmilayo_Ransome-Kuti_thinks.png",
+      "licenza": "CC BY-SA 3.0 IGO, secondo il colophon UNESCO. Il dettaglio e la miniatura sono distribuiti con la stessa licenza.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/"
+    }
+  ]
+}
