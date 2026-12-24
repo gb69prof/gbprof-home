@@ -1,0 +1,59 @@
+{
+  "lotto": "2026-12-24",
+  "verificato_il": "2026-12-24T05:04:26+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "d86701d53ccd3fc04f91de3acfba0be178562283398fd7bc7353890a52eb75de",
+    "indice.json": "ae164980b6d11a5869d4a6ea13934d115578acec3d4ba920378c9050d37e91f8",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-malala-yousafzai.webp": "8582379425a44707fff2122465838b0f3eee50f0564242ee39058a76b71c7d76",
+    "miniatura-maria-ressa.webp": "fb678650ff1cc6349fbc04870ceabdb180674b4f9a7804710807ab2d3562284d",
+    "miniatura-nadia-murad.webp": "41a4d3eccf88414729c37e01061056285a9eb2f8e28ef21e0de5fc58a3a1e5b3",
+    "miniatura-narges-mohammadi.webp": "5f5cf857858b142c3f8c3ee8349c980fdcc198d14a846668e37d509e9f0421e1",
+    "miniatura-samantha-cristoforetti.webp": "fe62b5e4b7fedb612075fdfba23eecf07ab1963d018a3ee9579252a024c705c9",
+    "percorsi.html": "6543ae675acb83971520c9eef5a1ec988819656cd4eff8582191723cea38a5df",
+    "repertorio.html": "e1cf380d968f63cc67ac867fba62155a9e8c10be54a23279ef95f4c99b037647",
+    "schede/malala-yousafzai/index.html": "e8c89c6cbcc662f7fe454108d038dfc83c3738ab574d29265f221fbc46f9ed26",
+    "schede/maria-ressa/index.html": "dbc508db0bac7bed029629f5692bee841772ba964f7ad53b4b22455bbb66cc8b",
+    "schede/nadia-murad/index.html": "7609d41f1e4b0aff88a8c46263828be74aa8eb564c63137b1560220dff4643c0",
+    "schede/narges-mohammadi/index.html": "e0ee5f32dea3a21d10c5d33d6926511b7d50e5ef6258410b6aee95475195a6c1",
+    "schede/samantha-cristoforetti/index.html": "fbdff1c31a4ec8f00cb263efbf388ee304bd611c8ac92a76ed40006e9bead9b8",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-malala-yousafzai.webp": "1b1f213a4c4ce88d15e3728a5e239532851e3c492702e0d7511bff3c3be0d011",
+    "volto-maria-ressa.webp": "054c9141c8207ed24b6fb6eedd169199205358f29b1cfcbc626f0745287dd49d",
+    "volto-nadia-murad.webp": "29d083192d2778c84bd3e3ec9ac2c9ad3417778dc97c204bdb8e810eb27e5b8e",
+    "volto-narges-mohammadi.webp": "f854956d2fff093b715835b297d8d3a8264a8147c2bad38ead535aaaecf6e9b8",
+    "volto-samantha-cristoforetti.webp": "dc76496b9d1cb8a677545e1d858b8a71e39c3ab578e1c3f3b4c4b4e4c42e3653"
+  },
+  "commit": "8358ff5c6a77cd463a9e5be5b17c1a1fe1ebd346",
+  "commit_collaudato": "9276a478dd061c8d39e7e04a5eaaf2edc5a65a61",
+  "esito": "Deploy riuscito. Pagine, immagini e ingresso da Lezioni verificati.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/51505522866",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/51505714671",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/31",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/maria-ressa/",
+      "paragrafi": 9
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/narges-mohammadi/",
+      "paragrafi": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/samantha-cristoforetti/",
+      "paragrafi": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/nadia-murad/",
+      "paragrafi": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/malala-yousafzai/",
+      "paragrafi": 8
+    }
+  ]
+}
