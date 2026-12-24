@@ -1,0 +1,88 @@
+{
+  "data": "2026-12-24",
+  "nuove": [
+    "maria-ressa",
+    "narges-mohammadi",
+    "samantha-cristoforetti",
+    "nadia-murad",
+    "malala-yousafzai"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Maria Ressa — L’intervista di Scilla Alecci a Maria Ressa per l’International Consortium of Investigative Journalists, maggio 2022. Audio e trascrizione in inglese.",
+    "Narges Mohammadi — Nobel Lecture, testo firmato a Evin e letto a Oslo il 10 dicembre 2023.",
+    "Samantha Cristoforetti — La nota di bordo del 22 dicembre 2014 sulla misura del flusso d’aria e sugli spostamenti nella Stazione.",
+    "Nadia Murad — La dichiarazione al Consiglio di sicurezza del maggio 2021, dopo la sepoltura di due fratelli.",
+    "Malala Yousafzai — Discorso per il Nobel per la pace, Oslo, 10 dicembre 2014. Trascrizione in inglese."
+  ],
+  "errori": [
+    "maria-ressa princeton HTTP Error 403: Forbidden",
+    "maria-ressa columbia HTTP Error 403: Forbidden",
+    "maria-ressa societa HTTP Error 401: Unauthorized",
+    "maria-ressa corte HTTP Error 403: Forbidden",
+    "narges-mohammadi pen HTTP Error 403: Forbidden",
+    "narges-mohammadi libro HTTP Error 403: Forbidden",
+    "narges-mohammadi cronaca HTTP Error 401: Unauthorized",
+    "narges-mohammadi yalda HTTP Error 403: Forbidden",
+    "nadia-murad sacharov HTTP Error 403: Forbidden",
+    "malala-yousafzai libro HTTP Error 403: Forbidden"
+  ],
+  "verifiche": [
+    "Confrontate tutte le 27 impronte del 23 dicembre con la ricevuta e controllato l’ingresso nella sezione Lezioni.",
+    "Cinque ritratti identificati, dieci WebP e 40 paragrafi con note. Controllo degli URL di 72 riferimenti. Gli errori HTTP registrano la risposta al controllo automatico.",
+    "Repertorio di 495 figure. Completate le cento fondative. Ultimo riesame settimanale il 23 dicembre.",
+    "Verificati in seconda lettura i dieci riferimenti con risposta automatica 401 o 403 attraverso i cataloghi indicizzati, il comunicato in PDF della Corte suprema filippina e la diffusione del messaggio della fondazione Mohammadi.",
+    "Confrontati in HTML i richiami di ogni paragrafo e i link alle licenze. Test di ripresa e navigazione con tre dimensioni dello schermo e senza JavaScript."
+  ],
+  "da_fare": [
+    "Avviare il repertorio generale con Merneith, Ahmose-Nefertari, Sobekneferu, Nefertari e Ankhesenamon. Verificare grafie e identificazioni sui cataloghi.",
+    "Riesaminare entro il 30 dicembre almeno una scheda già pubblicata. Ricontrollare gli URL esterni con risposta incompleta. Seguire gli sviluppi datati per le cinque protagoniste viventi."
+  ],
+  "iconografie": [
+    {
+      "id": "maria-ressa",
+      "tipo": "Ritratto fotografico coevo",
+      "provenienza": "Collezione CPJ Photos, International Press Freedom Awards 2018, BN_112018_0278, Flickr 45988232471.",
+      "originale": "https://www.flickr.com/photos/144794657@N03/45988232471/",
+      "credito": "Barbara Nitke / Committee to Protect Journalists (CPJ Photos).",
+      "licenza": "Creative Commons Attribuzione 2.0 Generica (CC BY 2.0).",
+      "licenza_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "narges-mohammadi",
+      "tipo": "Ritratto fotografico coevo",
+      "provenienza": "Archivio di Voice of America, servizio persiano, documento 7174095 del 10 luglio 2023. Scatto anteriore o contemporaneo alla pubblicazione, luogo e data esatta ignoti.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Narges_Mohammadi.jpg",
+      "credito": "Voice of America, archivio del servizio persiano. Riproduzione da Wikimedia Commons.",
+      "licenza": "Pubblico dominio negli Stati Uniti per opera federale di Voice of America, come documentato nella scheda del file.",
+      "licenza_url": "https://commons.wikimedia.org/wiki/File:Narges_Mohammadi.jpg#Licensing"
+    },
+    {
+      "id": "samantha-cristoforetti",
+      "tipo": "Ritratto fotografico coevo",
+      "provenienza": "Studio fotografico del Johnson Space Center, Houston. NASA, identificativo jsc2022e006162_alt. La NASA identifica Cristoforetti nella didascalia del ritratto ufficiale.",
+      "originale": "https://www.nasa.gov/wp-content/uploads/2023/03/jsc2022e006162_alt.jpg",
+      "credito": "NASA / Josh Valcarcel, Johnson Space Center.",
+      "licenza": "Opera NASA di pubblico dominio negli Stati Uniti. Riuso didattico secondo le NASA Media Usage Guidelines.",
+      "licenza_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "id": "nadia-murad",
+      "tipo": "Ritratto fotografico coevo",
+      "provenienza": "U.S. Department of State, incontro con John Kerry, collezione State Photos su Flickr, ID 23522444810.",
+      "originale": "https://live.staticflickr.com/5761/23522444810_890091f0fe_b.jpg",
+      "credito": "U.S. Department of State. Fotografo individuale non indicato.",
+      "licenza": "Pubblico dominio negli Stati Uniti, opera federale. L’ente contrassegna lo scatto come Public Domain.",
+      "licenza_url": "https://commons.wikimedia.org/wiki/File:Nadia_Murad,_2015_(cropped).jpg#Licensing"
+    },
+    {
+      "id": "malala-yousafzai",
+      "tipo": "Ritratto fotografico coevo",
+      "provenienza": "Washington, D.C., 6 dicembre 2021. U.S. Department of State, fotografie ufficiali, Flickr 51728088292, ritaglio da Wikimedia Commons.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Malala_Yousafzai_-_2021_(51728088292)_(cropped).jpg",
+      "credito": "Freddie Everett, U.S. Department of State.",
+      "licenza": "Pubblico dominio negli Stati Uniti. L’istituzione contrassegna la fotografia ufficiale di Freddie Everett come Public Domain.",
+      "licenza_url": "https://commons.wikimedia.org/wiki/File:Malala_Yousafzai_-_2021_(51728088292)_(cropped).jpg#Licensing"
+    }
+  ]
+}
