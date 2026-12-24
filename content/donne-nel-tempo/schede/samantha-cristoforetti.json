@@ -1,0 +1,255 @@
+{
+  "id": "samantha-cristoforetti",
+  "varianti": [
+    "AstroSamantha"
+  ],
+  "anno_ordinamento": 1977,
+  "ambito": "Esplorazione spaziale, ingegneria e aviazione",
+  "cronologia": "Milano, 26 aprile 1977.",
+  "luogo": "Malè, Trento, Monaco di Baviera, Pozzuoli, Istrana, Colonia e Stazione spaziale internazionale.",
+  "sommario": "Da una scuola di volo alla guida di una stazione abitata in orbita. Nel diario della prima missione Samantha Cristoforetti racconta anche i gesti minimi che fanno funzionare un laboratorio in assenza di peso.",
+  "documento": "La nota di bordo del 22 dicembre 2014 sulla misura del flusso d’aria e sugli spostamenti nella Stazione.",
+  "domanda": "Rileggi la nota del 22 dicembre. Quali due particolari mostrano che lo spostamento di una sola persona può incidere sul lavoro scientifico degli altri?",
+  "revisione": "2026-12-24",
+  "fonti": [
+    {
+      "id": "asi",
+      "tipo": "Documentaria",
+      "riferimento": "Agenzia Spaziale Italiana, scheda di Samantha Cristoforetti e durata della missione Futura.",
+      "url": "https://www.asi.it/vita-nello-spazio/litalia-in-microgravita/astronauti/samantha-cristoforetti/",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "origini",
+      "tipo": "Documentaria",
+      "riferimento": "Archivio ESA Avamposto 42, profilo di Cristoforetti pubblicato per la prima missione.",
+      "url": "https://avamposto42.esa.int/futura/samanthacristoforetti/index.html",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "treccani",
+      "tipo": "Studio",
+      "riferimento": "Treccani, Enciclopedia on line, voce «Cristoforetti, Samantha».",
+      "url": "https://www.treccani.it/enciclopedia/samantha-cristoforetti/",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "carriera",
+      "tipo": "Documentaria",
+      "riferimento": "European Space Agency, Samantha Cristoforetti, curriculum degli studi, incarichi, spedizioni.",
+      "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/astronauts/samantha-cristoforetti",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "diario",
+      "tipo": "Documentaria",
+      "riferimento": "Samantha Cristoforetti, Diario di bordo, archivio delle traduzioni italiane, Avamposto 42, ESA.",
+      "url": "https://avamposto42.esa.int/diario-di-bordo/",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "giorno",
+      "tipo": "Documentaria",
+      "riferimento": "Samantha Cristoforetti, nota di missione del 22 dicembre 2014, «L+29», traduzione dall’inglese di Paolo Amoroso per AstronautiNEWS.",
+      "url": "https://www.astronautinews.it/2014/12/l29-volare-pancia-su-nella-stazione-spaziale/",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "futura",
+      "tipo": "Documentaria",
+      "riferimento": "ESA, ESA astronaut Samantha Cristoforetti back on Earth, 11 giugno 2015. Bilancio di Futura.",
+      "url": "https://www.esa.int/articles/esa-astronaut-samantha-cristoforetti-back-on-earth",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "aquarius",
+      "tipo": "Documentaria",
+      "riferimento": "ESA, Samantha dives back into operations, giugno 2019, preparazione di NEEMO 23.",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Samantha_dives_back_into_operations",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "congedo",
+      "tipo": "Documentaria",
+      "riferimento": "ANSA, dichiarazioni pubbliche di Cristoforetti sul congedo dall’Aeronautica, 3 gennaio 2020.",
+      "url": "https://www.ansa.it/canale_scienza_tecnica/notizie/spazio_astronomia/2020/01/03/astrosamantha-disaccordi-lascio-per-mia-serenita-_0091b8c2-c19a-42de-95f5-e7c5c3bafa4c.html",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "uscita",
+      "tipo": "Documentaria",
+      "riferimento": "ESA, Samantha Cristoforetti begins her first spacewalk, filmato e resoconto dell’attività del 21 luglio 2022.",
+      "url": "https://www.esa.int/ESA_Multimedia/Videos/2022/07/Samantha_Cristoforetti_begins_her_first_spacewalk",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "comando",
+      "tipo": "Documentaria",
+      "riferimento": "ESA, Samantha returns to Earth, resoconto del comando e del rientro, ottobre 2022.",
+      "url": "https://www.esa.int/media/samantha-returns-to-earth-en-257755",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "intervento",
+      "tipo": "Documentaria",
+      "riferimento": "Alessandro Bolzani, Alanews, 8 dicembre 2026. Dichiarazioni in videocollegamento a un incontro di Atreju sul trasporto spaziale europeo.",
+      "url": "https://www.alanews.it/2026/12/08/scienze/autonomia-spaziale-europa-cristoforetti/",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "ritratto",
+      "tipo": "Documentaria",
+      "riferimento": "Josh Valcarcel, NASA Johnson Space Center, ritratto ufficiale di Samantha Cristoforetti, 31 gennaio 2022. Identificativo jsc2022e006162_alt.",
+      "url": "https://www.nasa.gov/image-article/spacex-crew-4-mission-specialist-samantha-cristoforetti/",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "diritti",
+      "tipo": "Documentaria",
+      "riferimento": "NASA, Images and Media, condizioni per l’uso educativo delle fotografie NASA.",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "consultata": "2026-12-24"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Ingegnera meccanica, pilota e astronauta italiana dell’ESA. Il nome AstroSamantha, usato nella comunicazione pubblica, accompagnò il diario della sua prima missione.",
+      "fonti": [
+        "carriera",
+        "treccani",
+        "diario"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Samantha Cristoforetti nacque a Milano il 26 aprile 1977 e crebbe a Malè, in val di Sole. Già prima della maturità, conseguita al liceo scientifico di Trento nel 1996, aveva trascorso un anno di scuola negli Stati Uniti. Per studiare ingegneria meccanica scelse l’Università tecnica di Monaco di Baviera. Il suo corso la portò in laboratori di paesi diversi. A Tolosa lavorò quattro mesi a un esperimento di aerodinamica. A Mosca rimase dieci mesi all’Università Mendeleev per preparare una tesi sui propellenti solidi dei razzi. Quando si laureò, nel 2001, aveva già affrontato due problemi distinti del volo, il comportamento di un corpo nell’aria e il modo di produrre la spinta necessaria al suo movimento.\n\nNello stesso anno entrò nell’Accademia Aeronautica di Pozzuoli. Nei quattro anni in cui fu capocorso seguì la formazione da ufficiale e conseguì una laurea in scienze aeronautiche. La fase successiva la riportò negli Stati Uniti, questa volta alla base di Sheppard, in Texas. Lì, insieme ai partecipanti di altri paesi del programma di addestramento, imparò a pilotare gli aerei a reazione. Ottenuto il brevetto nel 2006, fu assegnata al 51º Stormo di Istrana, nel Trevigiano, sugli AM-X. Nel maggio 2009 l’Agenzia Spaziale Europea la scelse per il nuovo gruppo di astronauti. Al momento della selezione aveva all’attivo più di cinquecento ore di volo.\n\nEntrò all’ESA nel settembre 2009. Concluso il corso di base, ebbe la qualifica di riserva. Era il periodo in cui imparare a usare un braccio robotico, lavorare all’esterno di un veicolo spaziale e occupare il posto di ingegnera di volo sulla navicella russa Sojuz. L’assegnazione a un equipaggio arrivò nel marzo 2012. Doveva prepararsi per un soggiorno di lunga durata sulla Stazione spaziale internazionale. Fu durante questa attesa che cominciò a tenere un diario pubblico. La prima nota risale al luglio 2013, quando al lancio mancavano ancora cinquecento giorni. Chi la seguiva poteva così conoscere anche la parte del mestiere che avviene a terra, molto prima che si accendano i motori.\n\nIl 23 novembre 2014 partì dal cosmodromo di Bajkonur con il comandante Anton Škaplerov e l’astronauta statunitense Terry Virts. Fu la prima italiana nello spazio. La missione prese il nome di Futura. A bordo, attività familiari a chi lavora in un laboratorio dovevano essere ripensate per un ambiente in cui oggetti e persone galleggiano. Nella nota del 22 dicembre Cristoforetti racconta che doveva misurare la velocità dell’aria presso una bocchetta del veicolo cargo europeo agganciato alla Stazione. Per arrivarci dal modulo dove dormiva percorse quasi tutta la lunghezza degli ambienti abitati. La difficoltà, per chi attraversava un laboratorio, stava anche nello scegliere dove appoggiarsi. Bastava urtare un apparato lasciato libero di galleggiare per disturbare l’esperimento di qualcun altro.\n\nGli strumenti più grandi richiedevano la stessa precisione. Nel gennaio 2015 assistette alla cattura di una capsula cargo Dragon. All’arrivo del rifornimento successivo, in aprile, fu lei a manovrare il braccio robotico lungo sedici metri per afferrare la capsula. In un altro turno lavorò con Virts nella camera di compensazione, il vano dove si può abbassare la pressione prima che qualcuno esca nel vuoto. Stavolta lo usarono come laboratorio. Dai loro respiri i ricercatori potevano ricavare dati sull’ossido nitrico, un indicatore utile a studiare le condizioni dei polmoni. L’11 giugno i tre compagni rientrarono sulla steppa kazaka. La durata del volo registrata dall’Agenzia Spaziale Italiana fu di 199 giorni, 16 ore e 42 minuti.\n\nTornata al centro astronauti in Germania, Cristoforetti guidò un gruppo di studenti che studiava le difficoltà tecniche di un ritorno sulla Luna. Per valutare come un equipaggio potesse lavorare in isolamento entrò anche in un ambiente che sembrava quanto di più lontano ci fosse dallo spazio. Nel 2019 comandò una squadra nella base sottomarina Aquarius, al largo della Florida. Uscire da quell’abitacolo, coordinarsi con chi era rimasto dentro e tornare con osservazioni scientifiche erano operazioni che si potevano mettere alla prova anche sul fondo del mare. Al termine della ferma militare si congedò dall’Aeronautica. Nel gennaio 2020 spiegò pubblicamente di avere espresso disaccordi nelle sedi competenti. Il congedo riguardava il servizio militare italiano. Il suo lavoro nel corpo astronauti europeo proseguì.\n\nPer il secondo viaggio, il 27 aprile 2022, partì dalla Florida su una capsula diversa, la Crew Dragon Freedom, con Kjell Lindgren, Bob Hines e Jessica Watkins. La missione europea si chiamava Minerva. Sulla Stazione le fu affidato il coordinamento delle attività nel segmento che riunisce i moduli statunitensi, europei, giapponesi e le attrezzature canadesi. Il 21 luglio uscì dal modulo russo Poisk insieme al cosmonauta Oleg Artem’ev. Il collega Sergej Korsakov li aveva aiutati a indossare le tute Orlan. Nelle circa sette ore all’esterno i due misero in orbita a mano dieci piccoli satelliti e lavorarono al braccio robotico europeo installato sul modulo Nauka. Sostituirono, tra l’altro, la protezione di una delle telecamere da cui dipendeva la visione del braccio. Era la prima volta che un’astronauta europea effettuava un’uscita nello spazio.\n\nIl 28 settembre assunse il comando dell’intera Stazione, prima europea a ricevere quell’incarico. Doveva tenere i contatti con i centri a terra, seguire le condizioni dei compagni e guidarne la risposta in caso di emergenza. Rientrò il 14 ottobre. Negli anni successivi intervenne anche nelle scelte sui mezzi con cui gli europei avrebbero potuto raggiungere lo spazio. In un incontro pubblico riferito l’8 dicembre 2026 sostenne l’opportunità di sviluppare un sistema europeo per il trasporto degli equipaggi. Parlava da persona che aveva raggiunto la stessa destinazione una volta da una base in Kazakistan e una volta da una base americana. Alla sua generazione, spiegò, spettava decidere quali possibilità consegnare alla successiva. È una posizione espressa nel dibattito sul futuro dei voli, il cui esito dipende dalle decisioni comuni dei paesi partecipanti.",
+      "fonti": [
+        "origini",
+        "asi",
+        "carriera",
+        "treccani",
+        "diario",
+        "futura",
+        "giorno",
+        "aquarius",
+        "congedo",
+        "uscita",
+        "comando",
+        "intervento"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "origini",
+          "asi",
+          "carriera"
+        ],
+        [
+          "treccani",
+          "carriera",
+          "origini"
+        ],
+        [
+          "carriera",
+          "diario"
+        ],
+        [
+          "futura",
+          "giorno",
+          "asi"
+        ],
+        [
+          "futura",
+          "asi",
+          "diario"
+        ],
+        [
+          "carriera",
+          "aquarius",
+          "congedo"
+        ],
+        [
+          "carriera",
+          "uscita",
+          "comando"
+        ],
+        [
+          "comando",
+          "carriera",
+          "intervento"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "La Stazione richiede accordi tra agenzie con lingue, veicoli e centri di controllo distinti. Durante Minerva, un braccio europeo era montato su un modulo russo. Vi lavorò un equipaggio misto in tute russe, arrivato sulla Stazione con veicoli diversi.",
+      "fonti": [
+        "uscita",
+        "carriera"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La fotografia di Houston documenta l’assegnazione alla Crew-4. Il filmato ESA dell’uscita del 21 luglio permette di seguire il passaggio attraverso il portello e confrontarlo con il resoconto delle operazioni. Per ricostruire la formazione precedente si dispone del curriculum ESA e della voce Treccani.",
+      "fonti": [
+        "ritratto",
+        "uscita",
+        "treccani",
+        "carriera"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Quassù non ci facciamo problemi nel chiedere di tenere ferma la gamba di qualcuno quando serve». Così Cristoforetti descrive un piccolo aiuto tra colleghi nella nota del 22 dicembre 2014. Scrisse il diario in inglese. Le parole italiane sono quelle della traduzione firmata da Paolo Amoroso per AstronautiNEWS. Il bilancio dell’ESA, redatto al rientro, offre invece il punto di vista dell’agenzia che presenta al pubblico i risultati di Futura.",
+      "fonti": [
+        "giorno",
+        "diario",
+        "futura"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il conteggio preciso dell’ASI e i duecento giorni citati dall’ESA descrivono la stessa missione. La differenza deriva dall’arrotondamento. Un’altra distinzione riguarda la data del congedo, documentato dalla stampa contemporanea nel gennaio 2020, e il comando della Stazione assunto nel settembre 2022. Appartenevano a due istituzioni diverse.",
+      "fonti": [
+        "asi",
+        "carriera",
+        "congedo",
+        "comando"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nel ritratto di studio l’astronauta porta la tuta di volo con le insegne. Il catalogo NASA conserva il nome del fotografo, il luogo e il giorno dello scatto, oltre al numero che consente di ritrovare proprio questa versione del ritratto.",
+      "fonti": [
+        "ritratto",
+        "diritti"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Per studiare l’apertura delle professioni spaziali alle donne si possono seguire le responsabilità affidatele nei due voli. Il suo diario conserva anche una storia del lavoro quotidiano in orbita. Insegna a cercare, accanto alle grandi date, il percorso tra due moduli e l’aiuto di un collega per svolgere una misura.",
+      "fonti": [
+        "giorno",
+        "futura",
+        "comando"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Samantha Cristoforetti, specialista della missione Crew-4, Houston, 31 gennaio 2022",
+    "provenienza": "Studio fotografico del Johnson Space Center, Houston. NASA, identificativo jsc2022e006162_alt. La NASA identifica Cristoforetti nella didascalia del ritratto ufficiale.",
+    "lettura": "Fotografia in posa, realizzata durante la preparazione del secondo volo.",
+    "alt": "Cristoforetti, in tuta blu, con i capelli corti e le braccia conserte davanti a un fondo nero.",
+    "fonte": "ritratto",
+    "originale": "https://www.nasa.gov/wp-content/uploads/2023/03/jsc2022e006162_alt.jpg",
+    "credito": "NASA / Josh Valcarcel, Johnson Space Center.",
+    "credito_url": "https://www.nasa.gov/image-article/spacex-crew-4-mission-specialist-samantha-cristoforetti/",
+    "licenza": "Opera NASA di pubblico dominio negli Stati Uniti. Riuso didattico secondo le NASA Media Usage Guidelines.",
+    "licenza_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifiche": "Ritratto ridimensionato e convertito in WebP. Miniatura quadrata ritagliata dalla stessa fotografia.",
+    "file": "volto-samantha-cristoforetti.webp",
+    "miniatura": "miniatura-samantha-cristoforetti.webp",
+    "verificata": "2026-12-24"
+  }
+}

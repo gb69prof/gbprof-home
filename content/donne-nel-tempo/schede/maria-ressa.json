@@ -1,0 +1,278 @@
+{
+  "id": "maria-ressa",
+  "varianti": [
+    "Maria A. Ressa"
+  ],
+  "anno_ordinamento": 1963,
+  "ambito": "Giornalismo e libertà di espressione",
+  "cronologia": "Nata a Manila il 2 ottobre 1963. Attività pubblica documentata fino al dicembre 2026.",
+  "luogo": "Manila, New Jersey, Princeton, Giacarta e L’Aia.",
+  "sommario": "Due date sotto uno stesso articolo, la prima pubblicazione e la correzione di un refuso, divennero decisive in un processo contro Maria Ressa. La direttrice di Rappler aveva trascorso la propria carriera a seguire un’altra domanda sul tempo delle notizie. Che cosa succede a un fatto dopo che un giornale lo ha raccontato?",
+  "documento": "L’intervista di Scilla Alecci a Maria Ressa per l’International Consortium of Investigative Journalists, maggio 2022. Audio e trascrizione in inglese.",
+  "domanda": "Nella trascrizione, quale cambiamento del mood meter racconta Ressa e quale verifica decise di fare la redazione prima di interpretarlo come un fatto politico?",
+  "revisione": "2026-12-24",
+  "fonti": [
+    {
+      "id": "museo",
+      "tipo": "Studio",
+      "riferimento": "Princetoniana Museum, Maria Ressa, scheda biografica del museo universitario, data e luogo di nascita.",
+      "url": "https://www.princetonianamuseum.org/artifact/c8f1cbf3-9216-47fc-b672-9b6993292f84",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "infanzia",
+      "tipo": "Documentaria",
+      "riferimento": "Karen Davila, colloquio con Maria Ressa, Tatler Asia. Ricordi della famiglia e della scuola americana.",
+      "url": "https://www.tatlerasia.com/power-purpose/ideas-education/cover-story-nobel-peace-prize-laureate-maria-ressa",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "princeton",
+      "tipo": "Documentaria",
+      "riferimento": "Denise Valenti, Princeton alumna Maria Ressa wins Nobel Peace Prize, Princeton University, 8 ottobre 2021.",
+      "url": "https://www.princeton.edu/news/2021/10/08/princeton-alumna-maria-ressa-wins-nobel-peace-prize",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "borsa",
+      "tipo": "Studio",
+      "riferimento": "Princeton Alumni Weekly, Maria Ressa ’86: A Fight for Rights, 2018. Borsa Fulbright e ritorno a Manila.",
+      "url": "https://paw.princeton.edu/article/maria-ressa-86-fight-rights",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "inchieste",
+      "tipo": "Documentaria",
+      "riferimento": "Scilla Alecci, On the front line of the ‘battle for facts,’ with Maria Ressa, intervista e trascrizione inglese, International Consortium of Investigative Journalists, maggio 2022.",
+      "url": "https://www.icij.org/inside-icij/2022/05/on-the-front-line-of-the-battle-for-facts-with-maria-ressa/",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "columbia",
+      "tipo": "Documentaria",
+      "riferimento": "Columbia University, School of International and Public Affairs, Maria Ressa. Incarichi direttivi, insegnamento e pubblicazioni.",
+      "url": "https://www.sipa.columbia.edu/communities-connections/faculty/maria-ressa",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "origini",
+      "tipo": "Studio",
+      "riferimento": "Nieman Journalism Lab, In the Philippines, Rappler is trying to figure out the role of emotion in the news, agosto 2012. Descrizione del sito nel primo anno di attività.",
+      "url": "https://www.niemanlab.org/2012/08/in-the-philippines-rappler-is-trying-to-figure-out-the-role-of-emotion-in-the-news/",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "nobel",
+      "tipo": "Documentaria",
+      "riferimento": "Comitato norvegese per il Nobel, Announcement of the Nobel Peace Prize for 2021, 8 ottobre 2021.",
+      "url": "https://www.nobelpeaceprize.org/press/press-releases/announcement-of-the-nobel-peace-prize-for-2021",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "ricerca",
+      "tipo": "Studio",
+      "riferimento": "Julie Posetti e collaboratori, The Chilling, ICFJ e UNESCO, 2022. Parte 3, analisi degli attacchi online contro Ressa dal 2016 al 2021.",
+      "url": "https://www.icfj.org/sites/default/files/2022-11/ICFJ_UNESCO_The%20Chilling_2022_0.pdf",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "amicus",
+      "tipo": "Documentaria",
+      "riferimento": "Memoria amicus curiae in favore di Maria Ressa e Reynaldo Santos Jr., maggio 2024, pubblicata dal Committee to Protect Journalists, in particolare cronologia dell’articolo e delle sentenze.",
+      "url": "https://cpj.org/wp-content/uploads/2024/06/Ressa-Amicus-May-24-2024.pdf",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "fisco",
+      "tipo": "Studio",
+      "riferimento": "Center for Media Freedom and Responsibility, Rappler, Ressa acquitted of 5th tax evasion case, settembre 2023.",
+      "url": "https://cmfr-phil.org/press-freedom-protection/rappler-ressa-acquitted-of-5th-tax-evasion-case/",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "societa",
+      "tipo": "Studio",
+      "riferimento": "Reuters, Philippine Nobel laureate Ressa’s Rappler website wins appeal to overturn shutdown order, 9 agosto 2024.",
+      "url": "https://www.reuters.com/world/asia-pacific/philippine-court-orders-corporate-regulator-restore-license-rappler-2024-08-09/",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "aula",
+      "tipo": "Documentaria",
+      "riferimento": "ABS-CBN News, ‘Did you see a killing?’: Duterte camp grills Maria Ressa over drug war data, 3 dicembre 2026. Resoconto del controesame all’Aia.",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/3/-did-you-see-a-killing-duterte-camp-grills-maria-ressa-over-drug-war-data-1149",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "corte",
+      "tipo": "Documentaria",
+      "riferimento": "Corte suprema delle Filippine, Press Briefer, 9 dicembre 2026. Ricorso pendente e richiesta di chiarimenti sul viaggio all’Aia.",
+      "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2026/12/PRESS-BRIEFER-December-09-2026.pdf",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "replica",
+      "tipo": "Documentaria",
+      "riferimento": "ABS-CBN News, SC directs Maria Ressa to explain ‘unauthorized travel’ to The Hague, 9 dicembre 2026. Dichiarazione di Rappler in risposta alla Corte.",
+      "url": "https://www.abs-cbn.com/news/nation/2026/12/9/sc-asks-maria-ressa-to-explain-unauthorized-travel-to-the-hague-1711",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Committee to Protect Journalists, Barbara Nitke, BN_112018_0278, 20 novembre 2018, archivio CPJ Photos, Flickr 45988232471.",
+      "url": "https://www.flickr.com/photos/144794657@N03/45988232471/",
+      "consultata": "2026-12-24"
+    },
+    {
+      "id": "identificazione",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Maria Ressa (2018) (cropped), identificazione della protagonista e collegamento al fotogramma integrale di Barbara Nitke.",
+      "url": "https://commons.wikimedia.org/wiki/File:Maria_Ressa_(2018)_(cropped).jpg",
+      "consultata": "2026-12-24"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Giornalista filippina cresciuta negli Stati Uniti, Maria Ressa ha diretto redazioni televisive in due paesi asiatici ed è stata tra le fondatrici di Rappler. Il suo nome compare sugli atti di un processo per un articolo firmato da un collega, una conseguenza concreta della responsabilità che assunse come direttrice.",
+      "fonti": [
+        "princeton",
+        "amicus"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "A Manila, dove nacque il 2 ottobre 1963, Maria parlava tagalog in famiglia. Suo padre morì quando aveva circa un anno. Sua madre emigrò negli Stati Uniti e lì si risposò. Fu il patrigno italoamericano a crescere Maria e sua sorella. Nel 1973 anche Maria lasciò le Filippine per il New Jersey. In un’intervista alla giornalista Karen Davila avrebbe ricordato il passaggio dalla casa in cui tutti conoscevano la sua lingua a un’aula di scuola americana, in pieno inverno. Davila le domandava come fosse diventata la persona che conoscevano gli spettatori filippini. La risposta cominciava da quella bambina, che si trovava a osservare abitudini familiari ai compagni e ancora strane per lei.\n\nAll’università di Princeton studiò letteratura inglese, teatro e danza. Si laureò nel 1986. Una borsa Fulbright le permise di tornare nelle Filippine proprio nell’anno in cui la mobilitazione popolare aveva messo fine al governo di Ferdinand Marcos. In seguito avrebbe paragonato a una scena teatrale ciò che aveva trovato a Manila. La differenza, per chi si avvicinava alla cronaca, era che nessuno possedeva già il copione. In televisione entrò dapprima come produttrice, poi cominciò a raccontare i fatti direttamente al pubblico della CNN. Imparò il mestiere nelle redazioni asiatiche di una rete che si rivolgeva a spettatori di tutto il mondo. Spiegare un paese a chi non ne conosceva le istituzioni divenne parte del lavoro quotidiano.\n\nPer la CNN diresse gli uffici di Manila e di Giacarta. I suoi servizi spaziavano dalle catastrofi naturali alla violenza politica. In Indonesia, soprattutto dopo gli attentati dell’11 settembre 2001 negli Stati Uniti, seguì le organizzazioni estremiste del Sud-est asiatico. Per ricostruirne l’attività doveva chiedersi come persone lontane tra loro entrassero in contatto e come un messaggio passasse da un gruppo all’altro. A questa stagione appartiene il suo libro Seeds of Terror. Le due città in cui aveva lavorato le avevano offerto punti di osservazione diversi su fenomeni che attraversavano le frontiere. Anche il suo ruolo cambiò. Dirigere un ufficio voleva dire rispondere delle scelte dei colleghi, oltre che di ciò che raccontava davanti alla telecamera.\n\nNel 2004 tornò a Manila per dirigere l’informazione della rete filippina ABS-CBN. Passò da un piccolo ufficio di corrispondenza a una struttura con circa mille giornalisti, sedi regionali e redazioni all’estero. Anni dopo descrisse a Scilla Alecci un problema di cui poteva vedere entrambi i lati. Il telegiornale della sera portava spettatori e ricavi. Era lì che si concentravano le persone più esperte. Ai primi esperimenti su Internet toccavano spesso redattori più giovani e meno risorse. Ma intanto i lettori cominciavano a scegliersi le notizie, inoltrarle ad amici, aggiungere commenti. Chi seguiva soltanto gli ascolti della prima serata finiva per vedere solo una parte della vita di un servizio dopo la sua pubblicazione.\n\nCon tre colleghe avviò Rappler. Nel 2012 il nuovo sito filippino metteva a disposizione dei lettori un piccolo strumento chiamato mood meter. Dopo un articolo, chi voleva poteva indicare l’emozione che aveva provato. La redazione rendeva visibile il risultato. Quelle risposte raccontavano qualcosa delle persone che avevano scelto di partecipare, entro limiti ben precisi. Non si poteva dedurne che cosa pensasse l’intero paese. Permettevano però di seguire un aspetto della circolazione delle notizie che la televisione misurava con difficoltà. Nel 2012 il Nieman Journalism Lab descrisse l’esperimento mentre era ancora agli inizi. Intervistata dieci anni dopo, Ressa ricordò che le fondatrici si erano date un anno per capire se la loro impresa potesse vivere.\n\nNel 2016, con l’elezione di Rodrigo Duterte alla presidenza, Rappler si occupò delle uccisioni avvenute durante la campagna governativa contro la droga. Mentre i cronisti cercavano informazioni sulle vittime, un’altra parte del lavoro riguardava ciò che accadeva ai loro articoli. Sui social circolavano messaggi che screditavano giornalisti, oppositori e familiari delle persone uccise. Ressa raccontò di avere osservato un cambiamento nelle reazioni dei lettori. Quell’indizio, da solo, spiegava poco. La redazione cominciò allora a ricostruire attraverso quali account passassero i messaggi e con quali ripetizioni. Anni dopo una ricerca condotta per ICFJ e UNESCO esaminò gli attacchi rivolti a Ressa. Molti cercavano di demolire la sua credibilità professionale. Per un lettore diventava più difficile valutare un’inchiesta se, prima ancora di aprirla, gli arrivavano ripetute accuse di falsificazione contro chi l’aveva pubblicata.\n\nAnche una correzione tipografica entrò nella sua storia. Nel maggio 2012 Rappler aveva pubblicato un articolo di Reynaldo Santos Jr. su un uomo d’affari. La norma penale sulla diffamazione online entrò in vigore più tardi. Nel 2014 la redazione corresse un refuso e sulla pagina apparve una seconda data. I giudici interpretarono l’aggiornamento come una nuova pubblicazione. Nel 2020 Santos e Ressa, nella sua qualità di responsabile editoriale, furono condannati. La decisione fu confermata in appello nel 2022 e i due ricorsero alla Corte suprema. Il dettaglio delle date contava per entrambi. Considerare ogni correzione una nuova edizione poteva esporre a conseguenze penali il giornalista che, a distanza di anni, tornava su un testo per renderlo più accurato. È uno degli argomenti sollevati nella memoria presentata a sostegno del loro ricorso.\n\nNel frattempo, nel 2021, Ressa aveva ricevuto il Nobel per la pace insieme al giornalista russo Dmitrij Muratov. Il Comitato motivò la scelta collegando la libertà di espressione alla possibilità di una pace durevole. Il premio rese internazionale la vicenda di una redazione di Manila, ma le cause seguirono ciascuna il proprio corso. Nel 2023 si concluse con un’assoluzione l’ultimo dei cinque procedimenti fiscali contro Ressa e Rappler Holdings. Nel 2024, in un procedimento distinto, la Corte d’appello annullò i provvedimenti con cui l’autorità di vigilanza sulle società aveva tentato di far cessare l’attività della testata. Si poteva dunque continuare a pubblicare anche mentre la responsabilità personale per il vecchio articolo restava oggetto di giudizio.\n\nNel dicembre 2026 Ressa depose all’Aia nel processo della Corte penale internazionale a Duterte. Questa volta fu la giornalista a dover rispondere alle domande. La difesa le chiese se avesse visto personalmente un’uccisione. La questione metteva in luce il confine tra due competenze. Ressa poteva spiegare come i media raccoglievano le informazioni e che cosa appariva nelle campagne sui social. Per ricostruire una singola morte occorrevano testimoni e riscontri pertinenti a quell’episodio. Il 9 dicembre la Corte suprema filippina le chiese anche di chiarire perché avesse raggiunto l’Aia, dato che nel programma di viaggio autorizzato risultavano incontri ad Amsterdam. Rappler rispose che l’autorizzazione riguardava il viaggio nei Paesi Bassi. Nel comunicato di quel giorno la Corte registrava ancora come pendente il ricorso per diffamazione.",
+      "fonti": [
+        "museo",
+        "infanzia",
+        "inchieste",
+        "borsa",
+        "princeton",
+        "columbia",
+        "origini",
+        "nobel",
+        "ricerca",
+        "amicus",
+        "corte",
+        "fisco",
+        "societa",
+        "aula",
+        "replica"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "museo",
+          "infanzia",
+          "inchieste"
+        ],
+        [
+          "borsa",
+          "princeton",
+          "inchieste"
+        ],
+        [
+          "inchieste",
+          "columbia"
+        ],
+        [
+          "inchieste",
+          "columbia"
+        ],
+        [
+          "origini",
+          "inchieste",
+          "princeton"
+        ],
+        [
+          "inchieste",
+          "nobel",
+          "ricerca"
+        ],
+        [
+          "amicus",
+          "princeton",
+          "corte"
+        ],
+        [
+          "nobel",
+          "fisco",
+          "societa",
+          "corte"
+        ],
+        [
+          "aula",
+          "corte",
+          "replica"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "La generazione di Ressa conobbe sia la caduta di Marcos nel 1986 sia una nuova concentrazione del potere sotto Duterte trent’anni dopo. Nel frattempo era cambiato chi sceglieva quali notizie avrebbero raggiunto il pubblico. Fra la redazione e i lettori erano entrate piattaforme private capaci di dare grandissima visibilità a certi messaggi.",
+      "fonti": [
+        "borsa",
+        "inchieste",
+        "nobel"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La data di pubblicazione del pezzo di Santos e quella del successivo aggiornamento diventano leggibili insieme nella memoria depositata a favore dei ricorrenti. Il comunicato della Corte del dicembre 2026 permette di controllare separatamente lo stato del giudizio. Le due fonti svolgono funzioni diverse e vanno lette tenendo presente chi parla.",
+      "fonti": [
+        "amicus",
+        "corte"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Facts are the anchor of a shared reality»: «I fatti sono l’ancora di una realtà condivisa» (traduzione redazionale). La frase appartiene a Ressa nell’intervista in inglese a Scilla Alecci. Nella trascrizione si riconosce il cambio di voce dai nomi all’inizio dei turni. È Alecci a introdurre la biografia dell’ospite. Ressa risponde tornando al lavoro di chi raccoglie e verifica le informazioni su cui anche due avversari possono discutere.",
+      "fonti": [
+        "inchieste"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Lo studio sulla violenza online esamina insiemi definiti di messaggi riferiti a Ressa. Le proporzioni calcolate in quegli insiemi descrivono gli attacchi osservati. Per attribuire un singolo messaggio a un mandante politico occorrono prove ulteriori. Anche in tribunale un resoconto giornalistico, una perizia sulla comunicazione e la memoria diretta di un testimone rispondono a domande diverse.",
+      "fonti": [
+        "ricerca",
+        "aula"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il ritratto è un particolare della fotografia di Barbara Nitke conservata dal Committee to Protect Journalists. Nel fotogramma intero, durante la serata del 20 novembre 2018, Ressa è sulla sinistra. L’inquadratura originale permette di restituire il contesto del ritaglio.",
+      "fonti": [
+        "foto",
+        "identificazione"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Il primo mood meter di Rappler è ormai un documento della storia del giornalismo digitale. Confrontato con il racconto successivo di Ressa, mostra come la stessa redazione sia passata dal misurare il coinvolgimento del pubblico all’indagare l’uso politico delle sue emozioni. La testimonianza del 2026 apre un altro capitolo di una carriera ancora in corso.",
+      "fonti": [
+        "origini",
+        "inchieste",
+        "aula"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Ritratto fotografico coevo",
+    "titolo": "Maria Ressa alla serata del Committee to Protect Journalists, 20 novembre 2018",
+    "provenienza": "Collezione CPJ Photos, International Press Freedom Awards 2018, BN_112018_0278, Flickr 45988232471.",
+    "lettura": "Ritratto di Maria Ressa ricavato dalla parte sinistra della fotografia di Barbara Nitke. Il confronto con il ritaglio identificato in Commons conferma il soggetto.",
+    "alt": "Maria Ressa sorride, con gli occhiali, una giacca chiara e una maglia scura.",
+    "file": "volto-maria-ressa.webp",
+    "miniatura": "miniatura-maria-ressa.webp",
+    "fonte": "foto",
+    "originale": "https://www.flickr.com/photos/144794657@N03/45988232471/",
+    "credito": "Barbara Nitke / Committee to Protect Journalists (CPJ Photos).",
+    "credito_url": "https://www.flickr.com/photos/144794657@N03/45988232471/",
+    "licenza": "Creative Commons Attribuzione 2.0 Generica (CC BY 2.0).",
+    "licenza_url": "https://creativecommons.org/licenses/by/2.0/",
+    "modifiche": "Ritaglio verticale e miniatura quadrata ricavati dal fotogramma originale. Conversione in WebP.",
+    "verificata": "2026-12-24"
+  }
+}
