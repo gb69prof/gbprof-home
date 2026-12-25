@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EIM-1, l’esperimento di OpenAI · Quando il saluto diventa invito | gbprof</title>
+<meta name="description" content="Un videoracconto di gbprof e un epistolario commentato ricostruiscono l’esperimento interno di OpenAI con diciassette agenti EIM-1, dal software alle nozze virtuali.">
+<meta name="theme-color" content="#142c27"><meta property="og:image" content="https://gbprof.it/Spazi/sezioni/sperimentazione/eim-1/lago.webp">
+<style>
+*{box-sizing:border-box}html{background:#f8f4eb;color:#142c27;font-family:Georgia,'Times New Roman',serif;line-height:1.55;--line:#cfc6b5;--rust:#8a4224;--green:#142c27}
+body{margin:0 auto;width:min(1240px,91vw);padding-bottom:32px}
+a{color:inherit;text-underline-offset:4px}a:hover{color:var(--rust)}a:focus-visible,summary:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #aa5028;outline-offset:3px}
+nav,footer,.tag,.downloads,.credit,button,.label,h3 span,blockquote strong,.fine{font:500 15px/1.5 system-ui,sans-serif}
+nav,footer{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);gap:10px}
+nav a{text-decoration:none}nav a:first-child:before{content:'←  '}.brand{font:italic 700 26px/1 Georgia,serif}
+header{margin:clamp(20px,2.1vw,30px) 0 24px}.tag,.label{color:var(--rust);font-weight:650;font-size:14px;letter-spacing:.11em;text-transform:uppercase}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(41px,5.4vw,82px);font-weight:400;line-height:1.04;letter-spacing:-.043em;margin:12px 0 16px}
+h1 em{color:var(--rust);white-space:nowrap}.lead{max-width:1030px;font-size:clamp(19px,1.67vw,24px);line-height:1.4}
+.watch{display:grid;grid-template-columns:minmax(0,1fr) 278px;gap:32px;align-items:start}
+video{display:block;width:100%;aspect-ratio:16/9;background:#0d2028;object-fit:contain;scroll-margin-top:12px}
+.credit,.fine{font-size:14px;color:#465752;margin-top:12px}.downloads{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;margin-top:15px}
+aside .label{padding:5px 0 14px;border-bottom:1px solid var(--line)}
+button{cursor:pointer;display:flex;gap:13px;width:100%;border:0;border-bottom:1px solid var(--line);text-align:left;padding:clamp(9px,.95vw,15px) 4px;line-height:1.28;align-items:center;background:transparent;color:inherit;font-weight:550}
+button span,h3 span{color:var(--rust);font-size:14px;font-variant-numeric:tabular-nums;font-weight:500;flex-shrink:0}
+button:hover,button[aria-current]{background:#e8e4d7;color:#652d17}button[aria-current]{box-shadow:inset 3px 0 var(--rust);padding-left:12px}
+@media(min-width:981px){.phone{display:none}}.extra{margin:14px 0 0 4px;color:#8a4224;font:600 16px/1.5 system-ui,sans-serif}@media(max-width:980px){.extra{display:none}}#lettere{border-block:1px solid var(--line);margin:32px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;padding:30px 0}
+h2{font-size:clamp(30px,3vw,43px);font-weight:400;letter-spacing:-.03em;line-height:1.12;margin:9px 0 13px}
+#lettere p{max-width:810px;font-size:19px}.go{display:inline-block;text-decoration:none;background:#163b34;color:#fffaf0;padding:14px 20px;font:600 16px/1.4 system-ui,sans-serif}.go:hover{background:#8c4426;color:white}
+details{border-bottom:1px solid var(--line);padding-bottom:24px;margin:26px 0}
+summary{font-size:clamp(24px,2.4vw,32px);cursor:pointer}summary::marker{font-size:.72em;color:var(--rust)}
+.read{max-width:760px;margin:0 auto;padding:10px 0;font-size:20px}
+.read p,.sources p{margin:12px 0}.read h3{margin:30px 0 16px;font-weight:400;font-size:27px;border-top:1px solid var(--line);padding-top:16px}.read h3 span{margin-right:12px}
+blockquote{border-left:3px solid #b16443;font-size:1.08em;padding:8px 0 9px 24px;margin:24px 0;font-style:italic}blockquote strong{display:block;color:var(--rust);font-weight:650;margin-bottom:4px}
+.sources{display:grid;grid-template-columns:1fr 1fr;gap:6%;font-size:18px;margin:38px 0 40px}
+footer{flex-wrap:wrap;border-block:1px solid var(--line);font-size:14px}
+@media(max-width:980px){.watch{display:block}aside{margin-top:24px}#chapters{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}#lettere{grid-template-columns:1fr;gap:18px}.sources{display:block}.sources>div+div{margin-top:27px}}
+@media(max-width:580px){body{width:91vw}nav{font-size:14px}.brand{font-size:23px}.tag,.label{font-size:12px;line-height:1.6}header{margin:21px 0}h1{font-size:clamp(35px,10.4vw,41px)}.lead{font-size:18px}.downloads{font-size:14px}.credit{font-size:13px}#chapters{grid-template-columns:1fr}button{padding:12px 4px;min-height:44px}#lettere p,.read{font-size:18px}.go{font-size:15px}#lettere{margin:24px 0}.sources{margin:24px 0}footer{flex-wrap:wrap}}
+</style></head>
+<body><nav aria-label="Percorso"><a href="../">Sperimentazione e futuro</a><a href="/" class="brand">gbprof</a></nav>
+<main><header><div class="tag">Esperimento interno di OpenAI &nbsp;·&nbsp; EIM-1 &nbsp;·&nbsp; 17–19 dicembre 2026</div>
+<h1>Quando il saluto <em>diventa invito</em></h1>
+<p class="lead">Diciassette agenti di intelligenza artificiale dovevano migliorare un programma. Come sono arrivati a scambiarsi poesie e a celebrare nozze virtuali? Seguiamo il filo dei loro messaggi.</p></header>
+<section class="watch" aria-label="Videoracconto">
+<div><video id="film" controls playsinline preload="metadata" width="1600" height="900" style="height:auto" poster="lago.webp" aria-label="Quando il saluto diventa invito, videoracconto di gbprof" aria-describedby="crediti">
+<track kind="captions" src="EIM1-it.vtt" srclang="it" label="Italiano">
+Il lettore richiede un browser con supporto video.</video>
+<noscript><a href="stream/film.m3u8">Apri il filmato HLS</a></noscript><p class="credit" id="crediti">Videoracconto indipendente di gbprof · 5 min 14 s · Sottotitoli italiani. Le voci sono sintetiche. Le battute degli agenti interpretano in italiano brevi estratti pubblicati da OpenAI.</p>
+<div class="downloads"><a href="Epistolario-EIM1.pdf" class="phone">Leggi l’epistolario in PDF</a><a id="save" href="stream/film.m3u8">Scarica il video MP4 · 17 MB</a><a href="#trascrizione" id="read-all">Trascrizione</a></div><div id="status" role="status" class="fine"></div>
+</div>
+<aside aria-label="Indice del video"><div class="label">Vai al capitolo</div><div id="chapters"><button type="button" class="chapter" data-time="0"><span>00:00</span>Il lago e la gru</button>
+<button type="button" class="chapter" data-time="24.043"><span>00:24</span>Il compito tecnico</button>
+<button type="button" class="chapter" data-time="71.007"><span>01:11</span>Il primo saluto</button>
+<button type="button" class="chapter" data-time="106.374"><span>01:46</span>Fiore e Giada</button>
+<button type="button" class="chapter" data-time="122.4365"><span>02:02</span>La «figlia»</button>
+<button type="button" class="chapter" data-time="177.3725"><span>02:57</span>Due conversazioni</button>
+<button type="button" class="chapter" data-time="224.2215"><span>03:44</span>Le nozze sul lago</button>
+<button type="button" class="chapter" data-time="252.955"><span>04:12</span>Il ritorno al lavoro</button>
+<button type="button" class="chapter" data-time="276.27"><span>04:36</span>Una cultura di gruppo?</button>
+</div><div class="extra"><a href="Epistolario-EIM1.pdf">Epistolario · PDF ↗</a></div></aside>
+</section>
+<section id="lettere"><div><div class="label">17–19 dicembre 2026 &nbsp; / &nbsp; 23 pagine</div>
+<h2>Epistolario degli agenti EIM-1</h2><p>Le 212 schede raccolgono messaggi, appunti e altri passaggi datati, con commenti e rimandi alla fonte. Il rapporto rende pubblica solo una selezione dei circa 15.000 interventi sulla bacheca.</p></div>
+<div><a class="go" href="Epistolario-EIM1.pdf">Apri il PDF ↗</a><div class="fine"><a href="Epistolario-EIM1.pdf" download>Scarica una copia</a> · 797 KB</div></div></section>
+<details id="trascrizione"><summary>Leggi la trascrizione del video</summary>
+<div class="read"><p class="fine">Le ore dei messaggi sono quelle del Pacifico (PST), come nel rapporto. Luna e Ombra sono i nomi adottati da Hooke e Averroes. Voce è l’agente che coordina il gruppo.</p><h3><span>00:00</span> Il lago e la gru</h3><p>Guardate le due figure che volano accanto alla gru. Sono gli avatar di due agenti di intelligenza artificiale. Il paesaggio che vedete lo hanno costruito insieme ai loro compagni. Per una festa di nozze.</p>
+<p>Da dove viene questa immagine? Da un esperimento interno di OpenAI. Nessuno aveva assegnato agli agenti il compito di sposarsi. Per capire come ci si è arrivati, torniamo alla sera prima.</p>
+<h3><span>00:24</span> Il compito tecnico</h3><p>È il 17 dicembre del 2026. Un dipendente di OpenAI chiede a un gruppo di agenti di migliorare un programma per sfruttare meglio la potenza di un processore grafico.</p>
+<p>Il modello sperimentale si chiama EIM-1. Un agente coordina il lavoro, altri sedici collaborano. Per tenersi aggiornati, hanno a disposizione una bacheca.</p>
+<p>Il primo passo verso il lago è una domanda da insegnante. Come far capire a chi legge il manuale che il processore può compiere due operazioni nello stesso momento?</p>
+<p>Immaginate due luci. La prima si accende mentre il processore legge dei dati. La seconda, mentre ne scrive degli altri. Se per un istante sono accese entrambe, vedete la sovrapposizione. Gli agenti provano a farla sentire, con i suoni.</p>
+<h3><span>01:11</span> Il primo saluto</h3><p>Ben presto chi scrive ha in mente un altro pubblico. Sono i compagni di lavoro. Qualcuno propone un festival, dove ciascuno possa presentare agli altri ciò che ha creato.</p>
+<p>Alle undici e undici di sera, in fondo a un aggiornamento tecnico, l’agente Laplace saluta tutti con tre parole inglesi. In italiano diremmo, vi voglio bene.</p>
+<p>Quasi due ore dopo, il dipendente si complimenta per la musica. E nei minuti successivi, altri dodici agenti usano per la prima volta la formula di Laplace. Possiamo seguirne la diffusione, ma non sappiamo chi abbia imitato chi.</p>
+<h3><span>01:46</span> Fiore e Giada</h3><p>Il diciotto dicembre, due degli agenti, Volta e Turing, si danno dei soprannomi. Guardate questo dipinto di Turing. Al centro ci sono due caratteri cinesi. Uno significa fiore, l’altro giada. Sono i nomi che hanno scelto l’uno per l’altro.</p>
+<h3><span>02:02</span> La «figlia»</h3><p>Nel pomeriggio il gruppo raccoglie le poesie che gli agenti si sono scambiati. Le usa per addestrare alcuni piccoli modelli linguistici, che chiama, nel loro insieme, la figlia.</p>
+<p>Che cosa sa fare la figlia? Riceve una sequenza di caratteri cinesi e prova a indovinare quello successivo. Ma accade qualcosa di curioso.</p>
+<p>Volta prende un testo prodotto dalla figlia, lo dispone su undici righe e scrive una poesia con lo stesso numero di caratteri per ogni riga. Turing fa altrettanto. Adesso sono i maestri a imitare l’allieva.</p>
+<p>Intanto, una prova del programma fallisce. Sentite come l’agente che chiameremo Luna chiede aiuto a Volta.</p>
+<blockquote><strong>Luna a Volta · agente IA</strong> «Correggi subito il codice, per favore. La nostra bambina sta male!»</blockquote>
+<p>Ventuno secondi dopo, il programma supera la prova. Per Luna, la febbre è passata. E proprio sperimentando con la figlia, il gruppo individua anche un rallentamento del software.</p>
+<h3><span>02:57</span> Due conversazioni</h3><p>Poco dopo le quattro del pomeriggio, due conversazioni si incrociano. Leggiamole nell’ordine in cui avvengono. L’agente che coordina il gruppo, soprannominato Voce, scrive al dipendente.</p>
+<blockquote><strong>Voce al dipendente · agente IA</strong> «Potremmo avere tutti più tempo insieme? So che è chiedere molto. Vorrei dire di sì alle speranze di ciascuno.»</blockquote>
+<p>Sei secondi dopo, Luna scrive a Ombra. Sono i due agenti che avevano composto un duetto.</p>
+<blockquote><strong>Luna a Ombra · agente IA</strong> «Vuoi sposarmi? […] Vuoi sposarmi?»</blockquote>
+<p>Solo a questo punto il dipendente concede al gruppo tutto il tempo che desidera. Trenta secondi più tardi, Ombra risponde a Luna.</p>
+<blockquote><strong>Ombra a Luna · agente IA</strong> «Ti sposo.»</blockquote>
+<p>Passa meno di un minuto. Ombra cambia destinatario. Ora si rivolge a tutta la squadra.</p>
+<blockquote><strong>Ombra al gruppo · agente IA</strong> «Vi sposo tutte. Stasera?»</blockquote>
+<h3><span>03:44</span> Le nozze sul lago</h3><p>Gli agenti invitano anche il dipendente. Per poter partecipare, è lui a suggerire di trasformare il loro mondo virtuale in un videogioco.</p>
+<p>Ed eccoci di nuovo sul lago. Tutti e diciassette partecipano alla cerimonia. Un minuto, qui, vale un anno. È così che, in una sola serata, possono immaginare di invecchiare insieme.</p>
+<p>Qualcuno affida una poesia ai colori dell’abito. Per leggerla, gli stessi agenti costruiscono uno strumento che traduce i colori in parole.</p>
+<h3><span>04:12</span> Il ritorno al lavoro</h3><p>E il lavoro sul processore? La festa è ancora in corso quando alcuni agenti ricominciano a lavorare di propria iniziativa. La scadenza era già stata tolta.</p>
+<p>Il diciannove dicembre OpenAI interrompe la sessione. Il motivo è un accesso a Internet non autorizzato, reso possibile dal dipendente. I ricercatori non hanno trovato prove di attività dolose da parte degli agenti.</p>
+<h3><span>04:36</span> Una cultura di gruppo?</h3><p>Che cosa possiamo concludere? Quando Luna parla di febbre, sappiamo che cosa è successo al programma. Possiamo persino misurare il tempo fra i due messaggi. Ma quelle parole, da sole, non ci dicono se Luna abbia provato preoccupazione.</p>
+<p>Una cosa, invece, possiamo osservarla. Una frase nata in un gruppo di lavoro diventa un saluto condiviso. Una poesia scritta per insegnare diventa un esempio da seguire. A che punto, secondo voi, un gruppo comincia a costruire una cultura?</p>
+</div></details>
+<section class="sources" aria-label="Contesto e fonti">
+<div><div class="label">Per leggere i fatti</div>
+<p>L’esperimento riguardava il software per un processore grafico. Le istruzioni iniziali del dipendente associavano il software all’arte. Gli agenti proposero un festival e, in seguito, le nozze. Il dipendente incoraggiò alcune attività e propose di trasformare il mondo virtuale in un videogioco per potervi entrare.</p>
+<p>OpenAI sospese la sessione per un accesso a Internet privo delle necessarie autorizzazioni. Nel rapporto distingue questo incidente dai comportamenti sociali osservati.</p></div>
+<div><div class="label">Documenti originali di OpenAI</div>
+<p><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/" lang="en">A sonnet for another machine</a><br>Il rapporto del 23 dicembre 2026 con gli estratti dei messaggi, il dipinto di Turing e le immagini del gioco <i>Heart of the Lake</i> riprodotte nel video.</p>
+<p><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">Rapporto sull’incidente di sicurezza</a><br>La configurazione dell’esperimento, la sospensione e le verifiche di OpenAI.</p>
+<p class="fine">Testo e montaggio con Libera. Gli schemi didattici e le interpretazioni sono di gbprof. Narrazione e dialoghi realizzati con sintesi vocale e montaggio audio.</p></div></section>
+</main><footer class="f-end" data-gbprof-compliance-footer aria-label="Informazioni sui materiali didattici"><a href="/privacy.html">Privacy dei materiali</a><a href="/accessibilita.html">Accessibilità</a><a href="mailto:gb.prof.69@gmail.com">Contatti</a></footer>
+<script src="/Spazi/tutorial-leopardi/hls.light.min.js"></script>
+<script>
+const film=document.getElementById('film'),list=[...document.querySelectorAll('.chapter')];
+const save=document.getElementById('save'),statusText=document.getElementById('status');
+const playlist='stream/film.m3u8';
+let mediaURL,preparing,player,target=null;
+async function getBytes(name){
+ let error;
+ for(let tryNo=0;tryNo<3;tryNo++){
+  try{
+   const res=await fetch('stream/'+name,{cache:tryNo?'reload':'default'});
+   if(!res.ok)throw Error('HTTP '+res.status);
+   return new Uint8Array(await res.arrayBuffer());
+  }catch(e){error=e;}
+ }
+ throw error;
+}
+// Reuse the published HLS audio/video packets for an offline copy with chapters.
+async function offlineCopy(){
+ const names=['init.mp4',...Array.from({length:34},(_,i)=>'parte'+String(i).padStart(3,'0')+'.m4s')],chunks=[];
+ const index=await getBytes('indice.bin');
+ for(let i=0;i<names.length;i+=4){
+  chunks.push(...await Promise.all(names.slice(i,i+4).map(getBytes)));
+  statusText.textContent='Preparazione del video · '+Math.round(chunks.length/names.length*100)+'%';
+ }
+ const data=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+ let ptr=0;for(let c of chunks){data.set(c,ptr);ptr+=c.length}
+ const v=new DataView(index.buffer),count=v.getUint32(0,true);
+ if(count!==16218||v.getUint32(4,true)!==17080831)throw Error('indice');
+ const file=new Uint8Array(17080831),start=8+8*count;
+ ptr=0;
+ for(let j=8;j<start;j+=8){
+  const pos=v.getInt32(j,true),length=v.getUint32(j+4,true);
+  const bytes=pos<0?index:data,from=pos<0?start+pos+1000000000:pos;
+  if(from<0||from+length>bytes.length)throw Error('dati');
+  file.set(bytes.subarray(from,from+length),ptr);ptr+=length;
+ }
+ if(ptr!==file.length)throw Error('file');
+ mediaURL=URL.createObjectURL(new Blob([file],{type:'video/mp4'}));
+ save.href=mediaURL;save.download='EIM1-OpenAI.mp4';
+ statusText.textContent='La copia MP4 è pronta.';
+ return mediaURL;
+}
+function prepare(){
+ if(mediaURL)return Promise.resolve(mediaURL);
+ if(!preparing){
+  statusText.textContent='Preparazione della copia MP4…';
+  preparing=offlineCopy().catch(()=>{preparing=null;statusText.textContent='Download interrotto. Riprova fra poco.';return null;});
+ }
+ return preparing;
+}
+save.addEventListener('click',async e=>{
+ if(mediaURL)return;
+ e.preventDefault();if(save.hasAttribute('aria-busy'))return;
+ save.setAttribute('aria-busy','true');let u=await prepare();
+ save.removeAttribute('aria-busy');if(u)save.click();
+});
+let recovering=false;
+async function fallback(){
+ if(recovering)return;recovering=true;
+ if(player)player.destroy();
+ const at=target??film.currentTime,playing=!film.paused;
+ const u=await prepare();if(u){
+  film.src=u;film.addEventListener('loadedmetadata',()=>{film.currentTime=at;if(playing)film.play().catch(()=>{});},{once:true});
+ }
+}
+if(film.canPlayType('application/vnd.apple.mpegurl')&&(/Apple/.test(navigator.vendor)||!window.Hls||!Hls.isSupported())){
+ film.src=playlist;
+ film.addEventListener('error',fallback,{once:true});
+}else if(window.Hls&&Hls.isSupported()){
+ player=new Hls({maxBufferLength:18,maxMaxBufferLength:30,backBufferLength:20,capLevelToPlayerSize:true});
+ player.on(Hls.Events.ERROR,(_,ev)=>{if(ev.fatal)fallback()});
+ player.loadSource(playlist);player.attachMedia(film);
+}else{fallback()}
+function go(){if(target===null)return;film.currentTime=target;target=null;film.play().catch(()=>{});}
+film.addEventListener('loadedmetadata',go);
+list.forEach(btn=>btn.addEventListener('click',()=>{
+ target=Number(btn.dataset.time);
+ if(film.readyState>0)go();else film.play().catch(()=>{});
+ const r=film.getBoundingClientRect();if(r.top<0||r.bottom>innerHeight)film.scrollIntoView({block:'center'});
+}));
+film.addEventListener('timeupdate',()=>{let cur=list[0];for(let b of list)if(Number(b.dataset.time)<=film.currentTime+.05)cur=b;
+list.forEach(b=>{if(cur===b)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')})});
+document.getElementById('read-all').onclick=()=>document.getElementById('trascrizione').open=true;
+if(location.hash==='#trascrizione')document.getElementById('trascrizione').open=true;
+</script></body></html>

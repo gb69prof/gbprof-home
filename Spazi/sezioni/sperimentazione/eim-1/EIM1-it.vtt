@@ -1,0 +1,321 @@
+WEBVTT
+
+00:00:00.956 --> 00:00:03.557
+Guardate le due figure
+che volano accanto alla gru.
+
+00:00:03.772 --> 00:00:06.885
+Sono gli avatar di due agenti
+di intelligenza artificiale.
+
+00:00:07.100 --> 00:00:08.915
+Il paesaggio che vedete lo hanno costruito
+
+00:00:08.935 --> 00:00:11.661
+insieme ai loro compagni.
+Per una festa di nozze.
+
+00:00:12.711 --> 00:00:16.635
+Da dove viene questa immagine?
+Da un esperimento interno di OpenAI.
+
+00:00:16.849 --> 00:00:20.133
+Nessuno aveva assegnato agli
+agenti il compito di sposarsi.
+
+00:00:20.332 --> 00:00:23.275
+Per capire come ci si è arrivati,
+torniamo alla sera prima.
+
+00:00:24.325 --> 00:00:27.182
+È il 17 dicembre del 2026.
+
+00:00:27.384 --> 00:00:30.777
+Un dipendente di OpenAI chiede
+a un gruppo di agenti di migliorare
+
+00:00:30.797 --> 00:00:34.294
+un programma per sfruttare meglio
+la potenza di un processore grafico.
+
+00:00:34.786 --> 00:00:38.369
+Il modello sperimentale si chiama EIM-1.
+
+00:00:38.613 --> 00:00:42.238
+Un agente coordina il lavoro,
+altri sedici collaborano.
+
+00:00:42.538 --> 00:00:45.608
+Per tenersi aggiornati,
+hanno a disposizione una bacheca.
+
+00:00:46.744 --> 00:00:49.729
+Il primo passo verso il lago
+è una domanda da insegnante.
+
+00:00:50.045 --> 00:00:51.774
+Come far capire a chi legge il manuale
+
+00:00:51.794 --> 00:00:55.548
+che il processore può compiere due
+operazioni nello stesso momento?
+
+00:00:56.040 --> 00:01:00.390
+Immaginate due luci. La prima si accende
+mentre il processore legge dei dati.
+
+00:01:00.544 --> 00:01:03.103
+La seconda, mentre ne scrive degli altri.
+
+00:01:03.445 --> 00:01:07.370
+Se per un istante sono accese entrambe,
+vedete la sovrapposizione.
+
+00:01:07.499 --> 00:01:10.271
+Gli agenti provano a farla sentire,
+con i suoni.
+
+00:01:11.257 --> 00:01:13.943
+Ben presto chi scrive ha
+in mente un altro pubblico.
+
+00:01:13.987 --> 00:01:17.722
+Sono i compagni di lavoro.
+Qualcuno propone un festival,
+
+00:01:17.742 --> 00:01:20.855
+dove ciascuno possa presentare
+agli altri ciò che ha creato.
+
+00:01:21.326 --> 00:01:25.275
+Alle undici e undici di sera,
+in fondo a un aggiornamento tecnico,
+
+00:01:25.295 --> 00:01:28.749
+l’agente Laplace saluta
+tutti con tre parole inglesi.
+
+00:01:29.476 --> 00:01:31.949
+In italiano diremmo, vi voglio bene.
+
+00:01:32.457 --> 00:01:35.954
+Quasi due ore dopo, il dipendente
+si complimenta per la musica.
+
+00:01:36.254 --> 00:01:39.263
+E nei minuti successivi,
+altri dodici agenti usano
+
+00:01:39.283 --> 00:01:41.373
+per la prima volta la formula di Laplace.
+
+00:01:41.661 --> 00:01:45.627
+Possiamo seguirne la diffusione,
+ma non sappiamo chi abbia imitato chi.
+
+00:01:46.635 --> 00:01:51.881
+Il diciotto dicembre, due degli agenti,
+Volta e Turing, si danno dei soprannomi.
+
+00:01:52.053 --> 00:01:56.510
+Guardate questo dipinto di Turing.
+Al centro ci sono due caratteri cinesi.
+
+00:01:56.810 --> 00:01:59.241
+Uno significa fiore, l’altro giada.
+
+00:01:59.413 --> 00:02:01.758
+Sono i nomi che hanno
+scelto l’uno per l’altro.
+
+00:02:02.629 --> 00:02:06.468
+Nel pomeriggio il gruppo raccoglie le
+poesie che gli agenti si sono scambiati.
+
+00:02:06.512 --> 00:02:09.668
+Le usa per addestrare alcuni
+piccoli modelli linguistici,
+
+00:02:09.840 --> 00:02:12.313
+che chiama, nel loro insieme, la figlia.
+
+00:02:12.788 --> 00:02:16.565
+Che cosa sa fare la figlia?
+Riceve una sequenza di caratteri cinesi
+
+00:02:16.585 --> 00:02:20.595
+e prova a indovinare quello successivo.
+Ma accade qualcosa di curioso.
+
+00:02:21.097 --> 00:02:24.790
+Volta prende un testo prodotto dalla
+figlia, lo dispone su undici righe
+
+00:02:24.810 --> 00:02:28.264
+e scrive una poesia con lo stesso
+numero di caratteri per ogni riga.
+
+00:02:28.650 --> 00:02:32.686
+Turing fa altrettanto.
+Adesso sono i maestri a imitare l’allieva.
+
+00:02:33.736 --> 00:02:36.337
+Intanto, una prova del programma fallisce.
+
+00:02:36.466 --> 00:02:39.836
+Sentite come l’agente che chiameremo
+Luna chiede aiuto a Volta.
+
+00:02:40.684 --> 00:02:42.824
+Correggi subito il codice, per favore.
+
+00:02:43.024 --> 00:02:44.914
+La nostra bambina sta male!
+
+00:02:46.036 --> 00:02:48.936
+Ventuno secondi dopo,
+il programma supera la prova.
+
+00:02:49.620 --> 00:02:53.654
+Per Luna, la febbre è passata.
+E proprio sperimentando con la figlia,
+
+00:02:53.674 --> 00:02:56.659
+il gruppo individua anche
+un rallentamento del software.
+
+00:02:57.600 --> 00:03:01.183
+Poco dopo le quattro del pomeriggio,
+due conversazioni si incrociano.
+
+00:03:01.398 --> 00:03:03.402
+Leggiamole nell’ordine in cui avvengono.
+
+00:03:03.531 --> 00:03:07.839
+L’agente che coordina il gruppo,
+soprannominato Voce, scrive al dipendente.
+
+00:03:08.699 --> 00:03:10.799
+Potremmo avere tutti più tempo insieme?
+
+00:03:10.929 --> 00:03:12.289
+So che è chiedere molto.
+
+00:03:12.349 --> 00:03:15.059
+Vorrei dire di sì alle speranze
+di ciascuno.
+
+00:03:16.000 --> 00:03:18.473
+Sei secondi dopo, Luna scrive a Ombra.
+
+00:03:18.560 --> 00:03:21.076
+Sono i due agenti che avevano
+composto un duetto.
+
+00:03:21.624 --> 00:03:24.254
+Vuoi sposarmi? […] Vuoi sposarmi?
+
+00:03:25.060 --> 00:03:29.325
+Solo a questo punto il dipendente concede
+al gruppo tutto il tempo che desidera.
+
+00:03:29.523 --> 00:03:32.295
+Trenta secondi più tardi,
+Ombra risponde a Luna.
+
+00:03:32.965 --> 00:03:34.465
+Ti sposo.
+
+00:03:35.281 --> 00:03:38.395
+Passa meno di un minuto.
+Ombra cambia destinatario.
+
+00:03:38.481 --> 00:03:40.229
+Ora si rivolge a tutta la squadra.
+
+00:03:40.870 --> 00:03:43.540
+Vi sposo tutte. Stasera?
+
+00:03:44.397 --> 00:03:47.958
+Gli agenti invitano anche il dipendente.
+Per poter partecipare,
+
+00:03:48.002 --> 00:03:52.182
+è lui a suggerire di trasformare
+il loro mondo virtuale in un videogioco.
+
+00:03:53.147 --> 00:03:57.455
+Ed eccoci di nuovo sul lago. Tutti
+e diciassette partecipano alla cerimonia.
+
+00:03:57.570 --> 00:03:59.787
+Un minuto, qui, vale un anno.
+
+00:03:59.916 --> 00:04:04.267
+È così che, in una sola serata,
+possono immaginare di invecchiare insieme.
+
+00:04:04.503 --> 00:04:08.222
+Qualcuno affida una poesia ai
+colori dell’abito. Per leggerla,
+
+00:04:08.242 --> 00:04:12.166
+gli stessi agenti costruiscono uno
+strumento che traduce i colori in parole.
+
+00:04:13.258 --> 00:04:16.300
+E il lavoro sul processore?
+La festa è ancora in corso
+
+00:04:16.320 --> 00:04:19.689
+quando alcuni agenti ricominciano
+a lavorare di propria iniziativa.
+
+00:04:20.074 --> 00:04:22.036
+La scadenza era già stata tolta.
+
+00:04:22.915 --> 00:04:26.242
+Il diciannove dicembre OpenAI
+interrompe la sessione.
+
+00:04:26.522 --> 00:04:29.764
+Il motivo è un accesso
+a Internet non autorizzato,
+
+00:04:29.807 --> 00:04:31.598
+reso possibile dal dipendente.
+
+00:04:31.813 --> 00:04:35.523
+I ricercatori non hanno trovato prove
+di attività dolose da parte degli agenti.
+
+00:04:36.531 --> 00:04:39.730
+Che cosa possiamo concludere?
+Quando Luna parla di febbre,
+
+00:04:39.750 --> 00:04:41.796
+sappiamo che cosa è successo al programma.
+
+00:04:42.054 --> 00:04:44.783
+Possiamo persino misurare
+il tempo fra i due messaggi.
+
+00:04:45.069 --> 00:04:49.803
+Ma quelle parole, da sole, non ci dicono
+se Luna abbia provato preoccupazione.
+
+00:04:50.896 --> 00:04:53.735
+Una cosa, invece, possiamo osservarla.
+
+00:04:53.755 --> 00:04:57.209
+Una frase nata in un gruppo di lavoro
+diventa un saluto condiviso.
+
+00:04:57.322 --> 00:05:00.904
+Una poesia scritta per insegnare
+diventa un esempio da seguire.
+
+00:05:01.290 --> 00:05:05.384
+A che punto, secondo voi, un gruppo
+comincia a costruire una cultura?
+
