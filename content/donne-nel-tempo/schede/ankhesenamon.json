@@ -1,0 +1,212 @@
+{
+  "id": "ankhesenamon",
+  "varianti": [
+    "Ankhesenamun",
+    "Ankhesenpaaten",
+    "Ankhesenaton",
+    "Ankhesenamen"
+  ],
+  "anno_ordinamento": -1340,
+  "ambito": "Regalità e culto nell’Egitto della XVIII dinastia",
+  "cronologia": "Seconda metà del XIV secolo a.C. Gli anni di nascita e morte sono ignoti.",
+  "luogo": "Akhetaton (Tell el-Amarna) e Tebe, in Egitto.",
+  "sommario": "Una bambina che segue i genitori sulle pareti di Amarna torna a comparire, con un altro nome, sui mobili di una tomba reale. Le iscrizioni permettono di accompagnarla fino al regno di Tutankhamon.",
+  "documento": "Trono dorato con la coppia reale, anticamera della tomba di Tutankhamon, Carter 91, oggi GEM 4573.",
+  "domanda": "Quali particolari del trono consentono di riconoscere Ankhesenamon? Quale informazione equivalente manca nel racconto ittita della regina rimasta vedova?",
+  "revisione": "2026-12-25",
+  "fonti": [
+    {
+      "id": "donne",
+      "tipo": "Studio",
+      "riferimento": "Dorothea Arnold, James P. Allen e L. Green, The Royal Women of Amarna. Images of Beauty from Ancient Egypt, Metropolitan Museum of Art, 1996. Si vedano il profilo della terza figlia e la discussione delle principesse più giovani.",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Royal_Women_of_Amarna_Images_of_Beauty_from_Ancient_Egypt.pdf",
+      "consultata": "2026-12-25"
+    },
+    {
+      "id": "parete",
+      "tipo": "Documentaria",
+      "riferimento": "Amarna Project, guida alle tombe meridionali, tomba 7 di Parennefer. Descrizione dell’ingresso della sala, lato nord, scena 6.",
+      "url": "https://www.amarnaproject.com/wp-content/uploads/Amarna-Guide-South-Tombs.pdf",
+      "consultata": "2026-12-25"
+    },
+    {
+      "id": "altare",
+      "tipo": "Documentaria",
+      "riferimento": "Staatliche Museen zu Berlin, Ägyptisches Museum und Papyrussammlung, altare domestico da Amarna con la coppia reale e tre figlie, ÄM 14145.",
+      "url": "https://www.smb.museum/en/museums-institutions/museumsinsel-berlin/online-offers/detail/looked-at-house-altar-featuring-akhenaten-nefertiti-and-three-of-their-daughters-under-the-solar-aten/",
+      "consultata": "2026-12-25"
+    },
+    {
+      "id": "trono",
+      "tipo": "Documentaria",
+      "riferimento": "Grand Egyptian Museum, Golden Throne, GEM 4573. Catalogo dell’opera, materiali, scena e datazione al principio del regno.",
+      "url": "https://gem.eg/en/collection/artefacts/golden-throne",
+      "consultata": "2026-12-25"
+    },
+    {
+      "id": "carter",
+      "tipo": "Documentaria",
+      "riferimento": "Griffith Institute, Oxford, Tutankhamun Spatial Archive, oggetto 91. Giornale di scavo, inventari JE 62028 e GEM 4573 e rinvii alle tavole e al corpus delle iscrizioni.",
+      "url": "https://tutankhamun.griffith.ox.ac.uk/object-records/91",
+      "consultata": "2026-12-25"
+    },
+    {
+      "id": "naos",
+      "tipo": "Documentaria",
+      "riferimento": "Griffith Institute, Oxford, Photographs of Egypt by John Ross. Nella sezione sull’anticamera, piccolo santuario dorato, Carter 108, e rilievi della parete posteriore.",
+      "url": "https://www.griffith.ox.ac.uk/gri/4rostut.html",
+      "consultata": "2026-12-25"
+    },
+    {
+      "id": "gesti",
+      "tipo": "Studio",
+      "riferimento": "Herbert E. Winlock, con introduzione e appendice di Dorothea Arnold, Tutankhamun’s Funeral, Metropolitan Museum of Art, 2010, fig. 75. Identificazione dei sovrani e lettura del gesto sullo schienale.",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Tutankhamuns_Funeral.pdf",
+      "consultata": "2026-12-25"
+    },
+    {
+      "id": "ittiti",
+      "tipo": "Studio",
+      "riferimento": "Francis Breyer, Egyptological Remarks Concerning Dahamunzu, pp. 445–452. Frammento 28 delle Gesta di Šuppiluliuma e discussione delle identificazioni.",
+      "url": "https://austriaca.at/0xc1aa5572%200x00277dc9.pdf",
+      "consultata": "2026-12-25"
+    },
+    {
+      "id": "ay",
+      "tipo": "Studio",
+      "riferimento": "American Research Center in Egypt, conversazione con Fatma Ismail e Maggie Bryson, trascrizione del colloquio su Amarna, pp. 6–7, sull’anello segnalato da Percy Newberry e sui limiti della prova.",
+      "url": "https://arce.org/wp-content/uploads/2021/09/Bryson-Transcript-Final.pdf",
+      "consultata": "2026-12-25"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Jean-Pierre Dalbéra, Dossier du trône (tombe de Toutânkhamon / musée du Caire), fotografia dal Museo Egizio del Cairo, Flickr 1815600152. L’autore identifica la coppia e pubblica l’immagine con licenza CC BY 2.0.",
+      "url": "https://www.flickr.com/photos/dalbera/1815600152/",
+      "consultata": "2026-12-25"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Principessa e poi grande sposa reale della XVIII dinastia egizia. Le due forme principali del suo nome segnalano l’epoca in cui crebbe alla corte di Akhenaton e quella in cui fu regina al fianco di Tutankhamon.",
+      "fonti": [
+        "donne",
+        "gesti"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "All’ingresso della tomba di Parennefer, un funzionario della corte egizia, tre bambine seguono i genitori. Gli adulti camminano sotto ripari portati da servitori. Più in basso, scribi e attendenti si inchinano. Fra le figlie, vicina alla sorella maggiore Meritaten, compare la bambina che anni dopo sarebbe stata la sposa di Tutankhamon. Si chiamava allora Ankhesenpaaten. Era la terza figlia del faraone Akhenaton e di Nefertiti, dopo Meritaten e Meketaten. La tomba si trova ad Akhetaton, la città che suo padre aveva fondato sul Nilo nel luogo che oggi chiamiamo Amarna. Di quegli anni restano il suo nome e il posto che le assegnavano nelle immagini di corte. Nessun documento qui noto fissa il giorno della nascita o l’età che aveva quando gli artisti decorarono la parete.\n\nQuel posto aveva un significato anche fuori dal palazzo. Una lastra di calcare proveniente da una casa di Amarna, oggi a Berlino, mostra il re e la regina seduti con tre figlie piccole. In alto il disco del sole, Aton, tende i suoi raggi sulla famiglia. All’estremità di quei raggi gli scultori hanno dato forma di mani. Chi guardava il rilievo in casa vedeva dunque i bambini tra le braccia dei genitori e, nella stessa scena, il rapporto privilegiato che legava la famiglia del re alla divinità. Anche il nome della terza principessa conteneva quello di Aton. Le immagini spiegano così qualcosa che un semplice elenco di parentele lascerebbe in ombra. Ancora bambina, Ankhesenpaaten aveva già una funzione pubblica nel culto voluto dal padre. Non possediamo un racconto della sua infanzia scritto da lei.\n\nSul passaggio dalla sua vita di principessa a quella di regina la documentazione si fa discontinua. Iscrizioni frammentarie provenienti da Ermopoli e da Karnak menzionano una Ankhesenpaaten detta «la giovane». Da quel nome si è cercato di risalire a una figlia della principessa e perfino a un primo matrimonio con Akhenaton. Le lacune delle iscrizioni e la possibilità di altre parentele impediscono di inserire l’episodio fra i fatti della sua vita. Il legame che si può seguire con sicurezza è quello con il giovane re che conosciamo come Tutankhamon. Dopo la morte di Akhenaton e i brevi regni che precedettero la sua ascesa al trono, ritroviamo la terza figlia di Nefertiti al fianco di questo sovrano. La cerimonia delle nozze, l’età precisa della sposa e le trattative che portarono all’unione rimangono fuori dalla nostra vista.\n\nSposarsi a corte significava anche diventare parte della storia religiosa del paese. Sotto il nuovo re tornarono in primo piano Amon e i culti ai quali Akhenaton aveva sottratto risorse. Il giovane sovrano, che aveva portato il nome Tutankhaton, assunse quello di Tutankhamon. Anche il nome della regina cambiò. Al posto del riferimento ad Aton apparve quello ad Amon, conservato nella forma italiana Ankhesenamon. Il cambiamento si capisce bene davanti a un oggetto di quegli anni. Sullo schienale del trono si vedono i raggi del disco solare scendere sulla coppia come sulle immagini della generazione precedente, mentre il nome della regina reca il riferimento ad Amon. Per chi visse allora il passaggio poté dunque avere un aspetto meno netto di quanto suggeriscano due nomi stampati uno sotto l’altro.\n\nSul trono il re è seduto a sinistra. Ankhesenamon è in piedi davanti a lui e tende una mano fino al suo collo. Si distinguono il largo collare, le pieghe dell’abito e le ciocche azzurre della capigliatura. Lo spazio occupato dalla regina e il suo gesto permettono di leggere lo schienale da una parte all’altra. Su un piccolo santuario di legno rivestito d’oro, anch’esso finito nella tomba del re, la stessa donna torna a comparire più volte. In una scena unge il sovrano, in un’altra gli porge due costole di foglia di palma, un augurio di lunga durata per il regno. Qui la regina compie un atto che procura simbolicamente un beneficio al marito e alla regalità. È uno dei suoi compiti meglio documentati. Restano invece ignoti gli eventuali provvedimenti di governo ai quali partecipò.\n\nTutankhamon morì ancora giovane. Il trono e il piccolo santuario furono deposti nella sua tomba nella Valle dei Re. La sepoltura fissò nel tempo diverse immagini della coppia, ma non custodì il seguito della vita della vedova. Il trono d’Egitto passò ad Ay, già alto dignitario. L’egittologo Percy Newberry segnalò un anello che univa il nome di Ankhesenamon a quello di Ay. Per alcuni studiosi i due cartigli accostati indicano che il nuovo sovrano sposò la vedova del predecessore. L’accostamento, da solo, permette di leggere due nomi. Manca l’indicazione del rapporto fra i loro portatori, e nei monumenti di Ay il posto della regina è occupato dalla moglie Tey. La data della morte di Ankhesenamon e la sua sepoltura restano sconosciute.\n\nUn documento conservato lontano dall’Egitto ha dato alla sua vicenda un possibile ultimo episodio. Le Gesta del re ittita Šuppiluliuma, narrate dal figlio Muršili, riferiscono che una regina egizia aveva scritto al sovrano d’Anatolia. Suo marito era morto, dichiarava, e lei chiedeva uno dei figli del re ittita come sposo. Una proposta del genere avrebbe modificato la successione al trono d’Egitto. Si è pensato ad Ankhesenamon perché il nome del faraone morto, trascritto in cuneiforme, è stato accostato a quello di trono di Tutankhamon. Ma la donna compare con una forma che riproduce un titolo egizio, «la sposa del re». Il testo non ne riferisce il nome personale. La possibilità che a scrivere fosse un’altra regina degli ultimi anni di Amarna resta aperta. La nostra ultima immagine certa di Ankhesenamon è ancora quella della sposa di Tutankhamon.",
+      "fonti": [
+        "donne",
+        "parete",
+        "altare",
+        "trono",
+        "gesti",
+        "naos",
+        "carter",
+        "ay",
+        "ittiti"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "donne",
+          "parete"
+        ],
+        [
+          "altare",
+          "donne"
+        ],
+        [
+          "donne"
+        ],
+        [
+          "donne",
+          "trono",
+          "gesti"
+        ],
+        [
+          "trono",
+          "gesti",
+          "naos"
+        ],
+        [
+          "carter",
+          "donne",
+          "ay"
+        ],
+        [
+          "ittiti",
+          "donne"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Le due città che conservano le tracce più leggibili della sua vita sono lontane fra loro. A Tell el-Amarna, nel Medio Egitto, si visitano le tombe dei funzionari della corte paterna. A Tebe, più a sud, si trova la Valle dei Re. Gli oggetti sepolti con Tutankhamon raggiunsero i musei a partire dallo scavo della tomba KV62.",
+      "fonti": [
+        "parete",
+        "carter"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il trono porta tre numeri che rinviano allo stesso mobile. 91 è il numero attribuito durante lo scavo. JE 62028 è la segnatura del Cairo e GEM 4573 quella del Grand Egyptian Museum. La scheda di Oxford rimanda anche alle fotografie del rinvenimento e al corpus delle iscrizioni.",
+      "fonti": [
+        "carter",
+        "trono"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Fra i documenti esaminati non si conservano parole attribuibili con sicurezza ad Ankhesenamon. Sul trono gli artisti scrissero il suo nome e i suoi titoli. Nelle Gesta ittite una regina egizia dice, in traduzione italiana dal passo citato da Francis Breyer, «Mio marito è morto». La frase ci raggiunge attraverso la redazione ittita e la traduzione moderna. Per presentarla come parola di Ankhesenamon bisognerebbe risolvere l’identità della mittente.",
+      "fonti": [
+        "ittiti",
+        "carter"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Nel nome di trono egizio del sovrano defunto e nella sua trascrizione ittita non si possono mettere in corrispondenza tutti i suoni senza interpretare i segni. Anche la successione dei sovrani alla fine del periodo di Amarna è dibattuta. Attribuire la lettera alla vedova di Tutankhamon implica scegliere tra varie soluzioni a entrambi i problemi.",
+      "fonti": [
+        "ittiti",
+        "donne"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "L’immagine mostra lo schienale visto dal davanti. La regina è la figura a destra con la mano protesa. Il nome iscritto e la posizione nella coppia fondano l’identificazione. Il profilo segue le convenzioni artistiche della corte e non permette di ricostruire le fattezze individuali.",
+      "fonti": [
+        "trono",
+        "gesti",
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Nel 1922–1923 gli scavatori trovarono il trono nell’anticamera della tomba di Tutankhamon. La conservazione del mobile permette oggi di osservare insieme la regina, i geroglifici del nome e il disco di Aton. Una fotografia ritagliata sul solo volto farebbe perdere proprio questi indizi.",
+      "fonti": [
+        "carter",
+        "trono"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione regale coeva",
+    "titolo": "Ankhesenamon davanti a Tutankhamon sul trono d’oro",
+    "provenienza": "XVIII dinastia, inizio del regno di Tutankhamon, XIV secolo a.C. Tebe, Valle dei Re, KV62, anticamera. Carter 91, Cairo JE 62028, Grand Egyptian Museum GEM 4573.",
+    "lettura": "Ankhesenamon è in piedi sulla destra. Sopra la coppia si vedono il disco di Aton e le iscrizioni reali.",
+    "alt": "Schienale dorato con la regina in piedi a destra che tocca il collo del re seduto. Sopra di loro si aprono i raggi solari.",
+    "fonte": "trono",
+    "originale": "https://gem.eg/en/collection/artefacts/golden-throne",
+    "credito": "Fotografia di Jean-Pierre Dalbéra al Museo Egizio del Cairo, pubblicata nel 2007. Flickr 1815600152.",
+    "credito_url": "https://www.flickr.com/photos/dalbera/1815600152/",
+    "licenza": "Creative Commons Attribuzione 2.0 Generica (CC BY 2.0).",
+    "licenza_url": "https://creativecommons.org/licenses/by/2.0/",
+    "modifiche": "Conversione in WebP, miniatura quadrata ritagliata sul volto della regina e sul copricapo. Nella fotografia di apertura si conserva l’intera scena.",
+    "file": "volto-ankhesenamon.webp",
+    "miniatura": "miniatura-ankhesenamon.webp",
+    "verificata": "2026-12-25"
+  }
+}
