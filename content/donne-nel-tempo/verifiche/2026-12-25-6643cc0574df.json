@@ -1,0 +1,63 @@
+{
+  "lotto": "2026-12-25",
+  "verificato_il": "2026-12-25T05:09:45+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "689220b22a4ec3c5071b42eff615d394ec5d4b8c243188adea70afb4c7ec4190",
+    "indice.json": "486b41b07def86500230fb360d72f54c012f14e8e82eaab9113469d4fa57ab62",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-ahmose-nefertari.webp": "5860380f1941d3c54b1cc12c7317d74a3e2b723049f8bca2df28599823f6ca3b",
+    "miniatura-ankhesenamon.webp": "a9edbcf0bcb1f91c4df68451a639d4c1ce1790e9d3b8ed1121e0ec3e18fcfbf4",
+    "miniatura-merneith.webp": "3c021ed6a8d45755d2ce129295898a315c6431a93698202951e95be1bf1733bd",
+    "miniatura-nefertari.webp": "06e70d77994d741fdc03f63bf33afb43cc753d35bade96fce011b3f29394c077",
+    "miniatura-sobekneferu.webp": "7f7340ffe7d70f0bf89f1ccf444d22d8d61803fc776865a35f1a93aa347bfed6",
+    "percorsi.html": "4f20327646d3a6ba79ba076ed18e10a353b5892d451dd91b9378372873b004c8",
+    "repertorio.html": "e1cf380d968f63cc67ac867fba62155a9e8c10be54a23279ef95f4c99b037647",
+    "schede/ahmose-nefertari/index.html": "04b2c59752d0879c1cd86c1d0dcb826bf33880946ab5891936e63c530624a2b8",
+    "schede/ankhesenamon/index.html": "c5b944ee3e52a183c0bc8c4c31dad011aebd3ae8e9c48475aecf1146e3f953a7",
+    "schede/merneith/index.html": "8c82a62f76ac1b0808af140c97ab6658e9606f3c8dd31d820a32c252a5aa7b89",
+    "schede/nefertari/index.html": "2cb6632fb6669bad4993b3cf00bfefd40e9d78a1369dd5fb243a80e341592e4d",
+    "schede/sobekneferu/index.html": "132ac1595f5f124b43bddc4ffb4af7bfc2a835043a442fb263cdeb248ababe79",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-ahmose-nefertari.webp": "c6247fc522739cc30d334de293c9658d64317e057f0ab8b27b9bd375be747d05",
+    "volto-ankhesenamon.webp": "c570cebb15ebfd8896ee312d7ab84a28ca5f58e05ecdde391cfb23c97af3257c",
+    "volto-merneith.webp": "17b172fda78f3a78ab663f5063be4520f133859dab9883bc6a52b352def30456",
+    "volto-nefertari.webp": "7fb98b04cda4dc85cb54c4aee4e020365eb920c7ee5d80743046842f8d9f77d9",
+    "volto-sobekneferu.webp": "3bbea3d5813acf73f125a5799d53a6c2c4dd72350c8ef031e8600b1ff9e5a93f"
+  },
+  "commit": "6643cc0574df7cdc94d35c0e4e963719c9f165db",
+  "commit_collaudato": "227ab5b21aa71fa7e0ea9b27e62644ee192b5479",
+  "esito": "Deploy riuscito. Pagine, immagini e ingresso da Lezioni verificati.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/51722012165",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/51722149080",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/32",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/merneith/",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/ahmose-nefertari/",
+      "paragrafi": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/sobekneferu/",
+      "paragrafi": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/nefertari/",
+      "paragrafi": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/ankhesenamon/",
+      "paragrafi": 7
+    }
+  ],
+  "controlli_aggiuntivi": {
+    "url": "https://gbprof.it/Spazi/donne-nel-tempo/repertorio-2.html",
+    "sha256": "37a9ccb3c327d8a8bd247250121e2fddcabb56fa5b2309350d70087c60103677"
+  }
+}
