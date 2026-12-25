@@ -1,0 +1,87 @@
+{
+  "data": "2026-12-25",
+  "nuove": [
+    "merneith",
+    "ahmose-nefertari",
+    "sobekneferu",
+    "nefertari",
+    "ankhesenamon"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Merneith — Le impronte di sigillo dalla tomba di Den e la stele funeraria di Merneith da Abido.",
+    "Ahmose-Nefertari — La stele della Donazione di Karnak e il frammento di rilievo E 11232 del Louvre.",
+    "Sobekneferu — Il sigillo cilindrico EA 16581 del British Museum e la registrazione dell’anno terzo a Kumma.",
+    "Nefertari — La lettera KBo 9.43 alla regina Puduhepa e il facsimile della scena della senet da QV66.",
+    "Ankhesenamon — Trono dorato con la coppia reale, anticamera della tomba di Tutankhamon, Carter 91, oggi GEM 4573."
+  ],
+  "errori": [
+    "merneith tesoro HTTP Error 403: Forbidden",
+    "ahmose-nefertari antenata HTTP Error 403: Forbidden",
+    "ahmose-nefertari qen HTTP Error 429: Too Many Requests",
+    "sobekneferu hawara HTTP Error 503: Service Unavailable",
+    "sobekneferu kumma HTTP Error 503: Service Unavailable",
+    "sobekneferu canone HTTP Error 403: Forbidden",
+    "nefertari senet HTTP Error 429: Too Many Requests",
+    "nefertari lettera HTTP Error 403: Forbidden"
+  ],
+  "verifiche": [
+    "Su main risultavano pubblicate le cento fondative. Nessun lotto del giorno già aperto. Verificate le 24 risorse della ricevuta del 24 dicembre e l’ingresso da Lezioni.",
+    "Controllati 41 indirizzi delle fonti e la corrispondenza fra i 34 paragrafi biografici e i loro riferimenti. Confrontati i dieci WebP con le identificazioni dei cataloghi.",
+    "La revisione settimanale precedente è del 23 dicembre. Test di ripresa superati.",
+    "Ricontrollati gli otto riferimenti con risposta HTTP incompleta tramite le pagine indicizzate dei musei, dei periodici e dei depositi universitari. Per il rapporto Getty è stata verificata una copia integrale accessibile.",
+    "Test di navigazione superati a 390, 768 e 1440 pixel e senza JavaScript. Verificati anche i collegamenti alla seconda pagina statica del repertorio."
+  ],
+  "da_fare": [
+    "Prossime figure del repertorio: Tausret, Tashlultum, Shibtu, Sammuramat, Atossa.",
+    "Merneith: confrontare la doppia numerazione della stele con l’inventario aggiornato del museo del Cairo. Per Ankhesenamon mantenere aperta l’identità della vedova della corrispondenza ittita. Per Nefertari resta incerta l’attribuzione individuale dei resti da QV66.",
+    "Prossimo riesame settimanale entro il 30 dicembre. Ricontrollare gli eventuali riferimenti esterni segnalati."
+  ],
+  "iconografie": [
+    {
+      "id": "merneith",
+      "tipo": "Documento coevo: stele funeraria",
+      "provenienza": "Umm el-Qaab, tomba Y, I dinastia. Museo Egizio del Cairo, SR 2/3217. Numero JE discordante nelle fonti: 34550 nel pannello EES, 34450 nella scheda della fotografia.",
+      "originale": "https://www.flickr.com/photos/71637794@N04/6627195455/",
+      "credito": "Juan R. Lázaro, 31 marzo 2000, via Flickr e Wikimedia Commons.",
+      "licenza": "Creative Commons Attribuzione 2.0 Generica (CC BY 2.0).",
+      "licenza_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "ahmose-nefertari",
+      "tipo": "Raffigurazione coeva identificata da iscrizione",
+      "provenienza": "Musée du Louvre, Département des Antiquités égyptiennes, E 11232. Calcare, circa 1514–1493 a.C. nella cronologia del museo, regno di Amenhotep I. Provenienza proposta: Karnak.",
+      "originale": "https://collections.louvre.fr/en/ark:/53355/cl010012833",
+      "credito": "Fotografia di Rama, Wikimedia Commons, IMG 2873. Opera conservata al Musée du Louvre.",
+      "licenza": "CC BY-SA 3.0 Francia, scelta tra le licenze concesse dal fotografo. Stessa licenza per i derivati.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/"
+    },
+    {
+      "id": "sobekneferu",
+      "tipo": "Raffigurazione coeva, identificazione per confronto",
+      "provenienza": "Fine della XII dinastia. Già Ägyptisches Museum di Berlino, ÄM 14475, lascito Deibel (1899), luogo di ritrovamento del busto non documentato. Parte inferiore proposta: Semna, MFA Boston 24.742.",
+      "originale": "https://archive.org/details/plastikagypter00fech/page/n126/mode/1up",
+      "credito": "Tavola 57 di Hedwig Fechheimer, Die Plastik der Ägypter, Berlino, Bruno Cassirer, 1914. Scansione Internet Archive. Fotografo individuale non indicato nella tavola.",
+      "licenza": "Tavola fotografica del 1914 in pubblico dominio. Public Domain Mark 1.0.",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "nefertari",
+      "tipo": "Raffigurazione funeraria coeva, riprodotta in un facsimile moderno",
+      "provenienza": "Originale dipinto nella Valle delle Regine, Tebe, XIX dinastia. Facsimile di Nina de Garis Davies, eseguito nella tomba nel 1921–1922, tempera su carta. The Metropolitan Museum of Art, inv. 30.4.145.",
+      "originale": "https://images.metmuseum.org/CRDImages/eg/web-large/DT11770.jpg",
+      "credito": "The Metropolitan Museum of Art, Rogers Fund, 1930. Facsimile di Nina de Garis Davies.",
+      "licenza": "Riproduzione Open Access, CC0 1.0. Il museo indica Public Domain.",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "ankhesenamon",
+      "tipo": "Raffigurazione regale coeva",
+      "provenienza": "XVIII dinastia, inizio del regno di Tutankhamon, XIV secolo a.C. Tebe, Valle dei Re, KV62, anticamera. Carter 91, Cairo JE 62028, Grand Egyptian Museum GEM 4573.",
+      "originale": "https://gem.eg/en/collection/artefacts/golden-throne",
+      "credito": "Fotografia di Jean-Pierre Dalbéra al Museo Egizio del Cairo, pubblicata nel 2007. Flickr 1815600152.",
+      "licenza": "Creative Commons Attribuzione 2.0 Generica (CC BY 2.0).",
+      "licenza_url": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  ]
+}
