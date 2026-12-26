@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-26",
+  "nuove": [
+    "tausret",
+    "tashlultum",
+    "shibtu",
+    "sammuramat",
+    "atossa"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Tausret — I nomi sovrapposti nella tomba KV 14 e le date del tempio tebano",
+    "Tashlultum — Frammento di coppa iscritto, Yale Babylonian Collection, YBC 2191 (CDLI P217642).",
+    "Shibtu — Le due ceste sigillate, lettera ARM X 12",
+    "Sammuramat — Stele personale di Assur, VA Ass 1200. Stele di frontiera di Pazarcık e dediche delle statue del tempio di Nabu a Kalhu.",
+    "Atossa — Il confronto fra Erodoto, Storie VII, 2–4, e la dichiarazione di Serse nell’iscrizione XPf."
+  ],
+  "errori": [],
+  "verifiche": [
+    "Le cento fondative risultano pubblicate. Verificati coda, ramo main, registro, PR aperte, ingresso da Lezioni e 25 risorse del lotto del 25 dicembre, inclusa la seconda pagina del repertorio.",
+    "La revisione settimanale registrata il 23 dicembre resta valida per la settimana corrente.",
+    "Controllati i richiami alle fonti nei 34 paragrafi biografici, le didascalie con credito e licenza, la decodifica dei dieci WebP e i collegamenti nella seconda pagina del repertorio. Test di ripresa e navigazione con e senza JavaScript superati."
+  ],
+  "da_fare": [
+    "Prossime figure del repertorio: Amestri, Parisatide, Irdabama, Amanirenas, Amanishakheto.",
+    "Riesaminare entro il 30 dicembre una o più schede edite. Per Shibtu resta ignota la sorte dopo la caduta del palazzo. Per Tashlultum manca una prova della maternità di Enheduanna. Per Sammuramat resta aperta la questione della reggenza. Per Atossa distinguere sempre il racconto teatrale dagli ultimi anni documentabili."
+  ],
+  "iconografie": [
+    {
+      "id": "tausret",
+      "tipo": "Raffigurazione rituale coeva",
+      "provenienza": "Nubia egiziana, tempio di Amada, stipite destro della porta del vestibolo, regno di Siptah (fine XIX dinastia, intorno al 1200 a.C.). Rilievo parietale, figg. 6–7 dell’edizione di Kevin L. Johnson.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Twosret.jpg",
+      "credito": "John D. Croft, 2007, Wikimedia Commons.",
+      "licenza": "CC BY-SA 3.0 Unported",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "tashlultum",
+      "tipo": "Documento coevo in facsimile moderno",
+      "provenienza": "Mesopotamia, periodo antico-accadico. Luogo di ritrovamento ignoto. Yale Babylonian Collection, New Haven, YBC 2191.",
+      "originale": "https://cdli.earth/artifacts/217642",
+      "credito": "Albert T. Clay, Yale University Press, 1915, tavola IV, figura 7. Riproduzione digitale Yale University Library.",
+      "licenza": "Pubblico dominio, disegno pubblicato nel 1915.",
+      "licenza_url": "https://commons.wikimedia.org/wiki/File:Miscellaneous_inscriptions_in_the_Yale_Babylonian_collection_(IA_miscellaneousins00clay).pdf#Licensing"
+    },
+    {
+      "id": "shibtu",
+      "tipo": "Testimonianza indiretta · sito archeologico",
+      "provenienza": "Tell Hariri, Siria, palazzo reale dell’inizio del II millennio a.C. Fotografia del 4 agosto 2005. Struttura conservata sul sito, priva di inventario museale. Archivio Wikimedia Commons, Mari-InsideThePalace.jpg.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/8/89/Mari-InsideThePalace.jpg",
+      "credito": "Heretiq, fotografia propria, via Wikimedia Commons.",
+      "licenza": "CC BY-SA 2.5 Generic, anche per le due versioni WebP",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+    },
+    {
+      "id": "sammuramat",
+      "tipo": "Documento coevo, stele personale priva di ritratto",
+      "provenienza": "Dalla fila delle stele di Assur, Iraq, circa 809 a.C. Vorderasiatisches Museum, Staatliche Museen zu Berlin, VA Ass 1200. Numero di scavo Ass. 15712.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Stele_of_the_Assyrian_queen_Shammuramat,_from_Assur,_Iraq,_c._809_BCE._Pergamon_Museum,_Germany.jpg",
+      "credito": "Osama Shukir Muhammed Amin FRCP(Glasg), Berlino, 11 agosto 2014, via Wikimedia Commons.",
+      "licenza": "Creative Commons Attribuzione – Condividi allo stesso modo 4.0 Internazionale, anche per i due derivati.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "atossa",
+      "tipo": "Documento di contesto coevo alla successione, iscrizione del figlio",
+      "provenienza": "Persepoli, cosiddetti quartieri della regina. Calcare, 486–465 a.C. Museo nazionale dell’Iran, Teheran. Sigla epigrafica XPf, esemplare antico-persiano.",
+      "originale": "https://www.livius.org/storage/7426/conversions/xpf1_photo-default.jpg",
+      "credito": "Fotografia di Jona Lendering, Livius.org. Museo nazionale dell’Iran, Teheran.",
+      "licenza": "CC0 1.0 Universal.",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ]
+}
