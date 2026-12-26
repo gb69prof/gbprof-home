@@ -1,0 +1,68 @@
+{
+  "lotto": "2026-12-26",
+  "verificato_il": "2026-12-26T05:04:49+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "412246fca30b495568ab9f0bf0093779fffaff22bb7625b4c0e45f13ee13a088",
+    "indice.json": "a148250d50f4d0f50a2861f7219131da4b31f3a40d99d05b6304c6b2b391a8ec",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-atossa.webp": "9ef3cd7bdc143620824b25bbba74c9d2e7fa8facfaa4516c100d3b7357e9e0d2",
+    "miniatura-sammuramat.webp": "2e2f3155e3784848bdce3cb33fdf0794f404cab4fd402a17bb39d6f34bbb6c6e",
+    "miniatura-shibtu.webp": "7c9b9740f5cbbaefc9d7350e53b3f35ab2a6db07ac257a20a1b5d2fa4971e036",
+    "miniatura-tashlultum.webp": "9a44b5acfa19826a8fc98fac166681b2ba544b2eadd12c10179cf1102d9a7123",
+    "miniatura-tausret.webp": "817236a6d47b85fa76ddaccc4e9062f41dcca082bff953c40bdca740f19dc73b",
+    "percorsi.html": "6a5c7f3a01b76fe8af4c95255d94c29dfc85011176d31c4c95d2dac44780c211",
+    "repertorio.html": "e1cf380d968f63cc67ac867fba62155a9e8c10be54a23279ef95f4c99b037647",
+    "schede/atossa/index.html": "6029a0dc499ba5e3b194a4b258e50ad4cbed3d8b5434943e4f32f9786428b329",
+    "schede/sammuramat/index.html": "42133042961ddc26147cb3d0587d857155c43715e75610cad456820d12471069",
+    "schede/shibtu/index.html": "a9e87d605def4f126446232a8830e34ca6e3362030d0eceb71680c2eb6838665",
+    "schede/tashlultum/index.html": "a85da1a663dcf46b44a76db5a9a31ac864792f88537d6ea22ce913af5ce6923a",
+    "schede/tausret/index.html": "0366cfe4201f4b46440c389fc03b3876df836e8de2e85a4ce302e4327e62ce66",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-atossa.webp": "c3a579add2a809456e937da94a768b2f492e67a3c45a8ab86709eec55cf53e28",
+    "volto-sammuramat.webp": "df3eef31691222a4cd1ad9d41886fd5d96e1d5c680f16d47b3ff01b47f841430",
+    "volto-shibtu.webp": "3c611a3fbdefa33fe1477b855ccaad57e6784c28f5a1ee85adbc0beb329e0a9f",
+    "volto-tashlultum.webp": "0c6b0378dd79d59b1266e8cd4fc30044b56a03fb663d529d2b460bf83958885d",
+    "volto-tausret.webp": "c28ca66727ed869ee61319eddde4b63d5d0d4ace8f2e006b1cd2475e0a06d391"
+  },
+  "commit": "7f166c6a9e2681140d6959fc842b9ba8d148b7ce",
+  "commit_collaudato": "29ab1e2cb260c521d220109827118ce153aa58d3",
+  "esito": "Deploy riuscito. Verificati ingresso da Lezioni, collegamenti canonici, 34 paragrafi biografici e 25 risorse incluse le dieci immagini del lotto.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/51894008679",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/51894170780",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/33",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/tausret/",
+      "sha256": "0366cfe4201f4b46440c389fc03b3876df836e8de2e85a4ce302e4327e62ce66",
+      "paragrafi": 8
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/tashlultum/",
+      "sha256": "a85da1a663dcf46b44a76db5a9a31ac864792f88537d6ea22ce913af5ce6923a",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/shibtu/",
+      "sha256": "a9e87d605def4f126446232a8830e34ca6e3362030d0eceb71680c2eb6838665",
+      "paragrafi": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/sammuramat/",
+      "sha256": "42133042961ddc26147cb3d0587d857155c43715e75610cad456820d12471069",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/atossa/",
+      "sha256": "6029a0dc499ba5e3b194a4b258e50ad4cbed3d8b5434943e4f32f9786428b329",
+      "paragrafi": 7
+    }
+  ],
+  "controlli_aggiuntivi": {
+    "url": "https://gbprof.it/Spazi/donne-nel-tempo/repertorio-2.html",
+    "sha256": "3fba55b109ce24c17c22d6d76b2d5b5828112f8c72f00b7fbd67f05fb19cca67"
+  }
+}
