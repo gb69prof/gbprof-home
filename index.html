@@ -599,7 +599,7 @@ html{scroll-padding-top:0;scroll-behavior:auto}
 #libro .gb-door-art{position:absolute;right:0;top:0;width:34%;height:100%;z-index:-1;background-image:var(--art);background-repeat:no-repeat;mask-image:linear-gradient(90deg,transparent,#000 28%)}
 #libro .gb-door:hover,#libro .gb-feature:hover{border-color:#95552b;background-color:#fffaec}
 #libro .gb-featured{margin:.15vw 2.7% 0;padding:0 0 .8vw}
-#libro .gb-featured h2,#libro .gb-laboratori h2{display:flex;align-items:center;justify-content:center;gap:.75em;color:var(--wine);font-size:clamp(22px,2.05vw,37px);font-weight:bold;text-align:center;margin:.2em 0 .45em}
+#libro .gb-featured h2{display:flex;align-items:center;justify-content:center;gap:.75em;color:var(--wine);font-size:clamp(22px,2.05vw,37px);font-weight:bold;text-align:center;margin:.2em 0 .45em}
 #libro .gb-featured h2:before,#libro .gb-featured h2:after{content:"";width:10.4vw;max-width:186px;height:1px;background:linear-gradient(90deg,transparent,#9c4b34)}
 #libro .gb-featured h2:after{transform:scaleX(-1)}
 #libro .gb-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.45vw}
@@ -609,9 +609,6 @@ html{scroll-padding-top:0;scroll-behavior:auto}
 #libro .gb-feature-copy strong{font-family:Frontespizio,Georgia,serif;font-size:clamp(17px,1.52vw,27px);font-weight:700;letter-spacing:-.02em}
 #libro .gb-feature-copy small{font-size:clamp(13px,1.12vw,20px);line-height:1.23}
 #libro .gb-arrow{flex:none;border:1px solid #cdbda5;border-radius:50%;width:clamp(25px,2.15vw,39px);height:clamp(25px,2.15vw,39px);display:grid;place-items:center;font:clamp(24px,2vw,35px)/.8 Georgia;margin-right:.52vw}
-#libro .gb-laboratori{margin:2.4rem 3% 1rem;scroll-margin-top:1rem;padding:1.1rem 1.4rem;border-top:1px solid #b9a486}
-#libro .gb-laboratori nav{display:flex;justify-content:center;flex-wrap:wrap;gap:.45rem 1.4rem}
-#libro .gb-laboratori a{display:inline-flex;align-items:center;min-height:44px;line-height:1.2;color:var(--wine);text-decoration:underline}
 #libro .home-illustrata .gb-footer{margin:0;padding:.6rem 1rem 1rem;color:#6c4e33;display:flex;justify-content:center;gap:.3rem 1.5rem;flex-wrap:wrap}
 #libro .gb-footer a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:1100px){
@@ -663,7 +660,6 @@ html{scroll-padding-top:0;scroll-behavior:auto}
  #libro .gb-feature-copy strong{font-size:18px}
  #libro .gb-feature-copy small{font-size:14px}
  #libro .gb-arrow{margin-right:.4rem;width:25px;height:25px}
- #libro .gb-laboratori{margin-top:1.4rem;padding:1rem .4rem}
 }
 @media(max-width:520px){
  #libro .gb-top{padding:.6rem .7rem .4rem}
@@ -726,6 +722,58 @@ html{scroll-padding-top:0;scroll-behavior:auto}
 #libro .gb-feature:last-child .gb-feature-copy strong{font-size:clamp(16px,1.32vw,24px)}
 @media(min-width:801px){#libro .gb-lead{font-size:clamp(15px,1.28vw,23px)}}
 @media(max-width:520px){#libro .gb-feature:last-child .gb-feature-copy strong{font-size:20px}}
+
+/* Il libro dei laboratori. Le immagini sono decorative, le voci sono link HTML. */
+#libro .gb-laboratori{
+  width:94%;max-width:1220px;max-width:min(1220px,max(880px,134svh));
+  margin:clamp(20px,3vw,48px) auto 1rem;scroll-margin-top:1rem;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;
+  border:3px solid #865829;border-radius:20px;box-shadow:0 3px 0 #af9063,0 8px 18px #49280742;
+  background:#976a39;container-type:inline-size;
+}
+#libro .lab-page{
+  --side:270deg;--symbol:#4a591b;position:relative;min-width:0;text-align:center;
+  display:flex;flex-direction:column;padding:7% 4% 6%;border-radius:17px 6% 6% 17px;
+  background:linear-gradient(var(--side),#60402252,transparent 7%,transparent 93%,#ba874528),
+    var(--grain),radial-gradient(ellipse,#fffbf2 51%,#f9edda);
+  box-shadow:inset 0 0 0 2px #eedbb9,inset 0 0 12px #9a6a3455;
+}
+#libro .lab-av{--side:90deg;--symbol:var(--wine);border-radius:6% 17px 17px 6%}
+#libro .lab-page::before{
+  content:"";position:absolute;inset:2% 2.4%;border:3px double #b69860;
+  border-radius:12px;pointer-events:none;
+}
+#libro .lab-page h2{
+  color:var(--wine);font:700 clamp(24px,3.55cqw,44px)/1.12 var(--title);
+  letter-spacing:-.03em;padding-inline:1%;
+}
+#libro .lab-page p{font:italic clamp(18px,2.4cqw,30px)/1.2 Georgia,serif;margin-top:.18em}
+#libro .lab-page .gb-flourish{font:clamp(18px,2.4cqw,30px)/1 Georgia,serif;margin:.24em 0 .1em}
+#libro .lab-page .gb-flourish::before,#libro .lab-page .gb-flourish::after{width:12%}
+/* Due finestre di 710 × 504 sulla tavola originale, origine (30,209) e (794,209). */
+#libro .lab-scene{position:relative;overflow:hidden;aspect-ratio:710/504;margin:auto 0 2%;width:100%;mix-blend-mode:multiply}
+#libro .lab-scene img{position:absolute;max-width:none;width:216.33803%;height:auto;left:-4.22535%;top:-41.46825%}
+#libro .lab-av .lab-scene img{left:-111.83099%}
+#libro .lab-page nav{margin:0 4%;border-top:1px solid #ac8b52;text-align:left}
+#libro .lab-page nav a{
+  display:flex;gap:.7em;align-items:center;padding:.51em .35em;border-bottom:1px solid #ac8b52;
+  min-height:56px;font:clamp(16px,2.06cqw,25px)/1.17 Georgia,serif;color:#271a12;
+}
+#libro .lab-page nav svg{width:1.55em;flex:none;color:var(--symbol);stroke:currentColor;fill:none;stroke-width:2;stroke-linejoin:round}
+#libro .lab-page nav span{display:block;border-left:1px solid #aa874e;padding-left:.7em}
+#libro .lab-page strong{display:block;font:700 1.24em/1.16 var(--title);letter-spacing:-.015em}
+#libro .lab-page nav a::after{content:"";flex:none;width:.52em;height:.52em;border:solid var(--wine);border-width:.13em .13em 0 0;transform:rotate(45deg);margin:0 .2em 0 auto}
+#libro .lab-page nav a:is(:hover,:focus-visible,:active){background:#e8c89550;color:var(--wine)}
+#libro .lab-page nav a:focus-visible{outline-offset:-3px}
+#libro .door-labs small{max-width:17em}
+@media(max-width:739px){
+  #libro .gb-laboratori{max-width:510px;grid-template-columns:minmax(0,1fr);background:none;box-shadow:none;border:0;gap:1rem}
+  #libro .lab-page{--side:90deg;border-radius:15px;border:2px solid #926634;box-shadow:0 3px 7px #5437173b}
+  #libro .lab-page h2{font-size:clamp(21px,7.2cqw,37px)}
+  #libro .lab-page p,#libro .lab-page .gb-flourish{font-size:clamp(17px,5.1cqw,26px)}
+  #libro .lab-page nav a{font-size:clamp(16px,4.6cqw,22px);gap:.5em;min-height:64px}
+  #libro .lab-page nav span{padding-left:.5em}
+}
 </style>
 
 </head>
@@ -826,7 +874,7 @@ html{scroll-padding-top:0;scroll-behavior:auto}
     <div class="gb-shelf" aria-hidden="true"></div>
   </section>
   <nav class="gb-doors" aria-label="Altri percorsi">
-    <a href="#laboratori" class="gb-door door-labs"><span class="gb-door-icon" aria-hidden="true">▪</span><span><strong>Laboratori immersivi</strong><small>Percorsi 3D, ricostruzioni,<br> ambienti esplorabili</small></span><span class="gb-door-art" aria-hidden="true"></span></a>
+    <a href="#laboratori" class="gb-door door-labs"><span class="gb-door-icon" aria-hidden="true">▪</span><span><strong>Laboratori</strong><small>Esperienze immersive<br> e lezioni audio-video</small></span><span class="gb-door-art" aria-hidden="true"></span></a>
     <a href="#spazi" class="gb-door door-paths"><span class="gb-door-icon" aria-hidden="true">▪</span><span><strong>Percorsi interdisciplinari</strong><small>Collegamenti tra discipline,<br> idee, temi e problemi</small></span><span class="gb-door-art" aria-hidden="true"></span></a>
     <a href="#strumenti" class="portal portal-strumenti gb-door door-tools"><span class="gb-door-icon" aria-hidden="true">▪</span><span><strong>Strumenti e risorse</strong><small>Appunti, mappe, schede,<br> video e materiali di lavoro</small></span><span class="gb-door-art" aria-hidden="true"></span></a>
   </nav>
@@ -839,18 +887,39 @@ html{scroll-padding-top:0;scroll-behavior:auto}
       <a class="gb-feature" href="/Spazi/donne-nel-tempo/"><span class="gb-portrait portrait-donne" aria-hidden="true"></span><span class="gb-feature-copy"><strong>Libera — Donne nel tempo</strong><small>Archivio di donne reali dalla storia all’oggi</small></span><span class="gb-arrow" aria-hidden="true">›</span></a>
     </div>
   </section>
-  <section class="gb-laboratori" id="laboratori" aria-labelledby="gb-labs-title">
-    <h2 id="gb-labs-title">Laboratori immersivi</h2>
-    <nav aria-label="Scegli un laboratorio">
-      <a href="/Spazi/recanati-1819/">Con Leopardi</a>
-      <a href="https://manzoni-saint-roch-gbprof.gbprof.chatgpt.site/">Con Manzoni</a>
-      <a href="/Spazi/sezioni/storia/">Storia e antropologia</a>
-      <a href="/Spazi/sezioni/fisica/">Fisica e universo</a>
-      <a href="/Spazi/sezioni/scienze-della-vita/">Scienze della vita</a>
-      <a href="/Spazi/sezioni/mente/">Mente e neuroscienze</a>
-      <a href="/Spazi/sezioni/sperimentazione/">Sperimentazione</a>
-      <a href="#spazi">Tutti i percorsi →</a>
-    </nav>
+  <section class="gb-laboratori" id="laboratori" aria-label="Laboratori" tabindex="-1">
+    <section class="lab-page lab-3d" aria-labelledby="lab-immersivi">
+      <h2 id="lab-immersivi">Laboratori immersivi</h2>
+      <p>Esplora i luoghi in 3D</p>
+      <div class="gb-flourish" aria-hidden="true">❧</div>
+      <div class="lab-scene" aria-hidden="true"><img src="/Spazi/libro-aperto/laboratori-2026.webp" width="1536" height="1024" loading="lazy" decoding="async" alt=""></div>
+      <nav aria-labelledby="lab-immersivi">
+        <a href="/IV-anno/Letteratura/Foscolo/Zante/">
+          <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 2 29 9v14l-13 7-13-7V9Z M3 9l13 7 13-7M16 16v14"/></svg>
+          <span><strong>Ugo Foscolo</strong>Zante · Abitare Foscolo</span>
+        </a>
+        <a href="/Spazi/recanati-1819/">
+          <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 2 29 9v14l-13 7-13-7V9Z M3 9l13 7 13-7M16 16v14"/></svg>
+          <span><strong>Giacomo Leopardi</strong>Recanati 1819</span>
+        </a>
+      </nav>
+    </section>
+    <section class="lab-page lab-av" aria-labelledby="lab-audio-video">
+      <h2 id="lab-audio-video">Laboratori audio-video</h2>
+      <p>Guarda e ascolta le lezioni</p>
+      <div class="gb-flourish" aria-hidden="true">❧</div>
+      <div class="lab-scene" aria-hidden="true"><img src="/Spazi/libro-aperto/laboratori-2026.webp" width="1536" height="1024" loading="lazy" decoding="async" alt=""></div>
+      <nav aria-labelledby="lab-audio-video">
+        <a href="https://manzoni-saint-roch-gbprof.gbprof.chatgpt.site/">
+          <svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14"/><path d="M13 10v12l9-6Z" fill="currentColor" stroke="none"/></svg>
+          <span><strong>Alessandro Manzoni</strong>I promessi sposi</span>
+        </a>
+        <a href="/Spazi/laboratorio-letteratura/verga/">
+          <svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14"/><path d="M13 10v12l9-6Z" fill="currentColor" stroke="none"/></svg>
+          <span><strong>Giovanni Verga</strong>Equilibrio fragile</span>
+        </a>
+      </nav>
+    </section>
   </section>
 </main>
 <footer class="gb-footer" data-gbprof-compliance-footer><a href="#sapere-dialogo">Perché questo sito</a><a id="come-lavoro" href="/Spazi/come-lavoro/">Come lavoro</a><a href="mailto:gb.prof.69@gmail.com">Contatti</a><a href="/privacy.html">Privacy dei materiali</a><a href="/accessibilita.html">Accessibilità</a></footer>
@@ -863,8 +932,10 @@ html{scroll-padding-top:0;scroll-behavior:auto}
 <li data-keys="V anno quinto italiano"><a href="/V-anno/">5° anno<small>Letteratura e storia del Novecento</small></a></li>
 <li data-keys="storia"><a href="/Spazi/donne-nel-tempo/">Donne nel tempo<small>L’archivio biografico di Libera</small></a></li>
 <li data-keys="arte grafica"><a href="/Spazi/storia-del-fumetto/">Il fumetto racconta la realtà<small>Storie, diritti, società</small></a></li>
-<li data-keys="leopardi recanati 3d immersivo"><a href="/Spazi/recanati-1819/">Con Leopardi<small>Recanati 1819 · Percorso 3D</small></a></li>
-<li data-keys="manzoni promessi sposi 3d immersivo"><a href="https://manzoni-saint-roch-gbprof.gbprof.chatgpt.site/">Con Manzoni<small>Scene e percorsi guidati</small></a></li>
+<li data-keys="laboratori immersivi immersivo 3d visore zacinto"><a href="/IV-anno/Letteratura/Foscolo/Zante/">Ugo Foscolo<small>Zante · Abitare Foscolo · Percorso 3D</small></a></li>
+<li data-keys="laboratori immersivi giacomo leopardi recanati 3d immersivo visore"><a href="/Spazi/recanati-1819/">Con Leopardi<small>Recanati 1819 · Percorso 3D</small></a></li>
+<li data-keys="laboratori alessandro manzoni promessi sposi audio video"><a href="https://manzoni-saint-roch-gbprof.gbprof.chatgpt.site/">Con Manzoni<small>I promessi sposi · Percorso audio-video</small></a></li>
+<li data-keys="laboratori audio video malavoglia rosso malpelo gesualdo equilibrio fragile"><a href="/Spazi/laboratorio-letteratura/verga/">Giovanni Verga<small>Il laboratorio della società · Quattro lezioni audio-video</small></a></li>
 <li data-keys="giacomo poesia letteratura"><a href="/UTILITY/PWA-lezioni/gb-linea-letteratura/#leopardi">Leopardi<small>Linea del tempo di letteratura</small></a></li>
 <li data-keys="giovanni malavoglia letteratura"><a href="/Spazi/verga-equilibrio-fragile/">Verga e l’equilibrio fragile<small>Due letture del mondo di Verga</small></a></li>
 <li data-keys="timeline"><a href="/UTILITY/PWA-lezioni/gb-linea-tempo/">Linea del tempo di storia<small>Epoche, civiltà e rivoluzioni</small></a></li>
@@ -1032,8 +1103,8 @@ html{scroll-padding-top:0;scroll-behavior:auto}
 <a class="area-card" style="--tone:#a8dcc2" href="/Spazi/sezioni/scienze-della-vita/" data-search="Scienze della vita I meccanismi della vita. Dalla cellula all'informazione genetica: osserva, manipola e sperimenta nei laboratori di biologia. Cellula Lab 2.0 Nucleotide Lab 3D 2.0 Esplora cellule animali e vegetali in 3D: sei esperienze interattive su proteine, ATP, osmosi, fotosintesi, divisione e stress, con spiegazioni vocali. Nove esperimenti in 3D: nucleotidi, mutazioni, forme del DNA, sette classi di RNA, trascrizione, traduzione e regolazione genica in un banco virtuale interattivo."><div class="area-art"><span class="area-number">04 /</span><img class="area-photo" src="/Spazi/sezioni/foto/scienze-della-vita.webp" width="400" height="304" alt="" loading="lazy" decoding="async"></div><div class="area-copy"><h3>Scienze della vita</h3><p>I meccanismi della vita.</p><span class="area-end"><span>2 progetti</span><span aria-hidden="true">↗</span></span></div></a>
 <a class="area-card" style="--tone:#c3baf1" href="/Spazi/sezioni/mente/" data-search="Mente e neuroscienze Percezione, emozioni e pensiero. Dagli stimoli sensoriali alle reti cerebrali: percorsi e simulazioni per comprendere la mente. Psicologia NeuroLab · I cinque sensi nel cervello Brain Lab 3D 2.0 Dalla psicologia scientifica alle neuroscienze, alla dimensione sociale e culturale della mente: undici domande per seguire i cambiamenti di oggetto e metodo. Dal mondo esterno all’esperienza: scegli vista, udito, olfatto, gusto o tatto, regola l’intensità dello stimolo e segui gli impulsi fino alle aree cerebrali che partecipano alla percezione. Atlante anatomico derivato da risonanza magnetica, 27 schede e 19 simulazioni: paura, gioia, dolore, pensiero astratto, percezione e altre reti cerebrali, in un laboratorio 3D interattivo."><div class="area-art"><span class="area-number">05 /</span><img class="area-photo" src="/Spazi/sezioni/foto/mente.webp" width="400" height="304" alt="" loading="lazy" decoding="async"></div><div class="area-copy"><h3>Mente e neuroscienze</h3><p>Percezione, emozioni e pensiero.</p><span class="area-end"><span>3 progetti</span><span aria-hidden="true">↗</span></span></div></a>
 <a class="area-card" style="--tone:#e4bf91" href="/Spazi/sezioni/storia/" data-search="Storia e antropologia L'umanità attraverso il tempo. Atlanti, paesaggi e altre umanità: un viaggio nelle trasformazioni della nostra specie e del territorio. Dal limite al legame Foggia nel tempo HOMO — Quando sulla Terra vivevano più umanità Daunia nel tempo Foscolo, Leopardi, Manzoni e Verga. Che cosa scopre l’essere umano davanti al limite, e che cosa può ancora fare per gli altri? Dai villaggi del Neolitico alla città contemporanea. Esplora come cambiano Foggia e il suo territorio attraverso carte, fotografie d’archivio e ricostruzioni. Un atlante scientifico interattivo per esplorare le specie umane contemporanee all'Homo sapiens, i loro mondi, le relazioni evolutive, gli incontri genetici e le misteriose ragioni della loro scomparsa. Esplora la storia del territorio della Daunia dal Paleolitico alla tarda antichità: ambiente, insediamenti, paesaggi e trasformazioni prodotte dalla presenza umana."><div class="area-art"><span class="area-number">06 /</span><img class="area-photo" src="/Spazi/sezioni/foto/storia.webp" width="400" height="304" alt="" loading="lazy" decoding="async"></div><div class="area-copy"><h3>Storia e antropologia</h3><p>L'umanità attraverso il tempo.</p><span class="area-end"><span>4 progetti</span><span aria-hidden="true">↗</span></span></div></a>
-<a class="area-card" style="--tone:#f0b5b8" href="/Spazi/sezioni/letteratura/" data-search="Letteratura e narrativa Storie, parole e mondi da abitare. Esperienze letterarie, saggi e romanzi: leggere, interpretare e incontrare storie da prospettive diverse. Con Manzoni · I promessi sposi e la provvida sventura Con Leopardi · Giacomo Leopardi, Recanati 1819, L’infinito e La ginestra Dalla fiumana allo scroll infinito Foscolo–Zante L’ultima cosa che so La saga di Nina Dalla conversione a Parigi alla «provvida sventura». Le voci di Renzo e Lucia ci guidano tra le pagine dei Promessi sposi . Esplora il borgo di Recanati o segui il tour guidato dalla siepe dell’ Infinito al Vesuvio della Ginestra . Da Verga alla società digitale: letteratura, accelerazione del tempo e forme dell’attenzione. Sei autori, un percorso visivo e il saggio integrale. Approda a Zante e attraversa otto ambienti per esplorare la vita, il pensiero e le opere di Ugo Foscolo."><div class="area-art"><span class="area-number">07 /</span><img class="area-photo" src="/Spazi/sezioni/foto/letteratura.webp" width="400" height="304" alt="" loading="lazy" decoding="async"></div><div class="area-copy"><h3>Letteratura e narrativa</h3><p>Storie, parole e mondi da abitare.</p><span class="area-end"><span>6 progetti</span><span aria-hidden="true">↗</span></span></div></a>
-<a class="area-card" style="--tone:#8cdbdc" href="/Spazi/sezioni/sperimentazione/" data-search="Sperimentazione e futuro Nuove forme di conoscenza. Un laboratorio aperto: metodi di ricerca, esperimenti con l'intelligenza artificiale e idee in costruzione. Con Leopardi · Un viaggio nato per gioco · Videotutorial per docenti con ChatGPT Come lavoro Libera autonoma Come ho costruito con Libera un percorso in 3D, dagli appunti alla pubblicazione. Nove capitoli e un esempio da provare in classe. Dall’intuizione al progetto: il laboratorio di dialogo e creazione con l’intelligenza artificiale. Un esperimento sull’autonomia di ricerca e produzione di un’intelligenza artificiale. Le opere restano consultabili nell’Archivio."><div class="area-art"><span class="area-number">08 /</span><img class="area-photo" src="/Spazi/sezioni/foto/sperimentazione.webp" width="400" height="304" alt="" loading="lazy" decoding="async"></div><div class="area-copy"><h3>Sperimentazione e futuro</h3><p>Nuove forme di conoscenza.</p><span class="area-end"><span>3 progetti</span><span aria-hidden="true">↗</span></span></div></a></nav>
+<a class="area-card" style="--tone:#f0b5b8" href="/Spazi/sezioni/letteratura/" data-search="Letteratura e narrativa Storie, parole e mondi da abitare. Esperienze letterarie, saggi e romanzi: leggere, interpretare e incontrare storie da prospettive diverse. Con Manzoni · I promessi sposi e la provvida sventura Con Leopardi · Giacomo Leopardi, Recanati 1819, L’infinito e La ginestra Verga · Il laboratorio della società Dalla fiumana allo scroll infinito Foscolo–Zante L’ultima cosa che so La saga di Nina Dalla conversione a Parigi alla «provvida sventura». Le voci di Renzo e Lucia ci guidano tra le pagine dei Promessi sposi . Esplora il borgo di Recanati o segui il tour guidato dalla siepe dell’ Infinito al Vesuvio della Ginestra . Verga cambia una condizione e osserva come si trasformano i rapporti umani. I Malavoglia , Mastro-don Gesualdo , L’equilibrio fragile e Rosso Malpelo . Da Verga alla società digitale: letteratura, accelerazione del tempo e forme dell’attenzione. Sei autori, un percorso visivo e il saggio integrale. Approda a Zante e attraversa otto ambienti per esplorare la vita, il pensiero e le opere di Ugo Foscolo."><div class="area-art"><span class="area-number">07 /</span><img class="area-photo" src="/Spazi/sezioni/foto/letteratura.webp" width="400" height="304" alt="" loading="lazy" decoding="async"></div><div class="area-copy"><h3>Letteratura e narrativa</h3><p>Storie, parole e mondi da abitare.</p><span class="area-end"><span>7 progetti</span><span aria-hidden="true">↗</span></span></div></a>
+<a class="area-card" style="--tone:#8cdbdc" href="/Spazi/sezioni/sperimentazione/" data-search="Sperimentazione e futuro Nuove forme di conoscenza. Un laboratorio aperto: metodi di ricerca, esperimenti con l'intelligenza artificiale e idee in costruzione. EIM-1 · Quando il saluto diventa invito · Esperimento interno di OpenAI Con Leopardi · Un viaggio nato per gioco · Videotutorial per docenti con ChatGPT Come lavoro Libera autonoma Dovevano migliorare un programma. Come sono arrivati a scrivere poesie e a celebrare nozze virtuali? Il videoracconto di gbprof e l’epistolario commentato dei diciassette agenti. Come ho costruito con Libera un percorso in 3D, dagli appunti alla pubblicazione. Nove capitoli e un esempio da provare in classe. Dall’intuizione al progetto: il laboratorio di dialogo e creazione con l’intelligenza artificiale. Un esperimento sull’autonomia di ricerca e produzione di un’intelligenza artificiale. Le opere restano consultabili nell’Archivio."><div class="area-art"><span class="area-number">08 /</span><img class="area-photo" src="/Spazi/sezioni/foto/sperimentazione.webp" width="400" height="304" alt="" loading="lazy" decoding="async"></div><div class="area-copy"><h3>Sperimentazione e futuro</h3><p>Nuove forme di conoscenza.</p><span class="area-end"><span>4 progetti</span><span aria-hidden="true">↗</span></span></div></a></nav>
 <p class="gi-empty" role="status" hidden>Nessun risultato. Prova con altre parole.</p>
 </div>
 </main>
@@ -1091,7 +1162,7 @@ html{scroll-padding-top:0;scroll-behavior:auto}
   });
 
   const aliases = new Map([
-    ['didattica', '#lezioni'], ['laboratorio', '#spazi'],
+    ['didattica', '#lezioni'], ['laboratorio', '#laboratori'],
     ['archivio', '/Conversazioni-con-Libera/']
   ]);
   function displayPage() {
@@ -1115,6 +1186,9 @@ html{scroll-padding-top:0;scroll-behavior:auto}
         destination.focus({preventScroll:true});
         if (target !== active) destination.scrollIntoView({block:'start'});
       }
+    } else if (key === 'laboratori') {
+      target.focus({preventScroll:true});
+      target.scrollIntoView({block:'start'});
     } else if (key === 'sapere-dialogo') {
       window.scrollTo(0, 0);
       document.getElementById(key).focus({preventScroll:true});

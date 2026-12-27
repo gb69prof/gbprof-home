@@ -352,7 +352,7 @@ html{scroll-padding-top:0;scroll-behavior:auto}
 #libro .gb-door-art{position:absolute;right:0;top:0;width:34%;height:100%;z-index:-1;background-image:var(--art);background-repeat:no-repeat;mask-image:linear-gradient(90deg,transparent,#000 28%)}
 #libro .gb-door:hover,#libro .gb-feature:hover{border-color:#95552b;background-color:#fffaec}
 #libro .gb-featured{margin:.15vw 2.7% 0;padding:0 0 .8vw}
-#libro .gb-featured h2,#libro .gb-laboratori h2{display:flex;align-items:center;justify-content:center;gap:.75em;color:var(--wine);font-size:clamp(22px,2.05vw,37px);font-weight:bold;text-align:center;margin:.2em 0 .45em}
+#libro .gb-featured h2{display:flex;align-items:center;justify-content:center;gap:.75em;color:var(--wine);font-size:clamp(22px,2.05vw,37px);font-weight:bold;text-align:center;margin:.2em 0 .45em}
 #libro .gb-featured h2:before,#libro .gb-featured h2:after{content:"";width:10.4vw;max-width:186px;height:1px;background:linear-gradient(90deg,transparent,#9c4b34)}
 #libro .gb-featured h2:after{transform:scaleX(-1)}
 #libro .gb-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.45vw}
@@ -362,9 +362,6 @@ html{scroll-padding-top:0;scroll-behavior:auto}
 #libro .gb-feature-copy strong{font-family:Frontespizio,Georgia,serif;font-size:clamp(17px,1.52vw,27px);font-weight:700;letter-spacing:-.02em}
 #libro .gb-feature-copy small{font-size:clamp(13px,1.12vw,20px);line-height:1.23}
 #libro .gb-arrow{flex:none;border:1px solid #cdbda5;border-radius:50%;width:clamp(25px,2.15vw,39px);height:clamp(25px,2.15vw,39px);display:grid;place-items:center;font:clamp(24px,2vw,35px)/.8 Georgia;margin-right:.52vw}
-#libro .gb-laboratori{margin:2.4rem 3% 1rem;scroll-margin-top:1rem;padding:1.1rem 1.4rem;border-top:1px solid #b9a486}
-#libro .gb-laboratori nav{display:flex;justify-content:center;flex-wrap:wrap;gap:.45rem 1.4rem}
-#libro .gb-laboratori a{display:inline-flex;align-items:center;min-height:44px;line-height:1.2;color:var(--wine);text-decoration:underline}
 #libro .home-illustrata .gb-footer{margin:0;padding:.6rem 1rem 1rem;color:#6c4e33;display:flex;justify-content:center;gap:.3rem 1.5rem;flex-wrap:wrap}
 #libro .gb-footer a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:1100px){
@@ -416,7 +413,6 @@ html{scroll-padding-top:0;scroll-behavior:auto}
  #libro .gb-feature-copy strong{font-size:18px}
  #libro .gb-feature-copy small{font-size:14px}
  #libro .gb-arrow{margin-right:.4rem;width:25px;height:25px}
- #libro .gb-laboratori{margin-top:1.4rem;padding:1rem .4rem}
 }
 @media(max-width:520px){
  #libro .gb-top{padding:.6rem .7rem .4rem}
@@ -479,3 +475,55 @@ html{scroll-padding-top:0;scroll-behavior:auto}
 #libro .gb-feature:last-child .gb-feature-copy strong{font-size:clamp(16px,1.32vw,24px)}
 @media(min-width:801px){#libro .gb-lead{font-size:clamp(15px,1.28vw,23px)}}
 @media(max-width:520px){#libro .gb-feature:last-child .gb-feature-copy strong{font-size:20px}}
+
+/* Il libro dei laboratori. Le immagini sono decorative, le voci sono link HTML. */
+#libro .gb-laboratori{
+  width:94%;max-width:1220px;max-width:min(1220px,max(880px,134svh));
+  margin:clamp(20px,3vw,48px) auto 1rem;scroll-margin-top:1rem;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;
+  border:3px solid #865829;border-radius:20px;box-shadow:0 3px 0 #af9063,0 8px 18px #49280742;
+  background:#976a39;container-type:inline-size;
+}
+#libro .lab-page{
+  --side:270deg;--symbol:#4a591b;position:relative;min-width:0;text-align:center;
+  display:flex;flex-direction:column;padding:7% 4% 6%;border-radius:17px 6% 6% 17px;
+  background:linear-gradient(var(--side),#60402252,transparent 7%,transparent 93%,#ba874528),
+    var(--grain),radial-gradient(ellipse,#fffbf2 51%,#f9edda);
+  box-shadow:inset 0 0 0 2px #eedbb9,inset 0 0 12px #9a6a3455;
+}
+#libro .lab-av{--side:90deg;--symbol:var(--wine);border-radius:6% 17px 17px 6%}
+#libro .lab-page::before{
+  content:"";position:absolute;inset:2% 2.4%;border:3px double #b69860;
+  border-radius:12px;pointer-events:none;
+}
+#libro .lab-page h2{
+  color:var(--wine);font:700 clamp(24px,3.55cqw,44px)/1.12 var(--title);
+  letter-spacing:-.03em;padding-inline:1%;
+}
+#libro .lab-page p{font:italic clamp(18px,2.4cqw,30px)/1.2 Georgia,serif;margin-top:.18em}
+#libro .lab-page .gb-flourish{font:clamp(18px,2.4cqw,30px)/1 Georgia,serif;margin:.24em 0 .1em}
+#libro .lab-page .gb-flourish::before,#libro .lab-page .gb-flourish::after{width:12%}
+/* Due finestre di 710 × 504 sulla tavola originale, origine (30,209) e (794,209). */
+#libro .lab-scene{position:relative;overflow:hidden;aspect-ratio:710/504;margin:auto 0 2%;width:100%;mix-blend-mode:multiply}
+#libro .lab-scene img{position:absolute;max-width:none;width:216.33803%;height:auto;left:-4.22535%;top:-41.46825%}
+#libro .lab-av .lab-scene img{left:-111.83099%}
+#libro .lab-page nav{margin:0 4%;border-top:1px solid #ac8b52;text-align:left}
+#libro .lab-page nav a{
+  display:flex;gap:.7em;align-items:center;padding:.51em .35em;border-bottom:1px solid #ac8b52;
+  min-height:56px;font:clamp(16px,2.06cqw,25px)/1.17 Georgia,serif;color:#271a12;
+}
+#libro .lab-page nav svg{width:1.55em;flex:none;color:var(--symbol);stroke:currentColor;fill:none;stroke-width:2;stroke-linejoin:round}
+#libro .lab-page nav span{display:block;border-left:1px solid #aa874e;padding-left:.7em}
+#libro .lab-page strong{display:block;font:700 1.24em/1.16 var(--title);letter-spacing:-.015em}
+#libro .lab-page nav a::after{content:"";flex:none;width:.52em;height:.52em;border:solid var(--wine);border-width:.13em .13em 0 0;transform:rotate(45deg);margin:0 .2em 0 auto}
+#libro .lab-page nav a:is(:hover,:focus-visible,:active){background:#e8c89550;color:var(--wine)}
+#libro .lab-page nav a:focus-visible{outline-offset:-3px}
+#libro .door-labs small{max-width:17em}
+@media(max-width:739px){
+  #libro .gb-laboratori{max-width:510px;grid-template-columns:minmax(0,1fr);background:none;box-shadow:none;border:0;gap:1rem}
+  #libro .lab-page{--side:90deg;border-radius:15px;border:2px solid #926634;box-shadow:0 3px 7px #5437173b}
+  #libro .lab-page h2{font-size:clamp(21px,7.2cqw,37px)}
+  #libro .lab-page p,#libro .lab-page .gb-flourish{font-size:clamp(17px,5.1cqw,26px)}
+  #libro .lab-page nav a{font-size:clamp(16px,4.6cqw,22px);gap:.5em;min-height:64px}
+  #libro .lab-page nav span{padding-left:.5em}
+}

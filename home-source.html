@@ -107,7 +107,7 @@
     <div class="gb-shelf" aria-hidden="true"></div>
   </section>
   <nav class="gb-doors" aria-label="Altri percorsi">
-    <a href="#laboratori" class="gb-door door-labs"><span class="gb-door-icon" aria-hidden="true">▪</span><span><strong>Laboratori immersivi</strong><small>Percorsi 3D, ricostruzioni,<br> ambienti esplorabili</small></span><span class="gb-door-art" aria-hidden="true"></span></a>
+    <a href="#laboratori" class="gb-door door-labs"><span class="gb-door-icon" aria-hidden="true">▪</span><span><strong>Laboratori</strong><small>Esperienze immersive<br> e lezioni audio-video</small></span><span class="gb-door-art" aria-hidden="true"></span></a>
     <a href="/Spazi/" class="gb-door door-paths"><span class="gb-door-icon" aria-hidden="true">▪</span><span><strong>Percorsi interdisciplinari</strong><small>Collegamenti tra discipline,<br> idee, temi e problemi</small></span><span class="gb-door-art" aria-hidden="true"></span></a>
     <a href="strumenti.html" class="portal portal-strumenti gb-door door-tools"><span class="gb-door-icon" aria-hidden="true">▪</span><span><strong>Strumenti e risorse</strong><small>Appunti, mappe, schede,<br> video e materiali di lavoro</small></span><span class="gb-door-art" aria-hidden="true"></span></a>
   </nav>
@@ -120,18 +120,39 @@
       <a class="gb-feature" href="/Spazi/donne-nel-tempo/"><span class="gb-portrait portrait-donne" aria-hidden="true"></span><span class="gb-feature-copy"><strong>Libera — Donne nel tempo</strong><small>Archivio di donne reali dalla storia all’oggi</small></span><span class="gb-arrow" aria-hidden="true">›</span></a>
     </div>
   </section>
-  <section class="gb-laboratori" id="laboratori" aria-labelledby="gb-labs-title">
-    <h2 id="gb-labs-title">Laboratori immersivi</h2>
-    <nav aria-label="Scegli un laboratorio">
-      <a href="/Spazi/recanati-1819/">Con Leopardi</a>
-      <a href="https://manzoni-saint-roch-gbprof.gbprof.chatgpt.site/">Con Manzoni</a>
-      <a href="/Spazi/sezioni/storia/">Storia e antropologia</a>
-      <a href="/Spazi/sezioni/fisica/">Fisica e universo</a>
-      <a href="/Spazi/sezioni/scienze-della-vita/">Scienze della vita</a>
-      <a href="/Spazi/sezioni/mente/">Mente e neuroscienze</a>
-      <a href="/Spazi/sezioni/sperimentazione/">Sperimentazione</a>
-      <a href="/Spazi/">Tutti i percorsi →</a>
-    </nav>
+  <section class="gb-laboratori" id="laboratori" aria-label="Laboratori" tabindex="-1">
+    <section class="lab-page lab-3d" aria-labelledby="lab-immersivi">
+      <h2 id="lab-immersivi">Laboratori immersivi</h2>
+      <p>Esplora i luoghi in 3D</p>
+      <div class="gb-flourish" aria-hidden="true">❧</div>
+      <div class="lab-scene" aria-hidden="true"><img src="/Spazi/libro-aperto/laboratori-2026.webp" width="1536" height="1024" loading="lazy" decoding="async" alt=""></div>
+      <nav aria-labelledby="lab-immersivi">
+        <a href="/IV-anno/Letteratura/Foscolo/Zante/">
+          <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 2 29 9v14l-13 7-13-7V9Z M3 9l13 7 13-7M16 16v14"/></svg>
+          <span><strong>Ugo Foscolo</strong>Zante · Abitare Foscolo</span>
+        </a>
+        <a href="/Spazi/recanati-1819/">
+          <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 2 29 9v14l-13 7-13-7V9Z M3 9l13 7 13-7M16 16v14"/></svg>
+          <span><strong>Giacomo Leopardi</strong>Recanati 1819</span>
+        </a>
+      </nav>
+    </section>
+    <section class="lab-page lab-av" aria-labelledby="lab-audio-video">
+      <h2 id="lab-audio-video">Laboratori audio-video</h2>
+      <p>Guarda e ascolta le lezioni</p>
+      <div class="gb-flourish" aria-hidden="true">❧</div>
+      <div class="lab-scene" aria-hidden="true"><img src="/Spazi/libro-aperto/laboratori-2026.webp" width="1536" height="1024" loading="lazy" decoding="async" alt=""></div>
+      <nav aria-labelledby="lab-audio-video">
+        <a href="https://manzoni-saint-roch-gbprof.gbprof.chatgpt.site/">
+          <svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14"/><path d="M13 10v12l9-6Z" fill="currentColor" stroke="none"/></svg>
+          <span><strong>Alessandro Manzoni</strong>I promessi sposi</span>
+        </a>
+        <a href="/Spazi/laboratorio-letteratura/verga/">
+          <svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14"/><path d="M13 10v12l9-6Z" fill="currentColor" stroke="none"/></svg>
+          <span><strong>Giovanni Verga</strong>Equilibrio fragile</span>
+        </a>
+      </nav>
+    </section>
   </section>
 </main>
 <footer class="gb-footer" data-gbprof-compliance-footer><a href="#sapere-dialogo">Perché questo sito</a><a id="come-lavoro" href="/Spazi/come-lavoro/">Come lavoro</a><a href="mailto:gb.prof.69@gmail.com">Contatti</a><a href="/privacy.html">Privacy dei materiali</a><a href="/accessibilita.html">Accessibilità</a></footer>
@@ -144,8 +165,10 @@
 <li data-keys="V anno quinto italiano"><a href="/V-anno/">5° anno<small>Letteratura e storia del Novecento</small></a></li>
 <li data-keys="storia"><a href="/Spazi/donne-nel-tempo/">Donne nel tempo<small>L’archivio biografico di Libera</small></a></li>
 <li data-keys="arte grafica"><a href="/Spazi/storia-del-fumetto/">Il fumetto racconta la realtà<small>Storie, diritti, società</small></a></li>
-<li data-keys="leopardi recanati 3d immersivo"><a href="/Spazi/recanati-1819/">Con Leopardi<small>Recanati 1819 · Percorso 3D</small></a></li>
-<li data-keys="manzoni promessi sposi 3d immersivo"><a href="https://manzoni-saint-roch-gbprof.gbprof.chatgpt.site/">Con Manzoni<small>Scene e percorsi guidati</small></a></li>
+<li data-keys="laboratori immersivi immersivo 3d visore zacinto"><a href="/IV-anno/Letteratura/Foscolo/Zante/">Ugo Foscolo<small>Zante · Abitare Foscolo · Percorso 3D</small></a></li>
+<li data-keys="laboratori immersivi giacomo leopardi recanati 3d immersivo visore"><a href="/Spazi/recanati-1819/">Con Leopardi<small>Recanati 1819 · Percorso 3D</small></a></li>
+<li data-keys="laboratori alessandro manzoni promessi sposi audio video"><a href="https://manzoni-saint-roch-gbprof.gbprof.chatgpt.site/">Con Manzoni<small>I promessi sposi · Percorso audio-video</small></a></li>
+<li data-keys="laboratori audio video malavoglia rosso malpelo gesualdo equilibrio fragile"><a href="/Spazi/laboratorio-letteratura/verga/">Giovanni Verga<small>Il laboratorio della società · Quattro lezioni audio-video</small></a></li>
 <li data-keys="giacomo poesia letteratura"><a href="/UTILITY/PWA-lezioni/gb-linea-letteratura/#leopardi">Leopardi<small>Linea del tempo di letteratura</small></a></li>
 <li data-keys="giovanni malavoglia letteratura"><a href="/Spazi/verga-equilibrio-fragile/">Verga e l’equilibrio fragile<small>Due letture del mondo di Verga</small></a></li>
 <li data-keys="timeline"><a href="/UTILITY/PWA-lezioni/gb-linea-tempo/">Linea del tempo di storia<small>Epoche, civiltà e rivoluzioni</small></a></li>

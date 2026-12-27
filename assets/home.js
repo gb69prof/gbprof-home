@@ -49,7 +49,7 @@
   });
 
   const aliases = new Map([
-    ['didattica', '#lezioni'], ['laboratorio', '#spazi'],
+    ['didattica', '#lezioni'], ['laboratorio', '#laboratori'],
     ['archivio', '/Conversazioni-con-Libera/']
   ]);
   function displayPage() {
@@ -73,6 +73,9 @@
         destination.focus({preventScroll:true});
         if (target !== active) destination.scrollIntoView({block:'start'});
       }
+    } else if (key === 'laboratori') {
+      target.focus({preventScroll:true});
+      target.scrollIntoView({block:'start'});
     } else if (key === 'sapere-dialogo') {
       window.scrollTo(0, 0);
       document.getElementById(key).focus({preventScroll:true});
