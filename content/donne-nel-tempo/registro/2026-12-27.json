@@ -1,0 +1,82 @@
+{
+  "data": "2026-12-27",
+  "nuove": [
+    "amestri",
+    "parisatide",
+    "irdabama",
+    "amanirenas",
+    "amanishakheto"
+  ],
+  "revisioni": [
+    "merneith",
+    "atossa"
+  ],
+  "attivita": [
+    "Amestri — Erodoto, Storie IX, 108–113, e il racconto della mediazione di Amestri in Ctesia.",
+    "Parisatide — Le testimonianze sui possedimenti di Parisatide in Babilonia e i villaggi descritti da Senofonte, Anabasi II, 4, 27.",
+    "Irdabama — La lettera PFa 27 ai contabili di Šullaggi e la tavoletta PF 737 sulla distribuzione del vino a Susa.",
+    "Amanirenas — La stele di Hamadab REM 1003 e il racconto di Strabone sulla guerra di confine.",
+    "Amanishakheto — La stele di Naqa, REM 1293, con il nome davanti alla corona, e l’iscrizione frammentaria del tempio orientale di Wad Ben Naga.",
+    "Merneith — Riesame della biografia e dell’inventario. Distinte le due stele grazie al rapporto di scavo, fig. 7A–C.",
+    "Atossa — Corretto il riferimento alle tavolette di Persepoli. Integrata in biografia l’identificazione proposta con Udusa e la funzione amministrativa dei documenti."
+  ],
+  "errori": [
+    "Il comando Chromium di sistema puntava a un eseguibile assente. Per il collaudo locale è stato installato Chromium in una cartella temporanea.",
+    "Il controllo finale ha rilevato una pagina di Parisatide anteriore all’ultima correzione redazionale. Pagina rigenerata e ricontrollata prima della PR."
+  ],
+  "verifiche": [
+    "Controllati i riferimenti del repository, l’assenza di lotti concorrenti, i 24 file della ricevuta precedente, la seconda pagina statica e l’ingresso dalla sezione Lezioni.",
+    "Verificati i riferimenti di ogni paragrafo nelle sette pagine, le didascalie, le licenze e le immagini WebP. Superati build, check, test di ripresa e navigazione a 390, 768 e 1440 pixel e senza JavaScript."
+  ],
+  "da_fare": [
+    "Prossime figure: Ban Zhao, Lü Zhi, Lady Dai (Xin Zhui), Himiko, Cleobulina.",
+    "Prossimo riesame di almeno una scheda entro il 3 gennaio 2027. Per Merneith mantenere distinta la lettura del nome sui sigilli dall’attestazione del titolo di madre del re."
+  ],
+  "iconografie": [
+    {
+      "id": "amestri",
+      "tipo": "Documento testuale, edizione moderna di una testimonianza antica",
+      "provenienza": "Erodoto, libri VIII–IX, Loeb Classical Library 120, p. 286, § 109. Edizione 1925, ristampa 1969. New York Public Library, digitalizzazione Internet Archive, herodotus04hero.",
+      "originale": "https://s3.amazonaws.com/loebolus/L120.pdf#page=310",
+      "credito": "Erodoto, edizione A. D. Godley. Scansione Internet Archive da esemplare New York Public Library.",
+      "licenza": "Testo ed edizione in pubblico dominio. Internet Archive classifica la scansione NOT_IN_COPYRIGHT.",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "parisatide",
+      "tipo": "Raffigurazione postuma, acquaforte colorata del 1900",
+      "provenienza": "James Ensor, Koningin Parysatis vilt een eunuch, 1900. Musea Brugge, inv. 1998.GRO0020.III. Collezione digitale Vlaamse Kunstcollectie.",
+      "originale": "https://dam.museabrugge.be/iiif/2/public%2F16976.tif/full/930,/0/default.jpg",
+      "credito": "James Ensor. Riproduzione digitale Musea Brugge, Vlaamse Kunstcollectie.",
+      "licenza": "Pubblico dominio, secondo l’indicazione della collezione (Public Domain Mark).",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "irdabama",
+      "tipo": "Documento di contesto, fotografia moderna di tavolette coeve",
+      "provenienza": "Persepoli, archivio delle fortificazioni, regno di Dario I. Insieme fotografato il 22 febbraio 2017 all’Oriental Institute di Chicago. La scheda fotografica non identifica con numeri di inventario i singoli frammenti.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Persepolis_Fortification_Archive_Tablets.jpg",
+      "credito": "Pfa16, fotografia a Chicago, 2017, Wikimedia Commons.",
+      "licenza": "CC BY-SA 4.0, anche per le versioni ridotte.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "amanirenas",
+      "tipo": "Raffigurazione regale coeva, conservata solo in parte",
+      "provenienza": "Arenaria, ultimi decenni del I secolo a.C. Lato sinistro dell’ingresso al santuario H 1000 di Hamadab, Sudan. British Museum, Londra, EA1650, iscrizione REM 1003.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Hamadab_Stela_(1).JPG",
+      "credito": "Jononmac46, British Museum, 30 marzo 2014, via Wikimedia Commons.",
+      "licenza": "CC BY-SA 3.0 per la fotografia e i due derivati.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "amanishakheto",
+      "tipo": "Raffigurazione regale identificata dall’iscrizione",
+      "provenienza": "Stele in arenaria dal tempio di Amon a Naqa, Sudan. I secolo d.C. secondo il progetto di scavo. Sudan National Museum, Khartoum, inv. SNM 34661, REM 1293. Fotografata in prestito allo Staatliches Museum Ägyptischer Kunst di Monaco.",
+      "originale": "https://commons.wikimedia.org/wiki/File:Relief_Amanishakheto_Munich.JPG",
+      "credito": "Khruner, Monaco, 3 ottobre 2015, via Wikimedia Commons.",
+      "licenza": "CC BY-SA 4.0 per la fotografia e i due derivati.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ]
+}

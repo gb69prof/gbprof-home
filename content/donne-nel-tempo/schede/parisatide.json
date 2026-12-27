@@ -1,0 +1,211 @@
+{
+  "id": "parisatide",
+  "varianti": [
+    "Parysatis",
+    "Purušatu"
+  ],
+  "anno_ordinamento": -404,
+  "ambito": "Patrimonio, corte e successione",
+  "cronologia": "Documentata tra il tardo V e gli inizi del IV secolo a.C. Sposa di Dario II, madre di Artaserse II e Ciro il Giovane.",
+  "luogo": "Corte persiana, Babilonia e tenute nell’area di Nippur.",
+  "sommario": "Un conto babilonese permette di seguire gli uomini che amministravano le sue terre. Senofonte incontrò alcuni dei suoi villaggi durante la ritirata dei mercenari greci. Da queste due prospettive emerge una regina le cui decisioni toccarono la successione al trono e la vita di comunità lontane dalla corte.",
+  "documento": "Le testimonianze sui possedimenti di Parisatide in Babilonia e i villaggi descritti da Senofonte, Anabasi II, 4, 27.",
+  "domanda": "Che cosa sapeva Senofonte dei villaggi di Parisatide? Quali domande sul loro funzionamento possono invece trovare risposta nei documenti babilonesi?",
+  "revisione": "2026-12-27",
+  "fonti": [
+    {
+      "id": "ctesia",
+      "tipo": "Letteraria",
+      "riferimento": "Ctesia, Storia persiana, frammenti 15–16, epitome di Fozio, Biblioteca, codice 72, §§ 47–67, traduzione J. H. Freese.",
+      "url": "https://www.livius.org/sources/content/ctesias-overview-of-the-works/photius-excerpt-of-ctesias-persica",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "lettura",
+      "tipo": "Studio",
+      "riferimento": "Eran Almagor, Plutarch and the Persica, cap. 3, Ctesias (b). Edinburgh University Press, 2018. Discussione della parentela riferita da Ctesia.",
+      "url": "https://www.cambridge.org/core/books/abs/plutarch-and-the-persica/ctesias-b/DDEB34BD2209D6FB9746DA573253D618",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "corte",
+      "tipo": "Letteraria",
+      "riferimento": "Senofonte, Anabasi, I, 1, 1–5. Traduzione di C. L. Brownson, Perseus Digital Library.",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0032.tlg006.perseus-eng2/",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "marcia",
+      "tipo": "Letteraria",
+      "riferimento": "Senofonte, Anabasi, II, 4, 27. I villaggi di Parisatide nella ritirata.",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0032.tlg006.perseus-eng2/section:2.4.27/",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "nippur",
+      "tipo": "Studio",
+      "riferimento": "M. A. Dandamayev, Babylonia i, Encyclopædia Iranica. Campi di Parisatide a Nippur, con rimando ai documenti PBS 2/1, nn. 50, 60, 75.",
+      "url": "https://www.iranicaonline.org/articles/babylonia/babylonia-i/",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "conti",
+      "tipo": "Studio",
+      "riferimento": "Marten Stol, Women in the Ancient Near East, cap. 24, p. 553. De Gruyter, 2016. Personale e conti dei beni babilonesi di Purušatu.",
+      "url": "https://doi.org/10.1515/9781614512639-026",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "statira",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Artaserse, 19. Le diverse versioni sulla morte di Statira.",
+      "url": "https://lexundria.com/plut_art/19/prr",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "ritorno",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Artaserse, 23, 1–2. La riconciliazione con Artaserse.",
+      "url": "https://lexundria.com/plut_art/23/prr",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "regno",
+      "tipo": "Studio",
+      "riferimento": "Encyclopædia Iranica, Artaxerxes II. Successione, battaglia di Cunassa, conflitto fra Statira e Parisatide.",
+      "url": "https://www.iranicaonline.org/articles/artaxerxes-ii-achaemenid-king/",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "ensor",
+      "tipo": "Documentaria",
+      "riferimento": "Vlaamse Kunstcollectie, Musea Brugge, James Ensor, Koningin Parysatis vilt een eunuch, acquaforte colorata, 1900, inv. 1998.GRO0020.III.",
+      "url": "https://vlaamsekunstcollectie.be/collectie/1998-GRO0020-III",
+      "consultata": "2026-12-27"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Parisatide era figlia di Artaserse I, moglie di Dario II e madre di Artaserse II e Ciro il Giovane. Le fonti greche la indicano con il nome Parysatis. Nei documenti babilonesi si riconosce il suo nome nella forma Purušatu.",
+      "fonti": [
+        "ctesia",
+        "regno",
+        "conti"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Tra il 420 e il 419 a.C. un incaricato che si chiamava Mattanya regolava conti con la famiglia d’affari dei Murašu. Lavorava per un certo Ea-bullissu, che a sua volta era al servizio di Parisatide. Il nome della regina, scritto in cuneiforme, compare così in fondo a una catena di rapporti fra persone. Vicino a Nippur alcuni dei suoi campi erano dati in affitto alla casa dei Murašu. I documenti babilonesi ricordano perfino un giudice addetto alla sua proprietà. Possiamo dunque partire da qualcosa che nella vita della regina funzionava anche quando lei era altrove. Per coltivare, incassare e risolvere controversie occorrevano persone del posto capaci di operare in suo nome.\n\nPer risalire alla sua famiglia bisogna passare dalle tavolette a un medico greco che frequentò la corte, Ctesia di Cnido. Egli la dice figlia del re Artaserse I e di Andria, una babilonese. Parisatide sposò Oco, che aveva il suo stesso padre e governava l’Ircania. Prima che diventasse re nacquero una figlia, Amestri, e un maschio, Arsace. Alla morte del padre di entrambi si aprì una lotta fra gli eredi. Oco prevalse e assunse il nome regale di Dario II. Fra i figli nati durante il nuovo regno vi fu Ciro. La memoria familiare che Ctesia dice di aver ricevuto da Parisatide è più ampia della genealogia degli eredi: conta tredici figli e registra che molti morirono da piccoli.\n\nLa distinzione fra i figli nati prima e dopo l’ascesa di Dario aveva conseguenze concrete. Arsace era il maggiore. Ciro era venuto al mondo quando il padre era già re e aveva ricevuto il governo di terre e truppe nella parte occidentale dell’impero. Quando Dario, ormai malato, volle rivederlo, il principe lasciò la sua provincia per raggiungere la corte. Alla morte di Dario, nel 404 a.C., prevalse il maggiore, che prese il nome di Artaserse II. Poco dopo Tissaferne denunciò al nuovo sovrano una congiura di Ciro. Senofonte racconta che il re mise agli arresti il fratello con l’intenzione di ucciderlo. Parisatide intercedette. Ottenne che Ciro tornasse nella sua provincia, dove aveva ancora la possibilità materiale di armare uomini. Le parole con cui persuase Artaserse non ci sono giunte.\n\nCiro sfruttò quella possibilità. Raccolse forze persiane e mercenari greci, attraversò l’Asia e nel 401 a.C. si scontrò con l’esercito del fratello a Cunassa, in Babilonia. Morì in battaglia. Fra i Greci rimasti privi del comandante che li aveva assoldati c’era Senofonte. Nel descrivere la ritirata ricorda un luogo in cui la politica familiare del palazzo si fece sentire nei granai e nelle stalle. I soldati giunsero in alcuni villaggi della madre dei due rivali. Tissaferne permise loro di saccheggiarne i beni. Nella memoria di Senofonte il gesto era uno sfregio rivolto a Ciro anche dopo la sua morte. Il grano e il bestiame sottratti erano però quelli di comunità che avevano lavorato sulle terre della madre.\n\nParisatide dovette continuare a vivere sotto il regno di un figlio dopo avere sostenuto l’altro. La memoria greca di questi anni è dominata dal conflitto con Statira, moglie di Artaserse. Molti secoli dopo Plutarco raccolse racconti diversi sulla morte della giovane regina durante un pasto. I racconti concordavano nel coinvolgere la suocera, ma attribuivano a persone diverse il compito di preparare la porzione avvelenata. Plutarco avverte il lettore della divergenza. Anche quando una scena sembra descritta fin nei gesti delle mani, due tradizioni possono non concordare su chi fece cosa. L’esito politico ricordato dalle fonti fu l’allontanamento di Parisatide dalla corte e il suo trasferimento a Babilonia.\n\nL’allontanamento durò un tempo che non sappiamo misurare con precisione. Plutarco racconta che il re richiamò sua madre e che lei tornò ad avere ascolto a corte. Qui si perde la possibilità di seguirne con sicurezza le vicende personali. Non conosciamo il luogo della sepoltura o l’anno della morte. La storia della sua immagine si può invece seguire molto più avanti. Nel 1900 James Ensor la rappresentò in un’acquaforte colorata che ambienta un episodio di vendetta in mezzo a una folla. A distanza di oltre duemila anni il pubblico europeo poteva riconoscere Parisatide come figura della crudeltà. Più difficile era vedere sulla stessa parete la proprietaria dei campi di Nippur, che emerge da testi scritti per tenere i conti.",
+      "fonti": [
+        "conti",
+        "nippur",
+        "ctesia",
+        "lettura",
+        "corte",
+        "regno",
+        "marcia",
+        "statira",
+        "ritorno",
+        "ensor"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "conti",
+          "nippur"
+        ],
+        [
+          "ctesia",
+          "lettura"
+        ],
+        [
+          "ctesia",
+          "corte",
+          "regno"
+        ],
+        [
+          "corte",
+          "marcia",
+          "regno"
+        ],
+        [
+          "ctesia",
+          "statira",
+          "regno"
+        ],
+        [
+          "ritorno",
+          "regno",
+          "ensor"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "I beni delle famiglie reali achemenidi potevano essere amministrati in collaborazione con imprenditori locali. Negli archivi il titolo di un dipendente o il nome di chi regola un conto permette di ricostruire un rapporto di servizio anche quando manca un ordine firmato dalla proprietaria.",
+      "fonti": [
+        "nippur",
+        "conti"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Senofonte partecipò alla spedizione di Ciro. L’arrivo ai villaggi appartiene alla marcia che condivise con gli altri Greci. Il colloquio che aveva salvato Ciro si era invece svolto a corte prima della campagna. Ctesia fu vicino alla famiglia reale, ma la sua opera ci è arrivata per frammenti e riassunti.",
+      "fonti": [
+        "corte",
+        "marcia",
+        "ctesia"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Secondo il riassunto di Fozio, Ctesia attribuiva alla stessa Parisatide le informazioni sul numero dei suoi figli e su quanti sopravvissero. È un raro caso in cui la persona indica allo storico la materia del racconto. La catena passa però dal medico greco al lettore bizantino che lo riassume secoli dopo. Non vi si conserva una frase della regina nella sua lingua.",
+      "fonti": [
+        "ctesia",
+        "lettura"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "La predilezione per Ciro è attestata da autori che guardavano alla corte da posizioni diverse. Per il dettaglio dei delitti conviene chiedersi se i narratori stiano ripetendo una fonte comune. Plutarco stesso confronta le varianti. Il patrimonio di Parisatide è verificabile anche attraverso documenti prodotti per altri scopi.",
+      "fonti": [
+        "regno",
+        "statira",
+        "marcia",
+        "nippur"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "L’incisione conservata a Bruges identifica Parisatide già nel titolo. Ensor le fa compiere personalmente il supplizio, accentuando l’orrore della scena. La nudità, i corpi accalcati e le fisionomie appartengono al linguaggio dell’artista belga. L’immagine testimonia la ricezione moderna della regina.",
+      "fonti": [
+        "ensor"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Il patrimonio di una donna diventa leggibile a partire da un conto quando qualcuno ne decifra il nome e ricostruisce la rete degli incaricati. Il successo della leggenda ha seguito una via diversa. Le scene di vendetta sono diventate immagini autonome ed esposte al pubblico anche lontanissimo dal mondo che le aveva raccontate.",
+      "fonti": [
+        "ensor",
+        "conti"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione postuma, acquaforte colorata del 1900",
+    "titolo": "Parisatide nell’incisione di James Ensor",
+    "provenienza": "James Ensor, Koningin Parysatis vilt een eunuch, 1900. Musea Brugge, inv. 1998.GRO0020.III. Collezione digitale Vlaamse Kunstcollectie.",
+    "lettura": "Non è emerso un ritratto contemporaneo riconoscibile. Questa rappresentazione esplicitamente intitolata alla regina documenta come fu immaginata a oltre duemila anni di distanza. La scena rappresenta un supplizio.",
+    "originale": "https://dam.museabrugge.be/iiif/2/public%2F16976.tif/full/930,/0/default.jpg",
+    "credito_url": "https://vlaamsekunstcollectie.be/collectie/1998-GRO0020-III",
+    "credito": "James Ensor. Riproduzione digitale Musea Brugge, Vlaamse Kunstcollectie.",
+    "licenza": "Pubblico dominio, secondo l’indicazione della collezione (Public Domain Mark).",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Acquaforte colorata di Ensor. Figure nude in primo piano durante il supplizio e numerosi spettatori accalcati sullo sfondo.",
+    "fonte": "ensor",
+    "modifiche": "Riduzione proporzionale e conversione in WebP dell’intero foglio riprodotto.",
+    "file": "volto-parisatide.webp",
+    "miniatura": "miniatura-parisatide.webp",
+    "verificata": "2026-12-27"
+  }
+}
