@@ -1,0 +1,86 @@
+{
+  "lotto": "2026-12-27",
+  "verificato_il": "2026-12-27T05:04:14+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "aabad7d7010090fd96bcd8913ea1898dbf17e55364e2066cfa0f1226dd278bdf",
+    "indice.json": "b301ff6c046022e49b2bacb41bf4183e87a7d6f52857b4a154e67d77556bd9d7",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-amanirenas.webp": "9c5c5a6a54e1155b902c614bda3ca931174e0b21489e0a113021fccf43e18983",
+    "miniatura-amanishakheto.webp": "40f95f785d618b531f53169d831d20b805874895b22fc64fd8f34a37c0bb1888",
+    "miniatura-amestri.webp": "fb2c0713e33c8ef031232f4d305a5a64a0dcb6adefbb26c9a0412591b4f84e26",
+    "miniatura-atossa.webp": "9ef3cd7bdc143620824b25bbba74c9d2e7fa8facfaa4516c100d3b7357e9e0d2",
+    "miniatura-irdabama.webp": "73a9fdb36ecdd1a0d2e705e16bc853cbf673d6ee875eca29dc0013f1b332301b",
+    "miniatura-merneith.webp": "3c021ed6a8d45755d2ce129295898a315c6431a93698202951e95be1bf1733bd",
+    "miniatura-parisatide.webp": "a0147f20a7b0ce8096d81a6ac57625b9c72abae0009cb0bb281bb99515187d39",
+    "percorsi.html": "45abb3d4e3c2f25618975bc8caef2c96d18535afdabe26e415f78f224d8a25a3",
+    "repertorio.html": "e1cf380d968f63cc67ac867fba62155a9e8c10be54a23279ef95f4c99b037647",
+    "schede/amanirenas/index.html": "689c337fef832cedd8ad5c784e6da61cd3efb9577b0173fe98c76347a72bb2fb",
+    "schede/amanishakheto/index.html": "e50be25003f21652cbb8e0e310e30f79a62e8fe754c81775e97af3d7be062cdd",
+    "schede/amestri/index.html": "72353c37929e22cd0989e198089a5a9d416f582e4d2751374e57d877bfcebf90",
+    "schede/atossa/index.html": "59722b7fcb436e4b4702d73a1217a7feb12c4f77953724ee86918bef94dba0b2",
+    "schede/irdabama/index.html": "0380b8e88f86b7d44aede9b971f661be6f17c0d85fc00f2100ab4fe6be17d0ed",
+    "schede/merneith/index.html": "dfdab1241a4fd2f0c1443701672bffdbb7a53acedf726ead92dfeb9a6506f8f2",
+    "schede/parisatide/index.html": "be4180f7c71e2531a4be47e5de6af19e13d5c53c21eab0117da80bd7341ae793",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-amanirenas.webp": "7a7b3879dc935fdc2af3862896becc374445c2a522e5be7d404810642505fc80",
+    "volto-amanishakheto.webp": "9d802eed5dc91c5c2907dd034102fdb63ccac4467c3b2dc22794725668c6ee1d",
+    "volto-amestri.webp": "e9258ea292b343e45e1c956cb733adff0619285ab9004d798544d8b108723cf2",
+    "volto-atossa.webp": "c3a579add2a809456e937da94a768b2f492e67a3c45a8ab86709eec55cf53e28",
+    "volto-irdabama.webp": "0fc30765c9d50e4b21417eec55a89d4bc3e943d29489074f181940f295133fc7",
+    "volto-merneith.webp": "17b172fda78f3a78ab663f5063be4520f133859dab9883bc6a52b352def30456",
+    "volto-parisatide.webp": "7168ea996662bc743f5293818d654c4ca5b014199d1ac19499c917f3a93e0d62"
+  },
+  "commit": "40311575dfb244d1bd1ee2f6c4b4e148d23d8a67",
+  "commit_collaudato": "f8b785262f9d9a59f612678dd4db318bdc73c8d9",
+  "esito": "Deploy riuscito. Verificati cinque nuovi profili, due revisioni, le rispettive immagini, gli indici e il collegamento da Lezioni.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/52054039107",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/52054180118",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/34",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/amestri/",
+      "sha256": "72353c37929e22cd0989e198089a5a9d416f582e4d2751374e57d877bfcebf90",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/parisatide/",
+      "sha256": "be4180f7c71e2531a4be47e5de6af19e13d5c53c21eab0117da80bd7341ae793",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/irdabama/",
+      "sha256": "0380b8e88f86b7d44aede9b971f661be6f17c0d85fc00f2100ab4fe6be17d0ed",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/amanirenas/",
+      "sha256": "689c337fef832cedd8ad5c784e6da61cd3efb9577b0173fe98c76347a72bb2fb",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/amanishakheto/",
+      "sha256": "e50be25003f21652cbb8e0e310e30f79a62e8fe754c81775e97af3d7be062cdd",
+      "paragrafi": 6
+    }
+  ],
+  "revisioni": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/merneith/",
+      "sha256": "dfdab1241a4fd2f0c1443701672bffdbb7a53acedf726ead92dfeb9a6506f8f2",
+      "paragrafi": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/atossa/",
+      "sha256": "59722b7fcb436e4b4702d73a1217a7feb12c4f77953724ee86918bef94dba0b2",
+      "paragrafi": 8
+    }
+  ],
+  "controlli_aggiuntivi": {
+    "url": "https://gbprof.it/Spazi/donne-nel-tempo/repertorio-2.html",
+    "sha256": "d73ae7bbfdc9e1168ac26bddc827488539eef842ca5ffcf9897300073dfea5da"
+  }
+}
