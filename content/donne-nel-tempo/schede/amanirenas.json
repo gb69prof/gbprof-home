@@ -1,0 +1,172 @@
+{
+  "id": "amanirenas",
+  "varianti": [
+    "Amanirenase",
+    "Amanirena"
+  ],
+  "anno_ordinamento": -24,
+  "ambito": "Regalità, diplomazia e frontiera del Nilo",
+  "cronologia": "Ultimi decenni del I secolo a.C. Il conflitto con Roma si svolse fra il 25 e il 21/20 a.C.",
+  "luogo": "Regno di Kush, nell’attuale Sudan, e valle del Nilo fino alla prima cateratta.",
+  "sommario": "Sul Nilo le pietre conservano il nome della regina. Nel Mediterraneo uno scrittore greco ricorda la sovrana i cui ambasciatori ottennero da Augusto la remissione del tributo. Ricongiungere le due storie richiede attenzione.",
+  "documento": "La stele di Hamadab REM 1003 e il racconto di Strabone sulla guerra di confine.",
+  "domanda": "Quale fonte ci dà il nome della regina e quale ci permette di seguire gli ambasciatori fino a Samo? Con quale grado di certezza puoi collegarle?",
+  "revisione": "2026-12-27",
+  "fonti": [
+    {
+      "id": "stele",
+      "tipo": "Documentaria",
+      "riferimento": "British Museum, Londra, stele di Hamadab, EA1650, REM 1003.",
+      "url": "https://www.britishmuseum.org/collection/object/Y_EA1650",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "scavo",
+      "tipo": "Studio",
+      "riferimento": "Meroë und Hamadab – Zwei Städte im Mittleren Niltal, Archäologischer Anzeiger 2008/2, pp. 157–230, in particolare il complesso di Hamadab e le due stele.",
+      "url": "https://publications.dainst.org/journals/aa/article/download/7/4808",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "zach",
+      "tipo": "Studio",
+      "riferimento": "Michael H. Zach, A Remark on the “Akinidad” Stela REM 1003 (British Museum EA 1650), Sudan & Nubia 21, 2017.",
+      "url": "https://www.sudarchrs.org.uk/wp-content/uploads/2020/03/SARS_SN21_Zach.pdf",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "studio",
+      "tipo": "Studio",
+      "riferimento": "Josefine Kuckertz, Meroe and Egypt, UCLA Encyclopedia of Egyptology, 2021, sezioni sulla guerra con Roma e sui sovrani del primo secolo, figg. 7–8.",
+      "url": "https://escholarship.org/uc/item/6061m848",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "strabone",
+      "tipo": "Letteraria",
+      "riferimento": "Strabone, Geografia XVII, 1, 54, testo in traduzione inglese di H. C. Hamilton e W. Falconer, Perseus Digital Library.",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0099.tlg001.perseus-eng4/section:17.1.54/",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Jononmac46, Hamadab Stela (1), British Museum, fotografia del 30 marzo 2014.",
+      "url": "https://commons.wikimedia.org/wiki/File:Hamadab_Stela_(1).JPG",
+      "consultata": "2026-12-27"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Sovrana di Kush, Amanirenas porta sulla stele di Hamadab sia il titolo regale qore sia quello di kandake. Gli autori di lingua greca resero quest’ultimo con la parola «Candace». Il titolo poté appartenere a donne diverse.",
+      "fonti": [
+        "zach",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "A pochi chilometri da Meroe, chi entrava nel santuario di Hamadab passava fra due stele. Su quella che aveva alla propria sinistra poteva leggere, all’inizio di una lunga iscrizione, i titoli e il nome di Amanirenas. Seguiva il nome di Akinidad, accompagnato da altri titoli. È una delle volte in cui incontriamo la regina in un luogo scelto dai suoi contemporanei per comunicarne l’autorità. Della sua infanzia, della famiglia in cui crebbe e dell’educazione ricevuta non possediamo un racconto. La donna che viene in luce dai documenti è già parte della casa regnante di Kush.\n\nLa sua posizione cambiò nel corso della vita. La ricostruzione degli studiosi la colloca dapprima accanto al re Teriteqas, poi sul trono in proprio. Un filo fra i due regni è proprio Akinidad. Il suo nome ricorre sotto Teriteqas, sotto Amanirenas e ancora sotto una delle regine successive, Amanishakheto. Le iscrizioni lo mostrano come un uomo di rango elevato. Alcuni studiosi vi hanno riconosciuto il figlio della regina ricordato da Strabone. Akinidad compare però in documenti che lo identificano attraverso le sue cariche. Il fatto che figuri accanto ad Amanirenas non stabilisce da solo una parentela.\n\nNel 30 a.C. la conquista romana dell’Egitto aveva dato al regno di Kush un nuovo vicino. Alcuni anni dopo, mentre parte delle truppe stanziate in Egitto era impegnata in Arabia, forze provenienti da sud sorpresero i presidi di Siene, l’odierna Assuan, di Elefantina e di File. Portarono via prigionieri e abbatterono statue dell’imperatore. A raccontarlo è Strabone. Per spiegare la reazione dei Kushiti riferisce anche la loro denuncia degli abusi dei funzionari locali. Il prefetto romano Petronio replicò che il potere supremo apparteneva ad Augusto. In quel primo scambio le due parti discutevano già di chi avesse l’autorità per chiedere conto dei torti subiti alla frontiera.\n\nLa risposta romana raggiunse il cuore della valle nubiana. Dopo lo scontro nella regione di Dakka, le truppe di Petronio passarono per la fortezza che i Greci chiamavano Premnis, identificata con Qasr Ibrim. Proseguirono fino a Napata e la saccheggiarono. Al ritorno il prefetto lasciò una guarnigione nella fortezza. Qui entra in primo piano la Candace di Strabone. Il geografo la descrive come una donna che aveva perduto un occhio e racconta che avanzò con un esercito contro il presidio romano. Petronio giunse sul posto prima di lei. L’identificazione della sovrana con Amanirenas è probabile. Il geografo ci dà il titolo e diversi particolari della guerra, ma non pronuncia il suo nome personale.\n\nGli inviati della sovrana si presentarono quindi a Petronio. Nella versione di Strabone fu il prefetto a indirizzarli verso Augusto e a fornire loro delle guide. Seguirli significa uscire dal paesaggio delle fortezze sul Nilo e raggiungere l’isola greca di Samo. Nell’inverno del 21/20 a.C. l’imperatore vi soggiornava prima di proseguire verso la Siria. La missione kushita ottenne ciò che aveva chiesto, compresa la remissione del tributo imposto. Strabone non riporta le istruzioni scritte della regina e neppure un discorso degli ambasciatori in udienza. Registra però una conseguenza concreta della trattativa: il regno a sud dell’Egitto uscì dalla guerra sollevato da quell’obbligo verso Roma.\n\nA Meroe e a Kawa il nome della regina si lega anche a edifici sacri. La sua attività abbracciava dunque città e luoghi di culto lontani dal campo delle trattative. A Hamadab rimane aperta una domanda: la lunga iscrizione che si leggeva entrando nel tempio raccontava proprio la stessa guerra? Gli studiosi riconoscono nomi, titoli e alcuni termini. L’interpretazione continua del testo resta controversa e fra le letture proposte vi sono donazioni e opere religiose. Della morte della regina mancano sia una data sicura sia un racconto. Una tomba di Gebel Barkal, indicata come Bar 4, le è stata attribuita in via ipotetica. Il suo nome sulla pietra del santuario è una traccia personale assai più ferma.",
+      "fonti": [
+        "scavo",
+        "zach",
+        "studio",
+        "strabone"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "scavo",
+          "zach"
+        ],
+        [
+          "studio",
+          "zach"
+        ],
+        [
+          "strabone",
+          "studio"
+        ],
+        [
+          "strabone",
+          "studio"
+        ],
+        [
+          "strabone",
+          "studio"
+        ],
+        [
+          "scavo",
+          "zach",
+          "studio"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "La prima cateratta del Nilo, presso Assuan, era una soglia fra territori che si scambiavano merci e pratiche di culto. I santuari e le fortezze a monte del fiume erano anche luoghi nei quali due poteri rivendicavano la facoltà di governare.",
+      "fonti": [
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "La stele maggiore di Hamadab, REM 1003, è a Londra. La seconda, REM 1039, è registrata al Museo nazionale del Sudan. Nel 1913–1914 John Garstang le rinvenne ai lati dell’ingresso del santuario. La posizione originaria permette di studiarle come una coppia.",
+      "fonti": [
+        "scavo",
+        "zach"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Non conosciamo parole private, lettere o un discorso trascritto di Amanirenas. Sulla stele parla la monarchia attraverso nomi e formule ufficiali in meroitico. Nella Geografia a raccontare che cosa fecero gli ambasciatori è Strabone, uno scrittore greco interessato anche alle decisioni di Roma.",
+      "fonti": [
+        "strabone",
+        "zach"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il nome personale, la perdita di un occhio e la pace con Augusto hanno storie documentarie differenti. I primi lettori del testo di Hamadab tentarono di ricavarne una versione kushita della guerra. La proposta di riconoscervi il racconto degli stessi fatti di Strabone resta discussa.",
+      "fonti": [
+        "studio",
+        "strabone",
+        "zach"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nella lunetta della stele si riconoscono solo parti delle figure. La pubblicazione degli scavi vi identifica Amanirenas e Akinidad davanti alle divinità, sotto le quali corre il fregio dei prigionieri. La fotografia mostra quanto poco resti per chi voglia cercare i lineamenti del volto.",
+      "fonti": [
+        "scavo",
+        "stele",
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Ricordata soprattutto per la guerra, Amanirenas appartiene anche alla storia della diplomazia africana. Per ricostruire quella storia occorre tenere insieme il viaggio degli ambasciatori narrato da un autore greco e i luoghi, in Sudan, nei quali la sovrana fece scrivere il proprio nome.",
+      "fonti": [
+        "studio",
+        "strabone"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione regale coeva, conservata solo in parte",
+    "titolo": "La stele di Amanirenas e Akinidad a Hamadab",
+    "provenienza": "Arenaria, ultimi decenni del I secolo a.C. Lato sinistro dell’ingresso al santuario H 1000 di Hamadab, Sudan. British Museum, Londra, EA1650, iscrizione REM 1003.",
+    "lettura": "L’iscrizione nomina la regina. La parte superiore della scena rituale è mutila e il volto personale non è leggibile. La fotografia documenta il rilievo e le righe iniziali.",
+    "alt": "Parte superiore di una stele bruna con la scena spezzata in alto, un fregio di prigionieri e numerose righe di scrittura.",
+    "originale": "https://commons.wikimedia.org/wiki/File:Hamadab_Stela_(1).JPG",
+    "credito": "Jononmac46, British Museum, 30 marzo 2014, via Wikimedia Commons.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Hamadab_Stela_(1).JPG",
+    "licenza": "CC BY-SA 3.0 per la fotografia e i due derivati.",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modifiche": "Riduzione e conversione della fotografia in WebP, senza ulteriori ritagli.",
+    "fonte": "stele",
+    "file": "volto-amanirenas.webp",
+    "miniatura": "miniatura-amanirenas.webp",
+    "verificata": "2026-12-27"
+  }
+}

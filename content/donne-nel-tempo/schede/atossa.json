@@ -10,7 +10,7 @@
   "sommario": "Quando due figli di Dario rivendicarono il trono, per uno di loro contava anche il nome della madre. La vicenda di Atossa si legge fra il racconto di Erodoto, una lastra di Persepoli e una tragedia ateniese.",
   "documento": "Il confronto fra Erodoto, Storie VII, 2–4, e la dichiarazione di Serse nell’iscrizione XPf.",
   "domanda": "Chi attribuisce la scelta di Serse al padre, chi dà peso ad Atossa e che cosa puoi stabilire confrontando le due versioni?",
-  "revisione": "2026-12-26",
+  "revisione": "2026-12-27",
   "fonti": [
     {
       "id": "iranica",
@@ -67,6 +67,20 @@
       "riferimento": "Eschilo, I Persiani, tragedia rappresentata nel 472 a.C. Testo integrale nella traduzione di Robert Potter, Internet Classics Archive, MIT.",
       "url": "https://classics.mit.edu/Aeschylus/persians.html",
       "consultata": "2026-12-26"
+    },
+    {
+      "id": "udusa",
+      "tipo": "Studio",
+      "riferimento": "Mark B. Garrison, The Ritual Landscape at Persepolis, SAOC 72, Oriental Institute, Chicago, 2017. Discussione dei registri di assegnazione, gruppo J, nota 328.",
+      "url": "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/saoc72.pdf#page=111",
+      "consultata": "2026-12-27"
+    },
+    {
+      "id": "fortezza",
+      "tipo": "Studio",
+      "riferimento": "Wouter F. M. Henkelman, Kai Kaniuth e Kourosh Mohammadkhani, Resilience in Centralized State Systems. The Persepolis Fortification Archive and Achaemenid Institutional Longevity, in Coming to Terms with the Future, Sidestone Press, 2023. Sezione sulle derrate destinate alla casa reale.",
+      "url": "https://www.vorderas-archaeologie.uni-muenchen.de/personen/wiss_mitarbeiter/kaniuth/publikationen/henkelman-et-al2023_resilience.pdf#page=20",
+      "consultata": "2026-12-27"
     }
   ],
   "sezioni": [
@@ -79,7 +93,7 @@
     },
     {
       "titolo": "Biografia",
-      "testo": "Per seguire Atossa bisogna cominciare da una famiglia che cambiò la carta del Vicino Oriente. Suo padre Ciro fondò l’impero persiano. Di lei bambina ignoriamo quasi tutto, compreso il luogo in cui crebbe. La nascita intorno al 550 a.C. è una stima. È possibile che sua madre fosse Cassandane. A portarci per la prima volta dentro la sua vita adulta è uno storico greco, Erodoto. Nel ricordare le nozze di Atossa con Dario, egli avverte i lettori che la figlia di Ciro era già stata moglie di altri due uomini. Il primo era suo fratello Cambise, divenuto re alla morte del padre.\n\nIl secondo matrimonio ci porta nella crisi del 522 a.C. Alla morte di Cambise, il trono fu occupato per pochi mesi da un sovrano che la tradizione dei vincitori presentò come un usurpatore. Erodoto dice che anche a lui fu unita Atossa. Quando Dario lo rovesciò, sposò due figlie di Ciro, Atossa e Artystone. Dario aveva già figli da un’altra donna. Le nuove nozze gli davano un legame di parentela con il fondatore dell’impero, e ai figli che sarebbero nati una discendenza da Ciro attraverso la madre. Possiamo ricostruire questa conseguenza concreta. Sulle circostanze in cui Atossa attraversò tre passaggi di potere nessuna delle fonti conserva il suo punto di vista.\n\nFra le vicende che Erodoto ambienta alla corte di Dario ce n’è una in cui Atossa prende l’iniziativa. Una lesione al seno, tenuta dapprima nascosta, si era aggravata. La regina chiamò Democede, un medico greco originario di Crotone giunto al servizio del re. Prima di curarla, racconta lo storico, il medico le chiese di ricambiare con un favore che le avrebbe precisato in seguito. Guarita, Atossa si rivolse a Dario in privato. Gli suggerì che un sovrano nel pieno delle forze dovesse lasciare ai Persiani memoria delle sue imprese. Quando il re parlò di una spedizione contro gli Sciti, lei indirizzò la conversazione verso la Grecia e disse di desiderare donne greche al proprio servizio.\n\nIl seguito dell’episodio chiarisce che cosa avesse da guadagnare il medico. Dario mandò alcuni Persiani a esplorare le coste greche e affidò loro Democede come guida. Una volta in Italia meridionale il medico riuscì a raggiungere Crotone. Erodoto lega così la guarigione di una regina al ritorno a casa di un esule. Al centro del racconto c’è la possibilità, per chi aveva accesso alla camera del re, di spostare la sua attenzione da una frontiera all’altra. Non possediamo una testimonianza indipendente della conversazione. La descrizione della malattia è troppo breve per darle un nome clinico moderno.\n\nQuando si pose la questione della successione, la famiglia di Atossa comprendeva quattro figli maschi, Serse, Istaspe, Masiste e Achemene. Il maggiore, Serse, aveva un concorrente più anziano di lui. Era Artobazane, figlio di Dario e di una figlia del nobile Gobria. Per Artobazane contava essere il primogenito di suo padre. Serse poteva rispondere che alla sua nascita Dario era già re e che suo nonno materno era Ciro. Erodoto racconta che l’argomento della nascita durante il regno gli fu suggerito da Demarato, uno spartano in esilio. Aggiunge poi una considerazione sua: a suo giudizio Serse avrebbe prevalso comunque, tanto pesava Atossa a corte. Lo storico le riconosce dunque un’autorità considerevole, senza raccontare una sua azione durante la contesa.\n\nNel 486 a.C., alla morte di Dario, Serse salì effettivamente al trono. Possiamo confrontare il racconto greco con le parole che il nuovo re fece incidere nella pietra a Persepoli. Serse ricorda che Dario aveva altri figli e dichiara che il padre scelse proprio lui, per volontà del dio Ahuramazda. Nella versione destinata al palazzo scompaiono il concorrente, il consigliere spartano e la madre. Le due testimonianze concordano sull’esito e danno risposte differenti a una domanda decisiva per il nuovo re: perché proprio quel figlio aveva diritto a comandare?\n\nIl passaggio del trono al figlio è l’ultimo episodio dinastico che possiamo collegare con qualche precisione alla vita di Atossa. Non conosciamo le circostanze della morte. La data intorno al 475 a.C. proposta dagli studiosi rimane approssimativa. Nel 472, ad Atene, Eschilo portò in scena una regina persiana che il pubblico poteva riconoscere come la vedova di Dario e la madre di Serse. Nella tragedia la donna aspetta notizie dalla spedizione del figlio in Grecia. Sogna due donne che Serse cerca di aggiogare allo stesso carro. Una si ribella, il giogo si spezza e il re cade. Siamo ormai nella storia di come i Greci immaginarono la sconfitta persiana. La scena ci restituisce lo sguardo del poeta, mentre gli ultimi anni della donna restano fuori dalla nostra portata.",
+      "testo": "Per seguire Atossa bisogna cominciare da una famiglia che cambiò la carta del Vicino Oriente. Suo padre Ciro fondò l’impero persiano. Di lei bambina ignoriamo quasi tutto, compreso il luogo in cui crebbe. La nascita intorno al 550 a.C. è una stima. È possibile che sua madre fosse Cassandane. A portarci per la prima volta dentro la sua vita adulta è uno storico greco, Erodoto. Nel ricordare le nozze di Atossa con Dario, egli avverte i lettori che la figlia di Ciro era già stata moglie di altri due uomini. Il primo era suo fratello Cambise, divenuto re alla morte del padre.\n\nIl secondo matrimonio ci porta nella crisi del 522 a.C. Alla morte di Cambise, il trono fu occupato per pochi mesi da un sovrano che la tradizione dei vincitori presentò come un usurpatore. Erodoto dice che anche a lui fu unita Atossa. Quando Dario lo rovesciò, sposò due figlie di Ciro, Atossa e Artystone. Dario aveva già figli da un’altra donna. Le nuove nozze gli davano un legame di parentela con il fondatore dell’impero, e ai figli che sarebbero nati una discendenza da Ciro attraverso la madre. Possiamo ricostruire questa conseguenza concreta. Sulle circostanze in cui Atossa attraversò tre passaggi di potere nessuna delle fonti conserva il suo punto di vista.\n\nFra le vicende che Erodoto ambienta alla corte di Dario ce n’è una in cui Atossa prende l’iniziativa. Una lesione al seno, tenuta dapprima nascosta, si era aggravata. La regina chiamò Democede, un medico greco originario di Crotone giunto al servizio del re. Prima di curarla, racconta lo storico, il medico le chiese di ricambiare con un favore che le avrebbe precisato in seguito. Guarita, Atossa si rivolse a Dario in privato. Gli suggerì che un sovrano nel pieno delle forze dovesse lasciare ai Persiani memoria delle sue imprese. Quando il re parlò di una spedizione contro gli Sciti, lei indirizzò la conversazione verso la Grecia e disse di desiderare donne greche al proprio servizio.\n\nIl seguito dell’episodio chiarisce che cosa avesse da guadagnare il medico. Dario mandò alcuni Persiani a esplorare le coste greche e affidò loro Democede come guida. Una volta in Italia meridionale il medico riuscì a raggiungere Crotone. Erodoto lega così la guarigione di una regina al ritorno a casa di un esule. Al centro del racconto c’è la possibilità, per chi aveva accesso alla camera del re, di spostare la sua attenzione da una frontiera all’altra. Non possediamo una testimonianza indipendente della conversazione. La descrizione della malattia è troppo breve per darle un nome clinico moderno.\n\nDagli ambienti della corte persiana viene anche una testimonianza scritta per uno scopo molto diverso. A Persepoli gli addetti ai magazzini tenevano il conto delle derrate consegnate. Per distinguere le varie destinazioni indicavano se i prodotti erano stati consumati alla presenza del re o presso la casa di un altro membro della famiglia. Nei registri in lingua elamica compare in questo contesto una donna chiamata Udusa, che diversi studiosi identificano con Atossa. Se accogliamo la lettura, possiamo intravedere la casa della regina mentre riceve provviste dal sistema di distribuzione del palazzo. Era proprio la necessità di rendere conto delle consegne a dare agli scrivani un motivo per registrare il suo nome. Rimane sconosciuto chi sedesse alla sua tavola.\n\nQuando si pose la questione della successione, la famiglia di Atossa comprendeva quattro figli maschi, Serse, Istaspe, Masiste e Achemene. Il maggiore, Serse, aveva un concorrente più anziano di lui. Era Artobazane, figlio di Dario e di una figlia del nobile Gobria. Per Artobazane contava essere il primogenito di suo padre. Serse poteva rispondere che alla sua nascita Dario era già re e che suo nonno materno era Ciro. Erodoto racconta che l’argomento della nascita durante il regno gli fu suggerito da Demarato, uno spartano in esilio. Aggiunge poi una considerazione sua: a suo giudizio Serse avrebbe prevalso comunque, tanto pesava Atossa a corte. Lo storico le riconosce dunque un’autorità considerevole, senza raccontare una sua azione durante la contesa.\n\nNel 486 a.C., alla morte di Dario, Serse salì effettivamente al trono. Possiamo confrontare il racconto greco con le parole che il nuovo re fece incidere nella pietra a Persepoli. Serse ricorda che Dario aveva altri figli e dichiara che il padre scelse proprio lui, per volontà del dio Ahuramazda. Nella versione destinata al palazzo scompaiono il concorrente, il consigliere spartano e la madre. Le due testimonianze concordano sull’esito e danno risposte differenti a una domanda decisiva per il nuovo re: perché proprio quel figlio aveva diritto a comandare?\n\nIl passaggio del trono al figlio è l’ultimo episodio dinastico che possiamo collegare con qualche precisione alla vita di Atossa. Non conosciamo le circostanze della morte. La data intorno al 475 a.C. proposta dagli studiosi rimane approssimativa. Nel 472, ad Atene, Eschilo portò in scena una regina persiana che il pubblico poteva riconoscere come la vedova di Dario e la madre di Serse. Nella tragedia la donna aspetta notizie dalla spedizione del figlio in Grecia. Sogna due donne che Serse cerca di aggiogare allo stesso carro. Una si ribella, il giogo si spezza e il re cade. Siamo ormai nella storia di come i Greci immaginarono la sconfitta persiana. La scena ci restituisce lo sguardo del poeta, mentre gli ultimi anni della donna restano fuori dalla nostra portata.",
       "fonti": [
         "iranica",
         "nozze",
@@ -87,7 +101,9 @@
         "dialogo",
         "erede",
         "xpf",
-        "persiani"
+        "persiani",
+        "udusa",
+        "fortezza"
       ],
       "riferimenti_paragrafi": [
         [
@@ -105,6 +121,10 @@
         [
           "dialogo",
           "medico"
+        ],
+        [
+          "udusa",
+          "fortezza"
         ],
         [
           "erede",
@@ -147,10 +167,11 @@
     },
     {
       "titolo": "Problemi storiografici",
-      "testo": "I diversi generi delle fonti contano anche quando una persona vi manca. Il silenzio di Serse sulla madre è compatibile con un discorso che fonda la regalità sul padre e sul dio. L’assenza del nome nelle tavolette amministrative note di Persepoli, osserva Schmitt, non permette di datarne la morte.",
+      "testo": "Nel 1987 Rüdiger Schmitt osservava che il nome di Atossa mancava nelle tavolette di Persepoli allora identificate. Garrison e Henkelman riconoscono invece la regina sotto il nome elamico Udusa. Il confronto fra grafie di lingue diverse conta anche per la biografia. Se l’identificazione è corretta, possediamo tracce amministrative della sua casa accanto alle testimonianze degli scrittori greci. I registri di distribuzione non consentono di stabilire quando morì.",
       "fonti": [
         "iranica",
-        "xpf"
+        "udusa",
+        "fortezza"
       ]
     },
     {
