@@ -1,0 +1,60 @@
+{
+  "lotto": "2026-12-28",
+  "verificato_il": "2026-12-28T05:09:12+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "e43d0f08443ef68ecf32e425cb8cc6a35b301b3ed31e6cd8011085978c765008",
+    "indice.json": "42bb8d149286d02f1e2fc23e4784d03d1e851a23b4a406d89653b6b6ac5d9aae",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-ban-zhao.webp": "adb24be92db6bfc84e25bb804f1183e647cd9eba6f81ae65e0c0bcd31f396d71",
+    "miniatura-himiko.webp": "784e26e6b1eb8b08c194b1a0cb8bc07956f1de3278384c6dd10adbb9ad4c58dd",
+    "miniatura-lady-dai-xin-zhui.webp": "9fe1f17c388d79d73b78dffd5b8886b14623527bd7f72e589ac67dc81a5c78dc",
+    "miniatura-lu-zhi.webp": "10776989a834a8a4474da7b473a633db37d34513289b7edcc9fad7fe1d6db77f",
+    "percorsi.html": "dbac8330a3ff07a6ac34007f0c4955a1b61c5762ed69b4b10841851194f48acc",
+    "repertorio.html": "e1cf380d968f63cc67ac867fba62155a9e8c10be54a23279ef95f4c99b037647",
+    "schede/ban-zhao/index.html": "f2a7e5ddd57963ee19d6c71930c8544bde9f8bc0448ca63b4553832fab2c3c2b",
+    "schede/himiko/index.html": "475b4584db8faf0bbc66da307a40d7fa796f1308b797e82196bbc12682ca1411",
+    "schede/lady-dai-xin-zhui/index.html": "a2f6e67fb247df0ec2a9bee2d72365c7093ffd53a8c6b7cb95b74fa239a07074",
+    "schede/lu-zhi/index.html": "9a692d863d988bc0ceb613bac61ba095cf14d6b70f3dab0ca25c14d3a958d13b",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-ban-zhao.webp": "e9e95e1a7d9757c5f53e7154ec428b6da1b0e4936cf237588cbe67331e861a3d",
+    "volto-himiko.webp": "fffb679a18c21aa7a1d77ad9b06476b7f485b8ce04ac410d9cb7ec80ba9567f6",
+    "volto-lady-dai-xin-zhui.webp": "61f371fdebec51cf52c4507ecf8d47db1780fe95f62be04ea9d9615905b3164c",
+    "volto-lu-zhi.webp": "ecaacde0220f1e2205b7022fc3d1b0b98a7c55a16bd57c68a53623d04b940678"
+  },
+  "commit": "2c5e451b57587e3f6568863899daec6749305917",
+  "commit_collaudato": "fd04459ba77a4229f659b0ab78e79ed3f557451c",
+  "esito": "Deploy riuscito. Quattro biografie, otto immagini, repertorio e ingresso da Lezioni verificati. Cleobulina in stato controverso.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/52221717284",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/52221888896",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/35",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/ban-zhao/",
+      "sha256": "f2a7e5ddd57963ee19d6c71930c8544bde9f8bc0448ca63b4553832fab2c3c2b",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/lu-zhi/",
+      "sha256": "9a692d863d988bc0ceb613bac61ba095cf14d6b70f3dab0ca25c14d3a958d13b",
+      "paragrafi": 7
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/lady-dai-xin-zhui/",
+      "sha256": "a2f6e67fb247df0ec2a9bee2d72365c7093ffd53a8c6b7cb95b74fa239a07074",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/himiko/",
+      "sha256": "475b4584db8faf0bbc66da307a40d7fa796f1308b797e82196bbc12682ca1411",
+      "paragrafi": 6
+    }
+  ],
+  "controlli_aggiuntivi": {
+    "url": "https://gbprof.it/Spazi/donne-nel-tempo/repertorio-2.html",
+    "sha256": "3b0f412f87fe9d93964a84e33e30b9e2a716081b4e0e8c8381be29bebf6ae972"
+  }
+}
