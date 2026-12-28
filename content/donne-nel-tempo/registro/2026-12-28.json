@@ -1,0 +1,96 @@
+{
+  "data": "2026-12-28",
+  "nuove": [
+    "ban-zhao",
+    "lu-zhi",
+    "lady-dai-xin-zhui",
+    "himiko"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Ban Zhao — Il memoriale alla reggente Deng nel capitolo 84 dello Hou Hanshu e la prefazione ai Precetti per le donne.",
+    "Lü Zhi — L’editto del primo anno di governo nello Hanshu e il sigillo d’imperatrice rinvenuto presso Changling.",
+    "Lady Dai (Xin Zhui) — Stendardo di seta dipinta a forma di T, dalla bara più interna della tomba 1 di Mawangdui, e sigilli della necropoli.",
+    "Himiko — Il resoconto sui Wa nel libro 30 della storia dei Wei e il decreto indirizzato a Himiko.",
+    "Cleobulina — Dossier di storicità aperto, mantenuto l’ID del repertorio."
+  ],
+  "verifiche": [
+    "Lette le istruzioni, la coda, il registro e la ricevuta del 27 dicembre. Le cento fondative sono edite. Verificati i 30 file della ricevuta precedente, la seconda pagina del repertorio e l’ingresso da Lezioni. Nessun lotto concorrente individuato.",
+    "Controllati i rimandi puntuali di ogni paragrafo biografico, le didascalie, la licenza e la decodifica degli otto WebP. Superati i test di ripresa, di navigazione su tre schermi e senza JavaScript. Verificate le quattro voci sulla pagina statica del repertorio."
+  ],
+  "errori": [],
+  "da_fare": [
+    "Prossime figure: Mirtide di Antedone, Telesilla di Argo, Praxilla di Sicione, Elpinice, Lisimache.",
+    "Cleobulina: verificare l’attestazione più antica del nome nei Dissoi logoi, l’edizione dei frammenti di Cratino e le ragioni addotte da Fehling e da Bernabé e Rodríguez Somolinos prima di riconsiderare lo stato.",
+    "Ultima revisione settimanale il 27 dicembre (Merneith e Atossa). Prossimo riesame entro il 3 gennaio 2027."
+  ],
+  "iconografie": [
+    {
+      "id": "ban-zhao",
+      "tipo": "Raffigurazione postuma del 1799",
+      "provenienza": "Cina, dinastia Qing. Inchiostro su carta, album Famous Women di Gai Qi con poesie di Cao Zhenxiu. Metropolitan Museum of Art, New York, inv. 2016.362a–t.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Famous_Women%2C_1799_%28L%29.jpg",
+      "credito": "Gai Qi, Famous Women, 1799. Immagine Open Access del Metropolitan Museum of Art, via Wikimedia Commons.",
+      "licenza": "CC0 1.0 Universal, riproduzione Open Access.",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "lu-zhi",
+      "tipo": "Sigillo di età Han, attribuzione personale proposta dal museo",
+      "provenienza": "Giada di Hetian, dinastia Han occidentale. Rinvenuto a Xianyang nel 1968, presso Changling. Shaanxi History Museum, scheda 766. Il catalogo pubblico non indica un inventario distinto.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Emperess_Lu_Zhi%27s_jade_seal.jpg",
+      "credito": "Fotografia di Deadkid dk, Wikimedia Commons. Oggetto conservato allo Shaanxi History Museum.",
+      "licenza": "CC BY-SA 3.0, anche per le due versioni ridotte.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "lady-dai-xin-zhui",
+      "tipo": "Raffigurazione funeraria coeva, identificazione dal contesto",
+      "provenienza": "Museo dello Hunan, Changsha. Stendardo dalla tomba 1 di Mawangdui, II secolo a.C., lungo 205 cm. Identificativo digitale della scheda museale gAHqReEjqoLl5w. Nella scheda pubblica manca il numero di inventario.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mawangdui_painted_silk_funeral_banner.jpg",
+      "credito": "Autore antico ignoto. Riproduzione del Museo dello Hunan, Google Arts & Culture, esemplare digitale integrale su Wikimedia Commons.",
+      "licenza": "Riproduzione fedele di opera bidimensionale in pubblico dominio, contrassegnata Public Domain Mark 1.0 su Wikimedia Commons.",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "himiko",
+      "tipo": "Documento di contesto, possibile sepoltura dall’identificazione discussa",
+      "provenienza": "Hashinaka, città di Sakurai, prefettura di Nara, Giappone. Tumulo monumentale del III secolo d.C., conservato sul posto. Fotografia del 2 maggio 2019.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/7/77/Hashihaka-kofun_zenkei-2.jpg",
+      "credito": "Fotografia di Saigen Jiro, 2 maggio 2019, Wikimedia Commons.",
+      "licenza": "CC0 1.0 Universal.",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "dossier_in_revisione": [
+    {
+      "id": "cleobulina",
+      "stato": "controversa",
+      "esito": "Le fonti documentano un nome d’autrice, la circolazione degli enigmi e una lunga fortuna teatrale e filosofica. Restano aperte la storicità personale e l’attribuzione dei singoli testi. Il dossier resta disponibile per la revisione.",
+      "testimonianze": [
+        {
+          "fonte": "Diogene Laerzio, Vite dei filosofi I, 89",
+          "url": "https://cts.perseids.org/read/greekLit/tlg0004/tlg001/perseus-eng2/1.5.86-1.7.97",
+          "lettura": "Nella vita di Cleobulo compare una figlia che compone enigmi in esametri. Diogene cita il titolo plurale di una commedia di Cratino. La tradizione era conosciuta sulla scena ateniese ben prima del biografo. Il titolo da solo non documenta la parentela."
+        },
+        {
+          "fonte": "Plutarco, Convito dei sette sapienti, 154b–c",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Dinner_of_the_Seven*.html",
+          "lettura": "Nel dialogo Esopo difende gli enigmi di Eumetide, detta Cleobulina, e propone al medico Cleodoro il quesito della coppetta di bronzo. La soluzione riguarda uno strumento del medico. Le battute sono del dialogo composto da Plutarco secoli dopo l’epoca rappresentata."
+        },
+        {
+          "fonte": "Delfim F. Leão, contributo in Symposion and Philanthropia, discussione e nota 12",
+          "url": "https://ap1.sib.uc.pt/bitstream/10316.2/32042/1/47-_symposion_and_philanthropia.pdf#page=6",
+          "lettura": "Considera l’ipotesi che il nome personifichi gli enigmi di Cleobulo. In nota preferisce la storicità personale e indica gli studi da confrontare."
+        },
+        {
+          "fonte": "Caterina Pellò e Katharine R. O’Reilly, Ancient Women Philosophers, introduzione, p. 1 e nota 2",
+          "url": "https://assets.cambridge.org/97813165/16188/excerpt/9781316516188_excerpt.pdf",
+          "lettura": "Includono Cleobulina tra le pensatrici antiche. Le opere di filosofia e i dialoghi documentano come gli antichi attribuissero valore intellettuale agli enigmi."
+        }
+      ],
+      "iconografia": "Nessun ritratto personale attestato individuato. Per un eventuale dossier didattico la coppetta bronzea di Siracusa, Science Museum Group co82563, è un confronto materiale posteriore per il quesito. Non apparteneva alla poetessa. Nessuna immagine pubblicata.",
+      "collezione": "https://collection.sciencemuseumgroup.org.uk/objects/co82563/ancient-greek-cupping-cup-cupping-vessel"
+    }
+  ]
+}
