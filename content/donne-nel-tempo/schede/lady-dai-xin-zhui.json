@@ -1,0 +1,229 @@
+{
+  "id": "lady-dai-xin-zhui",
+  "varianti": [
+    "Xin Zhui",
+    "Xīn Zhuī",
+    "Marchesa di Dai",
+    "Signora di Dai"
+  ],
+  "anno_ordinamento": -168,
+  "ambito": "Aristocrazia, vita domestica e riti funerari",
+  "cronologia": "Cina degli Han occidentali, prima metà del II secolo a.C. Sepoltura intorno al 168 a.C. o poco dopo.",
+  "luogo": "Changsha, nell’odierna provincia cinese dello Hunan. Necropoli di Mawangdui, tomba 1.",
+  "sommario": "Una figura col bastone, nove contenitori per la toeletta e un sigillo di lettura incerta. La donna sepolta a Mawangdui emerge dai particolari che la sua casa volle conservare con lei.",
+  "documento": "Stendardo di seta dipinta a forma di T, dalla bara più interna della tomba 1 di Mawangdui, e sigilli della necropoli.",
+  "domanda": "Se la data scritta del 168 a.C. viene dalla tomba 3 e la seta dipinta dalla tomba 1, quali affermazioni puoi sostenere per ciascuna sepoltura?",
+  "revisione": "2026-12-28",
+  "fonti": [
+    {
+      "id": "seta",
+      "tipo": "Documentaria",
+      "riferimento": "Museo dello Hunan, T-shaped Painting on Silk, dalla tomba 1 di Mawangdui. Scheda dell’opera pubblicata dal museo in Google Arts & Culture, gAHqReEjqoLl5w.",
+      "url": "https://artsandculture.google.com/asset/t-shaped-painting-on-silk/gAHqReEjqoLl5w?hl=en",
+      "consultata": "2026-12-28"
+    },
+    {
+      "id": "sigilli",
+      "tipo": "Studio",
+      "riferimento": "Wong Yan Chung, The Seals and Sealing Clay Excavated from the Han Tombs at Mawangdui, Journal of Chinese Studies 33. Studio dei quattro sigilli e discussione dell’ultimo carattere nel sigillo della tomba 1.",
+      "url": "https://www.cuhk.edu.hk/ics/journal/articles/v33p011.pdf",
+      "consultata": "2026-12-28"
+    },
+    {
+      "id": "marchese",
+      "tipo": "Studio",
+      "riferimento": "Hong Kong Museum of History, Legend of the Luxuries. Materiale didattico sull’investitura di Li Cang e sul sito di Mawangdui.",
+      "url": "https://hk.history.museum/documents/Collections-and-Services/Resources/Teaching-Kits/legend_of_lux_e.pdf",
+      "consultata": "2026-12-28"
+    },
+    {
+      "id": "stoffe",
+      "tipo": "Studio",
+      "riferimento": "Centre international d’étude des textiles anciens, Bulletin 57–58, p. 17 e figg. 6–7. Datazione della sepoltura, indumenti e bordure di seta della tomba 1.",
+      "url": "https://cieta.fr/wp-content/uploads/bulletins/cieta_bulletin_nr_57-58.pdf#page=18",
+      "consultata": "2026-12-28"
+    },
+    {
+      "id": "cofanetto",
+      "tipo": "Documentaria",
+      "riferimento": "Hong Kong Museum of History, mostra sui ritrovamenti di Mawangdui, 2010. Scheda del cofanetto a due piani con nove contenitori dalla tomba di Xin Zhui.",
+      "url": "https://www.info.gov.hk/gia/general/201002/09/P201002090092_photo_1013531.htm",
+      "consultata": "2026-12-28"
+    },
+    {
+      "id": "scavo",
+      "tipo": "Documentaria",
+      "riferimento": "Governo provinciale dello Hunan, The Secrets of the “Thousand-Year-Old Granny”, 2021. Luogo di scoperta, sigilli e tracce alimentari.",
+      "url": "https://www.hunan.gov.cn/topic/ccjhl/dsez/202108/t20210812_20315630.html",
+      "consultata": "2026-12-28"
+    },
+    {
+      "id": "corpo",
+      "tipo": "Studio",
+      "riferimento": "Dan Chen e colleghi, Autopsy and Forensic Study on a Rare Human Corpse Preserved Over Two Thousand Years, Biopreservation and Biobanking, 2019, DOI 10.1089/bio.2019.0001.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30920298/",
+      "consultata": "2026-12-28"
+    },
+    {
+      "id": "eta",
+      "tipo": "Studio",
+      "riferimento": "Governo provinciale dello Hunan, Digital Technologies Restore Looks of 2,200-year-old Woman, 18 maggio 2024. Età stimata e storia delle ricostruzioni moderne.",
+      "url": "https://enghunan.gov.cn/hneng/News/Localnews/202405/t20240518_33304980.html",
+      "consultata": "2026-12-28"
+    },
+    {
+      "id": "rituale",
+      "tipo": "Studio",
+      "riferimento": "Wu Hung, Art in a Ritual Context: Rethinking Mawangdui, Early China 17, 1992, pp. 111–144. Posizione e funzione della seta nella tomba.",
+      "url": "https://doi.org/10.1017/S0362502800003692",
+      "consultata": "2026-12-28"
+    },
+    {
+      "id": "bare",
+      "tipo": "Studio",
+      "riferimento": "Smarthistory, The search for immortality: The Tomb of Lady Dai. Pianta della camera funeraria, quattro bare concentriche, tessuti e pittura.",
+      "url": "https://smarthistory.org/tomb-of-lady-dai/",
+      "consultata": "2026-12-28"
+    },
+    {
+      "id": "data",
+      "tipo": "Studio",
+      "riferimento": "The Rhetoric and Ritual of Celestial Signs in Early Imperial China, studio depositato presso la University of California. Data scritta della tomba 3 e ipotesi sull’identità del defunto, p. 41 del PDF e relative note.",
+      "url": "https://escholarship.org/content/qt8pk6g3vk/qt8pk6g3vk_noSplash_9f9d0f0aae2c92e6d2392766fb932329.pdf#page=41",
+      "consultata": "2026-12-28"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Wikimedia Commons, Mawangdui painted silk funeral banner.jpg. Riproduzione integrale del dipinto, proveniente dalla scheda del museo su Google Arts & Culture.",
+      "url": "https://commons.wikimedia.org/wiki/File:Mawangdui_painted_silk_funeral_banner.jpg",
+      "consultata": "2026-12-28"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Xin Zhui è il nome convenzionale della donna della tomba 1 di Mawangdui. Lady Dai, cioè «signora di Dai», è il titolo con cui è nota internazionalmente. Il marito Li Cang era il primo marchese di Dai.",
+      "fonti": [
+        "sigilli",
+        "marchese"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Nel piccolo sigillo deposto nella sua tomba si è letto il nome con cui la conosciamo, Xin Zhui. Di questa donna che visse nella regione di Changsha, nella Cina meridionale, non possediamo una cronaca d’infanzia, né il nome dei genitori. Anche quel poco che sembra più semplice, chiamarla per nome, ha richiesto un lavoro sulle forme antiche della scrittura. Lo studioso Wong Yan Chung ha messo in dubbio la lettura del segno finale come «Zhui». Per capire a quale famiglia appartenesse la donna, gli archeologi hanno potuto contare su una prova diversa. Nella sepoltura vicina trovarono tre sigilli. Uno portava il nome di Li Cang, gli altri due la sua carica di cancelliere di Changsha e il suo titolo di marchese di Dai.\n\nXin Zhui era la moglie di Li Cang. Il titolo con cui viene chiamata, signora o marchesa di Dai, deriva dal feudo assegnato a lui nel 193 a.C., sotto l’imperatore Hui. Il feudo di Dai e il regno di Changsha erano luoghi distinti. Il primo costituiva la ricompensa attribuita al marchese, il secondo era il regno in cui egli ricopriva un incarico di governo. Per la vita della moglie questo incrocio di legami significava appartenere a una delle case più importanti della regione. Non sappiamo dove i due si conobbero, quando si sposarono o come dividessero le responsabilità della casa. Alla morte del marito, nel 186 a.C., lei rimase vedova. Gli oggetti con cui sarebbe stata sepolta parecchi anni dopo mostrano che le fu riconosciuto fino alla fine il rango della famiglia.\n\nPer avvicinarsi alla sua vita di adulta si può aprire, idealmente, un piccolo mobile della sua casa. È un cofanetto in lacca distribuito su due piani. In quello inferiore, incavi della misura giusta tenevano fermi nove contenitori. Dentro c’erano, fra l’altro, il rosso per il trucco, un tampone di seta per la polvere, due pettini con dentature diverse e una custodia per aghi. La disposizione ci permette di distinguere gesti che un inventario sommario riunirebbe sotto la voce «toeletta». Occorreva poter prendere una cosa alla volta e riporla senza rovesciare le altre. Accanto a questi minuti strumenti, nella tomba entrarono vesti imbottite, calze, guanti e scarpe. Gli stessi procedimenti di tessitura impiegati per rifinire il collo e i polsi di un abito si riconoscono su oggetti destinati alla casa. Conosciamo bene il lavoro dei tessitori e di chi preparò il corredo. Degli abiti che Xin Zhui preferiva o delle persone che la aiutavano a vestirsi non resta un racconto.\n\nAveva circa cinquant’anni quando morì. Di uno dei suoi ultimi gesti resta una traccia singolarmente concreta. Durante l’esame del corpo furono trovati nel tratto digerente semi di melone ancora riconoscibili. Possiamo dunque dire che ne aveva mangiato prima di morire. I semi da soli non stabiliscono che cosa ne provocò la morte. Anche il celebre anno 168 a.C. richiede una distinzione. Nel complesso familiare di Mawangdui vi sono tre tombe. Una tavoletta permette di datare al 168 la sepoltura di un uomo nella terza, mentre il rapporto preciso di quel defunto con la marchesa è discusso. Per lei, nella tomba 1, la cronologia archeologica indica un momento intorno al 168 o poco più tardi. Non possediamo il giorno della sua morte.\n\nIl funerale ci fa vedere come la casa volle accompagnare la sua signora. Il corpo fu racchiuso in quattro bare di legno inserite una nell’altra. Nei vani che circondavano la camera centrale venne distribuito il corredo. Sul coperchio della bara più interna fu deposta una lunga seta dipinta a forma di T. Per chi la osserva oggi, una scena permette di ritrovare la destinataria fra i molti esseri che popolano il dipinto. Sopra una piattaforma sta una donna in veste decorata, appoggiata a un bastone, con figure più piccole intorno a lei. Il Museo dello Hunan vi riconosce Xin Zhui. Il posto della seta sul suo feretro e la posizione della donna nel gruppo sostengono questa lettura. Dalla pittura non possiamo misurare la somiglianza fra quel profilo e i lineamenti che avremmo visto incontrandola a Changsha.\n\nPer più di duemila anni quella stanza rimase chiusa. Quando nel 1972 fu aperta, gli archeologi si trovarono di fronte a due testimonianze della stessa donna che raramente si conservano insieme. Il dipinto la presentava secondo le scelte del rito. Il corpo, eccezionalmente conservato, offriva dati anatomici che si potevano esaminare con la radiografia e l’autopsia. Nel 2024 il museo ha presentato anche ricostruzioni digitali del suo aspetto a diverse età. Queste immagini appartengono alla storia di come i moderni hanno cercato di restituirle un volto. A riportarci alla sua epoca è il gesto di chi distese sul feretro la seta dipinta. Ne conosciamo la posizione e i colori, mentre la spiegazione che ne avrebbe dato la donna destinata a riceverla ci sfugge.",
+      "fonti": [
+        "sigilli",
+        "scavo",
+        "marchese",
+        "stoffe",
+        "cofanetto",
+        "corpo",
+        "eta",
+        "data",
+        "seta",
+        "bare",
+        "rituale"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "sigilli",
+          "scavo"
+        ],
+        [
+          "marchese",
+          "sigilli",
+          "stoffe"
+        ],
+        [
+          "cofanetto",
+          "stoffe"
+        ],
+        [
+          "scavo",
+          "corpo",
+          "eta",
+          "stoffe",
+          "data"
+        ],
+        [
+          "seta",
+          "bare",
+          "rituale"
+        ],
+        [
+          "scavo",
+          "corpo",
+          "eta",
+          "rituale"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nei primi decenni dell’impero Han il sovrano poteva conferire feudi a chi aveva servito la dinastia. Le iscrizioni dei sigilli di Li Cang distinguono il titolo nobiliare dalla carica di cancelliere, che lo legava all’amministrazione del regno di Changsha.",
+      "fonti": [
+        "marchese",
+        "sigilli"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Nella necropoli, i numeri 1, 2 e 3 sono riferimenti di scavo. Gli studiosi confrontano i materiali di ciascuna sepoltura prima di collegarne i proprietari. Il corredo intatto della tomba 1 e i sigilli recuperati dalla tomba 2, che era stata violata, conservano informazioni complementari.",
+      "fonti": [
+        "sigilli",
+        "stoffe"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Non possediamo parole che si possano attribuire direttamente a Xin Zhui. I listelli di bambù che inventariano i beni deposti registrano il lavoro svolto per il funerale. Il sigillo reca un nome, senza un messaggio a lei attribuibile. Nemmeno la scena sulla seta permette di sapere che cosa pensasse personalmente della vita dopo la morte.",
+      "fonti": [
+        "stoffe",
+        "sigilli",
+        "rituale"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Che cosa faceva lo stendardo al funerale? Il museo lo interpreta come insegna della processione e legge un’ascesa dell’anima nelle immagini. Wu Hung lo ha studiato insieme alle bare e alla disposizione della camera, mettendo in primo piano il legame rituale con il corpo al centro della tomba. Il punto fermo comune alle due letture è il luogo in cui il dipinto fu deposto.",
+      "fonti": [
+        "seta",
+        "rituale"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il dettaglio in apertura proviene dal registro centrale del dipinto. Nel campo più largo al di sopra della donna si vedono, nell’opera completa, i simboli della luna e del sole. Si può confrontare il ritaglio con la seta intera nella scheda del museo. La destinazione funeraria aiuta a identificare il personaggio e a distinguere la sua figura dalle accompagnatrici.",
+      "fonti": [
+        "seta",
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "La scoperta del complesso ha consentito di accostare oggetti che altrove si studiano separatamente. Una bordura può essere esaminata sia per il modo in cui fu tessuta, sia per la posizione che occupava su un abito intero. Allo stesso modo la scena della marchesa acquista un diverso significato quando la si rimette in relazione con il feretro sul quale la trovarono.",
+      "fonti": [
+        "stoffe",
+        "rituale"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione funeraria coeva, identificazione dal contesto",
+    "titolo": "La donna con il bastone sullo stendardo di Mawangdui",
+    "provenienza": "Museo dello Hunan, Changsha. Stendardo dalla tomba 1 di Mawangdui, II secolo a.C., lungo 205 cm. Identificativo digitale della scheda museale gAHqReEjqoLl5w. Nella scheda pubblica manca il numero di inventario.",
+    "lettura": "Nel registro centrale il museo identifica la figura con il bastone come Xin Zhui, accompagnata dalle sue attendenti. È una rappresentazione rituale. La somiglianza del volto con i suoi lineamenti in vita resta incerta.",
+    "alt": "Una donna con veste ornata e bastone è in piedi su una pedana, fra figure inginocchiate e accompagnatrici.",
+    "fonte": "seta",
+    "originale": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mawangdui_painted_silk_funeral_banner.jpg",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Mawangdui_painted_silk_funeral_banner.jpg",
+    "credito": "Autore antico ignoto. Riproduzione del Museo dello Hunan, Google Arts & Culture, esemplare digitale integrale su Wikimedia Commons.",
+    "licenza": "Riproduzione fedele di opera bidimensionale in pubblico dominio, contrassegnata Public Domain Mark 1.0 su Wikimedia Commons.",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifiche": "Ritaglio del registro con la figura e le accompagnatrici. Conversione in WebP e riduzione per la miniatura.",
+    "file": "volto-lady-dai-xin-zhui.webp",
+    "miniatura": "miniatura-lady-dai-xin-zhui.webp",
+    "verificata": "2026-12-28"
+  }
+}
