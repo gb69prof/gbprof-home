@@ -1,0 +1,196 @@
+{
+  "id": "elpinice",
+  "varianti": [
+    "Elpinike",
+    "Elpinicé",
+    "Ἐλπινίκη"
+  ],
+  "anno_ordinamento": -463,
+  "ambito": "Famiglia, parola pubblica e conflitti politici",
+  "cronologia": "V secolo a.C. L’ultima scena riferita dalle fonti è ambientata dopo la resa di Samo, nel 439 a.C. Nascita e morte senza data sicura.",
+  "luogo": "Atene. Una testimonianza materiale proviene dal quartiere del Ceramico.",
+  "sommario": "Un elettore ateniese che voleva allontanare Cimone incise sulla terracotta anche il nome di sua sorella. Chi era Elpinice, la donna che una tradizione antica ricorda fra le voci critiche di Pericle?",
+  "documento": "L’ostrakon del Ceramico O 6874, confrontato con Plutarco, Vita di Pericle, 28.",
+  "domanda": "Che cosa sappiamo di Elpinice grazie all’elettore che la nomina sul coccio? Che cosa aggiunge Plutarco raccontando il funerale dei caduti?",
+  "revisione": "2026-12-29",
+  "fonti": [
+    {
+      "id": "erodoto",
+      "tipo": "Letteraria",
+      "riferimento": "Erodoto, Storie VI, 136. Il processo a Milziade e la multa. Traduzione di G. C. Macaulay.",
+      "url": "https://lexundria.com/hdt/6.136/mcly",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "cimone",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Cimone 4, 1–8. La famiglia, il matrimonio e il dipinto di Polignoto. Traduzione di Bernadotte Perrin.",
+      "url": "https://lexundria.com/plut_cim/4/prr",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "taso",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Cimone 14, 2–5. Accuse dopo la presa di Taso e colloquio di Elpinice con Pericle. Traduzione di Bernadotte Perrin.",
+      "url": "https://lexundria.com/plut_cim/14/prr",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "richiamo",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Pericle 10, 1–6. Richiamo dall’esilio, versione alternativa del patto e processo precedente. Traduzione di Bernadotte Perrin.",
+      "url": "https://lexundria.com/plut_per/10/prr",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "samo",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Pericle 28, 1–6. Resa di Samo e orazione funebre ad Atene. Traduzione di Bernadotte Perrin.",
+      "url": "https://lexundria.com/plut_per/28/prr",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "ceramico",
+      "tipo": "Documentaria",
+      "riferimento": "Atene, Ceramico, ostrakon O 6874, V secolo a.C. Trascrizione e discussione in R. Di Cesare, La città di Cecrope. Ricerche sulla politica edilizia cimoniana ad Atene, Scuola Archeologica Italiana di Atene, 2015, nota 125.",
+      "url": "https://fair.unifg.it/bitstream/11369/332662/6/DI%20CESARE_La%20citt%C3%A0%20di%20Cecrope%202015_compresso.pdf#page=35",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "studio",
+      "tipo": "Studio",
+      "riferimento": "Riccardo Di Cesare, La città di Cecrope. Ricerche sulla politica edilizia cimoniana ad Atene, Scuola Archeologica Italiana di Atene, 2015. Il gruppo di Cimone e i rapporti con poeti e pittori, note 124–127.",
+      "url": "https://fair.unifg.it/handle/11369/332662",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Museo dell’Antica Agorà, Atene, ostrakon con il nome di Cimone figlio di Milziade. Scheda fotografica Livius, riferimento SEG 46, 79.",
+      "url": "https://www.livius.org/pictures/greece/athens/athens-agora/athens-agora-museum-pieces/athens-agora-ostracon-mentioning-cimon",
+      "consultata": "2026-12-29"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Elpinice apparteneva alla famiglia ateniese di Milziade, il comandante di Maratona. Fu sorella di Cimone e moglie di Callia. Un’iscrizione del suo tempo permette di riconoscerla anche fuori dai racconti costruiti attorno ai tre uomini.",
+      "fonti": [
+        "cimone",
+        "ceramico"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Su un coccio trovato al Ceramico di Atene qualcuno incise il nome di Cimone e aggiunse un augurio malevolo: che, andandosene, portasse via con sé Elpinice. Il coccio serviva per l’ostracismo, la votazione con cui gli Ateniesi potevano allontanare un cittadino per dieci anni. Bastava scrivere il nome dell’uomo. Chi aggiunse quello della sorella contava evidentemente sul fatto che altri avrebbero compreso l’allusione. Di quella mano ignoriamo il proprietario. È però una traccia lasciata ad Atene nel secolo stesso in cui Elpinice visse.\n\nLa prima vicenda della sua famiglia che possiamo datare è la rovina del padre, poco dopo la vittoria di Maratona del 490 a.C. Milziade, tornato ferito da una spedizione fallita contro Paro, fu portato davanti al popolo. Secondo Erodoto, dovettero difenderlo gli amici: Milziade giaceva su un letto, con una ferita che si aggravava. Fu condannato a una multa di cinquanta talenti e morì poco dopo. Plutarco presenta i due figli ancora giovani e la ragazza ancora da sposare. Indica anche il nome della madre di Cimone, Egesipile di Tracia. Da questa informazione sul fratello non possiamo ricavare con sicurezza l’identità della madre di Elpinice.\n\nChi saldò il debito? Per Erodoto pagò Cimone. Molto più tardi Plutarco conserva una tradizione in cui i mezzi arrivarono da Callia, un ateniese facoltoso che desiderava sposare Elpinice. Il biografo precisa che lei accettò la proposta e che il fratello acconsentì alle nozze. Nello stesso capitolo registra versioni discordanti di una presunta relazione fra i due fratelli. L’accusa ebbe una lunga vita, anche sulla scena comica. Ci dice quanto potesse costare, a una donna di questa famiglia, la notorietà del fratello. Né il coccio né il racconto contemporaneo di Erodoto ci consentono di entrare nella loro casa e stabilire che cosa vi accadde.\n\nVerso il 463 a.C. la guerra portò di nuovo la famiglia davanti ai giudici. Cimone aveva piegato la resistenza dell’isola di Taso. Al ritorno gli fu contestato di avere accettato denaro dal re di Macedonia per rinunciare a invaderne il territorio. Fra gli accusatori figurava Pericle. Plutarco racconta che Elpinice andò a parlargli per ottenere un trattamento più mite. Pericle le rispose con una battuta sulla sua età. Durante il processo, tuttavia, intervenne una sola volta e con misura. Cimone fu assolto. Per la scena privata il biografo richiama Stesimbroto di Taso, autore vicino agli eventi. Ne conosciamo il racconto attraverso la selezione di Plutarco, senza un verbale del colloquio che permetta di collegarlo all’esito della causa.\n\nCimone subì poi davvero l’ostracismo. Anche il suo ritorno è narrato in due modi. Nella Vita di Pericle il richiamo risponde anzitutto a un mutamento degli umori degli Ateniesi, preoccupati dalla guerra con Sparta. Plutarco aggiunge che, secondo altri, Elpinice avrebbe preparato un accordo: Cimone avrebbe diretto le operazioni della flotta lontano dalla città e Pericle avrebbe guidato la politica interna. Il biografo lascia riconoscere il punto in cui cambia versione. Il coccio del Ceramico dà una ragione per prendere sul serio la visibilità politica di Elpinice; da solo, però, non prova che abbia negoziato quel patto.\n\nL’ultimo episodio databile è ambientato nel 439 a.C., dopo che Atene aveva costretto Samo ad arrendersi. Pericle era appena sceso dalla tribuna dove aveva elogiato i caduti. Nel racconto di Plutarco altre donne gli stringono la mano e gli offrono corone. Elpinice gli chiede invece per quale vittoria si debba celebrarlo: i morti ateniesi erano caduti combattendo contro una città greca alleata. Ricorda le campagne di Cimone contro le forze del re di Persia e mette in questione la scelta del nemico. L’episodio, di storicità discussa, restituisce un conflitto preciso sulla guerra combattuta da Atene. Dopo questa scena perdiamo la donna vivente. Plutarco riferisce che si mostrava la sua sepoltura presso quelle della famiglia. Non ne dà la data.",
+      "fonti": [
+        "ceramico",
+        "richiamo",
+        "erodoto",
+        "cimone",
+        "studio",
+        "taso",
+        "samo"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "ceramico",
+          "richiamo"
+        ],
+        [
+          "erodoto",
+          "cimone"
+        ],
+        [
+          "erodoto",
+          "cimone",
+          "ceramico",
+          "studio"
+        ],
+        [
+          "taso",
+          "richiamo"
+        ],
+        [
+          "richiamo",
+          "ceramico"
+        ],
+        [
+          "samo",
+          "studio",
+          "cimone"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "La vicenda si svolge negli anni in cui Atene costruì una posizione dominante fra gli alleati che avevano combattuto i Persiani. Taso e Samo permettono di seguire il cambiamento da vicino. In entrambe le isole la potenza che impose la resa fu Atene. Quando Plutarco fa parlare Elpinice dei caduti di Samo, la fa intervenire su chi avesse diritto di chiamare una simile guerra una vittoria.",
+      "fonti": [
+        "taso",
+        "samo"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Le testimonianze portano date e firme diverse. Erodoto, nel V secolo a.C., registra il debito di famiglia. Un ateniese anonimo incide un commento ostile su terracotta. Plutarco, fra I e II secolo d.C., raccoglie aneddoti, indica talvolta chi li riferiva e conserva anche versioni discordanti. Le due Vite che scrisse sono opere dello stesso autore: quando raccontano il medesimo episodio, il numero dei testimoni indipendenti non raddoppia.",
+      "fonti": [
+        "erodoto",
+        "ceramico",
+        "taso",
+        "richiamo"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Non ci sono giunti scritti di Elpinice. Il passo in cui più chiaramente emerge un argomento a lei attribuito è il rimprovero dopo Samo. In parafrasi, Elpinice domanda a Pericle quale corona meriti per aver fatto morire tanti cittadini contro una città loro alleata. La formulazione che leggiamo è di Plutarco. Il graffito sull’ostrakon è invece la parola di un votante che si esprime su di lei.",
+      "fonti": [
+        "samo",
+        "ceramico"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Nel racconto di un accordo politico Elpinice appare come intermediaria. Quando gli autori riportano voci sulla sua vita sessuale, fanno della stessa familiarità con uomini in vista materia di scandalo. Per ricostruire una biografia conta chiedersi quale interesse avesse ciascun testimone e quale parte della scena potesse conoscere. La presenza del nome su un oggetto antico è un riscontro per la sua notorietà. L’identità di chi scrisse e la sua affidabilità restano aperte.",
+      "fonti": [
+        "cimone",
+        "richiamo",
+        "ceramico",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Secondo una tradizione riportata da Plutarco, Polignoto diede i tratti di Elpinice a Laodice, principessa troiana, in una pittura del Portico Dipinto di Atene. Il quadro è perduto. La fotografia di apertura permette di osservare lo spazio di scrittura offerto da un ostrakon contro Cimone. In questo esemplare del Museo dell’Agorà si legge il nome del padre, Milziade. Il coccio che aggiunge Elpinice è un altro reperto, il numero O 6874 del Ceramico.",
+      "fonti": [
+        "cimone",
+        "ceramico",
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Le Vite parallele ci hanno consegnato un nome che gli studiosi possono confrontare con la scrittura di un avversario politico. A distanza di secoli si riconosce così un fatto altrimenti difficile da documentare: anche chi voleva cacciare un uomo dalla città poteva considerare il nome di sua sorella abbastanza importante da inciderlo accanto al suo.",
+      "fonti": [
+        "ceramico",
+        "studio"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Documento politico coevo, ostrakon con il nome del fratello",
+    "titolo": "Un voto contro Cimone figlio di Milziade",
+    "provenienza": "Museo dell’Antica Agorà, Atene. Terracotta iscritta, datata al 462 a.C. nella scheda fotografica. Riferimento epigrafico SEG 46, 79.",
+    "lettura": "Il ritratto attribuito dalle fonti a Polignoto è perduto. Questo esemplare mostra come si votava contro il fratello di Elpinice. Il nome della donna compare su un diverso ostrakon del Ceramico, O 6874.",
+    "originale": "https://www.livius.org/storage/18375/conversions/sherd_cimon_agora_mus-default.jpg",
+    "credito_url": "https://www.livius.org/pictures/greece/athens/athens-agora/athens-agora-museum-pieces/athens-agora-ostracon-mentioning-cimon",
+    "credito": "Jona Lendering, Livius.org. Museo dell’Antica Agorà, Atene.",
+    "licenza": "CC0 1.0 Universal.",
+    "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Frammento di terracotta con lettere greche incise che indicano Cimone e suo padre Milziade.",
+    "fonte": "foto",
+    "modifiche": "Inquadratura integrale, conversione in WebP e riduzione per la miniatura.",
+    "file": "volto-elpinice.webp",
+    "miniatura": "miniatura-elpinice.webp",
+    "verificata": "2026-12-29"
+  }
+}

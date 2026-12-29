@@ -1,0 +1,88 @@
+{
+  "data": "2026-12-29",
+  "nuove": [
+    "mirtide-di-antedone",
+    "telesilla-di-argo",
+    "praxilla-di-sicione",
+    "elpinice",
+    "lisimache"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Mirtide di Antedone — Corinna, frammento 664 PMG, e Plutarco, Questioni greche 40.",
+    "Telesilla di Argo — Frammento 717 PMG in Efestione e descrizione del rilievo argivo in Pausania II, 20, 8.",
+    "Praxilla di Sicione — La risposta di Adone nel passo IV, 21 della raccolta di proverbi di Zenobio (frammento 747 PMG).",
+    "Elpinice — L’ostrakon del Ceramico O 6874, confrontato con Plutarco, Vita di Pericle, 28.",
+    "Lisimache — La base della statua di Lisimache sull’Acropoli, IG II² 3453, e il ricordo del suo scultore in Plinio il Vecchio."
+  ],
+  "verifiche": [
+    "Controllati i lotti registrati e le PR aperte. Le cento fondative sono edite. Verificati i 21 file della ricevuta precedente, la seconda pagina del repertorio e l’ingresso da Lezioni.",
+    "Controllati i richiami alle fonti per ogni paragrafo biografico, le didascalie con credito e licenza e la decodifica dei WebP. Superati i test di ripresa e navigazione a 390, 768 e 1440 pixel e senza JavaScript. Verificati i collegamenti pubblicati nella seconda pagina del repertorio."
+  ],
+  "errori": [],
+  "da_fare": [
+    "Prossime figure del repertorio: Egeso, Arete di Cirene, Frine, Erinna, Artemisia II di Caria.",
+    "Per Cleobulina resta da confrontare l’edizione critica delle testimonianze su Cratino con le argomentazioni sulla storicità. Lo stato resta controverso.",
+    "Ultimo riesame settimanale delle schede pubblicate: 27 dicembre, Merneith e Atossa. Prossima verifica entro il 3 gennaio 2027.",
+    "Iconografia: per Elpinice cercare una riproduzione riutilizzabile dell’ostrakon del Ceramico che tramanda il suo nome. Per Lisimache approfondire il rapporto fra la base iscritta e il ritratto ricordato da Plinio. Per Praxilla conservare l’indicazione di attribuzione discussa del marmo di Tivoli."
+  ],
+  "iconografie": [
+    {
+      "id": "mirtide-di-antedone",
+      "tipo": "Scena postuma del 1897",
+      "provenienza": "Ernst Stückelberg, olio su tela, 1897, Kunsthaus Zürich, inv. 1951.9. Legato J. Müller-Fischli, 1951.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/b/be/St%C3%BCckelberg_Myrthis_und_Corinna_beim_T%C3%B6pfer_Agathon_1897.jpg",
+      "credito": "Ernst Stückelberg, Kunsthaus Zürich. Riproduzione dal catalogo Von Anker bis Zünd (1998), caricata da Adrian Michael su Wikimedia Commons.",
+      "licenza": "Riproduzione fedele di un dipinto in pubblico dominio, Public Domain Mark 1.0 (Wikimedia Commons).",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "telesilla-di-argo",
+      "tipo": "Raffigurazione postuma pubblicata nel 1904",
+      "provenienza": "Lucien Lévy-Dhurmer, illustrazione pubblicata a Parigi da Alphonse Lemerre nel 1904. Esemplare Harvard University, scansione Google, Internet Archive leskithardestra00vivigoog (ark:/13960/t6ww7rh1f), tavola prima del capitolo Télésilla.",
+      "originale": "https://archive.org/download/leskithardestra00vivigoog/leskithardestra00vivigoog.pdf",
+      "credito": "Lucien Lévy-Dhurmer, per Renée Vivien, Les Kitharèdes. Esemplare Harvard University, digitalizzazione Google, Internet Archive.",
+      "licenza": "Pubblico dominio. La digitalizzazione è catalogata NOT_IN_COPYRIGHT da Internet Archive. L’illustratore è morto nel 1953.",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "praxilla-di-sicione",
+      "tipo": "Raffigurazione postuma, identificazione discussa",
+      "provenienza": "Marmo di età adrianea, II secolo d.C. Rinvenuto nel 1913–1914 nel Triclinio con tre esedre di Villa Adriana a Tivoli. Roma, Museo Nazionale Romano, Palazzo Massimo, inv. 108596.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/5/56/MNRPalMassimo-Danzatrice.jpg",
+      "credito": "Foto di MM (2014), Wikimedia Commons. Museo Nazionale Romano, Palazzo Massimo. Derivati WebP distribuiti con la stessa licenza.",
+      "licenza": "Creative Commons Attribuzione – Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0).",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "elpinice",
+      "tipo": "Documento politico coevo, ostrakon con il nome del fratello",
+      "provenienza": "Museo dell’Antica Agorà, Atene. Terracotta iscritta, datata al 462 a.C. nella scheda fotografica. Riferimento epigrafico SEG 46, 79.",
+      "originale": "https://www.livius.org/storage/18375/conversions/sherd_cimon_agora_mus-default.jpg",
+      "credito": "Jona Lendering, Livius.org. Museo dell’Antica Agorà, Atene.",
+      "licenza": "CC0 1.0 Universal.",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "lisimache",
+      "tipo": "Documento del santuario coevo, sculture architettoniche",
+      "provenienza": "Museo dell’Acropoli, Atene. Statue in marmo del portico meridionale dell’Eretteo, fine del V secolo a.C., circa 410. Il gruppo conservato ad Atene ha numeri di inventario Acr. 15000–15004. La scheda fotografica non identifica le due singole figure.",
+      "originale": "https://www.livius.org/storage/11301/conversions/athens_erechtheion_karyatids_04_lvz-default.jpg",
+      "credito": "Fotografia di Lauren van Zoonen, Livius.org. Museo dell’Acropoli, Atene.",
+      "licenza": "CC0 1.0 Universal.",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "id": "cleobulina",
+      "stato": "controversa",
+      "riferimento": "Anonimo, Dissoi logoi III, 10–12. Testo greco ed edizione con traduzione di Daniel W. Graham, The Texts of Early Greek Philosophy, 2010, pp. 888–889.",
+      "fonti": [
+        "https://ancientlibrary.net/anonymous-dissoi-logoi/",
+        "https://jasontham.com/wp-content/uploads/2015/05/dissoi-logoi-with-commentary_graham_ed-trans_2010.pdf#page=7"
+      ],
+      "esito": "Nel paragrafo 11 il genitivo del nome introduce due versi sul paradosso di un uomo che ruba e inganna ma agisce giustamente. L’autore li presenta come testimonianza poetica nella disputa sul giusto e l’ingiusto. Il passo attesta esplicitamente un’attribuzione antica. Non fornisce né luogo né parentela né un episodio databile della vita della donna. È un avanzamento rispetto al dossier del 28 dicembre, senza nuova pubblicazione."
+    }
+  ]
+}
