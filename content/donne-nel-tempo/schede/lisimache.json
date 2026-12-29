@@ -1,0 +1,202 @@
+{
+  "id": "lisimache",
+  "varianti": [
+    "Lysimache",
+    "Λυσιμάχη"
+  ],
+  "anno_ordinamento": -411,
+  "ambito": "Sacerdozio di Atena Poliade e culti civici",
+  "cronologia": "Seconda metà del V e prima metà del IV secolo a.C. Monumento datato intorno al 360 a.C. Anni esatti di nascita e morte incerti.",
+  "luogo": "Atene, Acropoli. La famiglia paterna è ricondotta al demo di Bate.",
+  "sommario": "Sessantaquattro anni al servizio di Atena. Un monumento mutilo conserva la misura di una vita pubblica che attraversò la guerra del Peloponneso e proseguì ben oltre la sconfitta di Atene.",
+  "documento": "La base della statua di Lisimache sull’Acropoli, IG II² 3453, e il ricordo del suo scultore in Plinio il Vecchio.",
+  "domanda": "Guardando l’edizione dell’iscrizione, quali notizie dipendono dalle lettere conservate, quali da un’integrazione e quali trovano un confronto in Plinio?",
+  "revisione": "2026-12-29",
+  "fonti": [
+    {
+      "id": "base",
+      "tipo": "Documentaria",
+      "riferimento": "Base onoraria di Lisimache, Acropoli, circa 360 a.C., IG II² 3453, CEG 757. Edizione, traduzione e commento di Stephen Lambert, Attic Inscriptions Online.",
+      "url": "https://www.atticinscriptions.com/inscription/Keesling2012/468",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "syeris",
+      "tipo": "Documentaria",
+      "riferimento": "Base di Syeris, inv. EM 8746, IG II² 3464. Edizione commentata, Stephen Lambert, Attic Inscriptions Online.",
+      "url": "https://www.atticinscriptions.com/inscription/IGII2/3464",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "plinio",
+      "tipo": "Letteraria",
+      "riferimento": "Plinio il Vecchio, Storia naturale XXXIV, 76. Catalogo dei bronzisti, voce su Demetrio. Traduzione inglese di H. Rackham.",
+      "url": "https://www.attalus.org/pliny/hn34a.html#76",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "keesling",
+      "tipo": "Studio",
+      "riferimento": "Catherine M. Keesling, Syeris, Diakonos of the Priestess Lysimache on the Athenian Acropolis (IG II² 3464), Hesperia 81, 2012, pp. 467–505. Monumenti, cronologia e discussione delle presunte repliche del ritratto.",
+      "url": "https://ascsa.edu.gr/publications/hesperia/article/81/3/476-505",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "plutarco",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Moralia, Sul falso pudore, 534 B–C. Traduzione inglese di P. H. De Lacy e B. Einarson, Loeb Classical Library, vol. VII, testo greco a fronte.",
+      "url": "https://thegospelsinhistory.com/wp-content/uploads/2019/06/moraliainfifteen07plut.pdf#page=97",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "pausania",
+      "tipo": "Letteraria",
+      "riferimento": "Pausania, Periegesi della Grecia I, 27, 3 e 5. Il rito delle ragazze sull’Acropoli e la statua di un’anziana assistente. Edizione digitale dell’Università di Uppsala.",
+      "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=27",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "teatro",
+      "tipo": "Studio",
+      "riferimento": "Peter Thonemann, Lysimache and Lysistrata, Journal of Hellenic Studies 140, 2020, pp. 128–142. Testo depositato presso l’Università di Oxford.",
+      "url": "https://ora.ox.ac.uk/objects/uuid:ac55a9b0-4814-4b83-83be-28c9a90db8d1",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "santuario",
+      "tipo": "Documentaria",
+      "riferimento": "Museo dell’Acropoli, Atene, The Erechtheion. Presentazione del complesso e catalogo delle sculture del portico meridionale.",
+      "url": "https://www.theacropolismuseum.gr/en/node/16472",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Museo dell’Acropoli di Atene, Cariatidi dell’Eretteo. Fotografia di Lauren van Zoonen e scheda di riuso, Livius.org.",
+      "url": "https://www.livius.org/pictures/greece/athens/athens-acropolis/athens-erechtheion/athens-acropolis-erechtheion-the-caryatids-2/",
+      "consultata": "2026-12-29"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Lisimache fu sacerdotessa di Atena Poliade, la dea venerata come protettrice della città di Atene. È la figlia di Dracontide ricordata da una base di statua sull’Acropoli. Ebbe un’omonima più tarda. Lisistrata è invece il nome di un personaggio di Aristofane.",
+      "fonti": [
+        "base",
+        "keesling",
+        "teatro"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Chi saliva sull’Acropoli intorno alla metà del IV secolo a.C. poteva incontrare, tra i monumenti dedicati agli dèi e quelli che ricordavano gli uomini della città, il bronzo di una donna. Un’iscrizione sulla base invitava a misurarne la vita in anni: ben sessantaquattro al servizio di Atena. La statua è scomparsa e sulla pietra mancano intere parole, compreso il nome della sacerdotessa. A riconoscerla ci aiuta uno scrittore romano, Plinio il Vecchio: fra le opere dello scultore Demetrio menziona il ritratto di Lisimache e associa alla donna proprio quei sessantaquattro anni di sacerdozio.\n\nLa formula che indicava il padre conserva abbastanza lettere per ricostruire il nome di Dracontide. La sua famiglia apparteneva a un ramo degli Eteobutadi, un gruppo di discendenza che aveva il privilegio di fornire alla città la sacerdotessa di Atena Poliade. Nel 416/415 a.C. un altro figlio di Dracontide, Lisicle del demo di Bate, figura come segretario dei tesorieri della dea. L’accostamento fra le iscrizioni consente di riconoscere in lui un fratello. Di come Lisimache fosse stata educata e di chi le avesse insegnato a celebrare i riti non ci è giunto un racconto. Possiamo però situare l’ingresso nel sacerdozio approssimativamente nell’ultimo quarto del V secolo, mentre Atene era in guerra con Sparta.\n\nIl santuario cambiò aspetto mentre lei prestava servizio. Negli ultimi decenni del V secolo sull’Acropoli fu costruito il complesso oggi chiamato Eretteo. Nell’ambiente orientale si custodiva l’antica figura lignea di Atena Poliade. Era un’immagine diversa dalla grande Atena in oro e avorio del vicino Partenone. Per avvicinarsi al lavoro della sacerdotessa occorre dunque entrare nel luogo dove si custodiva quella statua di legno. Molti secoli dopo, Pausania descrisse un rito che cominciava nei suoi pressi: di notte due ragazze ricevevano dalla sacerdotessa oggetti da trasportare senza conoscerne il contenuto. La testimonianza illumina il compito di chi ricopriva l’ufficio. Non permette di ricostruire una notte precisa della vita di Lisimache.\n\nNel 411 a.C., durante la guerra, Aristofane portò in scena Lisistrata. La protagonista guida le donne che occupano l’Acropoli per impedire agli uomini di continuare a spendere denaro nella guerra. Che effetto poteva fare la scena su chi, su quella rocca, conosceva già una donna autorevole? Il nome Lisimache richiamava l’idea di sciogliere la battaglia, quello di Lisistrata lo scioglimento dell’esercito. Alcuni studiosi vedono nel personaggio un’allusione alla sacerdotessa e discutono quanto l’intreccio risentisse delle controversie contemporanee sul tesoro di Atene. Lo spettatore poteva cogliere il gioco dei nomi. Per noi rimangono ignote le opinioni della donna sulla guerra e su quella commedia.\n\nNel santuario lavoravano anche altre donne. Una seconda iscrizione dell’Acropoli definisce Syeris assistente di Lisimache. Il monumento ebbe una storia complicata: alcune lettere risalgono a un intervento successivo, e proprio questa differenza aveva suggerito che la Lisimache menzionata fosse vissuta più tardi. Catherine Keesling, studiando la forma della base, le iscrizioni e la firma di chi eseguì l’opera, ha argomentato che Syeris servisse invece la nostra sacerdotessa. Se la ricostruzione è corretta, conosciamo per nome una sua collaboratrice. Il testo dà rilievo anche alla fatica di Syeris, un aspetto del servizio nel tempio che un semplice elenco delle sacerdotesse lascerebbe nell’ombra.\n\nLisimache rimase in carica abbastanza a lungo da attraversare la sconfitta ateniese del 404 a.C. e i decenni successivi. Il monumento in suo onore, datato intorno al 360, guarda a una vita ormai compiuta. Nella lettura proposta dagli editori avrebbe raggiunto ottantotto anni e visto quattro generazioni di discendenti. Sulla pietra rimangono solo parti di queste espressioni. Un’altra riga la identifica come madre di un uomo del demo di Flia, il cui nome è caduto nella lacuna. Quel figlio potrebbe avere fatto erigere la statua. Si conclude così la storia che possiamo seguire: con la traccia di un legame familiare e con la durata del sacerdozio che ancora secoli dopo un lettore romano poteva associare al suo nome.",
+      "fonti": [
+        "base",
+        "plinio",
+        "keesling",
+        "teatro",
+        "santuario",
+        "pausania",
+        "syeris"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "base",
+          "plinio",
+          "keesling"
+        ],
+        [
+          "base",
+          "teatro"
+        ],
+        [
+          "santuario",
+          "pausania",
+          "base"
+        ],
+        [
+          "teatro",
+          "base"
+        ],
+        [
+          "syeris",
+          "keesling"
+        ],
+        [
+          "base",
+          "plinio",
+          "keesling"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Poliade significa protettrice della città. Un culto civico riuniva persone che avevano compiti diversi. La famiglia poteva dare accesso a un sacerdozio, un gruppo di ragazze svolgeva un servizio temporaneo, un’assistente poteva restare accanto alla sacerdotessa. Le basi onorarie conservano nomi che la descrizione degli edifici, da sola, non restituisce.",
+      "fonti": [
+        "base",
+        "syeris",
+        "pausania"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Nell’edizione di IG II² 3453 le parentesi quadre segnalano le lettere che l’editore propone di integrare. Persino il nome di Demetrio è reintegrato nella firma frammentaria. Plinio offre un riscontro prezioso perché associa nome, ritratto, scultore e durata dell’incarico. Le due testimonianze potrebbero risalire allo stesso monumento: il loro accordo aiuta anzitutto a identificarlo.",
+      "fonti": [
+        "base",
+        "plinio"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Non conosciamo scritti autografi. Plutarco attribuisce a una sacerdotessa di nome Lisimache una risposta ai mulattieri che avevano portato gli oggetti sacri e le chiedevano da bere. «Temo che diventi parte del rito», risponde nel racconto (traduzione italiana redazionale di Moralia 534 C). Il biografo la propone come esempio di come rifiutare con spirito una richiesta. La tradizione può riferirsi alla nostra sacerdotessa, ma tra lei e lo scrittore trascorsero secoli. Le battute di Lisistrata appartengono invece ad Aristofane.",
+      "fonti": [
+        "plutarco",
+        "teatro"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "La durata del servizio ha un riscontro nel testo di Plinio. L’età di ottantotto anni dipende invece in larga parte da un’integrazione dell’iscrizione. Calcolare un anno di nascita sottraendo ottantotto dalla data approssimativa del monumento darebbe a due ipotesi l’aspetto ingannevole di una data precisa. Analoga cautela vale per la parte che la famiglia ebbe nella dedica.",
+      "fonti": [
+        "base",
+        "plinio"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "La base conserva tracce dell’ancoraggio di una statua di bronzo. Una testa marmorea romana di donna anziana, conservata al British Museum (1887,0725.31), è stata a lungo considerata una copia del ritratto di Lisimache. L’attribuzione è stata respinta per ragioni anche stilistiche. Nell’immagine di apertura si vedono due Cariatidi originali del portico meridionale dell’Eretteo. La loro funzione era sostenere il tetto. Sono un documento del santuario che Lisimache conobbe.",
+      "fonti": [
+        "keesling",
+        "plinio",
+        "santuario",
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Le tracce più durature di Lisimache sono state conservate da persone interessate a cose diverse. La famiglia ricordava insieme la discendenza e il servizio alla dea. Plinio registrava opere di scultori. Plutarco cercava una risposta memorabile. Oggi l’accostamento delle fonti consente di recuperare una vita pubblica femminile e di vedere dove la memoria ha trasformato una sacerdotessa in un personaggio esemplare.",
+      "fonti": [
+        "base",
+        "plinio",
+        "plutarco"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Documento del santuario coevo, sculture architettoniche",
+    "titolo": "Due Cariatidi dell’Eretteo",
+    "provenienza": "Museo dell’Acropoli, Atene. Statue in marmo del portico meridionale dell’Eretteo, fine del V secolo a.C., circa 410. Il gruppo conservato ad Atene ha numeri di inventario Acr. 15000–15004. La scheda fotografica non identifica le due singole figure.",
+    "lettura": "Il ritratto bronzeo di Lisimache è perduto. Le due figure sostenevano il tetto del portico del suo santuario e documentano la sua architettura. Nessuna delle due raffigura la sacerdotessa.",
+    "originale": "https://www.livius.org/storage/11301/conversions/athens_erechtheion_karyatids_04_lvz-default.jpg",
+    "credito_url": "https://www.livius.org/pictures/greece/athens/athens-acropolis/athens-erechtheion/athens-acropolis-erechtheion-the-caryatids-2/",
+    "credito": "Fotografia di Lauren van Zoonen, Livius.org. Museo dell’Acropoli, Atene.",
+    "licenza": "CC0 1.0 Universal.",
+    "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Due Cariatidi in marmo, viste di scorcio, con capitelli sopra le teste e lunghe vesti a pieghe.",
+    "fonte": "foto",
+    "modifiche": "Inquadratura integrale, conversione in WebP e riduzione per la miniatura.",
+    "file": "volto-lisimache.webp",
+    "miniatura": "miniatura-lisimache.webp",
+    "verificata": "2026-12-29"
+  }
+}

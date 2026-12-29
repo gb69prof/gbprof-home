@@ -1,0 +1,180 @@
+{
+  "id": "mirtide-di-antedone",
+  "varianti": [
+    "Myrtis",
+    "Μύρτις",
+    "Mirtide di Antedon"
+  ],
+  "anno_ordinamento": -500,
+  "ambito": "Poesia lirica greca",
+  "cronologia": "Tradizionalmente fra VI e V secolo a.C. La data dipende da un confronto poetico di cronologia discussa.",
+  "luogo": "Antedone e Tanagra, Beozia, Grecia.",
+  "sommario": "Una poetessa di Antedone cantò la morte di un giovane venerato a Tanagra. Il suo racconto ci raggiunge attraverso Plutarco. Una seconda poetessa, Corinna, la nomina per aver osato misurarsi con Pindaro.",
+  "documento": "Corinna, frammento 664 PMG, e Plutarco, Questioni greche 40.",
+  "domanda": "Rileggi il passo di Plutarco. Dove termina la vicenda attribuita a Mirtide e dove lo scrittore comincia a descrivere le usanze di Tanagra?",
+  "revisione": "2026-12-29",
+  "fonti": [
+    {
+      "id": "corinna",
+      "tipo": "Letteraria",
+      "riferimento": "Corinna, fr. 664 PMG, e testimonianze su Mirtide (Suda e Taziano). Testo greco e traduzione inglese in J. M. Edmonds, Lyra Graeca III, sezioni Myrtis e Corinna (il frammento è numerato 11 da Edmonds).",
+      "url": "https://resources.warburg.sas.ac.uk/pdf/ekh100b2390732v3.pdf",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "eunosto",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Questioni greche, 40, Moralia 300d–301a. La storia di Eunosto e il bosco di Tanagra. Edizione digitale Perseus, Tufts University.",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0007.tlg084b.perseus-eng4:40/",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "carey",
+      "tipo": "Studio",
+      "riferimento": "Christopher Carey, «Myrtis», Oxford Classical Dictionary. Origine, cronologia discussa, testimonianze e trasmissione indiretta.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.4317",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "antipatro",
+      "tipo": "Letteraria",
+      "riferimento": "Antipatro di Tessalonica, Antologia Palatina IX, 26. Testo greco e riproduzione del Codex Palatinus 23, p. 362, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:9.26/",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "dipinto",
+      "tipo": "Documentaria",
+      "riferimento": "Ernst Stückelberg, Myrthis und Corinna beim Töpfer Agathon, 1897. Riproduzione del dipinto del Kunsthaus Zürich dal catalogo Von Anker bis Zünd (1998), via Wikimedia Commons.",
+      "url": "https://commons.wikimedia.org/wiki/File:St%C3%BCckelberg_Myrthis_und_Corinna_beim_T%C3%B6pfer_Agathon_1897.jpg",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "inventario",
+      "tipo": "Documentaria",
+      "riferimento": "Open Art Data, trascrizione dei dati di provenienza del Kunsthaus Zürich. Ernst Stückelberg, inventario 1951.9, legato di J. Müller-Fischli.",
+      "url": "https://www.openartdata.org/search/label/Swiss%20museums",
+      "consultata": "2026-12-29"
+    },
+    {
+      "id": "collezione",
+      "tipo": "Documentaria",
+      "riferimento": "Kunsthaus Zürich, Sammlung Online. Portale ufficiale della collezione. L’inventario specifico del dipinto è documentato nella fonte Open Art Data.",
+      "url": "https://collection.kunsthaus.ch/de/collection/",
+      "consultata": "2026-12-29"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Il nome Mirtide e la provenienza da Antedone figurano insieme nella prosa di Plutarco. La qualifica che le assegna è quella di autrice di canti lirici. Di nessun canto conserviamo una citazione letterale sicura.",
+      "fonti": [
+        "eunosto",
+        "carey"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Quando Plutarco si chiese perché le donne di Tanagra non potessero entrare in un certo bosco sacro, trovò parte della risposta nel canto di una donna. Ne scrisse il nome, Mirtide, il luogo di origine, Antedone, e il mestiere, comporre canti. Sono le coordinate più ferme della sua vita. Le due città appartenevano alla Beozia. La distanza fra il luogo dal quale proveniva la poetessa e quello raccontato dal suo canto è il primo spazio che possiamo percorrere insieme a lei. Del viaggio reale, di chi la istruì e di chi per primo la ascoltò non sappiamo nulla.\n\nUn frammento di Corinna ci porta fra persone che giudicavano una poesia anche attraverso la voce di chi la cantava. Corinna loda la chiarezza del canto di Mirtide e nello stesso tempo le rimprovera di essersi misurata, lei donna, con Pindaro. La tensione fra l’elogio e il rimprovero è ancora udibile. Mancano invece la risposta di Mirtide, il luogo della sfida e il risultato. Sarebbe facile fare di questo frammento il resoconto di una gara con una vincitrice e uno sconfitto. Tutto quello che leggiamo è il giudizio di una poetessa sulla scelta di un’altra.\n\nSe Mirtide incontrò davvero Pindaro, la sua attività si colloca tra la fine del VI e la prima metà del V secolo a.C. Una fonte molto più tarda, il lessico bizantino chiamato Suda, la ricorda come maestra di Corinna e dello stesso Pindaro. L’immagine di una donna che forma i due poeti è diventata parte della sua biografia tradizionale. Ma anche la datazione di Corinna è discussa e il suo frammento non chiama Mirtide «maestra». Per questo possiamo descrivere con maggiore sicurezza il legame che gli antichi stabilirono fra i tre nomi che gli anni di un loro eventuale insegnamento.\n\nDi un canto di Mirtide possiamo seguire la trama quasi scena per scena. Eunosto, un giovane di Tanagra, respinge Ocna, sua parente. Temendo di venire denunciata ai fratelli, la ragazza lo precede e lo accusa di averle fatto violenza. I tre fratelli uccidono Eunosto. Quando il padre di lui li cattura, Ocna confessa. I fratelli devono lasciare il paese e lei si toglie la vita. Il particolare decisivo per ritrovare Mirtide viene alla fine. Solo dopo aver narrato la confessione, il giudizio e la morte, Plutarco dichiara di avere riferito la storia raccontata dalla poetessa di Antedone.\n\nLo scrittore passa poi dal destino dei personaggi al costume dei cittadini. Racconta che, se accadeva una disgrazia collettiva, a Tanagra ci si chiedeva se qualche donna avesse oltrepassato il limite del bosco. Per chi abbia letto soltanto il riassunto è difficile resistere alla tentazione di sentire in questa spiegazione le parole della poetessa. Plutarco però ha ormai concluso la sua attribuzione e introduce anche ulteriori testimonianze. Di Mirtide resta la scelta di una storia locale nella quale l’accusa, la confessione e la responsabilità dei parenti cambiano il destino di un’intera famiglia. Quale personaggio cantasse per primo, e con quali parole, si è perduto.\n\nNon conosciamo un’ultima esecuzione o il luogo della morte. Con Antipatro di Tessalonica entriamo invece nella storia dei suoi lettori. In un epigramma la affianca a Saffo, Corinna e altre sei poetesse, nove donne cui la terra ha dato vita come il cielo alle nove Muse. Taziano, nel II secolo d.C., ricorda perfino uno scultore, Boisco, che aveva realizzato in bronzo un’immagine di Mirtide. Sono due indizi diversi della sua fama. Ci permettono di sapere che il suo nome poteva ancora evocare insieme un canto e una figura, pur senza restituirci una strofa completa o un volto verificabile.",
+      "fonti": [
+        "eunosto",
+        "carey",
+        "corinna",
+        "antipatro"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "eunosto",
+          "carey"
+        ],
+        [
+          "corinna",
+          "carey"
+        ],
+        [
+          "carey",
+          "corinna"
+        ],
+        [
+          "eunosto",
+          "corinna"
+        ],
+        [
+          "eunosto",
+          "carey"
+        ],
+        [
+          "antipatro",
+          "corinna",
+          "carey"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Nella vicina Tanagra, luogo della vicenda di Eunosto, un bosco consacrato all’eroe era precluso alle donne. Plutarco accosta due modi di tramandare la storia del luogo, il racconto di una poetessa e la memoria delle pratiche dei suoi abitanti.",
+      "fonti": [
+        "eunosto"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Nel frammento di Corinna il nome Mirtide fa parte del verso. Nelle Questioni greche è il narratore a nominare la poetessa come sua fonte. Ciascun testo conserva un dato che l’altro non fornisce, rispettivamente un giudizio poetico e la trama di un canto.",
+      "fonti": [
+        "corinna",
+        "eunosto"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Nessun verso trasmesso parola per parola può essere citato come sua dichiarazione. La «voce limpida» è quella che le attribuisce Corinna (traduzione redazionale dell’epiteto). Le parole con cui leggiamo la morte di Eunosto appartengono alla prosa di Plutarco.",
+      "fonti": [
+        "corinna",
+        "eunosto",
+        "carey"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Incontrare due poeti nello stesso componimento non basta a datarne uno attraverso l’altro. Il margine di dubbio aumenta se a essere controversa è la data della poetessa che li nomina entrambi. Resta distinta la questione della storicità di Mirtide da quella dei suoi rapporti personali con Pindaro e Corinna.",
+      "fonti": [
+        "carey",
+        "corinna"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il titolo della tela di Zurigo identifica Mirtide e Corinna insieme. Il pittore le ha collocate nella bottega di un vasaio in una scena di sua invenzione. L’immagine è riprodotta per intero per conservare il soggetto collettivo e la distanza storica della scena.",
+      "fonti": [
+        "dipinto",
+        "inventario",
+        "collezione"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Antipatro la ricorda per la dolcezza del suono, Taziano per un bronzo di Boisco. L’una è una scelta del lettore di poesia, l’altra la notizia di un’opera figurativa. Il confronto permette di seguire il nome di Mirtide anche là dove i suoi canti non sono più accessibili.",
+      "fonti": [
+        "antipatro",
+        "corinna"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Scena postuma del 1897",
+    "titolo": "Mirtide e Corinna dal vasaio Agatone",
+    "provenienza": "Ernst Stückelberg, olio su tela, 1897, Kunsthaus Zürich, inv. 1951.9. Legato J. Müller-Fischli, 1951.",
+    "lettura": "Il titolo identifica Mirtide e Corinna insieme. La documentazione consultata non permette di assegnare con certezza i due nomi alle singole figure. La bottega e i lineamenti sono ricostruzioni ottocentesche.",
+    "originale": "https://upload.wikimedia.org/wikipedia/commons/b/be/St%C3%BCckelberg_Myrthis_und_Corinna_beim_T%C3%B6pfer_Agathon_1897.jpg",
+    "credito": "Ernst Stückelberg, Kunsthaus Zürich. Riproduzione dal catalogo Von Anker bis Zünd (1998), caricata da Adrian Michael su Wikimedia Commons.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:St%C3%BCckelberg_Myrthis_und_Corinna_beim_T%C3%B6pfer_Agathon_1897.jpg",
+    "licenza": "Riproduzione fedele di un dipinto in pubblico dominio, Public Domain Mark 1.0 (Wikimedia Commons).",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Davanti a due donne sedute, un vasaio mostra una statuetta. Accanto alle donne sono dipinti un vaso e un ramo di palma.",
+    "fonte": "dipinto",
+    "modifiche": "Tela completa, riduzione proporzionale e conversione WebP.",
+    "file": "volto-mirtide-di-antedone.webp",
+    "miniatura": "miniatura-mirtide-di-antedone.webp",
+    "verificata": "2026-12-29"
+  }
+}
