@@ -1,0 +1,68 @@
+{
+  "lotto": "2026-12-29",
+  "verificato_il": "2026-12-29T05:09:33+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "bedeed13b3ac70c79d9fa33afbb1fe7d02de55bd132e4f739ba08c4ef85ef1b5",
+    "indice.json": "a2d33e817bc4cc0114b33f4418bc59a39d3c26a940454e47787b5d5d74c592e6",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-elpinice.webp": "d28c3818a70da005afd386e598042cf5cd22f290937d2e6ad241237a566f7b8f",
+    "miniatura-lisimache.webp": "48dfa54135cbfa0c0a360b0d4036af1464b5b3b49badadef260a253667fbdce5",
+    "miniatura-mirtide-di-antedone.webp": "9333e4fa2dc3f27504be657a9ffdfb26ceceb92cc9194e604b626149092d235c",
+    "miniatura-praxilla-di-sicione.webp": "e331b650571af2bb8ebb0d3ec4c0fe28ce23091100021a2d4f120978644f86db",
+    "miniatura-telesilla-di-argo.webp": "01d2cff4045cf91fd341197c1eefd7e247c6c82f6eabc26f50c239928e4f17a8",
+    "percorsi.html": "6754ab8754fbade66559197ba98dcebafc0a953c46a43a736bdd6f9142a4bdbe",
+    "repertorio.html": "e1cf380d968f63cc67ac867fba62155a9e8c10be54a23279ef95f4c99b037647",
+    "schede/elpinice/index.html": "fde4103787cdcde8445b981019d26ab556d316aa0e9ca2d82413062b1dcde271",
+    "schede/lisimache/index.html": "0a63889105e3abb5121a74ec408acec0ff8d89f001ca2118d28ca7ab7aa2e260",
+    "schede/mirtide-di-antedone/index.html": "9e06eb3bc0df157bd8d23f1e06349055a92c3b392cf323d61cc7cd2c51a636c8",
+    "schede/praxilla-di-sicione/index.html": "e3804089a7ba9d9d73e87b8f3b016a4d39f8f243541dd83e90499969f6c0aa15",
+    "schede/telesilla-di-argo/index.html": "da1e1b2c46200b058a4cbe30674b61b038a9bf85179b6df2944f30252e2404d5",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-elpinice.webp": "94bdc3de170cef24f49f49ec900128f3fc24eba1a02e75313d2fb85779da5139",
+    "volto-lisimache.webp": "77ab8600307dbebd8c8e9731ebbaa6c7808401b3b47e98420f71089d6bcf7293",
+    "volto-mirtide-di-antedone.webp": "34991b029591629508d66e67eed42504359262411d28340a598fca3bbb28a08c",
+    "volto-praxilla-di-sicione.webp": "bfc59ca16c321e1de29c1e490a734d177a58e3bf215c4dcf6331087b4ca0cb00",
+    "volto-telesilla-di-argo.webp": "3c200f1860ce27b314f6fca957a8973f98b02cc92e916e37efe9fdcf5cfa1a7c"
+  },
+  "commit": "bc5f3395745571e64bfbe08c64509ba0aaae0c70",
+  "commit_collaudato": "5b32b117844f17e8b79b776c68c8204dc927fa88",
+  "esito": "Deploy riuscito. Pagine, immagini e ingresso da Lezioni verificati.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/52446232600",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/52446412142",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/36",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/mirtide-di-antedone/",
+      "sha256": "9e06eb3bc0df157bd8d23f1e06349055a92c3b392cf323d61cc7cd2c51a636c8",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/telesilla-di-argo/",
+      "sha256": "da1e1b2c46200b058a4cbe30674b61b038a9bf85179b6df2944f30252e2404d5",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/praxilla-di-sicione/",
+      "sha256": "e3804089a7ba9d9d73e87b8f3b016a4d39f8f243541dd83e90499969f6c0aa15",
+      "paragrafi": 5
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/elpinice/",
+      "sha256": "fde4103787cdcde8445b981019d26ab556d316aa0e9ca2d82413062b1dcde271",
+      "paragrafi": 6
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/lisimache/",
+      "sha256": "0a63889105e3abb5121a74ec408acec0ff8d89f001ca2118d28ca7ab7aa2e260",
+      "paragrafi": 6
+    }
+  ],
+  "controlli_aggiuntivi": {
+    "url": "https://gbprof.it/Spazi/donne-nel-tempo/repertorio-2.html",
+    "sha256": "425675be6677e58dd81f29bfb3f39ba0291cc48b3469b016c076f1842d1985f3"
+  }
+}
