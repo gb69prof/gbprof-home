@@ -1,0 +1,89 @@
+{
+  "data": "2026-12-30",
+  "nuove": [
+    "egeso",
+    "arete-di-cirene",
+    "frine",
+    "erinna",
+    "artemisia-ii-di-caria"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Egeso — La stele funeraria del Ceramico e l’iscrizione IG I³ 1079.",
+    "Arete di Cirene — Diogene Laerzio II, 72 e 86, e Aristocle presso Eusebio, Preparazione evangelica XIV, 18, 31–32.",
+    "Frine — La dedica di Delfi trasmessa da Alceta e le versioni antiche del processo.",
+    "Erinna — La Conocchia, PSI IX 1090, Biblioteca Medicea Laurenziana di Firenze, inv. 18106.",
+    "Artemisia II di Caria — Decreto di Labraunda per Cnosso, I.Labraunda 40, circa 357 a.C., Museo di Bodrum."
+  ],
+  "verifiche": [
+    "Controllati main, ramo giornaliero, PR aperte, ultima ricevuta e pubblicazione del 29 dicembre, compreso il collegamento dalla sezione Lezioni.",
+    "Superati i controlli di coerenza, ripresa e navigazione su tre larghezze, anche senza JavaScript. Verificate le note di ciascun paragrafo biografico, la decodifica delle immagini e l’accesso dalla seconda pagina del repertorio."
+  ],
+  "errori": [],
+  "da_fare": [
+    "Prossime figure: Ada di Caria, Euridice I di Macedonia, Nosside di Locri, Anite di Tegea, Mero di Bisanzio.",
+    "Cleobulina resta controversa. Confrontare i diversi giudizi moderni sulla storicità, alla luce delle attestazioni raccolte il 28–30 dicembre.",
+    "Prossima revisione settimanale entro il 3 gennaio.",
+    "Arete: continuare la ricerca di una raffigurazione personale documentata. Artemisia II: seguire gli aggiornamenti del catalogo del British Museum sull’identità della figura del Mausoleo."
+  ],
+  "iconografie": [
+    {
+      "id": "egeso",
+      "tipo": "Raffigurazione funeraria antica, contemporanea alla commemorazione",
+      "provenienza": "Marmo pentelico, circa 410–400 a.C., rinvenuto nel 1870 nel Ceramico. Atene, Museo Archeologico Nazionale, Γ 3624.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/4/4c/20211115_251_NAMA_athens.jpg",
+      "credito": "Jean Housen, 2021, Wikimedia Commons. Museo Archeologico Nazionale di Atene.",
+      "licenza": "CC BY-SA 4.0, anche per i derivati.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "arete-di-cirene",
+      "tipo": "Documento testuale posteriore, pagina di un’edizione a stampa",
+      "provenienza": "Diogene Laerzio, Vite II, 86. Edizione greco-inglese di R. D. Hicks, Londra, 1925, vol. I, p. 216. Princeton Theological Seminary Library, PA3612 .D591.",
+      "originale": "https://archive.org/download/livesofeminentph01diog/livesofeminentph01diog.pdf#page=274",
+      "credito": "Princeton Theological Seminary Library, scansione Internet Archive. Edizione R. D. Hicks (1850–1929), Loeb Classical Library, 1925.",
+      "licenza": "Pubblico dominio, riproduzione fedele della pagina a stampa del 1925.",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "frine",
+      "tipo": "Raffigurazione postuma ottocentesca",
+      "provenienza": "Jean-Léon Gérôme, olio su tela, 1861. Amburgo, Hamburger Kunsthalle, inv. HK-1910.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/4/47/Hamburg_Kunsthalle_G%C3%A9r%C3%B4me_Phryne_revealed_before_the_Areopagus_1861.jpg",
+      "credito": "Jean-Léon Gérôme, Hamburger Kunsthalle. Fotografia di Ad Meskens, Wikimedia Commons.",
+      "licenza": "Dipinto in pubblico dominio. Fotografia di Ad Meskens e derivate WebP: CC BY-SA 4.0 Internazionale.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "erinna",
+      "tipo": "Raffigurazione postuma ottocentesca",
+      "provenienza": "Simeon Solomon, acquerello su carta, 1864. Tate, Londra, T03063, acquistato nel 1980.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Simeon_Solomon_-_Sappho_and_Erinna_in_a_Garden_at_Mytilene.jpg",
+      "credito": "Simeon Solomon, Tate. Riproduzione Tate Britain, via Wikimedia Commons (PD-Art).",
+      "licenza": "Riproduzione fedele di opera in pubblico dominio (PD-Art, Public Domain Mark 1.0).",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "artemisia-ii-di-caria",
+      "tipo": "Scultura di età ecatomnide, identificazione discussa",
+      "provenienza": "Marmo di Paro, circa 350 a.C., dal lato nord del Mausoleo di Alicarnasso, oggi Bodrum, Turchia. Scavi di Charles Thomas Newton, 1857. British Museum, Londra, GR 1857,1220.233, Sculpture 1001.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Artemisia_BM_1857.12-20.233_n01.jpg",
+      "credito": "© Marie-Lan Nguyen / Wikimedia Commons, 2012. British Museum, Londra.",
+      "licenza": "Creative Commons Attribuzione 2.5 Generica (CC BY 2.5).",
+      "licenza_url": "https://creativecommons.org/licenses/by/2.5/"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "id": "cleobulina",
+      "stato": "controversa",
+      "riferimento": "Diogene Laerzio I 89 e Cratino, Kleoboulinai, frammenti 92, 94–96. Confronto con il commento di Vivian Lorena Navarro Martínez e il catalogo Perseus.",
+      "fonti": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/1/Cleobulus*.html",
+        "https://ora.uniurb.it/retrieve/5714d16f-5773-4a86-b93b-6ec9265884eb/tesi_definitiva_Vivian%20Lorena_Navarro%20Martinez.pdf#page=87",
+        "https://catalog.perseus.org/catalog/urn:cite:perseus:author.380"
+      ],
+      "esito": "Diogene menziona esplicitamente il titolo plurale della commedia e la parentela con Cleobulo. Il frammento 92 offre un appiglio per datare la commedia attraverso Acestore, mentre i proverbi e il possibile ruolo del coro riguardano la costruzione teatrale. Questi indizi documentano la circolazione del nome, ma non permettono di ricostruire una vita indipendentemente dalla tradizione letteraria."
+    }
+  ]
+}
