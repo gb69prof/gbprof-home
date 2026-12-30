@@ -1,0 +1,198 @@
+{
+  "id": "erinna",
+  "varianti": [
+    "Ἤριννα",
+    "Erinna di Telo"
+  ],
+  "anno_ordinamento": -350,
+  "ambito": "Poesia greca e memoria dell’infanzia",
+  "cronologia": "Probabilmente IV secolo a.C. L’età di diciannove anni appartiene alla tradizione antica.",
+  "luogo": "Egeo greco. Le fonti propongono più luoghi d’origine, fra i quali Telo.",
+  "sommario": "Una ragazza corre nel cortile, una madre richiama la figlia al lavoro. Erinna fece di queste scene la materia di un poema sulla morte di Bauci. Quattro frammenti di uno stesso rotolo permettono ancora di leggere la sua voce.",
+  "documento": "La Conocchia, PSI IX 1090, Biblioteca Medicea Laurenziana di Firenze, inv. 18106.",
+  "domanda": "Nel frammento della Conocchia, quali gesti si svolgono nel cortile del ricordo e quali la narratrice dice di non poter compiere nel presente del lutto?",
+  "revisione": "2026-12-30",
+  "fonti": [
+    {
+      "id": "papiro",
+      "tipo": "Documentaria",
+      "riferimento": "PSIonline, PSI IX 1090, Erinna, Alakata. Scheda dei frammenti BML inv. 18106, edizione, datazione rivista e provenienza di scavo.",
+      "url": "https://psi-online.it/documents/psi%3B9%3B1090",
+      "consultata": "2026-12-30"
+    },
+    {
+      "id": "canto",
+      "tipo": "Letteraria",
+      "riferimento": "Erinna, La Conocchia, frammento papiraceo (SH 401), nella traduzione e con le note di D. L. Page. Attalus.",
+      "url": "https://www.attalus.org/poetry/erinna.html",
+      "consultata": "2026-12-30"
+    },
+    {
+      "id": "suda",
+      "tipo": "Letteraria",
+      "riferimento": "Suda, η 521, voce Ἤριννα. Testo greco, traduzione e note in Suda On Line, University of Kentucky.",
+      "url": "https://www.cs.uky.edu/~raphael/sol/sol-entries/eta/521",
+      "consultata": "2026-12-30"
+    },
+    {
+      "id": "bauci",
+      "tipo": "Letteraria",
+      "riferimento": "Antologia Palatina VII, 712. Epigramma per Bauci attribuito a Erinna. Testo greco e immagine del manoscritto, Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:7.712/",
+      "consultata": "2026-12-30"
+    },
+    {
+      "id": "asclepiade",
+      "tipo": "Letteraria",
+      "riferimento": "Asclepiade, Antologia Palatina VII, 11. Epigramma su Erinna, testo greco e riproduzione del codice, Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:7.11/",
+      "consultata": "2026-12-30"
+    },
+    {
+      "id": "lettori",
+      "tipo": "Studio",
+      "riferimento": "Poetry and Number in Graeco-Roman Antiquity, parte I, § 1.2, «Erinna and the Epigrammatists», Cambridge University Press. Il giudizio di Antipatro, la misura del poema e gli epigrammi di attribuzione dubbia.",
+      "url": "https://www.cambridge.org/core/books/poetry-and-number-in-graecoroman-antiquity/counting-and-criticism/079C1A7C0D10EF47DB37804509ED1BA3",
+      "consultata": "2026-12-30"
+    },
+    {
+      "id": "museo",
+      "tipo": "Documentaria",
+      "riferimento": "Tate, collezione. Simeon Solomon, Sappho and Erinna in a Garden at Mytilene, 1864, T03063. Acquisizione del 1980.",
+      "url": "https://www.tate.org.uk/art/artworks/solomon-sappho-and-erinna-in-a-garden-at-mytilene-t03063",
+      "consultata": "2026-12-30"
+    },
+    {
+      "id": "lettura",
+      "tipo": "Studio",
+      "riferimento": "The Classical Association, materiali su Saffo, scheda dedicata all’acquerello di Simeon Solomon, identificazione delle due figure.",
+      "url": "https://classicalassociation.org/wp-content/uploads/2024/05/sappho-w.logo-v4-FINAL.pdf#page=22",
+      "consultata": "2026-12-30"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Scheda della riproduzione, con provenienza, autore e condizioni di riuso.",
+      "url": "https://commons.wikimedia.org/wiki/File:Simeon_Solomon_-_Sappho_and_Erinna_in_a_Garden_at_Mytilene.jpg",
+      "consultata": "2026-12-30"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Erinna è l’autrice greca tramandata per un poema in esametri dal titolo Alakata, La Conocchia. Telo è una delle patrie che le vengono attribuite. L’indicazione geografica resta dubbia.",
+      "fonti": [
+        "suda",
+        "papiro"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Di Erinna sappiamo con maggiore precisione come raccontava un cortile che in quale isola fosse nata. Quando un lessico bizantino, la Suda, raccolse le notizie antiche, trovò quattro luoghi proposti per la sua origine: Teo, Lesbo, Telo e Rodi. Registrò anche l’idea che fosse stata amica di Saffo. Gli studiosi collocano invece Erinna, con buona probabilità, nel IV secolo a.C., quando da tempo le poesie di Saffo circolavano nel mondo greco. La lingua in cui scrisse combina forme doriche ed eoliche. Una lingua poetica si impara anche dai libri e dai canti ascoltati e da sola non ci riporta in una specifica casa dell’Egeo.\n\nPer incontrarla da vicino dobbiamo ascoltare la narratrice della Conocchia, il poema che le diede fama. Ricorda quando lei e Bauci erano piccole. Nel cortile una fa la tartaruga, scatta e corre, l’altra la chiama. Poi il ricordo cambia luogo. Al chiuso le due tengono strette le bambole e giocano a essere spose. Una madre è già al lavoro mentre il giorno comincia, distribuisce lana alle donne che filano e chiama la figlia per un compito di cucina. Le bambine conoscono anche la paura di un essere fantastico dalle grandi orecchie e dal viso mutevole. Vediamo quello che un’adulta, o una ragazza più grande, ha scelto di ricordare. Dei genitori di Erinna e di chi la avviò alla composizione ignoriamo perfino i nomi.\n\nFra le due amiche il matrimonio introduce una separazione. La voce che parla immagina che Afrodite abbia fatto dimenticare a Bauci qualcosa di ciò che le aveva insegnato la madre. Il seguito che leggiamo è già un lamento per lei. Restano ignoti il nome dello sposo, la causa della morte e l’intervallo fra nozze e lutto. Un breve epigramma attribuito a Erinna accosta le fiaccole nuziali al fuoco del funerale. È un’altra poesia, conservata da un’altra tradizione, e la sua attribuzione è incerta. Dice con quale forza i lettori antichi potevano avvicinare i due passaggi della vita. Sarebbe azzardato ricavarne il calendario degli ultimi giorni di Bauci.\n\nNel presente del poema la narratrice dice che non uscirà di casa per vedere la morta e che non può sciogliersi i capelli per piangerla. Chi o che cosa la trattenga rimane oscuro. Al lettore giunge però il lamento che lei compone al posto di quel gesto mancato. Il titolo nomina la conocchia, lo strumento sul quale si dispone la fibra da filare, e il termine ricompare fra le parole salvate dal papiro. Per raccontare questo mondo Erinna scelse l’esametro, il verso dei poemi su guerre e viaggi degli eroi. Poteva così dare alla voce di una ragazza che ricorda un’altra ragazza lo spazio di un racconto lungo. Le testimonianze antiche contavano trecento versi. Le lacune del rotolo ci impediscono di seguirlo fino all’ultimo.\n\nLa tradizione le assegna una vita brevissima. Il poeta Asclepiade invita chi legge a considerare la potenza del lavoro lasciato da una diciannovenne e a immaginare quanto altro avrebbe potuto scrivere. La Suda registra che morì nubile a diciannove anni. Si può dunque seguire la storia di quell’età precisa nel ricordo degli antichi. Non possediamo un documento di famiglia, una sepoltura riconosciuta o un’altra data che la verifichi. Antipatro di Sidone, in seguito, usò proprio la brevità dell’opera per esprimere un giudizio sulla poesia. Per lui il richiamo breve del cigno vale più del rumore di tanti uccelli.\n\nDopo Erinna la sua poesia viaggiò ben oltre le isole cui la tradizione collegava il suo nome. In Egitto, a Ossirinco, circolava ancora una copia della Conocchia alla fine del II secolo d.C., secondo la datazione oggi accolta nel catalogo papiraceo. Nel gennaio 1928 gli scavi di Evaristo Breccia a Behnesa portarono alla luce quattro frammenti contigui del rotolo. L’anno seguente Girolamo Vitelli pubblicò il testo. Fino ad allora la fama del poema aveva attraversato i secoli soprattutto nelle parole di chi lo ammirava. Quel ritrovamento ha cambiato ciò che possiamo sapere di una persona: ha restituito una parte del racconto che lei stessa aveva scelto di fare.",
+      "fonti": [
+        "suda",
+        "lettori",
+        "canto",
+        "papiro",
+        "bauci",
+        "asclepiade"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "suda",
+          "lettori"
+        ],
+        [
+          "canto",
+          "papiro"
+        ],
+        [
+          "canto",
+          "bauci",
+          "lettori"
+        ],
+        [
+          "canto",
+          "papiro",
+          "lettori"
+        ],
+        [
+          "asclepiade",
+          "suda",
+          "lettori"
+        ],
+        [
+          "papiro",
+          "lettori"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "La preparazione della lana e i giochi avvengono negli stessi spazi domestici. Il passaggio dalla bambola alle nozze acquista peso perché il poema permette di ascoltare chi, dopo la separazione, ricorda il tempo vissuto insieme.",
+      "fonti": [
+        "canto",
+        "lettori"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il rotolo egiziano conserva il testo per copia, a distanza di secoli dalla composizione. Gli epigrammi di altri poeti testimoniano invece l’effetto che il nome di Erinna e la misura della sua opera facevano sui lettori.",
+      "fonti": [
+        "papiro",
+        "asclepiade"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Povera Bauci» è la resa italiana della redazione per l’apostrofe Βαῦκι τάλαι[να], in parte integrata dagli editori. La voce del poema parla in prima persona e chiama per nome l’amica. Asclepiade e gli altri poeti che elogiano Erinna parlano di lei con parole proprie.",
+      "fonti": [
+        "canto",
+        "papiro"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Attribuire ogni ricordo narrato all’infanzia reale della poetessa comporterebbe leggere una composizione come un diario. Anche gli epigrammi tramandati sotto il suo nome richiedono una verifica distinta da quella del frammento della Conocchia.",
+      "fonti": [
+        "lettori",
+        "bauci",
+        "suda"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Nel dipinto di Solomon Erinna, in rosa a sinistra, riceve l’abbraccio di Saffo. È una rappresentazione storicamente documentata della lettura ottocentesca delle due autrici. L’incontro appartiene all’immaginazione del pittore.",
+      "fonti": [
+        "museo",
+        "lettura",
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Per i lettori ellenistici il piccolo numero di versi divenne l’occasione per chiedersi come si misuri la grandezza di un’opera. Il papiro conservato a Firenze permette oggi di mettere quel giudizio alla prova leggendo i versi stessi.",
+      "fonti": [
+        "lettori",
+        "papiro"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione postuma ottocentesca",
+    "titolo": "Saffo ed Erinna in un giardino a Mitilene",
+    "provenienza": "Simeon Solomon, acquerello su carta, 1864. Tate, Londra, T03063, acquistato nel 1980.",
+    "lettura": "Erinna è a sinistra con la veste rosa. Solomon accosta le due poetesse seguendo la tradizione che le voleva contemporanee. L’incontro e i lineamenti sono immaginati, a oltre due millenni dalla vita di Erinna.",
+    "originale": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Simeon_Solomon_-_Sappho_and_Erinna_in_a_Garden_at_Mytilene.jpg",
+    "credito": "Simeon Solomon, Tate. Riproduzione Tate Britain, via Wikimedia Commons (PD-Art).",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Simeon_Solomon_-_Sappho_and_Erinna_in_a_Garden_at_Mytilene.jpg",
+    "licenza": "Riproduzione fedele di opera in pubblico dominio (PD-Art, Public Domain Mark 1.0).",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Due donne sedute in un giardino si abbracciano. Erinna porta una veste rosa, Saffo una veste gialla.",
+    "fonte": "museo",
+    "modifiche": "Riduzione proporzionale e conversione in WebP, senza ritaglio.",
+    "file": "volto-erinna.webp",
+    "miniatura": "miniatura-erinna.webp",
+    "verificata": "2026-12-30"
+  }
+}
