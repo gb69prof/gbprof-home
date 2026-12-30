@@ -1,0 +1,63 @@
+{
+  "lotto": "2026-12-30",
+  "verificato_il": "2026-12-30T05:13:15+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "7acfc84723cafcde93e9e08a9aec05ee3c3a1413dfb6ff9e7b97c7138239dd14",
+    "indice.json": "c792cf4591164903361102f9448d1dca4c72c7d67b708b1c95c49c42b900de6a",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-arete-di-cirene.webp": "262547d88db1b0b9b2fb3cea0f147dbb6cedfae80143c9d25efff122d8d8d126",
+    "miniatura-artemisia-ii-di-caria.webp": "c1e226e3231cf2890e259d793fe7e8676664d6773bb3d7bc22b21d976fd0b5cf",
+    "miniatura-egeso.webp": "ac7c80b444127524b607f6f41a9cf5a445b8469f01e05b2eb09145eb5950cf55",
+    "miniatura-erinna.webp": "dc5e039134f3b9b397ded9bd1711855581ec9d684d9727ba3e90835ad10b11b4",
+    "miniatura-frine.webp": "1b06729558a604037c0116df79515992e086413c6d03245d5e8cf0087b7b9942",
+    "percorsi.html": "d3722f0bc787c0cac7b650f21e22caaa37cad9959769509b5bdeccdaa1a43692",
+    "repertorio.html": "e1cf380d968f63cc67ac867fba62155a9e8c10be54a23279ef95f4c99b037647",
+    "schede/arete-di-cirene/index.html": "7daf5183bb07473fe84f09c03545b8283d5b348a04b6cfe64e82547c0ec4cb26",
+    "schede/artemisia-ii-di-caria/index.html": "594c9433ec0ff325d2c97636436359abc4eada6fce6bae49a7c759a1d60b9e44",
+    "schede/egeso/index.html": "95f7f7b984a27df4a47aee47f31dbce8bf12461f090470101fabaa17efa924e3",
+    "schede/erinna/index.html": "0d7f531c3f64e417b03924b1b804ef48bb3d1f153ff35701cf01542f79715ebc",
+    "schede/frine/index.html": "4d784c100c70972264cdeefd474278764a31c5082dcf32b4dc9743aee3e1e990",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-arete-di-cirene.webp": "df9c14e5a70c7de5865ab42fc28e84b861fc6e1642fbef465d414eb1a755f268",
+    "volto-artemisia-ii-di-caria.webp": "43d0d900bd6d3af5ae74c7f0e4631e3ec6c7b24e72be11b99ee0b6187488b1a3",
+    "volto-egeso.webp": "4cb5ccfbc00c0fec6ff923ba99c733f4856de0841a938fc829b96b98c99732f7",
+    "volto-erinna.webp": "e321278edc09b14caeab6bc6da9e62f61551ce9ac1ef10c00e07fbea67fd2605",
+    "volto-frine.webp": "42c03e916fb5af3c2e4dd31b0b661a0943ac3ac3725d279bf63a25efa055d71a"
+  },
+  "commit": "74406d5eda6d3f0a7d424f4f8309a6f879a694de",
+  "commit_collaudato": "55c9eb7f194a26399f173c102fcfd64b654f3c13",
+  "esito": "Deploy riuscito. URL canonici e immagini verificati byte per byte.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/52676846040",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/52677033267",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/37",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/egeso/",
+      "sha256": "95f7f7b984a27df4a47aee47f31dbce8bf12461f090470101fabaa17efa924e3"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/arete-di-cirene/",
+      "sha256": "7daf5183bb07473fe84f09c03545b8283d5b348a04b6cfe64e82547c0ec4cb26"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/frine/",
+      "sha256": "4d784c100c70972264cdeefd474278764a31c5082dcf32b4dc9743aee3e1e990"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/erinna/",
+      "sha256": "0d7f531c3f64e417b03924b1b804ef48bb3d1f153ff35701cf01542f79715ebc"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/artemisia-ii-di-caria/",
+      "sha256": "594c9433ec0ff325d2c97636436359abc4eada6fce6bae49a7c759a1d60b9e44"
+    }
+  ],
+  "controlli_aggiuntivi": {
+    "url": "https://gbprof.it/Spazi/donne-nel-tempo/repertorio-2.html",
+    "sha256": "c868c4df02505fecfa72e0877ec70ceb586ab691c4bb719dff228f9e9cd529a4"
+  }
+}
