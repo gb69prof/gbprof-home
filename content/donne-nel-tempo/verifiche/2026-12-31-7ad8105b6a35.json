@@ -1,0 +1,77 @@
+{
+  "lotto": "2026-12-31",
+  "verificato_il": "2026-12-31T05:14:31+01:00",
+  "homepage_lezioni": true,
+  "sha256_conformi": {
+    "accesso.webp": "5407461551f4c7319174ab940f0573d64b537e912783c4513ea3cfe19831cd12",
+    "catalogo.js": "823f64079877b323c332b94a73722791daea067ae2752f84caaebd8a1a937444",
+    "copertina.webp": "d35a5b9422624743a9d811e90ef53f976f79727a438ff505acc5a7b25d40759a",
+    "index.html": "b72bc6667be51a8f2b5ca41cfb668cf1ec91888ff2c849376c45f1257ebb3737",
+    "indice.json": "e4ce1ffb5083de2096bb2d0ae05c6bff4cd7037483390327d2bf50404661d03c",
+    "metodo.html": "d50f68c65e37b50ff94844de0ef0a1be7c9c80e4c336413e062e564bffa9db6c",
+    "miniatura-ada-di-caria.webp": "263e582b6a88cf77ebff40dac4dc8d17a959b6f1ca43e37ce4411bbf3fca22cf",
+    "miniatura-anite-di-tegea.webp": "e4a41aa3b6a748b84181166f573864808f77d873deea9b51438ca685039d078d",
+    "miniatura-artemisia-ii-di-caria.webp": "c1e226e3231cf2890e259d793fe7e8676664d6773bb3d7bc22b21d976fd0b5cf",
+    "miniatura-euridice-i-di-macedonia.webp": "9b41bf3cba68d092d49b2596fc4fe9244f4d07b061dcc0a59a00ef5471b15708",
+    "miniatura-mero-di-bisanzio.webp": "275e26f9c2f1f2e5fd6ad2c831e31a38e8567300e52be5b2f79f2af397ca1633",
+    "miniatura-nosside-di-locri.webp": "062ec9bd3f81a6f205cf4435505f2e9e778823ca943aa5741fd9f0e1aec5b93b",
+    "miniatura-telesilla-di-argo.webp": "c0b88d2789a76e2aabbc629a3fec5fc63349c4dfe437847cc8a7b7fd83f40c70",
+    "percorsi.html": "7f2b72cbb9059f4dd74f6b5dbc7ba84d8510f20a4495fc363c144b385995381a",
+    "repertorio.html": "e1cf380d968f63cc67ac867fba62155a9e8c10be54a23279ef95f4c99b037647",
+    "schede/ada-di-caria/index.html": "4df168d6c23fb8ebe3344a79fa188318315f1264e30544333b349873a511d1d3",
+    "schede/anite-di-tegea/index.html": "6a5d1e21d8d3934dc0cce9b37adf218e0b6f007bc07b77500c8db262266aa4ed",
+    "schede/artemisia-ii-di-caria/index.html": "b8a209fe41a36812bc0385374c49cbbc01a5c310b9bf8730fa1724aba45aaade",
+    "schede/euridice-i-di-macedonia/index.html": "bb6394b975adaefe90054619e99c5c35a5492c8a57ef8806edf1f0e096fbe173",
+    "schede/mero-di-bisanzio/index.html": "6b72f223146368c8a7f19572ef65a0cf0bafeea7707340cd02aecf73db619e58",
+    "schede/nosside-di-locri/index.html": "b9ba50731171b19c188aac0894bd4cd6c10a136fd733db9b33a6e3bb6e0c4a85",
+    "schede/telesilla-di-argo/index.html": "b79848aa40fd973ba7c1e3dfae1eb0376931ce4ae33872b4ed95edf51efb6f7c",
+    "stile.css": "54f1c4e120d7eec82dd78dacf4bcd821c5b0fde60f927a6cd5b7771a9661469a",
+    "volto-ada-di-caria.webp": "e7b428294164b5ffc3252af99cde364de992371624115f5126e478a8a3d8d76c",
+    "volto-anite-di-tegea.webp": "bf19b3f1cfe6db47e229c0ea1e6484b860d3c157d456200b55dc06cc20f3c974",
+    "volto-artemisia-ii-di-caria.webp": "43d0d900bd6d3af5ae74c7f0e4631e3ec6c7b24e72be11b99ee0b6187488b1a3",
+    "volto-euridice-i-di-macedonia.webp": "9dc052b0ed9e769ee5c423517b33e483ebc67eab96d9084ee35632727e15ff2d",
+    "volto-mero-di-bisanzio.webp": "276d515500726396352d715c5454c7439978c1e244cec3d310b810da5c780298",
+    "volto-nosside-di-locri.webp": "948bbf9ff4fc8e141559f68ad537e99da6bcc6f88c70545af94ab064a49e77f9",
+    "volto-telesilla-di-argo.webp": "1570c5ce562f5ea49db7bc0c32ddb851cb17a0ec9e187c04d6e0b8da121e68b0"
+  },
+  "commit": "7ad8105b6a35c31dad4772161f0e478d74c79654",
+  "commit_collaudato": "9f71b61db3a72f5e8cba2253223f0f69e7272ae4",
+  "esito": "Deploy riuscito. Verificati URL canonici, immagini, indici e accesso da Lezioni.",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/52899418925",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/52899613386",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/38",
+  "schede": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/ada-di-caria/",
+      "sha256": "4df168d6c23fb8ebe3344a79fa188318315f1264e30544333b349873a511d1d3"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/euridice-i-di-macedonia/",
+      "sha256": "bb6394b975adaefe90054619e99c5c35a5492c8a57ef8806edf1f0e096fbe173"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/nosside-di-locri/",
+      "sha256": "b9ba50731171b19c188aac0894bd4cd6c10a136fd733db9b33a6e3bb6e0c4a85"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/anite-di-tegea/",
+      "sha256": "6a5d1e21d8d3934dc0cce9b37adf218e0b6f007bc07b77500c8db262266aa4ed"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/mero-di-bisanzio/",
+      "sha256": "6b72f223146368c8a7f19572ef65a0cf0bafeea7707340cd02aecf73db619e58"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/artemisia-ii-di-caria/",
+      "sha256": "b8a209fe41a36812bc0385374c49cbbc01a5c310b9bf8730fa1724aba45aaade"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/telesilla-di-argo/",
+      "sha256": "b79848aa40fd973ba7c1e3dfae1eb0376931ce4ae33872b4ed95edf51efb6f7c"
+    }
+  ],
+  "controlli_aggiuntivi": {
+    "url": "https://gbprof.it/Spazi/donne-nel-tempo/repertorio-2.html",
+    "sha256": "9d41d414a637cbb5f0bb4ddce3af85611dba7494d63dc93a68787dbd7494f2c9"
+  }
+}
