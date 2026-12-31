@@ -1,0 +1,110 @@
+{
+  "data": "2026-12-31",
+  "nuove": [
+    "ada-di-caria",
+    "euridice-i-di-macedonia",
+    "nosside-di-locri",
+    "anite-di-tegea",
+    "mero-di-bisanzio"
+  ],
+  "revisioni": [
+    "artemisia-ii-di-caria",
+    "telesilla-di-argo"
+  ],
+  "attivita": [
+    "Ada di Caria — Rilievo iscritto di Tegea, IG V 2, 89. British Museum, 1914,0714.1.",
+    "Euridice I di Macedonia — Dedica a Eucleia, EKM II 1, 8, e racconto di Eschine, Sulla falsa ambasceria 26–29.",
+    "Nosside di Locri — Il lino offerto a Era (AP VI 265) e il saluto al navigante (AP VII 718).",
+    "Anite di Tegea — La dedica del calderone ad Atena (AP VI 153), con i nomi del donatore e dell’artigiano.",
+    "Mero di Bisanzio — Ateneo XI, 490e–491b, per la Mnemosine; Antologia Palatina VI, 119 e 189.",
+    "Riesame settimanale di Artemisia II. Confrontate le due edizioni digitali della stele di Labraunda. La Biografia distingue il nome integrato alla prima riga da quello leggibile alla decima e precisa il limite entro cui Artemisia e Mausolo promettono di intervenire per i cittadini di Cnosso.",
+    "Riesaminata anche Telesilla: sostituita la tavola del 1904, tratta da una serie ispirata alle amiche di Vivien, con la pagina greca e francese del frammento su Artemide. La tavola rimane accessibile nelle fonti sulla ricezione."
+  ],
+  "verifiche": [
+    "Controllati main, ramo giornaliero, PR, registro, ricevuta, accesso da Lezioni e 25 risorse online del 30 dicembre.",
+    "Superati i controlli di coerenza, ripresa, navigazione su tre larghezze e accesso senza JavaScript. Verificati i riferimenti per paragrafo, i WebP e i collegamenti nel repertorio."
+  ],
+  "errori": [],
+  "da_fare": [
+    "Prossime figure: Fila, Cinane, Adea Euridice, Arsinoe II, Berenice I.",
+    "Cleobulina resta controversa. Riesaminare in presenza di nuove prove indipendenti; il confronto critico del 31 dicembre è registrato fra gli approfondimenti.",
+    "Seguire le identificazioni discusse e cercare nuovi ritratti documentati per le autrici attestate soprattutto attraverso i testi. Prossimo riesame settimanale entro il 7 gennaio 2027."
+  ],
+  "iconografie": [
+    {
+      "id": "ada-di-caria",
+      "tipo": "Raffigurazione coeva, identificazione per iscrizione",
+      "provenienza": "Rilievo in marmo da Tegea, metà del IV secolo a.C., acquistato nel 1914. Londra, British Museum, 1914,0714.1. IG V 2, 89.",
+      "originale": "https://archive.org/download/in.gov.ignca.25982/25982.pdf#page=156",
+      "credito": "British Museum, rilievo di Tegea. Illustrazione pubblicata da A. H. Smith nel Journal of Hellenic Studies, 36 (1916). Figura 1, p. 65. Esemplare IGNCA / Internet Archive.",
+      "licenza": "Illustrazione storica in pubblico dominio (Public Domain Mark 1.0).",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "euridice-i-di-macedonia",
+      "tipo": "Documento visivo del luogo di culto, fotografia moderna",
+      "provenienza": "Sito archeologico di Ege, Vergina (Grecia). Veduta da sud del 15 ottobre 1990. Per la dedica di Euridice il riferimento epigrafico è EKM II 1, 8.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Vergina_Sanctuary_of_Eukleia_%281990%29.jpg",
+      "credito": "Mark Landon / Wikimedia Commons. Scatto del 1990 digitalizzato nel 2021.",
+      "licenza": "Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0).",
+      "licenza_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "nosside-di-locri",
+      "tipo": "Raffigurazione postuma del XX secolo",
+      "provenienza": "Reggio Calabria, Pinacoteca Civica, collezione del Comune. Marmo, cm 54 × 32 × 56. Il museo data il busto al XX secolo e lascia vuoto il campo inventario. La scheda fotografica indica il 1920.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Francesco_jerace%2C_nosside_di_locri%2C_1920.jpg",
+      "credito": "Francesco Jerace, Pinacoteca Civica di Reggio Calabria. Fotografia di Sailko (2016), Wikimedia Commons.",
+      "licenza": "CC BY-SA 4.0 per la fotografia e i derivati WebP.",
+      "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "anite-di-tegea",
+      "tipo": "Documento della trasmissione a stampa, edizione del 1904",
+      "provenienza": "Renée Vivien, Les Kitharèdes, Parigi, A. Lemerre, 1904, p. 127. Esemplare Harvard University. Internet Archive, ark:/13960/t6ww7rh1f, pagina 171 del PDF.",
+      "originale": "https://archive.org/download/leskithardestra00vivigoog/leskithardestra00vivigoog.pdf#page=171",
+      "credito": "Renée Vivien, Les Kitharèdes. Esemplare Harvard University, digitalizzazione Google, Internet Archive.",
+      "licenza": "Pubblico dominio. Il catalogo della digitalizzazione registra NOT_IN_COPYRIGHT.",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "mero-di-bisanzio",
+      "tipo": "Documento testuale posteriore, edizione del 1904",
+      "provenienza": "Renée Vivien, Les Kitharèdes, Parigi, Alphonse Lemerre, 1904, p. 161. Esemplare Harvard University, digitalizzazione Google, Internet Archive, ark:/13960/t6ww7rh1f.",
+      "originale": "https://archive.org/download/leskithardestra00vivigoog/leskithardestra00vivigoog.pdf#page=207",
+      "credito": "Renée Vivien, Les Kitharèdes. Esemplare Harvard University, digitalizzazione Google, Internet Archive.",
+      "licenza": "Pubblico dominio. Internet Archive registra la digitalizzazione come NOT_IN_COPYRIGHT.",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "artemisia-ii-di-caria",
+      "tipo": "Scultura di età ecatomnide, identificazione discussa",
+      "provenienza": "Marmo di Paro, circa 350 a.C., dal lato nord del Mausoleo di Alicarnasso, oggi Bodrum, Turchia. Scavi di Charles Thomas Newton, 1857. British Museum, Londra, GR 1857,1220.233, Sculpture 1001.",
+      "originale": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Artemisia_BM_1857.12-20.233_n01.jpg",
+      "credito": "© Marie-Lan Nguyen / Wikimedia Commons, 2012. British Museum, Londra.",
+      "licenza": "Creative Commons Attribuzione 2.5 Generica (CC BY 2.5).",
+      "licenza_url": "https://creativecommons.org/licenses/by/2.5/"
+    },
+    {
+      "id": "telesilla-di-argo",
+      "tipo": "Documento della trasmissione dei versi, edizione a stampa del 1904",
+      "provenienza": "Renée Vivien, Les Kitharèdes, Parigi, Alphonse Lemerre, 1904, p. 42. Esemplare Harvard University, Internet Archive, ark:/13960/t6ww7rh1f.",
+      "originale": "https://archive.org/download/leskithardestra00vivigoog/leskithardestra00vivigoog.pdf",
+      "credito": "Harvard University, esemplare digitalizzato da Google, Internet Archive. Testo e traduzione francese a cura di Renée Vivien.",
+      "licenza": "Pubblico dominio. Digitalizzazione catalogata NOT_IN_COPYRIGHT da Internet Archive.",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "id": "cleobulina",
+      "stato": "controversa",
+      "riferimento": "Caterina Pellò e Katharine R. O’Reilly, Ancient Women Philosophers, introduzione, p. 1 e nota 2. Ewen Bowie, Cleobuline, Brill’s New Pauly, voce citata nel catalogo Perseus.",
+      "fonti": [
+        "https://assets.cambridge.org/97813165/16188/excerpt/9781316516188_excerpt.pdf",
+        "https://catalog.perseus.org/catalog/urn:cite:perseus:author.380"
+      ],
+      "esito": "Pellò e O’Reilly prendono sul serio gli enigmi come attività filosofica e richiamano Diogene Laerzio e Plutarco per la relazione con Talete. Bowie giudica probabilmente fittizia la figlia di Cleobulo. Le due letture chiariscono la posta in gioco: è documentabile la circolazione antica dei versi sotto quel nome, mentre le relazioni familiari e personali dipendono dalla tradizione biografica. Il dossier resta aperto; nessuna pubblicazione nominativa."
+    }
+  ]
+}

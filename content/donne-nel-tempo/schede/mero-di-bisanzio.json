@@ -1,0 +1,214 @@
+{
+  "id": "mero-di-bisanzio",
+  "varianti": [
+    "Moirò",
+    "Miro",
+    "Moero",
+    "Myro",
+    "Μοιρώ"
+  ],
+  "anno_ordinamento": -300,
+  "ambito": "Poesia epica ed epigrammatica",
+  "cronologia": "Attiva tra la fine del IV e l’inizio del III secolo a.C. Date di nascita e di morte ignote.",
+  "luogo": "Bisanzio, città greca sul Bosforo, oggi Istanbul.",
+  "sommario": "Dieci versi su Zeus bambino sono sopravvissuti grazie a una discussione sulle stelle. Altri lettori hanno salvato due epigrammi di Mero e la trama di una poesia sulla paga negata a una filatrice.",
+  "documento": "Ateneo XI, 490e–491b, per la Mnemosine; Antologia Palatina VI, 119 e 189.",
+  "domanda": "Quale gesto della vite possiamo tradurre dalle parole conservate di Mero? Perché, quando raccontiamo la preghiera di Nicandra, dobbiamo indicare anche il nome di Partenio?",
+  "revisione": "2026-12-31",
+  "fonti": [
+    {
+      "id": "hunter",
+      "tipo": "Studio",
+      "riferimento": "Richard Hunter, «Moero, of Byzantium», Oxford Classical Dictionary, 2016.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.4234",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "famiglia",
+      "tipo": "Studio",
+      "riferimento": "Perseus Catalog, Moero Byzantia, author.945. Repertorio delle testimonianze biografiche e bibliografia, incluse le voci di Smith e del Brill’s New Pauly.",
+      "url": "https://catalog.perseus.org/catalog/urn:cite:perseus:author.945",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "ateneo",
+      "tipo": "Letteraria",
+      "riferimento": "Ateneo, Deipnosofisti XI, 490e–491b, frammento della Mnemosine. Testo nella traduzione di C. B. Gulick, Attalus.",
+      "url": "https://www.attalus.org/old/athenaeus11c.html",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "uva",
+      "tipo": "Letteraria",
+      "riferimento": "Mero di Bisanzio, Antologia Palatina VI, 119, al grappolo. Testo greco, traduzioni e rinvio al Codex Palatinus 23, p. 163, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:6.119/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "ninfe",
+      "tipo": "Letteraria",
+      "riferimento": "Mero di Bisanzio, Antologia Palatina VI, 189, alle ninfe per Cleonimo. Testo greco e traduzioni, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:6.189/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "partenio",
+      "tipo": "Letteraria",
+      "riferimento": "Partenio di Nicea, Sofferenze d’amore 27, Alcinoe. Testo greco e traduzione, con indicazione della fonte nelle Maledizioni di Mero.",
+      "url": "https://www.greekmythology.com/sources/parthenius/love-romances/stories-26-28",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "meleagro",
+      "tipo": "Letteraria",
+      "riferimento": "Meleagro di Gadara, proemio della Corona, Antologia Palatina IV, 1, vv. 5–6. Testo greco, traduzioni e manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:4.1/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "nelson",
+      "tipo": "Studio",
+      "riferimento": "Thomas J. Nelson, «Moero of Byzantium». Sintesi dell’autore su esametri, epigrammi, Maledizioni e posizione di Mero nella tradizione ellenistica.",
+      "url": "https://www.thomas-j-nelson.co.uk/publications.html",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "vivien",
+      "tipo": "Documentaria",
+      "riferimento": "Renée Vivien, Les Kitharèdes, Parigi, Alphonse Lemerre, 1904. Capitolo Moïrô, pp. 157–164. Esemplare Harvard University, digitalizzazione Google, Internet Archive, ark:/13960/t6ww7rh1f.",
+      "url": "https://archive.org/details/leskithardestra00vivigoog",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "tavola",
+      "tipo": "Documentaria",
+      "riferimento": "Lucien Lévy-Dhurmer, illustrazione di Moïrô per Les Kitharèdes, 1904. Identificazione del soggetto, riproduzione e diritti su Wikimedia Commons.",
+      "url": "https://commons.wikimedia.org/wiki/File:Moero_L%C3%A9vy-Dhurmer.jpg",
+      "consultata": "2026-12-31"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Mero, registrata anche come Moiro o Myro, è una poetessa greca di Bisanzio. Il figlio Omero di Bisanzio, tragediografo, porta il nome dell’antico poeta epico i cui versi furono oggetto di studio per Mero.",
+      "fonti": [
+        "famiglia",
+        "ateneo",
+        "hunter"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Fra la fine del IV e l’inizio del III secolo a.C., da Bisanzio, la città greca sul Bosforo, viene una poetessa che gli antichi chiamano Mero o Miro. Di lei conosciamo i nomi di persone della sua casa prima di sapere qualcosa dei suoi libri. La tradizione ricorda un marito, Andromaco, al quale dà l’appellativo di filologo, cioè studioso delle parole e dei testi. Suo figlio, Omero di Bisanzio, scrisse tragedie e fu annoverato fra i poeti tragici di Alessandria. Il lavoro del figlio offre un punto di riferimento per situare nel tempo la madre. Sarebbe allettante immaginare che viaggiasse con lui o che gli insegnasse a scrivere. Della sua educazione, della vita domestica e di un suo eventuale soggiorno in Egitto non possediamo un racconto.\n\nIl primo luogo nel quale possiamo seguirla da vicino è piuttosto una grotta di Creta. A condurci lì sono dieci versi di un suo poema, la Mnemosine. Il piccolo Zeus cresce al riparo dagli altri dèi. Qualcuno deve nutrirlo: le colombe gli portano l’ambrosia dalle correnti di Oceano, un’aquila raccoglie col becco da una roccia il nettare per dissetarlo. Quando Zeus ha sconfitto suo padre Crono, ricorda l’aiuto ricevuto. All’aquila concede l’immortalità e una dimora nel cielo. Anche le colombe ricevono un onore e appaiono come messaggere del mutare delle stagioni. Così il lettore passa dal bisogno di un bambino al cielo che può guardare sopra di sé. Tutto il resto del poema, anche ciò che precedeva la scena, è andato perduto.\n\nUn particolare del racconto spiega perché quei dieci versi siano arrivati fino a noi. Nell’Odissea si legge di colombe che portano l’ambrosia a Zeus. In greco il loro nome assomiglia a quello delle Pleiadi, un gruppo di stelle. Secoli dopo Mero, i personaggi del banchetto letterario di Ateneo discutono di come leggere il passo omerico. Nel corso della discussione si cita per esteso la scena della grotta e si sostiene che la poetessa avesse capito per prima il nesso fra gli uccelli e le stelle. Si arriva ad accusare uno studioso successivo, Cratete, di avere fatto propria quell’idea. L’accusa appartiene alla disputa trasmessa da Ateneo. Il testo conservato ci permette di vedere il contributo di Mero: per esplorare un problema di lettura, aveva raccontato una storia in versi.\n\nQuando compose gli epigrammi che leggiamo ancora, Mero dovette far entrare una scena in appena quattro versi. In uno di essi si rivolge a un grappolo deposto sotto il portico dorato di Afrodite. Di colpo abbandona il luogo dell’offerta e fa vedere il tralcio che un tempo lo circondava. La vite diventa una madre che non potrà più distendere la propria foglia sopra quel figlio. Nell’altro epigramma ci spostiamo fra acque e pini. Qualcuno saluta le ninfe di un fiume e chiede loro di proteggere Cleonimo, l’uomo che ha innalzato immagini in loro onore. La precisione di quei pochi gesti fa pensare a una dedica che si potrebbe leggere sul posto. Il testo non ci dice se la poetessa abbia incontrato Cleonimo o abbia ricevuto l’incarico di scrivere per lui.\n\nUn altro libro di Mero, le Maledizioni, affidava un’intera vicenda alla richiesta di giustizia di una lavoratrice. Nicandra ha filato per un anno in casa di Alcinoe. Al momento di congedarla la padrona trattiene una parte del compenso promesso. Nicandra si rivolge ad Atena. La dea interviene, Alcinoe lascia i suoi per seguire un uomo venuto da Samo e, in mare, si ricorda del marito e dei figli. La storia finisce con la sua morte. Possiamo ripercorrerne i passaggi perché Partenio di Nicea, nel I secolo a.C., la riferisce in prosa; la nota che accompagna il racconto rimanda al libro di Mero. Quanto spazio i versi dedicassero alla filatrice e quali parole le mettessero in bocca sono domande alle quali il riassunto non permette di rispondere.\n\nLa storia personale si interrompe senza una data di morte. Dei lavori ricordati dalle fonti, fra i quali compare anche un inno a Poseidone, nessuno permette di stabilire che cosa Mero abbia scritto per ultimo. Più chiara è la sorte dei suoi libri nelle mani dei lettori. Nel proemio della sua Corona, Meleagro immagina di intrecciare un fiore per ogni poeta che ha scelto. All’inizio mette insieme i gigli di Anite e quelli di Mero, prima di passare alle rose di Saffo. Quel gesto di scelta testimonia la considerazione di cui Mero godeva ancora generazioni dopo. I due epigrammi copiati nell’Antologia ci fanno leggere interi componimenti della donna alla quale Meleagro aveva assegnato quei fiori.",
+      "fonti": [
+        "hunter",
+        "famiglia",
+        "ateneo",
+        "nelson",
+        "uva",
+        "ninfe",
+        "partenio",
+        "meleagro"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "hunter",
+          "famiglia"
+        ],
+        [
+          "ateneo",
+          "hunter"
+        ],
+        [
+          "ateneo",
+          "nelson"
+        ],
+        [
+          "uva",
+          "ninfe",
+          "nelson"
+        ],
+        [
+          "partenio",
+          "hunter"
+        ],
+        [
+          "hunter",
+          "meleagro",
+          "uva",
+          "ninfe"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "All’inizio dell’età ellenistica un poeta poteva far valere la propria lettura di un predecessore anche riscrivendo un mito. La grotta di Creta offre un esempio di questo dialogo con Omero. Per altri scopi serviva l’epigramma: una dedica concentrava in poche righe il nome di chi offriva un dono, il suo gesto e una richiesta alla divinità.",
+      "fonti": [
+        "nelson",
+        "ateneo",
+        "ninfe"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Ateneo incorpora i versi della Mnemosine dentro una discussione erudita. L’Antologia conserva due epigrammi sotto il nome di Mero. Nel caso delle Maledizioni sopravvive un racconto in prosa con l’indicazione della fonte. Si tratta quindi di tre modi differenti in cui un’opera ha potuto attraversare i secoli.",
+      "fonti": [
+        "ateneo",
+        "uva",
+        "ninfe",
+        "partenio"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Non più tua madre, avvolgendoti intorno il suo tralcio amato, farà crescere sul tuo capo una foglia di nettare». Traduzione di Libera dal greco degli ultimi due versi dell’epigramma VI, 119. La voce che si rivolge al grappolo appartiene al testo attribuito a Mero. Non contiene una confidenza personale sui suoi rapporti con il figlio. La voce che racconta in prosa la sorte di Nicandra ci arriva invece nella versione di Partenio.",
+      "fonti": [
+        "uva",
+        "partenio"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "La data intorno al 300 a.C. indica un periodo di attività ricostruito. L’ordine dei frammenti in un’edizione moderna non offre una successione delle opere nella vita di Mero. Un titolo tramandato, un riassunto tardivo e una citazione letterale forniscono prove di diversa portata.",
+      "fonti": [
+        "hunter",
+        "famiglia",
+        "ateneo",
+        "partenio"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "La pagina di apertura permette di mettere a confronto il grappolo e la vite del testo greco con la lettura francese del 1904. A questa stessa iniziativa editoriale appartiene una tavola di Lucien Lévy-Dhurmer, consultabile fra le fonti. Il pittore dette a Mero un volto ideale, a più di due millenni dalla sua vita. Non conosciamo i suoi lineamenti.",
+      "fonti": [
+        "vivien",
+        "tavola"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "L’immagine dei gigli scelta da Meleagro per le sue poetesse ritorna nell’introduzione a Moïrô di Renée Vivien. A più di duemila anni di distanza un’immagine poetica antica tornava così a guidare i lettori verso i versi conservati.",
+      "fonti": [
+        "meleagro",
+        "vivien"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Documento testuale posteriore, edizione del 1904",
+    "titolo": "L’epigramma del grappolo nel volume Les Kitharèdes",
+    "provenienza": "Renée Vivien, Les Kitharèdes, Parigi, Alphonse Lemerre, 1904, p. 161. Esemplare Harvard University, digitalizzazione Google, Internet Archive, ark:/13960/t6ww7rh1f.",
+    "lettura": "Il testo greco è stampato sopra la traduzione francese. La pagina documenta come i versi di Mero furono presentati ai lettori del Novecento. Dalla documentazione consultata non emerge un suo volto antico identificato.",
+    "originale": "https://archive.org/download/leskithardestra00vivigoog/leskithardestra00vivigoog.pdf#page=207",
+    "credito": "Renée Vivien, Les Kitharèdes. Esemplare Harvard University, digitalizzazione Google, Internet Archive.",
+    "credito_url": "https://archive.org/details/leskithardestra00vivigoog/page/n206/mode/1up",
+    "licenza": "Pubblico dominio. Internet Archive registra la digitalizzazione come NOT_IN_COPYRIGHT.",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Pagina 161, intestata Moïrô: quattro versi in greco nella metà superiore, il titolo Offrandes à l’Aphrodite e la versione francese di Renée Vivien in quella inferiore.",
+    "fonte": "vivien",
+    "modifiche": "Pagina integrale estratta dalla scansione dell’esemplare, ridotta e convertita in WebP.",
+    "file": "volto-mero-di-bisanzio.webp",
+    "miniatura": "miniatura-mero-di-bisanzio.webp",
+    "verificata": "2026-12-31"
+  }
+}

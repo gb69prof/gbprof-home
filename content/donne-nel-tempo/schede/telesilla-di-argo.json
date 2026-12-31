@@ -12,7 +12,7 @@
   "sommario": "Di Telesilla restano due brevi versi nei quali Artemide fugge e qualcuno si rivolge a un gruppo di ragazze. Ad Argo la si ricordò anche come la donna che aveva salvato la città. Poesia e memoria civica hanno lasciato tracce diverse.",
   "documento": "Frammento 717 PMG in Efestione e descrizione del rilievo argivo in Pausania II, 20, 8.",
   "domanda": "Confronta la ritirata di Cleomene raccontata da Erodoto con la scena descritta da Pausania. Quali dati poteva osservare un viaggiatore ad Argo nel II secolo d.C. e quali poteva soltanto sentir raccontare?",
-  "revisione": "2026-12-29",
+  "revisione": "2026-12-31",
   "fonti": [
     {
       "id": "versi",
@@ -69,6 +69,20 @@
       "riferimento": "Lucien Lévy-Dhurmer, Telesilla, 1904. Identificazione dell’illustratore e stato dei diritti della tavola, Wikimedia Commons.",
       "url": "https://commons.wikimedia.org/wiki/File:Telesilla_L%C3%A9vy-Dhurmer.jpg",
       "consultata": "2026-12-29"
+    },
+    {
+      "id": "edizione-vivien",
+      "tipo": "Documentaria",
+      "riferimento": "Renée Vivien, Les Kitharèdes, 1904, p. 42. Testo greco del frammento e adattamento francese.",
+      "url": "https://archive.org/details/leskithardestra00vivigoog/page/n69/mode/1up",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "modelli",
+      "tipo": "Documentaria",
+      "riferimento": "Scheda bibliografica di vendita di Les Kitharèdes, riprodotta da LotSearch. Descrizione delle sette tavole ispirate alle amiche di Vivien.",
+      "url": "https://www.lotsearch.net/index.php/lot/les-kitharedes-traduction-nouvelle-avec-le-texte-grec-paris-lemerre-44549462",
+      "consultata": "2026-12-31"
     }
   ],
   "sezioni": [
@@ -159,11 +173,13 @@
     },
     {
       "titolo": "Iconografia",
-      "testo": "La tavola dell’edizione di Renée Vivien rappresenta Telesilla oltre duemila anni dopo l’epoca che le viene assegnata. Il lettore può confrontarla con il rilievo descritto da Pausania, nel quale il gesto decisivo era lo sguardo della poetessa rivolto all’elmo che teneva in mano.",
+      "testo": "Pausania vide ad Argo un rilievo nel quale Telesilla guardava l’elmo che teneva in mano. Ce ne resta la descrizione. Nell’edizione francese del 1904 compare una tavola di Lucien Lévy-Dhurmer dedicata alla poetessa. I volti di quella serie si ispiravano a donne della cerchia di Renée Vivien. In apertura è riprodotta la pagina dello stesso volume in cui si può leggere il frammento di Telesilla.",
       "fonti": [
         "tavola",
         "attribuzione",
-        "pausania"
+        "pausania",
+        "modelli",
+        "edizione-vivien"
       ]
     },
     {
@@ -177,20 +193,20 @@
     }
   ],
   "iconografia": {
-    "tipo": "Raffigurazione postuma pubblicata nel 1904",
-    "titolo": "Télésilla, tavola per Les Kitharèdes di Renée Vivien",
-    "provenienza": "Lucien Lévy-Dhurmer, illustrazione pubblicata a Parigi da Alphonse Lemerre nel 1904. Esemplare Harvard University, scansione Google, Internet Archive leskithardestra00vivigoog (ark:/13960/t6ww7rh1f), tavola prima del capitolo Télésilla.",
-    "lettura": "Il titolo del capitolo identifica la poetessa. L’artista moderno le attribuisce tratti ideali. Il rilievo antico descritto da Pausania è noto attraverso la sua descrizione.",
+    "tipo": "Documento della trasmissione dei versi, edizione a stampa del 1904",
+    "titolo": "Artemide fugge da Alfeo. Due versi di Telesilla",
+    "provenienza": "Renée Vivien, Les Kitharèdes, Parigi, Alphonse Lemerre, 1904, p. 42. Esemplare Harvard University, Internet Archive, ark:/13960/t6ww7rh1f.",
+    "lettura": "Al centro della pagina si leggono le ragazze alle quali si rivolge il canto, il nome di Artemide e quello di Alfeo. Sotto il greco compare la resa francese di Renée Vivien. Nessun volto di Telesilla è identificabile con sicurezza.",
     "originale": "https://archive.org/download/leskithardestra00vivigoog/leskithardestra00vivigoog.pdf",
-    "credito": "Lucien Lévy-Dhurmer, per Renée Vivien, Les Kitharèdes. Esemplare Harvard University, digitalizzazione Google, Internet Archive.",
-    "credito_url": "https://archive.org/details/leskithardestra00vivigoog/page/n60/mode/1up",
-    "licenza": "Pubblico dominio. La digitalizzazione è catalogata NOT_IN_COPYRIGHT da Internet Archive. L’illustratore è morto nel 1953.",
+    "credito": "Harvard University, esemplare digitalizzato da Google, Internet Archive. Testo e traduzione francese a cura di Renée Vivien.",
+    "credito_url": "https://archive.org/details/leskithardestra00vivigoog/page/n69/mode/1up",
+    "licenza": "Pubblico dominio. Digitalizzazione catalogata NOT_IN_COPYRIGHT da Internet Archive.",
     "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "alt": "Tavola monocroma. Un volto femminile di fronte emerge da uno sfondo scuro e porta un alto ornamento sul capo.",
-    "fonte": "tavola",
-    "modifiche": "Ritaglio dei margini della pagina digitalizzata, riduzione proporzionale e conversione WebP.",
+    "alt": "La pagina 42 del volume del 1904 mostra due versi greci su Artemide, seguiti dalla versione francese in corsivo.",
+    "fonte": "edizione-vivien",
+    "modifiche": "Riduzione dei margini esterni, ridimensionamento e conversione in WebP.",
     "file": "volto-telesilla-di-argo.webp",
     "miniatura": "miniatura-telesilla-di-argo.webp",
-    "verificata": "2026-12-29"
+    "verificata": "2026-12-31"
   }
 }

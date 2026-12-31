@@ -1,0 +1,225 @@
+{
+  "id": "anite-di-tegea",
+  "varianti": [
+    "Ἀνύτη",
+    "Anyte",
+    "Anyté"
+  ],
+  "anno_ordinamento": -300,
+  "ambito": "Epigramma greco e paesaggio",
+  "cronologia": "Attiva probabilmente agli inizi del III secolo a.C.",
+  "luogo": "Tegea, in Arcadia. L’episodio ambientato a Naupatto appartiene a una tradizione posteriore.",
+  "sommario": "Un grande calderone, la lancia di un soldato e un delfino spiaggiato ricevono da Anite storie diverse. Nei pochi versi di ogni epigramma la poetessa sceglie chi può parlare e chi si deve fermare ad ascoltare.",
+  "documento": "La dedica del calderone ad Atena (AP VI 153), con i nomi del donatore e dell’artigiano.",
+  "domanda": "Nella dedica del calderone chi ha offerto l’oggetto e chi lo ha fabbricato? Quali parole permettono di distinguere le due persone e i due luoghi?",
+  "revisione": "2026-12-31",
+  "fonti": [
+    {
+      "id": "oxford",
+      "tipo": "Studio",
+      "riferimento": "Oxford Classical Dictionary, voce Anyte, datazione e caratteri degli epigrammi superstiti.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.563",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "calderone",
+      "tipo": "Letteraria",
+      "riferimento": "Anite, offerta ad Atena. Antologia Palatina 6.153, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:6.153/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "lancia",
+      "tipo": "Letteraria",
+      "riferimento": "Anite, dedica della lancia di Echecratida. Antologia Palatina 6.123, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:6.123/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "fanciulla",
+      "tipo": "Letteraria",
+      "riferimento": "Anite, Cleina alla tomba della figlia Filenide. Antologia Palatina 7.486, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:7.486/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "delfino",
+      "tipo": "Letteraria",
+      "riferimento": "Anite, voce del delfino spiaggiato. Antologia Palatina 7.215, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:7.215/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "insetti",
+      "tipo": "Letteraria",
+      "riferimento": "Anite o Leonida, sepoltura dei due insetti. Antologia Palatina 7.190, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:7.190/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "raccolta",
+      "tipo": "Letteraria",
+      "riferimento": "Anyte: Epigrams, testo nella numerazione di Gow e Page e traduzione Paton, con le doppie attribuzioni del manoscritto.",
+      "url": "https://www.attalus.org/poetry/anyte.html",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "ghirlanda",
+      "tipo": "Letteraria",
+      "riferimento": "Meleagro, proemio della Corona. Antologia Palatina 4.1, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:4.1/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "pausania",
+      "tipo": "Letteraria",
+      "riferimento": "Pausania, Descrizione della Grecia X 38, 13, trad. W. H. S. Jones. La tradizione del santuario di Asclepio a Naupatto.",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2/section:10.38.13/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "armi",
+      "tipo": "Studio",
+      "riferimento": "Ill-Fated Shields and Man-Slaying Spears: Anyte and Nossis on the «Heroic Code» in the Hellenistic Epigram, Akroterion 66 (2021). Analisi comparata di AP VI 123 e VI 132.",
+      "url": "https://akroterion.journals.ac.za/pub/article/view/1032",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "volume",
+      "tipo": "Documentaria",
+      "riferimento": "Renée Vivien, Les Kitharèdes. Traduction nouvelle avec le texte grec, Paris, Alphonse Lemerre, 1904, p. 127. Esemplare Harvard University, digitalizzato da Google. Internet Archive, ark:/13960/t6ww7rh1f.",
+      "url": "https://archive.org/details/leskithardestra00vivigoog/page/127/mode/1up",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "riproduzione",
+      "tipo": "Documentaria",
+      "riferimento": "Metadati del facsimile Harvard/Google, identificativo leskithardestra00vivigoog, data e stato dei diritti.",
+      "url": "https://archive.org/metadata/leskithardestra00vivigoog",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "tavola",
+      "tipo": "Documentaria",
+      "riferimento": "Tavola di Lucien Lévy-Dhurmer nell’edizione di Renée Vivien, scheda iconografica con indicazione della modella e riferimento a T. L. Engelking (1992).",
+      "url": "https://commons.wikimedia.org/wiki/File:Anyte_L%C3%A9vy-Dhurmer.jpg",
+      "consultata": "2026-12-31"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Poetessa greca di Tegea. Il suo nome accompagna dediche ed epigrammi funerari, alcuni ambientati in un paesaggio naturale. Il numero esatto varia con la scelta degli editori fra le attribuzioni divergenti.",
+      "fonti": [
+        "oxford",
+        "raccolta"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Un calderone abbastanza grande da contenere un bue: da questo particolare comincia uno dei testi che più ci avvicinano al mondo di Anite. Il donatore si chiama Cleoboto ed è di Tegea, città dell’Arcadia nel cuore del Peloponneso. Lo ha fabbricato Aristotele di Clitore, che porta lo stesso nome di suo padre. Ad Atena va il dono. In quattro versi Anite trova posto per l’uomo che ha ordinato il lavoro e per quello che ne ha sostenuto la fatica. Tegea è anche la città che la tradizione le assegna come patria. Nessuna fonte ci permette di individuare la sua famiglia o di dire chi le abbia insegnato a comporre. La data che gli studiosi propongono, agli inizi del III secolo a.C., riguarda la sua attività.\n\nScrivere un epigramma significava anche pensare alla persona che un giorno si sarebbe trovata davanti a un oggetto. Anite conosceva le convenzioni della dedica e poteva piegarle a effetti diversi. In una poesia per la lancia del cretese Echecratida si rivolge all’arma come a qualcosa di vivo. Le ordina di fermarsi, di prendere posto nella casa di Atena e di raccontare il valore di chi la portava. Prima di ricordare quel valore, il lettore ha dovuto guardare il sangue che la punta lasciava cadere. È un ordine assai diverso dall’elenco dei nomi sul calderone, benché entrambi gli oggetti siano destinati alla stessa dea. Da questo contrasto possiamo ricostruire una scelta dell’autrice. Ignoriamo se abbia ricevuto una commissione dai dedicanti e se le due composizioni siano mai state esposte su oggetti reali.\n\nA chi si ferma su una tomba, Anite chiede un’altra forma di attenzione. Cleina torna a chiamare la figlia Filenide, morta prima delle nozze. Della giovane non sappiamo nulla che preceda quel lutto e la madre non ha un discorso da pronunciare: è il ripetersi del suo richiamo a dare alla scena una durata. La madre resta presso il sepolcro, la figlia ha già attraversato il fiume dei morti. Per un lettore le due sono vicinissime, contenute nello spazio di pochi versi. Per Cleina la distanza è ormai insuperabile. Nessun indizio autorizza a identificare la poetessa con la madre in lutto. Il lavoro che possiamo attribuirle consiste proprio nell’avere dato a quella donna un nome e a quel richiamo il tempo per farsi sentire.\n\nAltrove la poetessa presta la prima persona a un delfino gettato a riva. Finché nuotava seguiva le prue e alzava il collo fuori dall’acqua. Sulla prua appariva un’immagine simile a lui: a raccontare la scena è l’animale che poteva avvicinarsi a quel doppio dipinto o scolpito. Il delfino ormai giace sulla spiaggia e può percorrere la sua strada di prima soltanto al passato. Fra gli epigrammi trasmessi sotto il nome di Anite compare anche la piccola tomba costruita da Mirò per una cavalletta e una cicala. Qui la tradizione dà anche il nome di Leonida come possibile autore. Distinguere i due casi ci permette di cogliere una voce poetica senza assegnarle per forza ogni poesia di argomento affine.\n\nLe fonti ci lasciano ordinare queste opere per temi e per modi di raccontare. Nulla permette di collocare il delfino nella giovinezza di Anite o Filenide nella sua maturità. Neppure il luogo della morte è conosciuto. Possiamo invece datare una fase successiva della sua storia: quando Meleagro raccoglie epigrammi nella sua Corona, tra la fine del II e l’inizio del I secolo a.C., sceglie i gigli per rappresentare i suoi versi. Nel II secolo d.C. Pausania registra un racconto legato al santuario di Asclepio a Naupatto. La poetessa avrebbe portato una tavoletta sigillata a un uomo quasi cieco che, aprendola, avrebbe recuperato la vista. A quella distanza di secoli il suo nome era ancora abbastanza noto da entrare nel racconto della fondazione di un santuario. Il viaggio miracoloso ci parla della memoria di Anite. Lascia aperta la domanda su dove sia andata davvero.",
+      "fonti": [
+        "calderone",
+        "oxford",
+        "lancia",
+        "armi",
+        "fanciulla",
+        "delfino",
+        "insetti",
+        "raccolta",
+        "ghirlanda",
+        "pausania"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "calderone",
+          "oxford"
+        ],
+        [
+          "calderone",
+          "lancia",
+          "armi"
+        ],
+        [
+          "fanciulla"
+        ],
+        [
+          "delfino",
+          "insetti",
+          "raccolta"
+        ],
+        [
+          "oxford",
+          "ghirlanda",
+          "pausania"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Tegea e Clitore, le due città ricordate nella dedica del calderone, erano centri dell’Arcadia. Registrare insieme il luogo del donatore e quello del fabbricante permetteva di conservare nella memoria del santuario anche la provenienza del lavoro.",
+      "fonti": [
+        "calderone"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Gli epigrammi si leggono attraverso una tradizione di raccolte. Un esempio permette di controllarne il funzionamento: nel componimento per i due insetti una doppia attribuzione impedisce di trasformare la firma in una certezza.",
+      "fonti": [
+        "insetti",
+        "raccolta"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Férmati qui, lancia che uccidi gli uomini» (AP VI 123, traduzione redazionale dell’apostrofe greca). Sono parole di una poesia assegnata ad Anite. In un altro testo dice «io» un delfino. Il cambio di voce fa parte del suo lavoro di autrice. Il viaggio presso Asclepio è raccontato invece da Pausania.",
+      "fonti": [
+        "lancia",
+        "delfino",
+        "pausania"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "I nomi nelle poesie identificano personaggi o dedicanti. Non ci consentono da soli di ricostruire una rete di amicizie. Anche la tradizione di Naupatto ha una funzione precisa nella spiegazione dell’origine di un culto.",
+      "fonti": [
+        "calderone",
+        "fanciulla",
+        "pausania"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Non si conoscono lineamenti attendibili di Anite. Nel 1904 Lucien Lévy-Dhurmer le prestò il volto della scrittrice Anna de Noailles. Il facsimile qui esposto mostra invece la pagina del medesimo volume in cui si può leggere il greco della dedica ad Atena.",
+      "fonti": [
+        "tavola",
+        "volume"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Dalla selezione di Meleagro alla stampa greco-francese di Renée Vivien si possono osservare due modi di dare nuova circolazione ai suoi epigrammi: accostarli ai versi di altri autori oppure ripresentarli accanto a una traduzione.",
+      "fonti": [
+        "ghirlanda",
+        "volume"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Documento della trasmissione a stampa, edizione del 1904",
+    "titolo": "Anyté de Tégée. La dedica di un calderone",
+    "provenienza": "Renée Vivien, Les Kitharèdes, Parigi, A. Lemerre, 1904, p. 127. Esemplare Harvard University. Internet Archive, ark:/13960/t6ww7rh1f, pagina 171 del PDF.",
+    "lettura": "Sotto il nome della poetessa compare il testo greco dell’offerta di Cleoboto, seguito dall’inizio della traduzione francese. La pagina documenta come la sua opera sia arrivata ai lettori moderni. Nessun ritratto coevo identificabile è disponibile.",
+    "originale": "https://archive.org/download/leskithardestra00vivigoog/leskithardestra00vivigoog.pdf#page=171",
+    "credito": "Renée Vivien, Les Kitharèdes. Esemplare Harvard University, digitalizzazione Google, Internet Archive.",
+    "credito_url": "https://archive.org/details/leskithardestra00vivigoog",
+    "licenza": "Pubblico dominio. Il catalogo della digitalizzazione registra NOT_IN_COPYRIGHT.",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Pagina a stampa con l’intestazione Anyté de Tégée, quattro versi greci e l’inizio della traduzione francese.",
+    "fonte": "volume",
+    "modifiche": "Pagina integrale esportata dal facsimile PDF, ridotta e convertita in WebP.",
+    "file": "volto-anite-di-tegea.webp",
+    "miniatura": "miniatura-anite-di-tegea.webp",
+    "verificata": "2026-12-31"
+  }
+}

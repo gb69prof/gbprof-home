@@ -1,0 +1,207 @@
+{
+  "id": "euridice-i-di-macedonia",
+  "varianti": [
+    "Euridice figlia di Sirra",
+    "Eurydike",
+    "Eurydika",
+    "Eurydice I of Macedon"
+  ],
+  "anno_ordinamento": -368,
+  "ambito": "Dinastia macedone, diplomazia e dediche pubbliche",
+  "cronologia": "Prima metà del IV secolo a.C. È attiva nella crisi dinastica degli anni 360. Le dediche di Ege risalgono circa alla metà del secolo.",
+  "luogo": "Macedonia, in particolare Ege (Aigai), presso l’odierna Vergina in Grecia.",
+  "sommario": "Quando un pretendente minacciò la successione dei suoi figli, Euridice chiese aiuto a un comandante ateniese. Il racconto della scena viene da un oratore. A Ege si conserva una testimonianza di tutt’altro genere, la dedica che la donna fece incidere a proprio nome.",
+  "documento": "Dedica a Eucleia, EKM II 1, 8, e racconto di Eschine, Sulla falsa ambasceria 26–29.",
+  "domanda": "Quale legame di parentela sceglie Euridice per presentarsi sulla pietra e quale viene messo in primo piano da Eschine nel racconto dell’incontro con Ificrate? A chi si rivolge ciascuna fonte?",
+  "revisione": "2026-12-31",
+  "fonti": [
+    {
+      "id": "pietra",
+      "tipo": "Documentaria",
+      "riferimento": "Ege, dedica a Eucleia, metà del IV secolo a.C., EKM II 1, 8 (PH363188). Packard Humanities Institute, testo greco.",
+      "url": "https://inscriptions.packhum.org/text/363188",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "eschine",
+      "tipo": "Letteraria",
+      "riferimento": "Eschine, Sulla falsa ambasceria 26–29. Traduzione inglese in Internet Ancient History Sourcebook, Fordham University.",
+      "url": "https://sourcebooks.fordham.edu/ancient/aeschines-embassy.asp",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "carney",
+      "tipo": "Studio",
+      "riferimento": "Elizabeth Donnelly Carney, Eurydice and the Birth of Macedonian Power, Oxford University Press, 2019, in particolare cap. 5, pp. 76–95.",
+      "url": "https://doi.org/10.1093/oso/9780190280536.001.0001",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "eta",
+      "tipo": "Studio",
+      "riferimento": "Studio sulla rappresentazione dell’età dei re, Forever Young: The Strange Youth of the Macedonian Kings, Karanos 3 (2020).",
+      "url": "https://revistes.uab.cat/karanos/article/download/v3-molina/pdf-49-en/269",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "educazione",
+      "tipo": "Studio",
+      "riferimento": "Elizabeth Carney, discussione dello Pseudo-Plutarco, De liberis educandis 14b–c e della dedica di Euridice, Karanos 5 (2022).",
+      "url": "https://revistes.uab.cat/karanos/article/download/v5-carney/93-pdf-en/460#page=4",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "museo",
+      "tipo": "Documentaria",
+      "riferimento": "Ministero greco della Cultura, Aigai, statua marmorea attribuita a Euridice. Museo Policentrico di Ege, dal santuario di Eucleia.",
+      "url": "https://culturalegnatia.culture.gov.gr/en/route-stops/aigai/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "statua",
+      "tipo": "Studio",
+      "riferimento": "Angeliki Kottaridi, Queens, priestesses, goddesses from Macedonia. Esame delle teste e della base iscritta, fig. 9 e discussione del contesto.",
+      "url": "https://www.aigai.gr/assets/site/content/pdf/Kottaridi_Academia_edu/MaceFragm_3_1.queens_priestesses_goddesses_from_macedo_compressed.pdf#page=16",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "giustino",
+      "tipo": "Letteraria",
+      "riferimento": "Giustino, Epitome delle Storie filippiche di Pompeo Trogo VII, 4–5.",
+      "url": "https://www.attalus.org/translate/justin7.html",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Mark Landon, Vergina Sanctuary of Eukleia (1990), fotografia del sito, 15 ottobre 1990, digitalizzata nel 2021.",
+      "url": "https://commons.wikimedia.org/wiki/File:Vergina_Sanctuary_of_Eukleia_(1990).jpg",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "diritti",
+      "tipo": "Documentaria",
+      "riferimento": "Ministero greco della Cultura, condizioni di utilizzo del sito Egnatia, riproduzione delle fotografie.",
+      "url": "https://culturalegnatia.culture.gov.gr/%CF%8C%CF%81%CE%BF%CE%B9-%CF%80%CF%81%CE%BF%CF%8B%CF%80%CE%BF%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CF%87%CF%81%CE%AE%CF%83%CE%B7%CF%82/",
+      "consultata": "2026-12-31"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Euridice, figlia di Sirra e moglie di Aminta III, è la madre di Filippo II e la nonna paterna di Alessandro Magno. Il patronimico inciso a Ege la distingue dalle altre donne della dinastia che portarono lo stesso nome.",
+      "fonti": [
+        "pietra",
+        "carney"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "A Ege una donna volle che si leggesse il suo nome nel santuario di Eucleia, la dea della buona fama. L’iscrizione occupa lo spazio di tre parole. La prima è Euridice, la seconda è il nome di suo padre Sirra, la terza quello della dea che riceve il dono. Chi passava di lì non avrebbe appreso dalla pietra che aveva sposato Aminta III o che tre suoi figli erano diventati re. Per ricostruire una vita che attraversa un momento decisivo della storia macedone occorre mettere questa brevissima dedica accanto a racconti scritti per ascoltatori e lettori lontani da Ege.\n\nNon conosciamo l’anno di nascita di Euridice o il luogo dove fu allevata. Gli antichi collegano la famiglia al mondo illirico, a occidente del regno macedone, ma l’origine esatta di Sirra è dibattuta. Il matrimonio con Aminta lega Euridice alla casa degli Argeadi. Fra i loro figli troviamo Alessandro, Perdicca e Filippo. Una figlia compare nel racconto dello storico Giustino. La successione al trono coinvolgeva anche i parenti del re, le famiglie potenti e uomini capaci di radunare sostenitori armati. Essere madre di figli maschi dava a Euridice un ruolo nella continuità della casa. Non le garantiva che uno di loro potesse regnare senza avversari.\n\nAlla morte di Aminta, nel 370/369 a.C. circa, gli succedette Alessandro II, il maggiore dei tre fratelli. Il suo regno durò poco: fu assassinato. Negli anni della crisi un pretendente di nome Pausania raccolse uomini e occupò più località. Per capire la scelta che Eschine attribuisce allora a Euridice bisogna guardare anche al mare. Atene aveva mandato il generale Ificrate nella regione per i propri interessi ad Anfipoli. La donna poteva perciò cercare un alleato già presente sul posto. Inoltre Aminta aveva trattato Ificrate come un figlio. Un legame che sembrava appartenere alla storia privata della famiglia poteva ancora produrre un obbligo politico.\n\nEschine racconta che Euridice fece chiamare il generale, gli affidò Perdicca e gli pose Filippo sulle ginocchia. Poi gli ricordò la relazione con Aminta e l’amicizia del re per Atene. Se quel legame aveva valore, Ificrate doveva comportarsi da fratello verso i due ragazzi. Secondo l’oratore egli intervenne e Pausania fu cacciato. La scena mette in mano a Euridice l’iniziativa del colloquio e assegna al comandante la decisione di soccorrerla. Eschine però la rievocava davanti agli Ateniesi nel 343 a.C., riferendo ciò che aveva detto a Filippo in ambasceria. Le dimensioni quasi infantili dei principi e le frasi della madre appartengono a questa costruzione oratoria. Non sappiamo quali parole si scambiarono davvero.\n\nPerdicca regnò come Perdicca III e morì combattendo contro gli Illiri nel 360/359 a.C. Filippo prese il potere subito dopo. Il rapido passaggio dei tre fratelli sul trono rese Euridice riconoscibile quale madre di re, ma a Ege il suo ruolo è visibile anche al di fuori della successione. Le dediche nel santuario di Eucleia attestano che disponeva dei mezzi e dell’autorità per farvi porre offerte durature. Una tradizione letteraria parla inoltre di un monumento che celebrava la sua decisione di imparare le lettere quando i figli erano già cresciuti. Questa volta l’epigramma ci arriva attraverso un trattato antico sull’educazione: non disponiamo della pietra che permetterebbe di controllare il testo.\n\nDalle dediche non si ricava l’anno della morte. Una sepoltura di Ege è tradizionalmente chiamata tomba di Euridice, ma l’attribuzione resta una proposta. Nei secoli successivi la biografia della regina si divise in immagini inconciliabili. Un autore che desiderava incoraggiare i genitori allo studio ricordò la sua alfabetizzazione tardiva. Nel racconto trasmesso da Giustino la donna appare invece coinvolta in intrighi contro il marito e i figli. La morte di Perdicca in battaglia è un punto concreto che mette in difficoltà l’accusa di averne tramato la fine. Nessuno di questi giudizi può sostituire l’atto che possiamo ancora leggere a Ege: una donna si presenta con il proprio nome davanti alla comunità.",
+      "fonti": [
+        "pietra",
+        "carney",
+        "giustino",
+        "eschine",
+        "eta",
+        "educazione"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "pietra",
+          "carney"
+        ],
+        [
+          "carney",
+          "giustino"
+        ],
+        [
+          "eschine",
+          "carney"
+        ],
+        [
+          "eschine",
+          "eta"
+        ],
+        [
+          "carney",
+          "educazione",
+          "pietra"
+        ],
+        [
+          "carney",
+          "educazione",
+          "giustino",
+          "pietra"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Fra Macedonia e Atene l’interesse per le città della costa rendeva possibili accordi e scontri. La presenza di Ificrate nei pressi di Anfipoli dà un contesto preciso alla richiesta attribuita alla regina.",
+      "fonti": [
+        "eschine"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Eschine fa rivivere la regina per persuadere un pubblico ateniese che la città aveva reso un servizio alla dinastia. Le basi di statua trovate a Ege furono invece collocate in un luogo di culto frequentato dagli abitanti. Le due testimonianze erano destinate a produrre effetti diversi.",
+      "fonti": [
+        "eschine",
+        "carney"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Euridice, figlia di Sirra, a Eucleia» è la nostra traduzione della dedica, che in greco lascia sottinteso il verbo. È una dichiarazione pubblica a nome di Euridice. Il discorso a Ificrate ci giunge nelle parole composte da Eschine.",
+      "fonti": [
+        "pietra",
+        "eschine"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Il museo presenta come Euridice una figura femminile panneggiata, proveniente dal santuario. Depongono a favore l’età apparente della figura e il contesto della scoperta. La statua e l’incavo della base con la dedica non combaciano. Rimane discussa la possibilità che il marmo rappresenti la dea.",
+      "fonti": [
+        "museo",
+        "statua",
+        "carney"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "La fotografia di apertura documenta il luogo delle offerte. L’immagine della statua attribuita alla regina è visibile nel catalogo del Ministero greco della Cultura. La sua fotografia ufficiale richiede autorizzazione al riuso.",
+      "fonti": [
+        "foto",
+        "museo",
+        "statua",
+        "diritti"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Il nome è sopravvissuto in parte attraverso le storie dei figli. La pubblicazione delle dediche di Ege ha permesso di studiare anche gli atti compiuti a suo nome e i luoghi in cui scelse di renderli visibili.",
+      "fonti": [
+        "carney",
+        "pietra"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Documento visivo del luogo di culto, fotografia moderna",
+    "titolo": "Il santuario di Eucleia a Ege",
+    "provenienza": "Sito archeologico di Ege, Vergina (Grecia). Veduta da sud del 15 ottobre 1990. Per la dedica di Euridice il riferimento epigrafico è EKM II 1, 8.",
+    "lettura": "Qui Euridice dedicò offerte a Eucleia. La fotografia mostra il santuario. La proposta di riconoscere la regina in una scultura del sito è discussa; la fotografia del museo è consultabile fra le fonti.",
+    "originale": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Vergina_Sanctuary_of_Eukleia_%281990%29.jpg",
+    "credito": "Mark Landon / Wikimedia Commons. Scatto del 1990 digitalizzato nel 2021.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Vergina_Sanctuary_of_Eukleia_(1990).jpg",
+    "licenza": "Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0).",
+    "licenza_url": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "Veduta del santuario di Eucleia a Vergina, con le strutture archeologiche affioranti nel terreno.",
+    "fonte": "museo",
+    "modifiche": "Riduzione proporzionale e conversione in WebP.",
+    "file": "volto-euridice-i-di-macedonia.webp",
+    "miniatura": "miniatura-euridice-i-di-macedonia.webp",
+    "verificata": "2026-12-31"
+  }
+}
