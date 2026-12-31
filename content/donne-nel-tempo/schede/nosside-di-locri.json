@@ -1,0 +1,206 @@
+{
+  "id": "nosside-di-locri",
+  "varianti": [
+    "Νοσσίς",
+    "Nossis"
+  ],
+  "anno_ordinamento": -300,
+  "ambito": "Poesia greca nella Magna Grecia",
+  "cronologia": "Tra la fine del IV e l’inizio del III secolo a.C. Date di nascita e morte ignote.",
+  "luogo": "Locri Epizefiri, sulla costa ionica dell’odierna Calabria.",
+  "sommario": "Nosside affida ai versi i nomi di tre generazioni di donne, fa parlare un poeta comico dopo la morte e racconta il destino degli scudi strappati ai vinti. Il nome che vuole far arrivare fino a Lesbo viene da Locri.",
+  "documento": "Il lino offerto a Era (AP VI 265) e il saluto al navigante (AP VII 718).",
+  "domanda": "Chi deve portare il messaggio a Mitilene nell’epigramma VII 718? Che cosa cambia se, invece di immaginare un viaggio di Nosside, seguiamo il viaggio delle sue parole?",
+  "revisione": "2026-12-31",
+  "fonti": [
+    {
+      "id": "tessuto",
+      "tipo": "Letteraria",
+      "riferimento": "Nosside, veste per Era Lacinia. Antologia Palatina 6.265, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:6.265/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "scudi",
+      "tipo": "Letteraria",
+      "riferimento": "Nosside, offerta degli scudi dei Brettii. Antologia Palatina 6.132, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:6.132/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "amore",
+      "tipo": "Letteraria",
+      "riferimento": "Nosside, affermazione sul primato di eros. Antologia Palatina 5.170, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:5.170/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "quadro",
+      "tipo": "Letteraria",
+      "riferimento": "Nosside, ritratto di Taumareta. Antologia Palatina 9.604, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:9.604/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "rintone",
+      "tipo": "Letteraria",
+      "riferimento": "Nosside, epitafio di Rintone. Antologia Palatina 7.414, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:7.414/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "congedo",
+      "tipo": "Letteraria",
+      "riferimento": "Nosside, messaggio al viaggiatore. Antologia Palatina 7.718, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:7.718/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "ghirlanda",
+      "tipo": "Letteraria",
+      "riferimento": "Meleagro, proemio della Corona. Antologia Palatina 4.1, testo greco e facsimile del manoscritto, progetto Anthologia Graeca.",
+      "url": "https://anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:4.1/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "studio",
+      "tipo": "Studio",
+      "riferimento": "Loredana Cappelletti, Notizie locresi in due epigrammi di Nosside, Athenaeum. Analisi della genealogia femminile e del conflitto con i Brettii.",
+      "url": "https://www.loredanacappelletti.it/wp-content/uploads/2019/01/Athenaeum_NotizieLocresi_Cappelletti.pdf",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "armi",
+      "tipo": "Studio",
+      "riferimento": "Ill-Fated Shields and Man-Slaying Spears: Anyte and Nossis on the «Heroic Code» in the Hellenistic Epigram, Akroterion 66 (2021). Analisi comparata di AP VI 123 e VI 132.",
+      "url": "https://akroterion.journals.ac.za/pub/article/view/1032",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "museo",
+      "tipo": "Documentaria",
+      "riferimento": "Pinacoteca Civica di Reggio Calabria, collezione comunale, scheda Nosside di Francesco Jerace.",
+      "url": "https://turismo.reggiocal.it/en/civic-art-gallery/patrimonio/nosside",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "foto",
+      "tipo": "Documentaria",
+      "riferimento": "Sailko, fotografia del marmo di Francesco Jerace, 4 ottobre 2016. Scheda del file e condizioni di riproduzione.",
+      "url": "https://commons.wikimedia.org/wiki/File:Francesco_jerace,_nosside_di_locri,_1920.jpg",
+      "consultata": "2026-12-31"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Poetessa greca di Locri Epizefiri, in Italia meridionale. Nei versi ricorrono il suo nome, il legame con la madre e il nome della città.",
+      "fonti": [
+        "congedo",
+        "tessuto"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Per trovare la casa da cui viene Nosside abbiamo due indizi che lei stessa ha lasciato in versi. A uno straniero dice che le ha dato i natali la terra di Locri. In una preghiera a Era si nomina accanto a Teofilide, sua madre, e a Cleoca, madre di Teofilide. Sono tre nomi femminili che si tengono insieme grazie a un lavoro. La madre ha tessuto con la figlia una veste di lino, e adesso qualcuno chiede alla dea di accettarla. Era è quella del promontorio Lacinio, presso Crotone. Il testo ci fa vedere come un lavoro compiuto insieme possa portare due nomi fuori di casa, fino a un santuario. Ignoriamo quale fosse l’aspetto della veste e se i versi viaggiarono davvero insieme al dono.\n\nLocri Epizefiri era una città di lingua greca sulla costa ionica dell’Italia meridionale. Il rapporto con le popolazioni dell’interno compare in un’altra dedica. Qui si parla degli scudi che i Brettii hanno lasciato sul terreno dopo uno scontro con i Locresi. Nosside segue il loro destino dalla fuga degli uomini che li portavano fino alle case degli dèi, dove vengono deposti come offerta dei vincitori. Giunti nel santuario, gli scudi stessi sembrano lodare gli uomini che se li sono conquistati. Per chi li aveva perduti erano un segno di vergogna, per chi li esponeva una prova pubblica di valore. Gli studiosi hanno proposto di collegare la vittoria alle guerre degli anni intorno al 300 a.C. La poesia tace l’anno, il luogo della battaglia e il nome di chi la comandò.\n\nUn’altra parte del suo mestiere si riconosce nel modo in cui guarda i volti delle altre donne. Davanti al quadro di Taumareta un osservatore potrebbe limitarsi a dire che la somiglianza è perfetta. Nosside trova una prova più concreta e la affida a un animale. La cagnetta di casa, se vedesse il dipinto, farebbe le feste alla figura scambiandola per la padrona. Bastano quattro versi per passare dal luogo in cui si guarda un quadro alla soglia da cui una donna rincasa. Non sappiamo chi avesse commissionato il ritratto né se Nosside conoscesse Taumareta di persona. Possiamo invece seguire con precisione il gesto che sceglie per farcela riconoscere.\n\nNosside rivolse la sua attenzione anche a chi faceva un mestiere simile al suo. Scrisse un epitafio per Rintone di Siracusa, poeta che aveva ricavato materia per il riso dalle vicende della tragedia. Chi passa davanti alla tomba è invitato a passare con una risata e una parola amica. Nosside mette in bocca al morto il proprio nome e la rivendicazione del valore della sua arte. Anche se il testo presuppone che Rintone sia già morto, sarebbe imprudente immaginare da qui un incontro fra i due o farne amici. L’episodio illumina piuttosto la posizione di una poetessa che prende pubblicamente sul serio un genere giudicato dal suo stesso autore attraverso il metro del riso.\n\nQuando è il momento di parlare per sé, Nosside affida ancora una volta il compito a chi passa. Immagina uno straniero diretto per mare a Mitilene, la città di Saffo, e gli chiede di dire là come si chiama e da quale terra proviene. Questa volta il percorso conduce dalla Grecia d’Italia verso il mondo eolico. Il saluto ha la forma di un congedo, ma non ci dice dove la poetessa sia stata sepolta o se abbia mai raggiunto Lesbo. La sua vita sfugge proprio nel punto in cui la sua voce appare più riconoscibile. Secoli dopo, scegliendo i fiori per la Corona, la sua raccolta di epigrammi, Meleagro avrebbe riservato un posto anche a lei. Quel viaggio attraverso le letture si può seguire.",
+      "fonti": [
+        "tessuto",
+        "congedo",
+        "studio",
+        "scudi",
+        "armi",
+        "quadro",
+        "rintone",
+        "ghirlanda"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "tessuto",
+          "congedo",
+          "studio"
+        ],
+        [
+          "scudi",
+          "studio",
+          "armi"
+        ],
+        [
+          "quadro"
+        ],
+        [
+          "rintone"
+        ],
+        [
+          "congedo",
+          "ghirlanda"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Gli epigrammi erano brevi componimenti legati anche a oggetti votivi, immagini e tombe. Potevano circolare in raccolte: leggere una dedica nell’Antologia non equivale a trovarla incisa su un dono antico.",
+      "fonti": [
+        "scudi",
+        "tessuto",
+        "ghirlanda"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Nella dedica a Era la forma greca del nome di Cleoca permette di ricostruire la parentela materna. Non è un censimento delle famiglie di Locri: Cappelletti confronta questa testimonianza con le altre fonti disponibili sulle istituzioni della città.",
+      "fonti": [
+        "tessuto",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Nulla è più dolce dell’amore» (AP V 170, traduzione redazionale dal greco). Il seguito nomina Nosside, che rivendica la frase. È una presa di posizione poetica tramandata nell’Antologia. Non identifica la persona eventualmente amata. Nell’epitafio di Rintone, invece, l’io che dice il proprio nome è il defunto al quale lei presta la parola.",
+      "fonti": [
+        "amore",
+        "rintone"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Un testo conserva il dono presunto e la voce che lo presenta, ma raramente le circostanze della sua composizione. La data precisa della battaglia contro i Brettii e il rango sociale della famiglia restano questioni aperte.",
+      "fonti": [
+        "scudi",
+        "studio"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Il marmo di Francesco Jerace documenta la riscoperta moderna della poetessa nella sua regione. Il catalogo comunale identifica soggetto, autore, materiale e collezione.",
+      "fonti": [
+        "museo",
+        "foto"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Meleagro incluse Nosside nella genealogia poetica della propria Corona. Si può leggere la sua scelta accanto a quella della stessa Nosside, che aveva chiesto al viaggiatore di pronunciare il suo nome nella città di Saffo.",
+      "fonti": [
+        "ghirlanda",
+        "congedo"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione postuma del XX secolo",
+    "titolo": "Nosside, busto marmoreo di Francesco Jerace",
+    "provenienza": "Reggio Calabria, Pinacoteca Civica, collezione del Comune. Marmo, cm 54 × 32 × 56. Il museo data il busto al XX secolo e lascia vuoto il campo inventario. La scheda fotografica indica il 1920.",
+    "lettura": "Il volto rappresenta la poetessa secondo l’immaginazione dello scultore moderno. I suoi lineamenti antichi restano sconosciuti.",
+    "originale": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Francesco_jerace%2C_nosside_di_locri%2C_1920.jpg",
+    "credito": "Francesco Jerace, Pinacoteca Civica di Reggio Calabria. Fotografia di Sailko (2016), Wikimedia Commons.",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Francesco_jerace,_nosside_di_locri,_1920.jpg",
+    "licenza": "CC BY-SA 4.0 per la fotografia e i derivati WebP.",
+    "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Busto di donna in marmo chiaro, con i capelli raccolti e la testa rivolta di lato.",
+    "fonte": "museo",
+    "modifiche": "Riduzione proporzionale e conversione in WebP, inquadratura integrale.",
+    "file": "volto-nosside-di-locri.webp",
+    "miniatura": "miniatura-nosside-di-locri.webp",
+    "verificata": "2026-12-31"
+  }
+}

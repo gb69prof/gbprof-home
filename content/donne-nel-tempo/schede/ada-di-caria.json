@@ -1,0 +1,214 @@
+{
+  "id": "ada-di-caria",
+  "varianti": [
+    "Ada figlia di Ecatomno",
+    "Ἄδα",
+    "Ada of Caria",
+    "Ada di Milasa"
+  ],
+  "anno_ordinamento": -344,
+  "ambito": "Governo della Caria e successione dinastica",
+  "cronologia": "Al governo con Idrieo intorno al 351–344 a.C., poi da sola fino al 341/340 circa. Reintegrata da Alessandro nel 334 a.C.",
+  "luogo": "Caria, nell’odierna Turchia sudoccidentale. Milasa, Alinda e Alicarnasso.",
+  "sommario": "Una stele mostra Ada in piedi davanti al dio di Labraunda. Anni dopo, privata del governo, poteva ancora disporre di una città fortificata. Nel 334 a.C. la consegnò ad Alessandro e gli propose un legame che avrebbe cambiato la sua posizione in Caria.",
+  "documento": "Rilievo iscritto di Tegea, IG V 2, 89. British Museum, 1914,0714.1.",
+  "domanda": "Sulla stele di Tegea come si distinguono le persone dal dio e come possiamo stabilire il nome della donna? Che cosa aggiunge il decreto di Sinuri a ciò che possiamo osservare nel rilievo?",
+  "revisione": "2026-12-31",
+  "fonti": [
+    {
+      "id": "tegea",
+      "tipo": "Documentaria",
+      "riferimento": "British Museum, Londra. Rilievo iscritto da Tegea con Ada, Zeus e Idrieo, inv. 1914,0714.1, IG V 2, 89.",
+      "url": "https://www.britishmuseum.org/collection/object/G_1914-0714-1",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "smith",
+      "tipo": "Studio",
+      "riferimento": "A. H. Smith, Some Recently acquired Reliefs in the British Museum, Journal of Hellenic Studies 36 (1916), pp. 65–86, sezione 1.",
+      "url": "https://doi.org/10.2307/625751",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "sinuri",
+      "tipo": "Documentaria",
+      "riferimento": "Santuario di Sinuri, I.Sinuri 75, righe 5 sgg. (McCabe, Sinuri 79). Scheda del progetto CHANGE, Centre for the Study of Ancient Documents, Oxford.",
+      "url": "https://change.csad.ox.ac.uk/inscriptions/item/item-7.1007",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "strabone",
+      "tipo": "Letteraria",
+      "riferimento": "Strabone, Geografia XIV 2, 17. Traduzione di Horace Leonard Jones, Perseus Digital Library.",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0099.tlg001.perseus-eng3/section:14.2.17/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "arrian",
+      "tipo": "Letteraria",
+      "riferimento": "Arriano, Anabasi di Alessandro I 23, 7–8, traduzione di Edward J. Chinnock, fine del capitolo 23.",
+      "url": "https://en.wikisource.org/wiki/Page:The_Anabasis_of_Alexander.djvu/88",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "tradizione",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Alessandro 22, 4. Traduzione di Bernadotte Perrin.",
+      "url": "https://lexundria.com/plut_alex/1.22.4/prr",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "diodoro",
+      "tipo": "Letteraria",
+      "riferimento": "Diodoro Siculo, Biblioteca storica XVII, 24, 2–3. Accoglienza di Alessandro in Caria.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/17B*.html",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "studio",
+      "tipo": "Studio",
+      "riferimento": "Livius.org, Ada, successione degli Ecatomnidi.",
+      "url": "https://www.livius.org/articles/person/ada/",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "priene",
+      "tipo": "Documentaria",
+      "riferimento": "Museum of Classical Archaeology, Cambridge, Temple of Athena at Priene: Female Head. Catalogo del calco dalla testa conservata a Londra, Sculpture 1151.",
+      "url": "https://museum.classics.cam.ac.uk/collections/casts/temple-athena-priene-female-head",
+      "consultata": "2026-12-31"
+    },
+    {
+      "id": "facsimile",
+      "tipo": "Documentaria",
+      "riferimento": "Journal of Hellenic Studies 36, 1916, esemplare digitalizzato nella raccolta dell’Indira Gandhi National Centre for the Arts, Internet Archive, in.gov.ignca.25982.",
+      "url": "https://archive.org/download/in.gov.ignca.25982/25982.pdf#page=156",
+      "consultata": "2026-12-31"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Ada era figlia di Ecatomno e sorella di Mausolo, Artemisia, Idrieo e Pissodaro. La tradizione distingue questa Ada dalla nipote omonima, figlia di Pissodaro e moglie di Orontobate.",
+      "fonti": [
+        "strabone"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Sul marmo di una stele trovata a Tegea, in Grecia, tre nomi aiutavano chi guardava a riconoscere le figure. La donna in piedi a sinistra è Ada. In mezzo, più alto, appare Zeus di Labraunda. Sull’altro lato sta Idrieo, fratello e marito di Ada. La coppia apparteneva alla casa di Ecatomno, che governava la Caria, nella parte sudoccidentale dell’Asia Minore, per il re di Persia. Della formazione di Ada non è rimasta una testimonianza. Questo marmo ci permette però di incontrarla già adulta, in un luogo lontano dalla sua terra dove il suo nome e il suo legame con Idrieo meritavano di essere scolpiti.\n\nLa successione in famiglia aveva già coinvolto una donna. Morto Mausolo, il potere era passato a sua sorella e moglie Artemisia. Quando anche lei morì, intorno al 351 a.C., le subentrò il fratello Idrieo. Ada era un’altra figlia di Ecatomno. Per capire che cosa significasse la sua posizione accanto a Idrieo abbiamo una fonte più concreta di un albero genealogico. Nel santuario di Sinuri, vicino a Milasa, fu registrato un provvedimento fiscale a nome di entrambi. Il testo, lacunoso, riguarda una concessione di immunità dai tributi. Chi chiedeva di essere esentato da un pagamento poteva dunque richiamarsi a una decisione nella quale il nome di Ada accompagnava quello del marito.\n\nQuando Idrieo morì, intorno al 344 a.C., Ada gli succedette. Su questo primo periodo di governo personale conosciamo meglio la fine che gli atti compiuti all’interno del paese. Un altro fratello, Pissodaro, la estromise intorno al 341/340. Nella versione di Strabone egli cercò un legame più stretto con i Persiani. Alla sua morte il potere passò al genero persiano Orontobate. Anche la figlia di Pissodaro, sposa di Orontobate, si chiamava Ada. Occorre tenere distinti i due rami della famiglia per seguire la sovrana deposta: la figlia di Ecatomno si era ritirata ad Alinda, una fortezza dell’interno rimasta nelle sue mani.\n\nNel 334 a.C. Alessandro di Macedonia entrò in Caria. Era un avversario dell’impero dal quale la famiglia di Ada aveva ricevuto il proprio potere. Per la donna che aveva perso il governo, e tuttavia conservava Alinda, l’arrivo del nuovo esercito apriva una trattativa. Arriano racconta che andò incontro ad Alessandro, gli offrì la fortezza e lo adottò come figlio. Il re accettò di essere chiamato così e le lasciò Alinda. In questo scambio ciascuno disponeva di qualcosa che l’altro non possedeva: Ada di una città e di antichi legami nel territorio, Alessandro dell’autorità che andava costruendo con la conquista. Diodoro riferisce che la prospettiva del ritorno di Ada favorì l’accoglienza del re fra i Cari.\n\nLa sorte della città costiera di Alicarnasso restava decisiva. Arriano lega la restituzione dell’intera Caria ad Ada alla conquista della città da parte di Alessandro. Strabone aggiunge un particolare diverso: mentre il re riprendeva il cammino, ad Ada sarebbe rimasto il compito di ridurre la cittadella ancora occupata. I racconti, scritti a distanza di secoli, convergono sul ritorno della figlia di Ecatomno al governo. Divergono su quanto spazio dedicarle nel suo ultimo passaggio al potere. Per quello che segue manca una sequenza di eventi altrettanto riconoscibile. La durata esatta del suo secondo governo e la data della morte restano incerte.\n\nPer i lettori di Plutarco rimase anche un’altra Ada. Nella sua Vita di Alessandro la sovrana, trattata da madre, fa arrivare al re cibi elaborati e gli offre cuochi e fornai. Alessandro avrebbe risposto di aver già ricevuto dal proprio precettore i cuochi migliori, ossia la fatica che procura l’appetito. A Plutarco interessa l’autocontrollo del protagonista. La scena ci fa vedere come i posteri interpretarono il nome di madre, ma non offre una cronaca della vita privata di Ada. Il suo ritorno ad Alinda e al governo di una regione è ricostruibile anche senza attribuirle le intenzioni che il biografo le presta.",
+      "fonti": [
+        "tegea",
+        "smith",
+        "strabone",
+        "sinuri",
+        "studio",
+        "arrian",
+        "diodoro",
+        "tradizione"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "tegea",
+          "smith",
+          "strabone"
+        ],
+        [
+          "sinuri",
+          "strabone",
+          "studio"
+        ],
+        [
+          "strabone",
+          "arrian",
+          "studio"
+        ],
+        [
+          "arrian",
+          "strabone",
+          "diodoro"
+        ],
+        [
+          "arrian",
+          "strabone",
+          "smith"
+        ],
+        [
+          "tradizione",
+          "arrian"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "I dinasti della Caria governavano una regione dell’impero persiano e intrattenevano rapporti con città e santuari greci. Il rilievo trovato nel Peloponneso conserva un culto cario che superava i confini regionali.",
+      "fonti": [
+        "smith",
+        "strabone"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Il rilievo offre un’identificazione nominale; il documento di Sinuri attesta un atto di governo. Arriano e Strabone sono invece le fonti narrative per la trattativa con Alessandro, avvenuta in una fase successiva della vita.",
+      "fonti": [
+        "tegea",
+        "sinuri",
+        "arrian",
+        "strabone"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "Non possediamo una lettera autografa. L’atto di Sinuri conserva la voce pubblica di un provvedimento preso con Idrieo. Nella narrazione di Arriano l’iniziativa di chiamare Alessandro figlio parte da lei, ma manca la trascrizione delle parole pronunciate. La battuta citata da Plutarco è attribuita al re.",
+      "fonti": [
+        "sinuri",
+        "arrian",
+        "tradizione"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "Le fonti mostrano rapporti differenti col potere. Prima Ada compare accanto al marito in un atto fiscale, poi governa da sola. Dopo il 334 la sua autorità è confermata dal re macedone. Il termine di madre permette agli autori antichi di spiegare questo nuovo rapporto. I suoi effetti giuridici precisi restano incerti.",
+      "fonti": [
+        "sinuri",
+        "arrian",
+        "strabone"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "I nomi scolpiti sulla stele rendono riconoscibili Ada e Idrieo. La diversa grandezza delle figure esprime la preminenza del dio. Il catalogo di Cambridge riferisce invece ad Ada soltanto in via ipotetica una testa femminile proveniente da Priene.",
+      "fonti": [
+        "tegea",
+        "smith",
+        "priene"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "La memoria di Ada si è intrecciata con la vita di Alessandro. La stele di Tegea e l’atto di Sinuri permettono di ritrovare anche la sovrana degli anni precedenti, quando il re macedone non era ancora giunto in Caria.",
+      "fonti": [
+        "sinuri",
+        "smith",
+        "arrian"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Raffigurazione coeva, identificazione per iscrizione",
+    "titolo": "Ada e Idrieo ai lati di Zeus di Labraunda",
+    "provenienza": "Rilievo in marmo da Tegea, metà del IV secolo a.C., acquistato nel 1914. Londra, British Museum, 1914,0714.1. IG V 2, 89.",
+    "lettura": "Il nome della donna a sinistra è inciso sopra la figura. Di fronte a lei sta Idrieo e fra i due il dio. La presenza delle didascalie permette di riconoscere chi è rappresentato; il rilievo non garantisce la somiglianza dei tratti.",
+    "originale": "https://archive.org/download/in.gov.ignca.25982/25982.pdf#page=156",
+    "credito": "British Museum, rilievo di Tegea. Illustrazione pubblicata da A. H. Smith nel Journal of Hellenic Studies, 36 (1916). Figura 1, p. 65. Esemplare IGNCA / Internet Archive.",
+    "credito_url": "https://doi.org/10.2307/625751",
+    "licenza": "Illustrazione storica in pubblico dominio (Public Domain Mark 1.0).",
+    "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "alt": "Stele in marmo con timpano e tre figure. Ada sta a sinistra del dio, più alto, e Idrieo a destra.",
+    "fonte": "tegea",
+    "modifiche": "Estrazione dell’illustrazione dalla pagina a stampa, riduzione proporzionale e conversione in WebP.",
+    "file": "volto-ada-di-caria.webp",
+    "miniatura": "miniatura-ada-di-caria.webp",
+    "verificata": "2026-12-31"
+  }
+}
