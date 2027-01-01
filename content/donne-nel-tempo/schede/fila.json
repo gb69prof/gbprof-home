@@ -1,0 +1,239 @@
+{
+  "id": "fila",
+  "varianti": [
+    "Fila di Macedonia",
+    "Fila figlia di Antipatro",
+    "Φίλα",
+    "Phila I"
+  ],
+  "anno_ordinamento": -322,
+  "ambito": "Diplomazia e governo della corte antigonide",
+  "cronologia": "Attestata dal IV secolo a.C. fino alla perdita della Macedonia da parte di Demetrio, intorno al 288/287 a.C.",
+  "luogo": "Macedonia, Mediterraneo orientale e Asia Minore. Un decreto che ne ricorda nome e titolo proviene dall’isola di Samo.",
+  "sommario": "Un giorno a Samo si decise di dare la cittadinanza a uno straniero. Tra i suoi meriti c’era l’aiuto che prestava ai Sami mentre era a servizio della regina Fila. Un decreto inciso sul marmo apre così una strada verso la corte di una donna che tenne insieme soldati, città e famiglie divise dalle guerre dei successori di Alessandro.",
+  "documento": "Decreto di Samo in onore di Demarco di Licia, righe 8–13. Inscriptiones Graecae XII 6, 1, 30.",
+  "domanda": "Perché il consiglio e il popolo di Samo, volendo premiare Demarco, ricordarono dove prestava servizio? Quanto possiamo ricavare sul lavoro di Fila da un decreto rivolto a un’altra persona?",
+  "revisione": "2027-01-01",
+  "fonti": [
+    {
+      "id": "samo",
+      "tipo": "Documentaria",
+      "riferimento": "Inscriptiones Graecae XII 6, 1, 30. Decreto per Demarco di Licia, Samo, Heraion. Edizione digitale della Berlin-Brandenburgische Akademie der Wissenschaften con testo greco e traduzione di Klaus Hallof.",
+      "url": "https://telota.bbaw.de/ig/digitale-edition/inschrift/IG%20XII%206,%201,%2030",
+      "consultata": "2027-01-01"
+    },
+    {
+      "id": "stampa",
+      "tipo": "Documentaria",
+      "riferimento": "Wilhelm Dittenberger, Sylloge inscriptionum graecarum, terza edizione, vol. I, Lipsia, S. Hirzel, 1915, n. 333, pp. 553–554. Esemplare digitalizzato delle Columbia University Libraries, ldpd_7219605_000.",
+      "url": "https://archive.org/details/ldpd_7219605_000/page/553/mode/1up",
+      "consultata": "2027-01-01"
+    },
+    {
+      "id": "diod18",
+      "tipo": "Letteraria",
+      "riferimento": "Diodoro Siculo, Biblioteca storica XVIII 18, 7–8 e 30–31. Patti di Antipatro con Cratero e morte del generale, traduzione di Russel M. Geer.",
+      "url": "https://encyclopediaatlantis.com/library/full-texts/diodorus-siculus/book-18/",
+      "consultata": "2027-01-01"
+    },
+    {
+      "id": "diod19",
+      "tipo": "Letteraria",
+      "riferimento": "Diodoro Siculo, Biblioteca storica XIX 59, 3–6. Consegna delle ossa di Cratero ed elogio di Fila, traduzione di Russel M. Geer.",
+      "url": "https://encyclopediaatlantis.com/library/full-texts/diodorus-siculus/book-19/",
+      "consultata": "2027-01-01"
+    },
+    {
+      "id": "diod20",
+      "tipo": "Letteraria",
+      "riferimento": "Diodoro Siculo, Biblioteca storica XX 93, 4. Nave salpata dalla Cilicia con il carico di Fila, traduzione di Russel M. Geer.",
+      "url": "https://encyclopediaatlantis.com/library/full-texts/diodorus-siculus/book-20/",
+      "consultata": "2027-01-01"
+    },
+    {
+      "id": "plut14",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Demetrio 14. Il matrimonio con Demetrio. Traduzione di Bernadotte Perrin.",
+      "url": "https://lexundria.com/plut_demetr/14/prr",
+      "consultata": "2027-01-01"
+    },
+    {
+      "id": "plut22",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Demetrio 22. La nave intercettata durante l’assedio di Rodi. Traduzione di Bernadotte Perrin.",
+      "url": "https://lexundria.com/plut_demetr/22/prr",
+      "consultata": "2027-01-01"
+    },
+    {
+      "id": "plut32",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Demetrio 32. Fila a Roso e missione presso Cassandro. Traduzione di Bernadotte Perrin.",
+      "url": "https://lexundria.com/plut_demetr/32/prr",
+      "consultata": "2027-01-01"
+    },
+    {
+      "id": "plut37",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Demetrio 37. Acclamazione di Demetrio in Macedonia. Traduzione di Bernadotte Perrin.",
+      "url": "https://lexundria.com/plut_demetr/37/prr",
+      "consultata": "2027-01-01"
+    },
+    {
+      "id": "plut45",
+      "tipo": "Letteraria",
+      "riferimento": "Plutarco, Vita di Demetrio 45. Perdita del regno e morte di Fila. Traduzione di Bernadotte Perrin.",
+      "url": "https://lexundria.com/plut_demetr/45/prr",
+      "consultata": "2027-01-01"
+    },
+    {
+      "id": "pownall",
+      "tipo": "Studio",
+      "riferimento": "Frances Pownall, In a Man’s World: The Royal Agency of Phila of Macedon, The Ancient History Bulletin 38, nn. 3–4 (2024), pp. 120–136. Su Balacro, pp. 121–122, sugli interventi di Fila, pp. 124–128, sulle immagini attribuitele, pp. 120–121.",
+      "url": "https://www.ancienthistorybulletin.org/subscribed-users-area/wp-content/uploads/2025/09/AHB-38.3-4.pdf#page=47",
+      "consultata": "2027-01-01"
+    },
+    {
+      "id": "liv",
+      "tipo": "Studio",
+      "riferimento": "Jona Lendering, Phila I, Livius.org. Cronologia della famiglia e del regno macedone.",
+      "url": "https://www.livius.org/articles/person/phila-i/",
+      "consultata": "2027-01-01"
+    }
+  ],
+  "sezioni": [
+    {
+      "titolo": "Identità",
+      "testo": "Fila era la maggiore delle figlie di Antipatro, il generale macedone che governò in Europa durante la spedizione asiatica di Alessandro. Fu moglie di Cratero e poi di Demetrio Poliorcete. Una regina più giovane, anch’essa chiamata Fila, era sua nipote, figlia di Seleuco e di Stratonice. Il nome condiviso rende particolarmente importanti i nomi dei familiari nelle iscrizioni.",
+      "fonti": [
+        "diod18",
+        "plut14",
+        "pownall"
+      ]
+    },
+    {
+      "titolo": "Biografia",
+      "testo": "Fila crebbe nella famiglia a cui Alessandro aveva affidato la Macedonia durante le sue campagne in Asia. La data della sua nascita è incerta. Diodoro racconta che Antipatro chiedeva consiglio alla figlia anche su questioni importanti, quando era ancora ragazza. Lo storico introduce l’episodio come una voce tramandata e non sa dire quale questione avessero discusso. Anche sul primo matrimonio le testimonianze sono diseguali. Un romanzo di Antonio Diogene menzionava una lettera del governatore della Cilicia, Balacro, a Fila, presentata come sua moglie. Alcuni indizi nei nomi di famiglia rendono plausibile il matrimonio. La lettera appartiene però a un racconto di finzione.\n\nNel 322 a.C., dopo la morte di Alessandro, alcune città greche avevano tentato di sottrarsi al controllo macedone. Il generale Cratero, rientrato dall’Asia con truppe di rinforzo, aveva aiutato Antipatro a sconfiggerle. Tornati in Macedonia, i due uomini strinsero un’alleanza familiare. Diodoro ricorda insieme gli onori conferiti da Antipatro a Cratero, le nozze con Fila e gli aiuti per la nuova spedizione in Asia. Da quel matrimonio nacque un figlio, chiamato anch’egli Cratero. Il padre morì poco dopo in battaglia contro Eumene. Molti anni più tardi il figlio avrebbe fatto erigere a Delfi un monumento che ricordava una caccia al leone del padre insieme ad Alessandro.\n\nQuando le ossa di Cratero furono infine restituite alla famiglia, fu Fila a riceverle per la sepoltura. Diodoro colloca la consegna nel 315 a.C. A quell’epoca Fila aveva già sposato Demetrio, figlio del comandante Antigono detto il Monoftalmo, ossia «il Guercio». Demetrio era molto più giovane di lei. Secondo Plutarco aveva esitato e suo padre aveva insistito sulle convenienze dell’unione. Di ciò che pensasse Fila delle nuove nozze non è rimasta testimonianza. Sono invece documentati i nomi dei loro figli, Antigono detto Gonata e Stratonice. Crescendo, avrebbero mantenuto legami tanto con i parenti di Macedonia quanto con le dinastie sorte in Asia.\n\nNel raccontare la consegna dei resti, Diodoro interrompe la storia delle campagne militari per descrivere il lavoro di Fila. Nell’accampamento, quando scoppiavano disordini, prendeva a parte le persone coinvolte e adattava il suo intervento a ciascuna. Impiegava denaro proprio per le nozze delle sorelle e delle figlie di chi aveva pochi mezzi. Assisteva anche persone che, secondo lo storico, rischiavano un processo per accuse false. Sono azioni differenti, ma dicono qualcosa di concreto su chi poteva rivolgersi a lei e sul denaro di cui disponeva. Diodoro non colloca questi interventi in un anno preciso e tace i nomi di chi ottenne il suo aiuto.\n\nSull’isola di Samo un decreto inciso sul marmo conserva il nome di una delle persone che lavoravano per lei. Era Demarco, un licio. Il consiglio e il popolo ricordarono che aveva assistito i Sami durante il loro esilio e continuava a farlo mentre era addetto alla guardia della regina. Lo premiarono concedendo la cittadinanza a lui e ai suoi discendenti e disposero che il testo fosse esposto nel santuario di Era. L’incisione, datata dagli editori fra il 306 e il 301 a.C., illumina il percorso di una richiesta. Un cittadino che conosceva Demarco poteva rivolgersi a un uomo vicino a Fila. L’iscrizione tace tanto il luogo in cui risiedeva la regina quanto le singole pratiche trattate.\n\nDurante l’assedio di Rodi, nel 305–304 a.C., una nave salpò dalla Cilicia per raggiungere Demetrio. Fila gli mandava vesti di porpora, abbastanza sontuose, scrive Diodoro, da essere indossate da un re. I Rodii intercettarono il carico e gli abiti finirono in Egitto, presso Tolomeo. Plutarco, che racconta la cattura in un’altra opera, aggiunge un particolare. Insieme agli indumenti e alla biancheria viaggiavano lettere inviate da Fila. Nulla del loro testo è arrivato fino a noi. La cattura di quella nave è l’unica ragione per cui sappiamo di quel preciso invio fra la corte e il campo.\n\nNel 301 a.C. Antigono Monoftalmo cadde nella battaglia di Ipso. Le terre della sua casa vennero spartite e la Cilicia passò a Plistarco, fratello di Fila e di Cassandro, re di Macedonia. Pochi anni dopo Fila si trovava con Demetrio a Roso, sulla costa, quando la coppia vi incontrò Seleuco. La loro figlia Stratonice partì con lui per Antiochia come sua sposa. Nello stesso viaggio Demetrio si era impadronito di un tesoro in Cilicia e occupò il territorio. Plistarco protestò presso Cassandro. Fu Fila a ricevere l’incarico di parlare a quest’ultimo a favore del marito. Era dunque la persona chiamata a trattare con un fratello per una decisione che danneggiava l’altro. Plutarco registra la missione senza riportare né il colloquio né la risposta di Cassandro.\n\nNel 294 a.C. i Macedoni acclamarono Demetrio re. Nel racconto di Plutarco, un peso nella sua accoglienza lo ebbe anche il ricordo del vecchio Antipatro. Demetrio ne aveva sposato la figlia e poteva mostrare ai soldati un possibile successore, il figlio avuto da lei, già in servizio nell’esercito. Il nuovo regno durò pochi anni. Quando Demetrio perse la Macedonia e si ritirò a Cassandrea, intorno al 288/287 a.C., Fila si tolse la vita. Plutarco attribuisce la decisione al dolore per la caduta del marito. È il giudizio di un biografo venuto secoli dopo. L’ultima decisione di Fila ci è nota solo attraverso il suo racconto.",
+      "fonti": [
+        "diod19",
+        "pownall",
+        "diod18",
+        "plut14",
+        "samo",
+        "diod20",
+        "plut22",
+        "plut32",
+        "plut37",
+        "plut45",
+        "liv"
+      ],
+      "riferimenti_paragrafi": [
+        [
+          "diod19",
+          "pownall"
+        ],
+        [
+          "diod18",
+          "pownall"
+        ],
+        [
+          "diod19",
+          "plut14",
+          "pownall"
+        ],
+        [
+          "diod19",
+          "pownall"
+        ],
+        [
+          "samo",
+          "pownall"
+        ],
+        [
+          "diod20",
+          "plut22"
+        ],
+        [
+          "plut32",
+          "pownall"
+        ],
+        [
+          "plut37",
+          "plut45",
+          "liv",
+          "pownall"
+        ]
+      ]
+    },
+    {
+      "titolo": "Contesto storico",
+      "testo": "Con la morte di Alessandro nel 323 a.C. i suoi generali si contesero uomini, casse militari e territori. Nei nuovi regni ebbero un peso anche le città greche, abituate a deliberare in assemblea e a incidere le decisioni sulla pietra. A Samo questi due mondi si incontrano nella stessa frase. È la città a votare un onore, ed è il servizio presso una regina a spiegare perché quell’uomo poteva esserle utile.",
+      "fonti": [
+        "diod18",
+        "samo",
+        "pownall"
+      ]
+    },
+    {
+      "titolo": "Testimonianze",
+      "testo": "Nel decreto di Samo la regina compare di passaggio, mentre si premia Demarco. Un decreto di Efeso ricorda con una formula simile Melesippo, un beota che risiedeva presso Fila. Testimonianze pubbliche di città diverse aiutano così a controllare il quadro delle relazioni della corte. Diodoro, nel I secolo a.C., e Plutarco, fra I e II secolo d.C., vedono invece Fila soprattutto negli episodi che riguardano i suoi familiari.",
+      "fonti": [
+        "samo",
+        "pownall",
+        "diod19",
+        "plut32"
+      ]
+    },
+    {
+      "titolo": "La sua voce",
+      "testo": "«Presso la regina Fila» traduce le parole greche incise nelle righe 8–9 del decreto di Samo. A prendere la parola sono il consiglio e il popolo dell’isola. Quanto alle parole di Fila, Plutarco dà una notizia preziosa ma circoscritta: ella spedì a Demetrio alcune lettere. Non ne trascrive neppure una frase. Anche della missione presso Cassandro possediamo il racconto di chi ne spiega l’obiettivo, senza un discorso che si possa attribuire direttamente alla regina.",
+      "fonti": [
+        "samo",
+        "plut22",
+        "plut32"
+      ]
+    },
+    {
+      "titolo": "Problemi storiografici",
+      "testo": "L’elogio di Diodoro e il decreto di Samo conservano informazioni di natura diversa. Nel primo l’intelligenza della giovane consigliera del padre introduce un ritratto esemplare. Nel secondo si possono verificare il titolo di basilissa, cioè regina, e l’esistenza di un addetto alla sua guardia. Quel titolo attesta il riconoscimento pubblico della sua posizione. Da solo non definisce gli ambiti in cui poteva impartire ordini né le risorse della sua corte.",
+      "fonti": [
+        "samo",
+        "diod19",
+        "pownall"
+      ]
+    },
+    {
+      "titolo": "Iconografia",
+      "testo": "Manca un ritratto identificato con sicurezza. Per alcune figure dipinte nella villa di Boscoreale è stato proposto il nome di Fila, senza un’iscrizione o un altro riscontro decisivo. In apertura si vede la pagina dell’edizione del 1915 in cui fu stampato il decreto di Samo, con il nome greco della regina nell’ultima riga di testo antico visibile. Le parentesi quadre indicano una lettera integrata dall’editore. La riproduzione documenta come si legge quell’iscrizione attraverso un’edizione moderna.",
+      "fonti": [
+        "pownall",
+        "stampa",
+        "samo"
+      ]
+    },
+    {
+      "titolo": "Eredità",
+      "testo": "Antigono Gonata, figlio di Fila e di Demetrio, divenne a sua volta re di Macedonia. Cratero, nato dal precedente matrimonio di Fila, servì il fratellastro. A Delo gli inventari sacri conservarono inoltre la memoria di un’offerta di Stratonice, nella cui genealogia si ricordava la madre con il titolo di regina. Così il nome di Fila continuò a circolare anche lungo la linea femminile della famiglia.",
+      "fonti": [
+        "pownall",
+        "plut37"
+      ]
+    }
+  ],
+  "iconografia": {
+    "tipo": "Documento visivo. Edizione moderna di un’iscrizione antica",
+    "titolo": "Il nome della regina Fila nel decreto di Samo",
+    "provenienza": "Decreto su stele di marmo dall’Heraion di Samo, circa 306–301 a.C., IG XII 6, 1, 30. Dettaglio della Sylloge inscriptionum graecarum, vol. I, Lipsia, 1915, n. 333, p. 553. Esemplare Columbia University Libraries, ldpd_7219605_000.",
+    "lettura": "L’ultima riga greca visibile ricorda la regina Fila. Si tratta della trascrizione a stampa del decreto che onorava un membro della sua guardia. Per Fila manca un ritratto sicuro.",
+    "originale": "https://archive.org/details/ldpd_7219605_000/page/553/mode/1up",
+    "credito": "Wilhelm Dittenberger, Sylloge inscriptionum graecarum, terza edizione, Lipsia, 1915. Digitalizzazione Columbia University Libraries / Internet Archive.",
+    "credito_url": "https://archive.org/details/ldpd_7219605_000",
+    "licenza": "Pagina a stampa del 1915 in pubblico dominio. La scheda della copia digitale dichiara l’uso senza restrizioni.",
+    "licenza_url": "https://archive.org/metadata/ldpd_7219605_000/metadata/rights",
+    "alt": "Dettaglio della pagina 553 della Sylloge. Sotto il numero 333 il testo greco del decreto di Samo reca il titolo e il nome di Fila.",
+    "fonte": "stampa",
+    "modifiche": "Ritaglio dalla scansione della pagina 553, riduzione proporzionale e conversione in WebP.",
+    "file": "volto-fila.webp",
+    "miniatura": "miniatura-fila.webp",
+    "verificata": "2027-01-01"
+  }
+}
