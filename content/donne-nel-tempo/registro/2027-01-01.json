@@ -1,0 +1,84 @@
+{
+  "data": "2027-01-01",
+  "nuove": [
+    "fila",
+    "cinane",
+    "adea-euridice",
+    "arsinoe-ii",
+    "berenice-i"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Fila — Decreto di Samo in onore di Demarco di Licia, righe 8–13. Inscriptiones Graecae XII 6, 1, 30.",
+    "Cinane — Arriano, Anabasi I 5, e il racconto della spedizione in Polieno, Stratagemmi VIII 60.",
+    "Adea Euridice — Moneta di Abido, Cleveland Museum of Art 1916.989.b. Per l’assemblea, Arriano nel codice 92 di Fozio e Diodoro XVIII 39.",
+    "Arsinoe II — Dedica della Rotonda di Samotracia (OGIS 15); decreto di Cremonide (IG II³ 1, 912); grande stele di Mendes.",
+    "Berenice I — Plutarco, Pirro 4; Posidippo, epigramma 88 A.–B.; ottodramma di Alessandria, Berlino 18203062."
+  ],
+  "verifiche": [
+    "Verificati repertorio, ultimo registro, ramo e PR, 31 risorse del lotto del 31 dicembre e accesso da Lezioni. Tutte le cento fondative sono edite.",
+    "Superati i controlli di coerenza, ripresa, navigazione a 390, 768 e 1440 pixel e accesso senza JavaScript. Verificati i riferimenti per paragrafo, i WebP e i collegamenti nel repertorio."
+  ],
+  "errori": [],
+  "da_fare": [
+    "Prossime figure: Berenice II, Laodice III, Aristodama di Smirne, Archippe di Cuma eolica, File di Priene.",
+    "Cleobulina resta controversa: attendere nuove prove indipendenti come da riesame del 31 dicembre.",
+    "Riesame settimanale eseguito il 31 dicembre su Artemisia II e Telesilla. Prossimo controllo entro il 7 gennaio.",
+    "Arsinoe II: resta aperta la data della morte (270 o 268 a.C.), decisiva per capire se il decreto di Cremonide del 269 la ricordi già dopo la morte. Per Fila, Cinane e Adea Euridice continuare la ricerca di ritratti identificati, tenendo distinti i documenti esposti e le persone che vi sono rappresentate."
+  ],
+  "iconografie": [
+    {
+      "id": "fila",
+      "tipo": "Documento visivo. Edizione moderna di un’iscrizione antica",
+      "provenienza": "Decreto su stele di marmo dall’Heraion di Samo, circa 306–301 a.C., IG XII 6, 1, 30. Dettaglio della Sylloge inscriptionum graecarum, vol. I, Lipsia, 1915, n. 333, p. 553. Esemplare Columbia University Libraries, ldpd_7219605_000.",
+      "originale": "https://archive.org/details/ldpd_7219605_000/page/553/mode/1up",
+      "credito": "Wilhelm Dittenberger, Sylloge inscriptionum graecarum, terza edizione, Lipsia, 1915. Digitalizzazione Columbia University Libraries / Internet Archive.",
+      "licenza": "Pagina a stampa del 1915 in pubblico dominio. La scheda della copia digitale dichiara l’uso senza restrizioni.",
+      "licenza_url": "https://archive.org/metadata/ldpd_7219605_000/metadata/rights"
+    },
+    {
+      "id": "cinane",
+      "tipo": "Documento della trasmissione, edizione postuma. Ritratto personale non attestato",
+      "provenienza": "Arriano, The Anabasis of Alexander, traduzione annotata di E. J. Chinnock, Londra, Hodder & Stoughton, 1884, p. 19, nota 4. Wikimedia Commons, The Anabasis of Alexander.djvu, scansione 41.",
+      "originale": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/The_Anabasis_of_Alexander.djvu/page41-1280px-The_Anabasis_of_Alexander.djvu.jpg",
+      "credito": "Pagina dell’edizione Chinnock del 1884. Facsimile Wikimedia Commons, consultato tramite Wikisource.",
+      "licenza": "Riproduzione di una pagina a stampa in pubblico dominio. Public Domain Mark 1.0.",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "adea-euridice",
+      "tipo": "Documento coevo di contesto. Ritratto personale non attestato",
+      "provenienza": "Abido in Misia, odierna Turchia, 323–317 a.C. Statere d’oro, diametro 2,2 cm. Cleveland Museum of Art, inv. 1916.989.b, dono di J. H. Wade.",
+      "originale": "https://www.clevelandart.org/_next/image?url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D47C7EE4C0A5469B088D12E25EEC5B9CCE709F66EA56D3F9BA97C9F7362E3BA50%26s%3D24247294%26se%3D399313166%26v%3D0%26f%3D1916.989.b_o5.jpg&w=640&q=75",
+      "credito": "The Cleveland Museum of Art, Gift of J. H. Wade. Fotografia del rovescio, Open Access.",
+      "licenza": "Fotografia del Cleveland Museum of Art, CC0 1.0 Universal.",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "arsinoe-ii",
+      "tipo": "Ritratto ufficiale postumo su moneta",
+      "provenienza": "Alessandria d’Egitto, 205–145 a.C., regni di Tolomeo V o di Tolomeo VI. Oro, 27,5 g, diametro 2,9 cm. Cleveland Museum of Art, The Norweb Collection, 1965.552.a.",
+      "originale": "https://openaccess-cdn.clevelandart.org/1965.552.a/1965.552.a_web.jpg",
+      "credito": "Cleveland Museum of Art, The Norweb Collection, 1965.552.a. Immagine Open Access.",
+      "licenza": "CC0 1.0 Universal, Open Access del Cleveland Museum of Art.",
+      "licenza_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "berenice-i",
+      "tipo": "Ritratto dinastico postumo su moneta",
+      "provenienza": "Alessandria d’Egitto, circa 260–240 a.C. Oro, 27,49 g, diametro 27 mm. Acquisto dalla collezione Arthur Löbbecke nel 1906. Münzkabinett, Staatliche Museen zu Berlin, inv. 18203062.",
+      "originale": "https://ikmk.smb.museum/images/n3/3123/rs_org.jpg",
+      "credito": "Dirk Sonnenwald. Münzkabinett, Staatliche Museen zu Berlin – Stiftung Preußischer Kulturbesitz, 18203062.",
+      "licenza": "Pubblico dominio, Public Domain Mark 1.0 per la fotografia.",
+      "licenza_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "note_sulle_fonti": [
+    {
+      "id": "adea-euridice",
+      "oggetto": "Cleveland Museum of Art, 1916.989.b",
+      "esito": "Il testo alternativo della pagina web legge il nome di Alessandro. Il campo inscriptions del catalogo trascrive invece ΦΙΛΙΠΠΟΥ, in accordo con la lettura della fotografia. La datazione museale è al regno di Filippo III. La figura è Nike e non identifica la regina.",
+      "catalogo": "https://www.clevelandart.org/art/1916.989.b"
+    }
+  ]
+}
