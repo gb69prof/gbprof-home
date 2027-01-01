@@ -1,0 +1,97 @@
+{
+  "lotto": "2027-01-01",
+  "verificato_il": "2027-01-01T05:15:50+01:00",
+  "commit": "be6d4057e455d490f99089953724483008887464",
+  "commit_collaudato": "625309d0e783b3ca6756e45fc2d85328df7aeda4",
+  "pr": "https://github.com/gb69prof/gbprof-home/pull/39",
+  "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/53086894309",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/53087034951",
+  "esito": "bloccato prima del fetch sul server",
+  "errore": "Deploy interrotto: modifiche locali da conservare. Git status indica ?? Spazi/gb-vircadia.",
+  "verifica_progetto": "Hash online diverso: index.html",
+  "nuove_online": [],
+  "in_attesa": [
+    "fila",
+    "cinane",
+    "adea-euridice",
+    "arsinoe-ii",
+    "berenice-i"
+  ],
+  "verifiche_http": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/",
+      "http": 200,
+      "sha256": "b72bc6667be51a8f2b5ca41cfb668cf1ec91888ff2c849376c45f1257ebb3737",
+      "conforme_al_lotto": false,
+      "conforme_al_31_dicembre": true
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/indice.json",
+      "http": 200,
+      "sha256": "e4ce1ffb5083de2096bb2d0ae05c6bff4cd7037483390327d2bf50404661d03c",
+      "conforme_al_lotto": false,
+      "conforme_al_31_dicembre": true
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/fila/",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/cinane/",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/adea-euridice/",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/arsinoe-ii/",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/berenice-i/",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/volto-fila.webp",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/miniatura-fila.webp",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/volto-cinane.webp",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/miniatura-cinane.webp",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/volto-adea-euridice.webp",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/miniatura-adea-euridice.webp",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/volto-arsinoe-ii.webp",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/miniatura-arsinoe-ii.webp",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/volto-berenice-i.webp",
+      "http": 404
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/miniatura-berenice-i.webp",
+      "http": 404
+    }
+  ],
+  "ripresa": "Preservare il lavoro locale di gb-vircadia. Quando il checkout di produzione è pronto, riprendere il deploy del lotto integrato, verificare pagine e immagini e scrivere la ricevuta positiva separata. Evitare duplicazioni."
+}
