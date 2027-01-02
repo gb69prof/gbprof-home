@@ -1,0 +1,20 @@
+{
+  "data": "2027-01-02",
+  "nuove": [
+    "berenice-ii"
+  ],
+  "revisioni": [],
+  "attivita": [
+    "Ricostruita la vita di Berenice II in otto paragrafi con riferimenti puntuali. Verificati oggetto Getty, inventario e licenza della fotografia."
+  ],
+  "verifiche": [
+    "Nucleo fondativo completato. Controllo della PR 39, della ricevuta di blocco e della coda del 2 gennaio."
+  ],
+  "errori": [
+    "Il secondo tentativo del deploy del 1° gennaio si è fermato prima del fetch. Sul server risultano index.html modificato e Spazi/gb-vircadia non tracciato."
+  ],
+  "da_fare": [
+    "Prima del rilascio risolvere il blocco della distribuzione precedente preservando il lavoro locale. Verificare separatamente i due lotti e registrare le ricevute.",
+    "Prossime figure: Laodice III, Aristodama di Smirne, Archippe di Cuma eolica, File di Priene. Cleobulina resta controversa."
+  ]
+}
