@@ -1,0 +1,129 @@
+{
+  "data": "2027-01-02",
+  "lotto_in_ripresa": "2027-01-01",
+  "commit": "be6d4057e455d490f99089953724483008887464",
+  "verificato_il": "2027-01-02T05:04:16+01:00",
+  "esito": "Blocco confermato al tentativo 2, prima del fetch. Nessuna nuova scheda online.",
+  "rilascio": "https://github.com/gb69prof/gbprof-home/actions/runs/53087034951/attempts/2",
+  "errore": [
+    " M index.html",
+    "?? Spazi/gb-vircadia"
+  ],
+  "verifica_integrita": "archivio.py verifica-online: Hash online diverso: index.html",
+  "schede_nel_catalogo_pubblico": 134,
+  "verifiche_http": [
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/",
+      "http": 200,
+      "sha256": "b72bc6667be51a8f2b5ca41cfb668cf1ec91888ff2c849376c45f1257ebb3737"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/indice.json",
+      "http": 200,
+      "sha256": "e4ce1ffb5083de2096bb2d0ae05c6bff4cd7037483390327d2bf50404661d03c"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/fila/",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/volto-fila.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/miniatura-fila.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/cinane/",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/volto-cinane.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/miniatura-cinane.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/adea-euridice/",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/volto-adea-euridice.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/miniatura-adea-euridice.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/arsinoe-ii/",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/volto-arsinoe-ii.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/miniatura-arsinoe-ii.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/berenice-i/",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/volto-berenice-i.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/miniatura-berenice-i.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/schede/berenice-ii/",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/volto-berenice-ii.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gbprof.it/Spazi/donne-nel-tempo/miniatura-berenice-ii.webp",
+      "http": 404,
+      "esito": "HTTP Error 404: Not Found"
+    }
+  ],
+  "lotto_corrente": {
+    "pr": 40,
+    "ramo": "donne-nel-tempo/2027-01-02",
+    "commit_collaudato": "f6e67bcea52f392b7cd1da10e09f4809a6869a6e",
+    "stato": "PR aperta; collaudo riuscito. In attesa della risoluzione del blocco precedente.",
+    "id": "berenice-ii",
+    "collaudo": "https://github.com/gb69prof/gbprof-home/actions/runs/53245584955",
+    "immagine": "https://www.getty.edu/art/collection/object/103V11"
+  },
+  "da_fare": [
+    "Preservare le due modifiche locali del server. Riprendere il deploy della PR 39 e verificare pagine e immagini.",
+    "Riprendere la PR 40 dal suo commit collaudato. Dopo la distribuzione verificare e salvare la ricevuta positiva."
+  ]
+}
